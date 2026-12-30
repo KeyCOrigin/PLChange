@@ -1,0 +1,160 @@
+{
+  "conveyor": {
+    "inputs": [
+      "START_BUTTON",
+      "STOP_BUTTON",
+      "FAULT_DETECTED",
+      "RESET_BUTTON"
+    ],
+    "job": {
+      "allow_rebind": true,
+      "output": "FAULT_LIGHT",
+      "split": "transfer",
+      "ticket": "Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED."
+    },
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 65,
+      "transitions": 1040
+    },
+    "retained": [
+      "FAULT_LATCHED"
+    ],
+    "rungs": 8,
+    "sha256": "80c5107c5f7f6862042925dbd6d5a8afeb1d426258d7e76c51e81e09d78d0564",
+    "state": [
+      "MOTOR",
+      "FAULT_LIGHT",
+      "START_PULSE",
+      "STARTUP_READY",
+      "RESET_PULSE",
+      "RESET_READY",
+      "StartEdge",
+      "ResetEdge",
+      "FAULT_LATCHED"
+    ],
+    "ticket": {
+      "counterexample": {
+        "delta": {
+          "FAULT_LIGHT": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "FAULT_DETECTED": false,
+            "RESET_BUTTON": false,
+            "START_BUTTON": false,
+            "STOP_BUTTON": false
+          }
+        ],
+        "retain": {
+          "FAULT_LATCHED": false
+        }
+      },
+      "mismatches": 1032,
+      "passed": false,
+      "states": 86,
+      "transitions": 1376
+    }
+  },
+  "latch": {
+    "inputs": [
+      "Start_Btn",
+      "Stop_Btn"
+    ],
+    "job": {
+      "allow_rebind": false,
+      "output": "System_Active",
+      "split": "development",
+      "ticket": "Offline panel with active-low Start_Btn and Stop_Btn. A pressed stop always clears System_Active. A pressed start sets it, otherwise hold the previous state."
+    },
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 2,
+      "transitions": 8
+    },
+    "retained": [],
+    "rungs": 1,
+    "sha256": "02591d712654dca5aff1ff769cadfaf5d00e48e1a3a58ee8f557e9653d0be8b5",
+    "state": [
+      "System_Active"
+    ],
+    "ticket": {
+      "counterexample": {
+        "delta": {
+          "System_Active": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "Start_Btn": false,
+            "Stop_Btn": true
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 8,
+      "passed": false,
+      "states": 3,
+      "transitions": 12
+    }
+  },
+  "switches": {
+    "inputs": [
+      "SW1",
+      "SW2",
+      "SW3",
+      "Master_Stop"
+    ],
+    "job": {
+      "allow_rebind": false,
+      "output": "Lamp",
+      "split": "development",
+      "ticket": "On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high."
+    },
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 2,
+      "transitions": 32
+    },
+    "retained": [],
+    "rungs": 1,
+    "sha256": "951ec298c9155b17501ec3dbf144f232b2ad2809faac40f3111b525b292a6455",
+    "state": [
+      "Lamp"
+    ],
+    "ticket": {
+      "counterexample": {
+        "delta": {
+          "Lamp": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "Master_Stop": false,
+            "SW1": false,
+            "SW2": false,
+            "SW3": false
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 8,
+      "passed": false,
+      "states": 4,
+      "transitions": 64
+    }
+  }
+}

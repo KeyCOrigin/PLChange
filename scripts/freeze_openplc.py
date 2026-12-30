@@ -1,10 +1,12 @@
 """Offline import from two local Git object stores. Never execute project code."""
 import argparse
 import csv
+import hashlib
 from pathlib import Path
 import subprocess
 
 from plcbench.workspace import ROOT, archived, read, sha, write
+from plcbench.openplc import FIXTURES
 
 EXERCISES = "Basil-Saad/openplc-ladder-logic-exercises"
 REV = "e8527a2bdbf6eb8b9adfcf8ea5c76cf3000bdef5"
@@ -14,7 +16,6 @@ SOURCES = {
     "conveyor": ("YanSich/OpenPLC-Conveyor-Automation",
                  "00ea27c68a46ccd9f4e7c15505f276a6f9b8b330", "src"),
 }
-FIXTURES = ROOT / "fixtures/openplc"
 
 
 def freeze(clones, destination):
@@ -62,6 +63,11 @@ def check(folder=FIXTURES):
                  for p in base.rglob("*") if p.is_file()}
         if files != {k: v["sha256"] for k, v in src["files"].items()}:
             raise ValueError(f"Modified source files in {name}")
+        for rel, item in src["files"].items():
+            raw = (base / rel).read_bytes()
+            obj = f"blob {len(raw)}\0".encode() + raw
+            if hashlib.sha1(obj, usedforsecurity=False).hexdigest() != item["blob"]:
+                raise ValueError(f"Git blob mismatch for {rel}")
         code = src["files"]["project/pous/programs/main.ld"]
         if repo.casefold() in repos or code["blob"] in previous or code["sha256"] in xml:
             raise ValueError("Source already in history or archive")
