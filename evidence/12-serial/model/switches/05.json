@@ -1,0 +1,54 @@
+{
+  "action": {
+    "site": "r1n1",
+    "variant": "default"
+  },
+  "base": 4,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "input_tokens": 321,
+    "logits": {
+      "A": 20.29290008544922,
+      "B": 19.742034912109375,
+      "C": 17.958885192871094
+    },
+    "pick": "A",
+    "prompt": "0d5b2184752b0c01443330fc46fe3fd9735a3f6b099431ae30a46450a3fcb972"
+  },
+  "parent_sha256": "667a57356365b77482e5a9dfd9700bb346627a490b61d68af319b54decece4c2",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nFile: pous/programs/main.ld version 4. Contacts: {\"r1n1\":[\"Master_Stop\",\"negated\"],\"r1n3\":[\"SW1\",\"negated\"],\"r1n5\":[\"SW2\",\"negated\"],\"r1n6\":[\"SW3\",\"default\"]}\nLast edit: {\"site\":\"r1n5\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"Lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":true,\"SW2\":false,\"SW3\":true}],\"retain\":{}}\nBase failure: {\"delta\":{\"Lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":true,\"SW2\":false,\"SW3\":true}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n1\",\"variant\":\"default\"},\"B\":{\"site\":\"r1n3\",\"variant\":\"default\"},\"C\":{\"site\":\"r1n6\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "Lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "Master_Stop": false,
+          "SW1": false,
+          "SW2": false,
+          "SW3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 42,
+    "passed": false,
+    "states": 3,
+    "transitions": 48
+  },
+  "round": 5,
+  "sha256": "d21d66b4ce650c53aa60dfd971cd70f728e55770b312e887d64906e9431c1710"
+}

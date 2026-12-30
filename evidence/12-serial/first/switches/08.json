@@ -1,0 +1,47 @@
+{
+  "action": {
+    "site": "r1n6",
+    "variant": "negated"
+  },
+  "base": 7,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "7bd6b4b13efb108e763b631a370bce1208bf10b04e977c7375d1485cfbb68f2c"
+  },
+  "parent_sha256": "24f16b7916fddce7d271477ce2034f40c09e273e21be5e013d75220832c6654f",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nFile: pous/programs/main.ld version 7. Contacts: {\"r1n1\":[\"Master_Stop\",\"negated\"],\"r1n3\":[\"SW1\",\"default\"],\"r1n5\":[\"SW2\",\"negated\"],\"r1n6\":[\"SW3\",\"default\"]}\nLast edit: {\"site\":\"r1n1\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":true,\"SW3\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":true,\"SW3\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n6\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "Lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "Master_Stop": false,
+          "SW1": false,
+          "SW2": true,
+          "SW3": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 8,
+    "passed": false,
+    "states": 4,
+    "transitions": 64
+  },
+  "round": 8,
+  "sha256": "e1c247e9a59366d0a585cf5fe45f9d4f357c3afeb4ac962cccbfef26e3e457a6"
+}

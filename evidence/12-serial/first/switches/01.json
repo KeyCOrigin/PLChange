@@ -1,0 +1,47 @@
+{
+  "action": {
+    "site": "r1n1",
+    "variant": "default"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "pick": "A",
+    "prompt": "7220704e8df4aa11ea735b989f659812edea4d53def177af4a4e4efd5130f2cb"
+  },
+  "parent_sha256": "951ec298c9155b17501ec3dbf144f232b2ad2809faac40f3111b525b292a6455",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nFile: pous/programs/main.ld version 0. Contacts: {\"r1n1\":[\"Master_Stop\",\"negated\"],\"r1n3\":[\"SW1\",\"default\"],\"r1n5\":[\"SW2\",\"default\"],\"r1n6\":[\"SW3\",\"default\"]}\nLast edit: null. Last failure: {\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n1\",\"variant\":\"default\"},\"B\":{\"site\":\"r1n3\",\"variant\":\"negated\"},\"C\":{\"site\":\"r1n5\",\"variant\":\"negated\"},\"D\":{\"site\":\"r1n6\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "Lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "Master_Stop": false,
+          "SW1": false,
+          "SW2": false,
+          "SW3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 42,
+    "passed": false,
+    "states": 3,
+    "transitions": 48
+  },
+  "round": 1,
+  "sha256": "3e4bc4fe52f8d113d1ef588f86c53fcfe785a762cd60b520751600d0cb9ec34c"
+}

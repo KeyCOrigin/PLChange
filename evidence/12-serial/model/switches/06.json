@@ -1,0 +1,52 @@
+{
+  "action": {
+    "site": "r1n3",
+    "variant": "default"
+  },
+  "base": 5,
+  "decision": {
+    "choices": [
+      "A",
+      "B"
+    ],
+    "input_tokens": 306,
+    "logits": {
+      "A": 20.086795806884766,
+      "B": 19.330472946166992
+    },
+    "pick": "A",
+    "prompt": "0ef9a6334c4ecce9ef6234ea726e5290c72ec48aa21a429c0fea9d3f22656117"
+  },
+  "parent_sha256": "d21d66b4ce650c53aa60dfd971cd70f728e55770b312e887d64906e9431c1710",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nFile: pous/programs/main.ld version 5. Contacts: {\"r1n1\":[\"Master_Stop\",\"default\"],\"r1n3\":[\"SW1\",\"negated\"],\"r1n5\":[\"SW2\",\"negated\"],\"r1n6\":[\"SW3\",\"default\"]}\nLast edit: {\"site\":\"r1n1\",\"variant\":\"default\"}. Last failure: {\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n3\",\"variant\":\"default\"},\"B\":{\"site\":\"r1n6\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "Lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "Master_Stop": false,
+          "SW1": false,
+          "SW2": false,
+          "SW3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 42,
+    "passed": false,
+    "states": 3,
+    "transitions": 48
+  },
+  "round": 6,
+  "sha256": "21c5352a940b5b140a8cef639924234736d909ab6ad04f05ae33190f0a208a9d"
+}
