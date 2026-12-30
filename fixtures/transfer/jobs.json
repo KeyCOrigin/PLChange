@@ -1,0 +1,12 @@
+{
+  "station-green": ["station", "green_out", true, "Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low."],
+  "station-red": ["station", "red_out", false, "On the red test indicator only, both beam_clear and fail_flag should be active-low. Both must be asserted."],
+  "garage-ajar": ["garage", "ajar_lamp", false, "On the ajar_lamp diagnostic display invert both limit inputs. Show high only when both top_limit and bottom_limit are high."],
+  "garage-remote": ["garage", "open_lamp", true, "Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged."],
+  "logic-panel": ["logic", "H4_Kombi", false, "For H4_Kombi invert the polarities of S1, S2 and S3. Low on both S1 and S2, or low on S3, must turn it on."],
+  "logic-route": ["logic", "H2_Oder", true, "Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high."],
+  "vote-equal": ["vote", "H1_Licht", false, "Change the two-way lamp H1_Licht to agreement, on when S1 and S2 have equal values."],
+  "vote-majority": ["vote", "H2_Mehrheit", false, "Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high."],
+  "memory-off": ["memory", "K1_Motor", false, "Offline latch 1 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Clear wins, otherwise hold."],
+  "memory-on": ["memory", "K2_Motor", false, "Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold."]
+}

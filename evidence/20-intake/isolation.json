@@ -1,0 +1,24 @@
+{
+  "files": 31,
+  "new_programs": {
+    "garage": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+    "logic": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+    "memory": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f",
+    "station": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+    "vote": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c"
+  },
+  "overlap": [],
+  "previous_programs": 107,
+  "previous_repos": [
+    "andisama/hello-world-with-open-plc-editor",
+    "basil-saad/openplc-ladder-logic-exercises",
+    "chenrique0/projeto_automacao_arduino",
+    "controllino-plc/openplc_examples",
+    "dbbojeda-hue/plc-lab",
+    "plcconverter/plcconvex",
+    "rgcb01/industrial-automation-cell-simulator",
+    "tvlad1234/toymatic",
+    "wesgates/factorysim",
+    "yansich/openplc-conveyor-automation"
+  ]
+}

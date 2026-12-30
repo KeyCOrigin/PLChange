@@ -1,0 +1,454 @@
+{
+  "garage-ajar": {
+    "inferred": [
+      [
+        2,
+        "ready"
+      ],
+      [
+        6,
+        "ready"
+      ]
+    ],
+    "initial": {
+      "counterexample": {
+        "delta": {
+          "ajar_lamp": {
+            "actual": true,
+            "expected": false
+          }
+        },
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 416,
+      "passed": false,
+      "states": 13,
+      "transitions": 832
+    },
+    "inputs": [
+      "open_pb",
+      "close_pb",
+      "stob_pb",
+      "top_limit",
+      "bottom_limit",
+      "remote_open"
+    ],
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 13,
+      "transitions": 832
+    },
+    "state": [
+      "motor_up",
+      "motor_down",
+      "open_lamp",
+      "shut_lamp",
+      "ajar_lamp",
+      "ready"
+    ]
+  },
+  "garage-remote": {
+    "inferred": [
+      [
+        2,
+        "ready"
+      ],
+      [
+        6,
+        "ready"
+      ]
+    ],
+    "initial": {
+      "counterexample": {
+        "delta": {
+          "open_lamp": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 800,
+      "passed": false,
+      "states": 25,
+      "transitions": 1600
+    },
+    "inputs": [
+      "open_pb",
+      "close_pb",
+      "stob_pb",
+      "top_limit",
+      "bottom_limit",
+      "remote_open"
+    ],
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 13,
+      "transitions": 832
+    },
+    "state": [
+      "motor_up",
+      "motor_down",
+      "open_lamp",
+      "shut_lamp",
+      "ajar_lamp",
+      "ready"
+    ]
+  },
+  "logic-panel": {
+    "inferred": [],
+    "initial": {
+      "counterexample": {
+        "delta": {
+          "H4_Kombi": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "S1": false,
+            "S2": false,
+            "S3": false,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 132,
+      "passed": false,
+      "states": 11,
+      "transitions": 176
+    },
+    "inputs": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 8,
+      "transitions": 128
+    },
+    "state": [
+      "H1_Und",
+      "H2_Oder",
+      "H3_Nicht",
+      "H4_Kombi"
+    ]
+  },
+  "logic-route": {
+    "inferred": [],
+    "initial": {
+      "counterexample": {
+        "delta": {
+          "H2_Oder": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "S1": false,
+            "S2": false,
+            "S3": false,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 48,
+      "passed": false,
+      "states": 12,
+      "transitions": 192
+    },
+    "inputs": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 8,
+      "transitions": 128
+    },
+    "state": [
+      "H1_Und",
+      "H2_Oder",
+      "H3_Nicht",
+      "H4_Kombi"
+    ]
+  },
+  "memory-off": {
+    "inferred": [],
+    "initial": {
+      "counterexample": {
+        "delta": {
+          "K1_Motor": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "S0_Aus": false,
+            "S1_Ein": false
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 13,
+      "passed": false,
+      "states": 5,
+      "transitions": 20
+    },
+    "inputs": [
+      "S1_Ein",
+      "S0_Aus"
+    ],
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 3,
+      "transitions": 12
+    },
+    "state": [
+      "K1_Motor",
+      "K2_Motor"
+    ]
+  },
+  "memory-on": {
+    "inferred": [],
+    "initial": {
+      "counterexample": {
+        "delta": {
+          "K2_Motor": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "S0_Aus": false,
+            "S1_Ein": false
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 17,
+      "passed": false,
+      "states": 6,
+      "transitions": 24
+    },
+    "inputs": [
+      "S1_Ein",
+      "S0_Aus"
+    ],
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 3,
+      "transitions": 12
+    },
+    "state": [
+      "K1_Motor",
+      "K2_Motor"
+    ]
+  },
+  "station-green": {
+    "inferred": [],
+    "initial": {
+      "counterexample": {
+        "delta": {
+          "green_out": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "beam_clear": true,
+            "fail_flag": false,
+            "pass_flag": false
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 10,
+      "passed": false,
+      "states": 5,
+      "transitions": 40
+    },
+    "inputs": [
+      "beam_clear",
+      "pass_flag",
+      "fail_flag"
+    ],
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 4,
+      "transitions": 32
+    },
+    "state": [
+      "green_out",
+      "red_out"
+    ]
+  },
+  "station-red": {
+    "inferred": [],
+    "initial": {
+      "counterexample": {
+        "delta": {
+          "red_out": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "beam_clear": false,
+            "fail_flag": false,
+            "pass_flag": false
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 20,
+      "passed": false,
+      "states": 5,
+      "transitions": 40
+    },
+    "inputs": [
+      "beam_clear",
+      "pass_flag",
+      "fail_flag"
+    ],
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 4,
+      "transitions": 32
+    },
+    "state": [
+      "green_out",
+      "red_out"
+    ]
+  },
+  "vote-equal": {
+    "inferred": [],
+    "initial": {
+      "counterexample": {
+        "delta": {
+          "H1_Licht": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "S1": false,
+            "S2": false,
+            "S3": false
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 40,
+      "passed": false,
+      "states": 5,
+      "transitions": 40
+    },
+    "inputs": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 4,
+      "transitions": 32
+    },
+    "state": [
+      "H1_Licht",
+      "H2_Mehrheit"
+    ]
+  },
+  "vote-majority": {
+    "inferred": [],
+    "initial": {
+      "counterexample": {
+        "delta": {
+          "H2_Mehrheit": {
+            "actual": false,
+            "expected": true
+          }
+        },
+        "inputs": [
+          {
+            "S1": false,
+            "S2": false,
+            "S3": false
+          }
+        ],
+        "retain": {}
+      },
+      "mismatches": 32,
+      "passed": false,
+      "states": 8,
+      "transitions": 64
+    },
+    "inputs": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "original": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 4,
+      "transitions": 32
+    },
+    "state": [
+      "H1_Licht",
+      "H2_Mehrheit"
+    ]
+  }
+}

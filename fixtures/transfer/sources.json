@@ -1,0 +1,166 @@
+{
+  "garage": {
+    "commit": "2c08ab176bb514fda83af6ca029d6fb3585cfdb3",
+    "files": {
+      "LICENSE": {
+        "blob": "f7db740058fb1d917bfa4a4703cbc577a1052f5f",
+        "sha256": "a9e403698bd80964ad86eefaf3c950bc5a62af8eaa981e5f685f760b2e36e11c"
+      },
+      "project/datatypes/.gitkeep": {
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "project/devices/configuration.json": {
+        "blob": "173eff6b7057611a6d31f73d6213dcc050e0dd18",
+        "sha256": "2b485f4348cce3a61d6712c15be2438605fbdd0e337d496b581bf76a415a0118"
+      },
+      "project/devices/pin-mapping.json": {
+        "blob": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "project/devices/remote/.gitkeep": {
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "project/devices/servers/modbus.json": {
+        "blob": "15244ac6986fa87a40247f6af00c9c8e44f00bc8",
+        "sha256": "9c9b2f234a04b0c60bf05635e48c69603c4b87a4f3a9c1ccc7837624ce17f277"
+      },
+      "project/pous/function-blocks/.gitkeep": {
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "project/pous/functions/.gitkeep": {
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "project/pous/programs/main.ld": {
+        "blob": "7a61b2e160c3a58d6c8a5834a54520fc99fd021a",
+        "sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7"
+      },
+      "project/project.json": {
+        "blob": "6da5adfdbab5bc8b2ae52de07c55c02d577ef71f",
+        "sha256": "89d53d9d39819b4b2b8932948d2e151d76bd168f63112d92512b943d318faa20"
+      }
+    },
+    "license": "MIT",
+    "repository": "gigimcc4/PLC-yolo-garagedoor",
+    "root": "."
+  },
+  "logic": {
+    "commit": "f3b8b37d456335efb0edb52a261362213e60812b",
+    "files": {
+      "LICENSE": {
+        "blob": "6c849a7cf5fe197f575d14e00f0323adc8440fc8",
+        "sha256": "f9b88629afb968bc103fab876a0a30049544d42529abc8f4e934c6709f184adf"
+      },
+      "project/devices/configuration.json": {
+        "blob": "c83903b9aa686f786f0053b22f4645c1d5b3c692",
+        "sha256": "4ccd8659566f4f5ad8de88e3a1a1e6c522a4e81f3d1147afbcd4e32dbf132a1b"
+      },
+      "project/devices/pin-mapping.json": {
+        "blob": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "project/pous/programs/main.ld": {
+        "blob": "db5c0d5515a00d75f409d78c5514e0e95e6eb37a",
+        "sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b"
+      },
+      "project/project.json": {
+        "blob": "ae7025a404b75f4d10fed978d1b252a8ddd3557c",
+        "sha256": "f7e466ff1135df9786bfa853c44d8f86c49f60f4b01fcc19e5cb89d6f85bb59d"
+      }
+    },
+    "license": "MIT",
+    "repository": "HaithemJebali/sps-kontaktplan-openplc",
+    "root": "projekte/k03_logik"
+  },
+  "memory": {
+    "commit": "f3b8b37d456335efb0edb52a261362213e60812b",
+    "files": {
+      "LICENSE": {
+        "blob": "6c849a7cf5fe197f575d14e00f0323adc8440fc8",
+        "sha256": "f9b88629afb968bc103fab876a0a30049544d42529abc8f4e934c6709f184adf"
+      },
+      "project/devices/configuration.json": {
+        "blob": "c83903b9aa686f786f0053b22f4645c1d5b3c692",
+        "sha256": "4ccd8659566f4f5ad8de88e3a1a1e6c522a4e81f3d1147afbcd4e32dbf132a1b"
+      },
+      "project/devices/pin-mapping.json": {
+        "blob": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "project/pous/programs/main.ld": {
+        "blob": "ebb4793fa37f111ea8301ddc040cbe34a6a1d343",
+        "sha256": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f"
+      },
+      "project/project.json": {
+        "blob": "f867db2f2276472ada46b000b888e963df63b332",
+        "sha256": "cfab21c700ad4d498e2b425f93d561dec7ca243ed1a84a0b89839dff66ced6bd"
+      }
+    },
+    "license": "MIT",
+    "repository": "HaithemJebali/sps-kontaktplan-openplc",
+    "root": "projekte/k05_selbsthaltung"
+  },
+  "station": {
+    "commit": "f1ca63df9298efa8e76d2db057e592b6f08ab94d",
+    "files": {
+      "LICENSE": {
+        "blob": "dc9853034e30bc0419507a648e9e70c4e75f9bdb",
+        "sha256": "32516f624f530eeec61ce233bacc9ade129e4f01844209e3cc88c62bc840fd50"
+      },
+      "project/devices/configuration.json": {
+        "blob": "8a56faf0fa6f107c776f650314c9a93c891d26ab",
+        "sha256": "5cfc5eae56443d783ae6340dfebdad5d0e6ac85db6cff2fa0f5dc17d1baa4edb"
+      },
+      "project/devices/pin-mapping.json": {
+        "blob": "e605449ebc3f953ddcab4e5040e235a293081baa",
+        "sha256": "f43b22aff67c4d2dc2ccbaa98da500e335100b5ffa5037c15295449dfb3cc2df"
+      },
+      "project/devices/servers/modbus_usb.json": {
+        "blob": "056432efbea16ad3b5fb88e646a6b965e76365da",
+        "sha256": "978e888aa76771f3e6c78c5dabeb8ece118cc90f20d28b8b5fa8421860be91d5"
+      },
+      "project/pous/programs/main.ld": {
+        "blob": "3a8ce86413dc1b75618fe252c75cc12960ae09a8",
+        "sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75"
+      },
+      "project/project.json": {
+        "blob": "35321041b28d710b430b00ed6bec2a4c1dc09643",
+        "sha256": "47ef81de06b3356b89949026ff690f47905eea65a5932df57e5e318be1f3126d"
+      }
+    },
+    "license": "MIT",
+    "repository": "Vic-Wele/label-inspection-station",
+    "root": "plc/station_plc"
+  },
+  "vote": {
+    "commit": "f3b8b37d456335efb0edb52a261362213e60812b",
+    "files": {
+      "LICENSE": {
+        "blob": "6c849a7cf5fe197f575d14e00f0323adc8440fc8",
+        "sha256": "f9b88629afb968bc103fab876a0a30049544d42529abc8f4e934c6709f184adf"
+      },
+      "project/devices/configuration.json": {
+        "blob": "c83903b9aa686f786f0053b22f4645c1d5b3c692",
+        "sha256": "4ccd8659566f4f5ad8de88e3a1a1e6c522a4e81f3d1147afbcd4e32dbf132a1b"
+      },
+      "project/devices/pin-mapping.json": {
+        "blob": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "project/pous/programs/main.ld": {
+        "blob": "0c4ead4e43261bdf99a72c82a7b3c1a2e92a073d",
+        "sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c"
+      },
+      "project/project.json": {
+        "blob": "a7d57bece82d121aeff7bf4c787800762c72d14a",
+        "sha256": "5d14e425d7d4ab8343c72207ba94853b66f689c40338180a002f8a59427cab06"
+      }
+    },
+    "license": "MIT",
+    "repository": "HaithemJebali/sps-kontaktplan-openplc",
+    "root": "projekte/k03_uebungen"
+  }
+}
