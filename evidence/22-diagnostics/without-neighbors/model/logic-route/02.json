@@ -1,0 +1,185 @@
+{
+  "action": {
+    "site": "r2n3",
+    "variant": "negated"
+  },
+  "base": 0,
+  "parent_sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+  "ranking": [
+    {
+      "action": {
+        "site": "r2n2",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 200,
+        "logits": {
+          "No": 22.887203216552734,
+          "Yes": 23.21291732788086
+        },
+        "pick": "Yes",
+        "prompt": "61deb2a8fdddecbc062f523153c9adf71df481635c1e618fa61ea391fc18337c"
+      },
+      "margin": 0.325714111328125,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nLast attempted change: {\"bind\":\"S2\",\"site\":\"r2n3\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H2_Oder: change S3 (default) to S3 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "S1",
+        "site": "r2n2"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 199,
+        "logits": {
+          "No": 23.005809783935547,
+          "Yes": 23.16761016845703
+        },
+        "pick": "Yes",
+        "prompt": "3d49c7155d43689c526dd12549e78e83a0ccc1b1255f4ef826a2bc5bb338d096"
+      },
+      "margin": 0.16180038452148438,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nLast attempted change: {\"bind\":\"S2\",\"site\":\"r2n3\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H2_Oder: change S3 (default) to S1 (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "S2",
+        "site": "r2n2"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 199,
+        "logits": {
+          "No": 22.878263473510742,
+          "Yes": 23.35860252380371
+        },
+        "pick": "Yes",
+        "prompt": "0d7b25d6787f76faa6c5d1cfcdfab1495ba86ff91cdf2a08fd78ee26a6f90387"
+      },
+      "margin": 0.48033905029296875,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nLast attempted change: {\"bind\":\"S2\",\"site\":\"r2n3\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H2_Oder: change S3 (default) to S2 (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "S4",
+        "site": "r2n2"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 199,
+        "logits": {
+          "No": 22.951374053955078,
+          "Yes": 23.299318313598633
+        },
+        "pick": "Yes",
+        "prompt": "c5dcc03e204255e69b79b57c0fcf89d42c9b8065c83ed3edb0820cb1cd5b22be"
+      },
+      "margin": 0.3479442596435547,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nLast attempted change: {\"bind\":\"S2\",\"site\":\"r2n3\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H2_Oder: change S3 (default) to S4 (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r2n3",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 200,
+        "logits": {
+          "No": 22.801681518554688,
+          "Yes": 23.360904693603516
+        },
+        "pick": "Yes",
+        "prompt": "5ce7e3ed3125fe80dc1806013384f43718ac2e7ea6e4acfb059dad6abfb1af40"
+      },
+      "margin": 0.5592231750488281,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nLast attempted change: {\"bind\":\"S2\",\"site\":\"r2n3\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H2_Oder: change S4 (default) to S4 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "S1",
+        "site": "r2n3"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 199,
+        "logits": {
+          "No": 22.956708908081055,
+          "Yes": 23.280738830566406
+        },
+        "pick": "Yes",
+        "prompt": "0da3c695a2fa417f05dcbf388814e4aec8771af6cb2470ba7e602f485c07ec26"
+      },
+      "margin": 0.32402992248535156,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nLast attempted change: {\"bind\":\"S2\",\"site\":\"r2n3\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H2_Oder: change S4 (default) to S1 (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "S3",
+        "site": "r2n3"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 199,
+        "logits": {
+          "No": 22.91284942626953,
+          "Yes": 23.373947143554688
+        },
+        "pick": "Yes",
+        "prompt": "aac05721215f2f9ddaafd054e7deca082645c7352dcfc9788a63678ad6916e00"
+      },
+      "margin": 0.46109771728515625,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nLast attempted change: {\"bind\":\"S2\",\"site\":\"r2n3\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H2_Oder: change S4 (default) to S3 (default).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Oder": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 48,
+    "passed": false,
+    "states": 12,
+    "transitions": 192
+  },
+  "round": 2,
+  "sha256": "f067b7a86fdcbe866374c8ed43460795c570da26dae254fb2e84816d72afe461"
+}

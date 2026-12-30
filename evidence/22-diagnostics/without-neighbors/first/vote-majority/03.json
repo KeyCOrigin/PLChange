@@ -1,0 +1,46 @@
+{
+  "action": {
+    "site": "r2n5",
+    "variant": "negated"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "pick": "A",
+    "prompt": "ecd9bba9649d0af3d4d0e8ad48ee91e388440aed8fd07df12bd32ddb8ad07290"
+  },
+  "parent_sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nFile: pous/programs/main.ld version 0. Contacts: {\"r2n2\":[\"S1\",\"default\"],\"r2n3\":[\"S2\",\"default\"],\"r2n5\":[\"S1\",\"default\"],\"r2n6\":[\"S3\",\"default\"],\"r2n7\":[\"S2\",\"default\"],\"r2n8\":[\"S3\",\"default\"]}\nLast edit: {\"site\":\"r2n3\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r2n5\",\"variant\":\"negated\"},\"B\":{\"site\":\"r2n6\",\"variant\":\"negated\"},\"C\":{\"site\":\"r2n7\",\"variant\":\"negated\"},\"D\":{\"site\":\"r2n8\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Mehrheit": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 28,
+    "passed": false,
+    "states": 7,
+    "transitions": 56
+  },
+  "round": 3,
+  "sha256": "b239b13ed705db24dc4456056649752b861c07b12ca59138dc889bfd420020fd"
+}

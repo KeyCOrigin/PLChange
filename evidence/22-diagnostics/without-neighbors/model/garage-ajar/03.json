@@ -1,0 +1,30 @@
+{
+  "action": {
+    "site": "r5n1",
+    "variant": "default"
+  },
+  "base": 1,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "60dfe13dcef4f77568c2808e532fa0ee70d8437c8d75c78b1cbc6c273d29d732"
+  },
+  "parent_sha256": "595c819292898c5f630b03ad096ceb102562565dd479f960c548179e7bae581e",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: On the ajar_lamp diagnostic display invert both limit inputs. Show high only when both top_limit and bottom_limit are high.\nFile: pous/programs/main.ld version 1. Contacts: {\"r5n1\":[\"top_limit\",\"negated\"],\"r5n2\":[\"bottom_limit\",\"default\"]}\nLast edit: {\"site\":\"r5n1\",\"variant\":\"default\"}. Last failure: {\"delta\":{\"ajar_lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":true}],\"retain\":{}}\nBase failure: {\"delta\":{\"ajar_lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"bottom_limit\":true,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r5n1\",\"variant\":\"default\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 12,
+    "transitions": 768
+  },
+  "round": 3,
+  "sha256": "482ef77e1b6a501e488cb3943950e1116c331e53e1af660ca6c75f7de75fc0ca"
+}

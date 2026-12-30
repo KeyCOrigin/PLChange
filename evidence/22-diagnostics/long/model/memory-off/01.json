@@ -1,0 +1,132 @@
+{
+  "action": {
+    "site": "r1n5",
+    "variant": "negated"
+  },
+  "base": 0,
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S0_Aus": true,
+            "S1_Ein": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S0_Aus": false,
+            "S1_Ein": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f",
+  "ranking": [
+    {
+      "action": {
+        "site": "r1n2",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 190,
+        "logits": {
+          "No": 22.925142288208008,
+          "Yes": 23.09482192993164
+        },
+        "pick": "Yes",
+        "prompt": "3b0d4671dd449e4f465b323050edac9d0ab5cac0f3126608cf1a6d5d2cd15486"
+      },
+      "margin": 0.1696796417236328,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline latch 1 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Clear wins, otherwise hold.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"K1_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}},\"passes\":false}]\nProposal for K1_Motor: change S1_Ein (default) to S1_Ein (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n3",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 190,
+        "logits": {
+          "No": 23.050613403320312,
+          "Yes": 23.082141876220703
+        },
+        "pick": "Yes",
+        "prompt": "13fabba17b2b895584230c105c86a7f7848b0a5011a91f87612580dd97bbe0ac"
+      },
+      "margin": 0.031528472900390625,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline latch 1 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Clear wins, otherwise hold.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"K1_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}},\"passes\":false}]\nProposal for K1_Motor: change K1_Motor (default) to K1_Motor (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n5",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 190,
+        "logits": {
+          "No": 22.85566520690918,
+          "Yes": 23.13262176513672
+        },
+        "pick": "Yes",
+        "prompt": "c608ad73a85ec425369818948859b9f1487629cea4258d2cda6744b0bab27771"
+      },
+      "margin": 0.27695655822753906,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline latch 1 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Clear wins, otherwise hold.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"K1_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}},\"passes\":false}]\nProposal for K1_Motor: change S0_Aus (default) to S0_Aus (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K1_Motor": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 6,
+    "passed": false,
+    "states": 6,
+    "transitions": 24
+  },
+  "round": 1,
+  "sha256": "ddffa88a45435e1c1b987d15d4418b49395e8a8724443e2029013a57101859f8"
+}

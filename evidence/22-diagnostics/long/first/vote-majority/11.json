@@ -1,0 +1,249 @@
+{
+  "action": {
+    "site": "r2n3",
+    "variant": "negated"
+  },
+  "base": 10,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "pick": "A",
+    "prompt": "44baa3bd62a1d41b2774a4aa9e1c05371198cf9a4583b7f4c932d5bfb0715d39"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "witnesses": [
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "19208b8d8084f87064cdc00d85b90aaf22c0ce5257da05100ef4e335062230c0",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nFile: pous/programs/main.ld version 10. Contacts: {\"r2n2\":[\"S1\",\"default\"],\"r2n3\":[\"S2\",\"default\"],\"r2n5\":[\"S1\",\"negated\"],\"r2n6\":[\"S3\",\"negated\"],\"r2n7\":[\"S2\",\"default\"],\"r2n8\":[\"S3\",\"default\"]}\nLast edit: {\"site\":\"r2n2\",\"variant\":\"default\"}. Last failure: {\"delta\":{\"H2_Mehrheit\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"S1\":true,\"S2\":true,\"S3\":true}],\"retain\":{}}\nBase failure: {\"delta\":{\"H2_Mehrheit\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"S1\":true,\"S2\":true,\"S3\":true}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r2n3\",\"variant\":\"negated\"},\"B\":{\"site\":\"r2n6\",\"variant\":\"default\"},\"C\":{\"site\":\"r2n7\",\"variant\":\"negated\"},\"D\":{\"site\":\"r2n8\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true,
+    false,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Mehrheit": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 24,
+    "passed": false,
+    "states": 6,
+    "transitions": 48
+  },
+  "round": 11,
+  "sha256": "8a35a0d2fcff32cb68dc44a25aba792ed0afbc27f5e7766c727189190c4b2d79"
+}

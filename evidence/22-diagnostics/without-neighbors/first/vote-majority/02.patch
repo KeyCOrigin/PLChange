@@ -1,0 +1,11 @@
+--- a/pous/programs/main.ld
++++ b/pous/programs/main.ld
+@@ -2013,7 +2013,7 @@
+                 }
+               }
+             ],
+-            "variant": "default",
++            "variant": "negated",
+             "inputHandles": [
+               {
+                 "glbPosition": {

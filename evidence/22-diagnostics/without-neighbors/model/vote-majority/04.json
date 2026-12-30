@@ -1,0 +1,100 @@
+{
+  "action": {
+    "site": "r2n7",
+    "variant": "negated"
+  },
+  "base": 0,
+  "parent_sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c",
+  "ranking": [
+    {
+      "action": {
+        "site": "r2n2",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 199,
+        "logits": {
+          "No": 22.75159454345703,
+          "Yes": 23.308053970336914
+        },
+        "pick": "Yes",
+        "prompt": "d4a3d0ade13751133a8bd8a42ef93b6a65e7c5ed9849ccf755e208fdff9bf8d7"
+      },
+      "margin": 0.5564594268798828,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nLast attempted change: {\"site\":\"r2n3\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H2_Mehrheit: change S1 (default) to S1 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r2n5",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 199,
+        "logits": {
+          "No": 22.75159454345703,
+          "Yes": 23.308053970336914
+        },
+        "pick": "Yes",
+        "prompt": "d4a3d0ade13751133a8bd8a42ef93b6a65e7c5ed9849ccf755e208fdff9bf8d7"
+      },
+      "margin": 0.5564594268798828,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nLast attempted change: {\"site\":\"r2n3\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H2_Mehrheit: change S1 (default) to S1 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r2n7",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 199,
+        "logits": {
+          "No": 22.701501846313477,
+          "Yes": 23.28009033203125
+        },
+        "pick": "Yes",
+        "prompt": "103a4080608d227b93f0be04b368179676f81e8c1c3707b4f83ff6b56a5d914f"
+      },
+      "margin": 0.5785884857177734,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nLast attempted change: {\"site\":\"r2n3\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H2_Mehrheit: change S2 (default) to S2 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Mehrheit": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 42,
+    "passed": false,
+    "states": 7,
+    "transitions": 56
+  },
+  "round": 4,
+  "sha256": "d717efd6b4376024235cb439a22913af4698f36c6ac3f896bdb85b5846e9314a"
+}

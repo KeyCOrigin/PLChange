@@ -1,0 +1,47 @@
+{
+  "action": {
+    "site": "r1n2",
+    "variant": "negated"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pick": "A",
+    "prompt": "93fde237189bd5386aa731cb92e9e73313255b099304c4fd7a59b8e826ef5ae9"
+  },
+  "parent_sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nFile: pous/programs/main.ld version 0. Contacts: {\"r1n1\":[\"beam_clear\",\"default\"],\"r1n2\":[\"pass_flag\",\"default\"]}\nLast edit: {\"bind\":\"pass_flag\",\"site\":\"r1n1\"}. Last failure: {\"delta\":{\"green_out\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":true}],\"retain\":{}}\nBase failure: {\"delta\":{\"green_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n2\",\"variant\":\"negated\"},\"B\":{\"bind\":\"beam_clear\",\"site\":\"r1n2\"},\"C\":{\"bind\":\"fail_flag\",\"site\":\"r1n2\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "green_out": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": true,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 10,
+    "passed": false,
+    "states": 5,
+    "transitions": 40
+  },
+  "round": 4,
+  "sha256": "cd339b45fb42ea150df5b3637ee207f03e33d2007d5a0d7ffe3da7a454f6e420"
+}

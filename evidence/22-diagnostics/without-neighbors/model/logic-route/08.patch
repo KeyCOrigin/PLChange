@@ -1,0 +1,20 @@
+--- a/pous/programs/main.ld
++++ b/pous/programs/main.ld
+@@ -1131,14 +1131,14 @@
+             },
+             "numericId": "8878914",
+             "variable": {
+-              "id": "3ccb3657-e1e8-4830-99f0-c604f2ed11b7",
+-              "name": "S3",
++              "id": "6de48f06-8f85-4700-8eab-24fcb57b50dd",
++              "name": "S1",
+               "class": "local",
+               "type": {
+                 "definition": "base-type",
+                 "value": "BOOL"
+               },
+-              "location": "%IX0.2",
++              "location": "%IX0.0",
+               "documentation": "",
+               "debug": false
+             },

@@ -1,0 +1,122 @@
+{
+  "garage-ajar": {
+    "artifact": "482ef77e1b6a501e488cb3943950e1116c331e53e1af660ca6c75f7de75fc0ca",
+    "backtracks": 2,
+    "calls": 2,
+    "edits": 3,
+    "examples": 3,
+    "failures": 2,
+    "forced": 2,
+    "status": "verified",
+    "tokens": 396,
+    "validation_transitions": 2304
+  },
+  "garage-remote": {
+    "artifact": "8c2a88fa9b7fa9700b88238729ed092acc8e3cf8ef996d2dc4e42e1d9ccb3965",
+    "backtracks": 11,
+    "calls": 50,
+    "edits": 12,
+    "examples": 2,
+    "failures": 11,
+    "forced": 3,
+    "status": "verified",
+    "tokens": 11268,
+    "validation_transitions": 20288
+  },
+  "logic-panel": {
+    "artifact": "a4ca028e73323e0e1338123e921a96413af7f759bbca310a4bbbd4738529371f",
+    "backtracks": 3,
+    "calls": 7,
+    "edits": 5,
+    "examples": 2,
+    "failures": 4,
+    "forced": 2,
+    "status": "verified",
+    "tokens": 1676,
+    "validation_transitions": 880
+  },
+  "logic-route": {
+    "artifact": "0a7b94cb4706c7dd579778daa91a3e6a7ad6f3de286f97241f5bdff104fc8aaf",
+    "backtracks": 8,
+    "calls": 42,
+    "edits": 9,
+    "examples": 3,
+    "failures": 8,
+    "forced": 1,
+    "status": "verified",
+    "tokens": 9986,
+    "validation_transitions": 1488
+  },
+  "memory-off": {
+    "artifact": "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57",
+    "backtracks": 3,
+    "calls": 7,
+    "edits": 4,
+    "examples": 1,
+    "failures": 3,
+    "forced": 1,
+    "status": "verified",
+    "tokens": 1374,
+    "validation_transitions": 88
+  },
+  "memory-on": {
+    "artifact": "0153d16c6c743508a7d8fd44d5480a19aa4c2547dfafd237d6d64d92d7f1dbdc",
+    "backtracks": 2,
+    "calls": 9,
+    "edits": 6,
+    "examples": 4,
+    "failures": 5,
+    "forced": 2,
+    "status": "verified",
+    "tokens": 1952,
+    "validation_transitions": 140
+  },
+  "station-green": {
+    "artifact": "5ddd9ac4d29ef581605bba588170d59e3bdd81532127026a382bb62ea6048db2",
+    "backtracks": 10,
+    "calls": 33,
+    "edits": 11,
+    "examples": 4,
+    "failures": 10,
+    "forced": 2,
+    "status": "verified",
+    "tokens": 9130,
+    "validation_transitions": 344
+  },
+  "station-red": {
+    "artifact": "9e99ca01f74daf3a070644c146fbdbbfbb6b081f3469a83feb92c1fb75ab6ea6",
+    "backtracks": 2,
+    "calls": 2,
+    "edits": 3,
+    "examples": 1,
+    "failures": 2,
+    "forced": 2,
+    "status": "verified",
+    "tokens": 352,
+    "validation_transitions": 96
+  },
+  "vote-equal": {
+    "artifact": "8957f20e9dc9749cda55a907d8ab0878b1a206fa0a8107c6f17d678e467f44c7",
+    "backtracks": 0,
+    "calls": 7,
+    "edits": 2,
+    "examples": 1,
+    "failures": 1,
+    "forced": 0,
+    "status": "verified",
+    "tokens": 1290,
+    "validation_transitions": 80
+  },
+  "vote-majority": {
+    "artifact": null,
+    "backtracks": 13,
+    "calls": 48,
+    "edits": 16,
+    "examples": 4,
+    "failures": 16,
+    "forced": 3,
+    "status": "budget",
+    "tokens": 11460,
+    "validation_transitions": 848
+  }
+}

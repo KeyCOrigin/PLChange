@@ -1,0 +1,48 @@
+{
+  "action": {
+    "site": "r2n2",
+    "variant": "negated"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "pick": "A",
+    "prompt": "9da98423cb183c371212fdcce1dfcb963a847979cb627aed554a9c96b3155cc3"
+  },
+  "parent_sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nFile: pous/programs/main.ld version 0. Contacts: {\"r2n2\":[\"S1\",\"default\"],\"r2n3\":[\"S2\",\"default\"],\"r2n5\":[\"S1\",\"default\"],\"r2n6\":[\"S3\",\"default\"],\"r2n7\":[\"S2\",\"default\"],\"r2n8\":[\"S3\",\"default\"]}\nLast edit: null. Last failure: {\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r2n2\",\"variant\":\"negated\"},\"B\":{\"site\":\"r2n3\",\"variant\":\"negated\"},\"C\":{\"site\":\"r2n5\",\"variant\":\"negated\"},\"D\":{\"site\":\"r2n6\",\"variant\":\"negated\"},\"E\":{\"site\":\"r2n7\",\"variant\":\"negated\"},\"F\":{\"site\":\"r2n8\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Mehrheit": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 24,
+    "passed": false,
+    "states": 6,
+    "transitions": 48
+  },
+  "round": 1,
+  "sha256": "4646544ea9d06681b51337ef9f7b699d6aca4d403617b95e77e3801fab21b761"
+}

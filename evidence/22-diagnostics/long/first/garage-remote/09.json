@@ -1,0 +1,345 @@
+{
+  "action": {
+    "bind": "stob_pb",
+    "site": "r3n1"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "39604003eb062ba28ef9cddb2779786484fca05462944b81aa202c72e4bd21fd"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "bottom_limit": true,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": true,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": true,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": true,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": true,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": true,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": true,
+            "open_pb": false,
+            "remote_open": true,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": true,
+            "remote_open": true,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": true,
+            "stob_pb": true,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": true,
+            "stob_pb": false,
+            "top_limit": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "witnesses": [
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nFile: pous/programs/main.ld version 0. Contacts: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast edit: {\"bind\":\"remote_open\",\"site\":\"r3n1\"}. Last failure: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"bind\":\"stob_pb\",\"site\":\"r3n1\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "open_lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 960,
+    "passed": false,
+    "states": 30,
+    "transitions": 1920
+  },
+  "round": 9,
+  "sha256": "033a268a1ec64a6735765de5a3429eab64a74e99988e25080390cfd62c814349"
+}

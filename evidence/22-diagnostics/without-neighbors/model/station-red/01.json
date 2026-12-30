@@ -1,0 +1,79 @@
+{
+  "action": {
+    "site": "r2n1",
+    "variant": "negated"
+  },
+  "base": 0,
+  "parent_sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+  "ranking": [
+    {
+      "action": {
+        "site": "r2n1",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 176,
+        "logits": {
+          "No": 22.790903091430664,
+          "Yes": 23.328380584716797
+        },
+        "pick": "Yes",
+        "prompt": "8ceb0fa5b9dacc7b37e51b7e47de7c4b47fcef386b0ce6c6531bdf05c23184ba"
+      },
+      "margin": 0.5374774932861328,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: On the red test indicator only, both beam_clear and fail_flag should be active-low. Both must be asserted.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"red_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}},\"passes\":false}]\nProposal for red_out: change beam_clear (default) to beam_clear (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r2n2",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 176,
+        "logits": {
+          "No": 22.914127349853516,
+          "Yes": 23.38681411743164
+        },
+        "pick": "Yes",
+        "prompt": "89490fefee916fe0d33c970540f20d183b29326ddf97f6bbd57dfbffb3c88683"
+      },
+      "margin": 0.472686767578125,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: On the red test indicator only, both beam_clear and fail_flag should be active-low. Both must be asserted.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"red_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}},\"passes\":false}]\nProposal for red_out: change fail_flag (default) to fail_flag (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "red_out": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 16,
+    "passed": false,
+    "states": 4,
+    "transitions": 32
+  },
+  "round": 1,
+  "sha256": "78128f53a1817be0083be84a384c3d8fb7158beb1e2b8c2f3a4c1e00f6c0f796"
+}

@@ -1,0 +1,48 @@
+{
+  "action": {
+    "bind": "remote_open",
+    "site": "r3n1"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B"
+    ],
+    "pick": "A",
+    "prompt": "ee98618cc44aca23e690d7b282b5b68227384c6f7383d2472abd77a7f82f4dbb"
+  },
+  "parent_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nFile: pous/programs/main.ld version 0. Contacts: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast edit: {\"bind\":\"ready\",\"site\":\"r3n1\"}. Last failure: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"bind\":\"remote_open\",\"site\":\"r3n1\"},\"B\":{\"bind\":\"stob_pb\",\"site\":\"r3n1\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "open_lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 1344,
+    "passed": false,
+    "states": 21,
+    "transitions": 1344
+  },
+  "round": 8,
+  "sha256": "b9a55d75ba8daa11a28d1438d3aae81199ed440b41c064eaf065fa673dfdfb85"
+}

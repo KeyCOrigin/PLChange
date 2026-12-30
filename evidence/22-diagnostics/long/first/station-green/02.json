@@ -1,0 +1,118 @@
+{
+  "action": {
+    "bind": "fail_flag",
+    "site": "r1n1"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "pick": "A",
+    "prompt": "99df351b6376e6f74850cca0179dedfb5287b642e40adf538578b2aec62af0c0"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "beam_clear": false,
+            "fail_flag": false,
+            "pass_flag": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "beam_clear": true,
+            "fail_flag": true,
+            "pass_flag": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "beam_clear": true,
+            "fail_flag": false,
+            "pass_flag": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "beam_clear": false,
+            "fail_flag": true,
+            "pass_flag": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nFile: pous/programs/main.ld version 0. Contacts: {\"r1n1\":[\"beam_clear\",\"default\"],\"r1n2\":[\"pass_flag\",\"default\"]}\nLast edit: {\"site\":\"r1n1\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"green_out\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":true}],\"retain\":{}}\nBase failure: {\"delta\":{\"green_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"bind\":\"fail_flag\",\"site\":\"r1n1\"},\"B\":{\"bind\":\"pass_flag\",\"site\":\"r1n1\"},\"C\":{\"site\":\"r1n2\",\"variant\":\"negated\"},\"D\":{\"bind\":\"beam_clear\",\"site\":\"r1n2\"},\"E\":{\"bind\":\"fail_flag\",\"site\":\"r1n2\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "green_out": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": true,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 20,
+    "passed": false,
+    "states": 5,
+    "transitions": 40
+  },
+  "round": 2,
+  "sha256": "fd53b532121c98289c47ac951c9920e9bd3f7f45476dc833eb1bdfa404c2014b"
+}

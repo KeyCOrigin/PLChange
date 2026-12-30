@@ -1,0 +1,11 @@
+--- a/pous/programs/main.ld
++++ b/pous/programs/main.ld
+@@ -4313,7 +4313,7 @@
+             "numericId": "944420",
+             "variable": {
+               "id": "",
+-              "name": "top_limit",
++              "name": "stob_pb",
+               "type": {
+                 "definition": "base-type",
+                 "value": "BOOL"

@@ -1,0 +1,51 @@
+{
+  "action": {
+    "bind": "motor_up",
+    "site": "r3n1"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "pick": "A",
+    "prompt": "b40ad7504ea84c2fe2d7fe56848d153a69cd48b5a1f278030042d88acfe7fa7c"
+  },
+  "parent_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nFile: pous/programs/main.ld version 0. Contacts: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast edit: {\"bind\":\"motor_down\",\"site\":\"r3n1\"}. Last failure: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"bind\":\"motor_up\",\"site\":\"r3n1\"},\"B\":{\"bind\":\"open_pb\",\"site\":\"r3n1\"},\"C\":{\"bind\":\"ready\",\"site\":\"r3n1\"},\"D\":{\"bind\":\"remote_open\",\"site\":\"r3n1\"},\"E\":{\"bind\":\"stob_pb\",\"site\":\"r3n1\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "open_lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 688,
+    "passed": false,
+    "states": 20,
+    "transitions": 1280
+  },
+  "round": 5,
+  "sha256": "bd2540affc36206681c57dd0e16d164cafa35ca6f2ccb3d7783bcbde07e1c4a6"
+}

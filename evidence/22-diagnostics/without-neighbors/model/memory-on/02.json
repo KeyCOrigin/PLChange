@@ -1,0 +1,78 @@
+{
+  "action": {
+    "site": "r2n3",
+    "variant": "negated"
+  },
+  "base": 0,
+  "parent_sha256": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f",
+  "ranking": [
+    {
+      "action": {
+        "site": "r2n2",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 201,
+        "logits": {
+          "No": 23.015522003173828,
+          "Yes": 23.401992797851562
+        },
+        "pick": "Yes",
+        "prompt": "e423f0242eb9b1d5e276c00aa7df4f816e8ce336673fc6db9ee53db0fee786b8"
+      },
+      "margin": 0.3864707946777344,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold.\nLast attempted change: {\"site\":\"r2n4\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"K2_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}},\"passes\":false}]\nProposal for K2_Motor: change S1_Ein (default) to S1_Ein (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r2n3",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 201,
+        "logits": {
+          "No": 23.091259002685547,
+          "Yes": 23.482681274414062
+        },
+        "pick": "Yes",
+        "prompt": "300a6a6112f5e4eee05e2f85ba5579a57af13a192e1bd71d7a5647899642b053"
+      },
+      "margin": 0.3914222717285156,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold.\nLast attempted change: {\"site\":\"r2n4\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"K2_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}},\"passes\":false}]\nProposal for K2_Motor: change K2_Motor (default) to K2_Motor (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K2_Motor": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 21,
+    "passed": false,
+    "states": 7,
+    "transitions": 28
+  },
+  "round": 2,
+  "sha256": "e5c4c797f053d67ecb041e334a64fcee31d12cec065e75131dc72c620c472b6b"
+}

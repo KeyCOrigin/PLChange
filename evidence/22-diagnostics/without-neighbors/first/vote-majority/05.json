@@ -1,0 +1,44 @@
+{
+  "action": {
+    "site": "r2n7",
+    "variant": "negated"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B"
+    ],
+    "pick": "A",
+    "prompt": "eb247823fcee4c95ceb440b07c7d7bded2ec98213088391a2ad9b9ac651ffe6f"
+  },
+  "parent_sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nFile: pous/programs/main.ld version 0. Contacts: {\"r2n2\":[\"S1\",\"default\"],\"r2n3\":[\"S2\",\"default\"],\"r2n5\":[\"S1\",\"default\"],\"r2n6\":[\"S3\",\"default\"],\"r2n7\":[\"S2\",\"default\"],\"r2n8\":[\"S3\",\"default\"]}\nLast edit: {\"site\":\"r2n6\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r2n7\",\"variant\":\"negated\"},\"B\":{\"site\":\"r2n8\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Mehrheit": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 42,
+    "passed": false,
+    "states": 7,
+    "transitions": 56
+  },
+  "round": 5,
+  "sha256": "d717efd6b4376024235cb439a22913af4698f36c6ac3f896bdb85b5846e9314a"
+}

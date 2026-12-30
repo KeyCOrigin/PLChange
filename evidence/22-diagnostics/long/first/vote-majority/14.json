@@ -1,0 +1,279 @@
+{
+  "action": {
+    "site": "r2n8",
+    "variant": "negated"
+  },
+  "base": 10,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "c9ca66e7709de51f82ec712d6d67d4f3f7d2e369178bf33b046e04cc08ab5111"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          false,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          true
+        ],
+        "witnesses": [
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          false,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          false,
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          false
+        ],
+        "witnesses": [
+          true,
+          false,
+          true,
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "19208b8d8084f87064cdc00d85b90aaf22c0ce5257da05100ef4e335062230c0",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nFile: pous/programs/main.ld version 10. Contacts: {\"r2n2\":[\"S1\",\"default\"],\"r2n3\":[\"S2\",\"default\"],\"r2n5\":[\"S1\",\"negated\"],\"r2n6\":[\"S3\",\"negated\"],\"r2n7\":[\"S2\",\"default\"],\"r2n8\":[\"S3\",\"default\"]}\nLast edit: {\"site\":\"r2n7\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"H2_Mehrheit\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":true}],\"retain\":{}}\nBase failure: {\"delta\":{\"H2_Mehrheit\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"S1\":true,\"S2\":true,\"S3\":true}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r2n8\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true,
+    true,
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Mehrheit": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 12,
+    "passed": false,
+    "states": 6,
+    "transitions": 48
+  },
+  "round": 14,
+  "sha256": "6d5c8062eaf48e503aa27f29e05f6469dcb455dad082a62b0cbd780fceae1a12"
+}

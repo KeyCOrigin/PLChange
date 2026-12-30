@@ -1,0 +1,255 @@
+{
+  "action": {
+    "site": "r2n6",
+    "variant": "negated"
+  },
+  "base": 6,
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": false,
+            "S3": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": true,
+            "S3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "6c0aa329e1e78351b85965a7f0c10c75e2308533ebea13c1affe775153e6a53a",
+  "ranking": [
+    {
+      "action": {
+        "site": "r2n3",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 245,
+        "logits": {
+          "No": 22.636428833007812,
+          "Yes": 23.444252014160156
+        },
+        "pick": "Yes",
+        "prompt": "92c0639fa318140d05396fefecf0c35445d1bdf8e40e92e80b5651dc32a2dc9f"
+      },
+      "margin": 0.8078231811523438,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nLast attempted change: {\"site\":\"r2n5\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":true,\"S3\":false}],\"retain\":{}},\"passes\":true}]\nProposal for H2_Mehrheit: change S2 (default) to S2 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r2n6",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 245,
+        "logits": {
+          "No": 22.649234771728516,
+          "Yes": 23.463254928588867
+        },
+        "pick": "Yes",
+        "prompt": "75d44f6af9dd0bf8b601f0af5c50c11b023042908547d9542186337a9560aff9"
+      },
+      "margin": 0.8140201568603516,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nLast attempted change: {\"site\":\"r2n5\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":true,\"S3\":false}],\"retain\":{}},\"passes\":true}]\nProposal for H2_Mehrheit: change S3 (default) to S3 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r2n7",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 245,
+        "logits": {
+          "No": 22.636428833007812,
+          "Yes": 23.444252014160156
+        },
+        "pick": "Yes",
+        "prompt": "92c0639fa318140d05396fefecf0c35445d1bdf8e40e92e80b5651dc32a2dc9f"
+      },
+      "margin": 0.8078231811523438,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nLast attempted change: {\"site\":\"r2n5\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":true,\"S3\":false}],\"retain\":{}},\"passes\":true}]\nProposal for H2_Mehrheit: change S2 (default) to S2 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Mehrheit": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 12,
+    "passed": false,
+    "states": 6,
+    "transitions": 48
+  },
+  "round": 9,
+  "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41"
+}

@@ -1,0 +1,29 @@
+--- a/pous/programs/main.ld
++++ b/pous/programs/main.ld
+@@ -1131,14 +1131,14 @@
+             },
+             "numericId": "8878914",
+             "variable": {
+-              "id": "3ccb3657-e1e8-4830-99f0-c604f2ed11b7",
+-              "name": "S3",
++              "id": "784a4d63-fca6-4c1e-849b-9acba921fe9b",
++              "name": "S4",
+               "class": "local",
+               "type": {
+                 "definition": "base-type",
+                 "value": "BOOL"
+               },
+-              "location": "%IX0.2",
++              "location": "%IX0.3",
+               "documentation": "",
+               "debug": false
+             },
+@@ -1201,7 +1201,7 @@
+                 }
+               }
+             ],
+-            "variant": "default",
++            "variant": "negated",
+             "inputHandles": [
+               {
+                 "glbPosition": {

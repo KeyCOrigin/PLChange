@@ -1,0 +1,46 @@
+{
+  "action": {
+    "site": "r4n3",
+    "variant": "negated"
+  },
+  "base": 1,
+  "decision": {
+    "choices": [
+      "A",
+      "B"
+    ],
+    "pick": "A",
+    "prompt": "134c4c9a368192ac029e112e87785d696f60eeccc0a061ff2e475df51736c4b2"
+  },
+  "parent_sha256": "e3e5d6a025499095a4359a57f683d95d20b70b31db6ee970b75336275276f511",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: For H4_Kombi invert the polarities of S1, S2 and S3. Low on both S1 and S2, or low on S3, must turn it on.\nFile: pous/programs/main.ld version 1. Contacts: {\"r4n2\":[\"S1\",\"negated\"],\"r4n3\":[\"S2\",\"default\"],\"r4n4\":[\"S3\",\"default\"]}\nLast edit: {\"site\":\"r4n4\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":true,\"S4\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r4n3\",\"variant\":\"negated\"},\"B\":{\"site\":\"r4n4\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H4_Kombi": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 144,
+    "passed": false,
+    "states": 12,
+    "transitions": 192
+  },
+  "round": 4,
+  "sha256": "ecb2379df567a915ccf8747f81c6d80c78506bcdb3bb6e105289066357c93a4e"
+}

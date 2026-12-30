@@ -1,0 +1,1234 @@
+{
+  "collisions": [
+    {
+      "id": "station-green/07.json",
+      "new": 3,
+      "new_unique_scores": 4,
+      "old": 0,
+      "original_unique_prompts": 3,
+      "original_unique_scores": 3,
+      "rescored": [
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 329,
+            "logits": {
+              "No": 23.40129852294922,
+              "Yes": 23.752626419067383
+            },
+            "pick": "Yes",
+            "prompt": "44fefcf4c8be60acf890a99e354cffd10979da2df49c171695b35a658760d2de"
+          },
+          "margin": 0.35132789611816406,
+          "site": "r1n1"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 328,
+            "logits": {
+              "No": 23.549875259399414,
+              "Yes": 23.84406852722168
+            },
+            "pick": "Yes",
+            "prompt": "425b07edf692d0203401056a8f595edda777b097b2d6579bf37b5ff64befaa9b"
+          },
+          "margin": 0.2941932678222656,
+          "site": "r1n1"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 328,
+            "logits": {
+              "No": 23.557954788208008,
+              "Yes": 23.835865020751953
+            },
+            "pick": "Yes",
+            "prompt": "ca91130fe4c72d7aa4d8bb3bd22507914ca4f6d1f4e9dcbb6f8a5b74425e144b"
+          },
+          "margin": 0.2779102325439453,
+          "site": "r1n1"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 329,
+            "logits": {
+              "No": 23.354536056518555,
+              "Yes": 23.736888885498047
+            },
+            "pick": "Yes",
+            "prompt": "9698db7fdd6762fa6e4498a106d1149a362ca487bf16d23b3ebf5b814ae4dad2"
+          },
+          "margin": 0.3823528289794922,
+          "site": "r1n2"
+        }
+      ]
+    },
+    {
+      "id": "vote-majority/01.json",
+      "new": 3,
+      "new_unique_scores": 6,
+      "old": 3,
+      "original_unique_prompts": 3,
+      "original_unique_scores": 3,
+      "rescored": [
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 196,
+            "logits": {
+              "No": 22.876020431518555,
+              "Yes": 23.450511932373047
+            },
+            "pick": "Yes",
+            "prompt": "34bf651e2ba31833e112bf57c31f6f0d2b715fad3edd5689f969a4cdbe563670"
+          },
+          "margin": 0.5744915008544922,
+          "site": "r2n2"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 196,
+            "logits": {
+              "No": 22.795246124267578,
+              "Yes": 23.447246551513672
+            },
+            "pick": "Yes",
+            "prompt": "6dff14cd5f9eeb2ee793ef9ef252a5e21ad5693c261ac19590d3b1cdff5e42a2"
+          },
+          "margin": 0.6520004272460938,
+          "site": "r2n3"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 196,
+            "logits": {
+              "No": 22.871334075927734,
+              "Yes": 23.45876693725586
+            },
+            "pick": "Yes",
+            "prompt": "f84617cfba7974f013f620b3e102f25fd17ba0a1c5d7afbd7217571774b1d65a"
+          },
+          "margin": 0.587432861328125,
+          "site": "r2n5"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 196,
+            "logits": {
+              "No": 22.779510498046875,
+              "Yes": 23.48721694946289
+            },
+            "pick": "Yes",
+            "prompt": "5872d930b10371fa485095ce35d9782aff53539d54c08778e16ba9c80a2d9bec"
+          },
+          "margin": 0.7077064514160156,
+          "site": "r2n6"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 196,
+            "logits": {
+              "No": 22.817562103271484,
+              "Yes": 23.456565856933594
+            },
+            "pick": "Yes",
+            "prompt": "d7b56736a945534b90c30dbdab69c089432b331416dfd1ffb5616cdee2d1dea0"
+          },
+          "margin": 0.6390037536621094,
+          "site": "r2n7"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 196,
+            "logits": {
+              "No": 22.782968521118164,
+              "Yes": 23.483816146850586
+            },
+            "pick": "Yes",
+            "prompt": "54b77b21117c3c914f22c936823836d9dd485d9103b1cd36aad93711f254756c"
+          },
+          "margin": 0.7008476257324219,
+          "site": "r2n8"
+        }
+      ]
+    },
+    {
+      "id": "vote-majority/02.json",
+      "new": 4,
+      "new_unique_scores": 5,
+      "old": 4,
+      "original_unique_prompts": 3,
+      "original_unique_scores": 3,
+      "rescored": [
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.070110321044922,
+              "Yes": 23.673370361328125
+            },
+            "pick": "Yes",
+            "prompt": "90d1c57cb7b95b5b6c97146f0c4f2ade07d43c9a9beeaadc583356d9243619b9"
+          },
+          "margin": 0.6032600402832031,
+          "site": "r2n2"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.02749252319336,
+              "Yes": 23.671152114868164
+            },
+            "pick": "Yes",
+            "prompt": "f4dc36ddbe499301b76a31267c3563cd5ddcc0e7d930fdbd6d4653f709075979"
+          },
+          "margin": 0.6436595916748047,
+          "site": "r2n3"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.0790958404541,
+              "Yes": 23.682483673095703
+            },
+            "pick": "Yes",
+            "prompt": "a5a53c636acb0aaa6cebf404aa4d7682e089cdc2314af439f8f96dcbb53c1ff3"
+          },
+          "margin": 0.6033878326416016,
+          "site": "r2n5"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.05120086669922,
+              "Yes": 23.692047119140625
+            },
+            "pick": "Yes",
+            "prompt": "71e5ab0c15a61235d3ce75f769c7cf8d8feb71f1b37386d325fc7e75799bcce4"
+          },
+          "margin": 0.6408462524414062,
+          "site": "r2n7"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.023277282714844,
+              "Yes": 23.711776733398438
+            },
+            "pick": "Yes",
+            "prompt": "3d6813e301af8cda59d88ae7a04ba91056a0afe6c2f4afb99763e828613c22a9"
+          },
+          "margin": 0.6884994506835938,
+          "site": "r2n8"
+        }
+      ]
+    },
+    {
+      "id": "vote-majority/03.json",
+      "new": 3,
+      "new_unique_scores": 5,
+      "old": 3,
+      "original_unique_prompts": 3,
+      "original_unique_scores": 3,
+      "rescored": [
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.06686782836914,
+              "Yes": 23.673336029052734
+            },
+            "pick": "Yes",
+            "prompt": "6013a39b7564ffa9178af7b09031e3de011a91760f3d53982cc1d0777aaed0ec"
+          },
+          "margin": 0.6064682006835938,
+          "site": "r2n2"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.0240535736084,
+              "Yes": 23.668481826782227
+            },
+            "pick": "Yes",
+            "prompt": "d5d3a8174c853441553730aef80723aa8e807c4310327158a98af93c2291504b"
+          },
+          "margin": 0.6444282531738281,
+          "site": "r2n3"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.071916580200195,
+              "Yes": 23.684654235839844
+            },
+            "pick": "Yes",
+            "prompt": "a3181a13e2bc6f965d44890cb4b84fc837da36c7a30bba56957a01441d3b3a50"
+          },
+          "margin": 0.6127376556396484,
+          "site": "r2n5"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.01389503479004,
+              "Yes": 23.712379455566406
+            },
+            "pick": "Yes",
+            "prompt": "c5c1b102c538039edb63dd4b3f785a9a71867e08ab7fce17d19709909edf381f"
+          },
+          "margin": 0.6984844207763672,
+          "site": "r2n6"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.056697845458984,
+              "Yes": 23.681184768676758
+            },
+            "pick": "Yes",
+            "prompt": "606601499956e7f2b0f4108e9c0218294ceca21dee32f7585c55a416614c7ea6"
+          },
+          "margin": 0.6244869232177734,
+          "site": "r2n7"
+        }
+      ]
+    },
+    {
+      "id": "vote-majority/04.json",
+      "new": 1,
+      "new_unique_scores": 4,
+      "old": 1,
+      "original_unique_prompts": 2,
+      "original_unique_scores": 2,
+      "rescored": [
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.070110321044922,
+              "Yes": 23.673370361328125
+            },
+            "pick": "Yes",
+            "prompt": "90d1c57cb7b95b5b6c97146f0c4f2ade07d43c9a9beeaadc583356d9243619b9"
+          },
+          "margin": 0.6032600402832031,
+          "site": "r2n2"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.02749252319336,
+              "Yes": 23.671152114868164
+            },
+            "pick": "Yes",
+            "prompt": "f4dc36ddbe499301b76a31267c3563cd5ddcc0e7d930fdbd6d4653f709075979"
+          },
+          "margin": 0.6436595916748047,
+          "site": "r2n3"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.0790958404541,
+              "Yes": 23.682483673095703
+            },
+            "pick": "Yes",
+            "prompt": "a5a53c636acb0aaa6cebf404aa4d7682e089cdc2314af439f8f96dcbb53c1ff3"
+          },
+          "margin": 0.6033878326416016,
+          "site": "r2n5"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.05120086669922,
+              "Yes": 23.692047119140625
+            },
+            "pick": "Yes",
+            "prompt": "71e5ab0c15a61235d3ce75f769c7cf8d8feb71f1b37386d325fc7e75799bcce4"
+          },
+          "margin": 0.6408462524414062,
+          "site": "r2n7"
+        }
+      ]
+    },
+    {
+      "id": "vote-majority/05.json",
+      "new": 2,
+      "new_unique_scores": 3,
+      "old": 2,
+      "original_unique_prompts": 2,
+      "original_unique_scores": 2,
+      "rescored": [
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.050146102905273,
+              "Yes": 23.679306030273438
+            },
+            "pick": "Yes",
+            "prompt": "0545d8477eadfff5e3fadb0eeb73c927f27fdec15ab962390362b5e1eb5b91a3"
+          },
+          "margin": 0.6291599273681641,
+          "site": "r2n2"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.058443069458008,
+              "Yes": 23.68633270263672
+            },
+            "pick": "Yes",
+            "prompt": "0fb4f5454ac564d04ecffe6e7172aaaef7223c17df67cb7db8eddb1158736345"
+          },
+          "margin": 0.6278896331787109,
+          "site": "r2n5"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 207,
+            "logits": {
+              "No": 23.041427612304688,
+              "Yes": 23.68474578857422
+            },
+            "pick": "Yes",
+            "prompt": "a8b5aa92b696e0a16f69b93d1c25efa23efb0a10ae63b442231ced9ad5b0ced9"
+          },
+          "margin": 0.6433181762695312,
+          "site": "r2n7"
+        }
+      ]
+    },
+    {
+      "id": "vote-majority/06.json",
+      "new": 1,
+      "new_unique_scores": 2,
+      "old": 0,
+      "original_unique_prompts": 1,
+      "original_unique_scores": 1,
+      "rescored": [
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 253,
+            "logits": {
+              "No": 22.935483932495117,
+              "Yes": 23.79966926574707
+            },
+            "pick": "Yes",
+            "prompt": "5a34df92a924d599e53e046edb4d76ecb4bea0d2d079faa6aa0584f4ae9daff1"
+          },
+          "margin": 0.8641853332519531,
+          "site": "r2n2"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 253,
+            "logits": {
+              "No": 22.95229721069336,
+              "Yes": 23.817123413085938
+            },
+            "pick": "Yes",
+            "prompt": "5282f30fb2b74e7fd57dd582245375c26ab6532dfb92aeadce88bc0c1b87315f"
+          },
+          "margin": 0.8648262023925781,
+          "site": "r2n5"
+        }
+      ]
+    },
+    {
+      "id": "vote-majority/07.json",
+      "new": 4,
+      "new_unique_scores": 5,
+      "old": 4,
+      "original_unique_prompts": 4,
+      "original_unique_scores": 4,
+      "rescored": [
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 253,
+            "logits": {
+              "No": 22.90468406677246,
+              "Yes": 23.783754348754883
+            },
+            "pick": "Yes",
+            "prompt": "502096f63e91e2ff03117998f5d2e3aa3fa28da0779dd1ff60c68175bda551c1"
+          },
+          "margin": 0.8790702819824219,
+          "site": "r2n3"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 253,
+            "logits": {
+              "No": 22.933799743652344,
+              "Yes": 23.812999725341797
+            },
+            "pick": "Yes",
+            "prompt": "d89536a84a0d1488b31ddd7b61915889aa997ffc98fbbb5d1437d6fab52377cf"
+          },
+          "margin": 0.8791999816894531,
+          "site": "r2n5"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 253,
+            "logits": {
+              "No": 22.91197967529297,
+              "Yes": 23.805030822753906
+            },
+            "pick": "Yes",
+            "prompt": "eec4db7bb0c4697136d3d3daa696547f41263d6fdcd2f5169cb7d00e6930be2e"
+          },
+          "margin": 0.8930511474609375,
+          "site": "r2n6"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 253,
+            "logits": {
+              "No": 22.935062408447266,
+              "Yes": 23.79602813720703
+            },
+            "pick": "Yes",
+            "prompt": "ea4c4bdc31ca69de265ca666cbcf65097538c6c3f0d0001b73768a3646150756"
+          },
+          "margin": 0.8609657287597656,
+          "site": "r2n7"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 253,
+            "logits": {
+              "No": 22.871429443359375,
+              "Yes": 23.89106559753418
+            },
+            "pick": "Yes",
+            "prompt": "54931031c155571a65f1d299cc775d5a209929ec12b3501ff255428bcd213af3"
+          },
+          "margin": 1.0196361541748047,
+          "site": "r2n8"
+        }
+      ]
+    },
+    {
+      "id": "vote-majority/08.json",
+      "new": 2,
+      "new_unique_scores": 4,
+      "old": 1,
+      "original_unique_prompts": 3,
+      "original_unique_scores": 3,
+      "rescored": [
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 252,
+            "logits": {
+              "No": 22.99964141845703,
+              "Yes": 23.77786636352539
+            },
+            "pick": "Yes",
+            "prompt": "a9794b555ab4e5f42047f4a8a2592ed488001b4a66b7f0b33744656686efe664"
+          },
+          "margin": 0.7782249450683594,
+          "site": "r2n3"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 252,
+            "logits": {
+              "No": 23.031064987182617,
+              "Yes": 23.797178268432617
+            },
+            "pick": "Yes",
+            "prompt": "742c28c5faf9fd1e86c1959dca81ea565acafc3eddb1d50a33345bace4fc4232"
+          },
+          "margin": 0.76611328125,
+          "site": "r2n5"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 252,
+            "logits": {
+              "No": 23.014646530151367,
+              "Yes": 23.800209045410156
+            },
+            "pick": "Yes",
+            "prompt": "0719c623dd454d6a94408d15dc5de489bdd3772ee2ae03c40cd10ff2ee41659b"
+          },
+          "margin": 0.7855625152587891,
+          "site": "r2n6"
+        },
+        {
+          "decision": {
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "input_tokens": 252,
+            "logits": {
+              "No": 23.04545783996582,
+              "Yes": 23.781551361083984
+            },
+            "pick": "Yes",
+            "prompt": "c6802f3ea75d39e37a161d348e7e075280217dea37e7347a20c88ccd818286d2"
+          },
+          "margin": 0.7360935211181641,
+          "site": "r2n7"
+        }
+      ]
+    }
+  ],
+  "flips": {
+    "0": 0,
+    "0.001": 140,
+    "0.01": 253,
+    "0.05": 749,
+    "0.1": 1080
+  },
+  "perturbations": [
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 13,
+        "0.1": 23
+      },
+      "id": "garage-ajar/01.json"
+    },
+    {
+      "candidates": 9,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 16,
+        "0.1": 37
+      },
+      "id": "garage-remote/01.json"
+    },
+    {
+      "candidates": 8,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 5,
+        "0.05": 37,
+        "0.1": 43
+      },
+      "id": "garage-remote/02.json"
+    },
+    {
+      "candidates": 7,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 1,
+        "0.05": 36,
+        "0.1": 42
+      },
+      "id": "garage-remote/03.json"
+    },
+    {
+      "candidates": 6,
+      "changed": {
+        "0": 0,
+        "0.001": 8,
+        "0.01": 31,
+        "0.05": 42,
+        "0.1": 43
+      },
+      "id": "garage-remote/04.json"
+    },
+    {
+      "candidates": 5,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 32,
+        "0.05": 44,
+        "0.1": 47
+      },
+      "id": "garage-remote/05.json"
+    },
+    {
+      "candidates": 4,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 21,
+        "0.1": 29
+      },
+      "id": "garage-remote/06.json"
+    },
+    {
+      "candidates": 3,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 4
+      },
+      "id": "garage-remote/07.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 13,
+        "0.1": 16
+      },
+      "id": "garage-remote/08.json"
+    },
+    {
+      "candidates": 3,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 12,
+        "0.05": 31,
+        "0.1": 32
+      },
+      "id": "logic-panel/01.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 8
+      },
+      "id": "logic-panel/02.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 0
+      },
+      "id": "logic-panel/04.json"
+    },
+    {
+      "candidates": 8,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 1
+      },
+      "id": "logic-route/01.json"
+    },
+    {
+      "candidates": 7,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 2,
+        "0.1": 19
+      },
+      "id": "logic-route/02.json"
+    },
+    {
+      "candidates": 6,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 5,
+        "0.1": 21
+      },
+      "id": "logic-route/03.json"
+    },
+    {
+      "candidates": 5,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 3,
+        "0.1": 23
+      },
+      "id": "logic-route/04.json"
+    },
+    {
+      "candidates": 4,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 20,
+        "0.1": 27
+      },
+      "id": "logic-route/05.json"
+    },
+    {
+      "candidates": 3,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 11,
+        "0.1": 19
+      },
+      "id": "logic-route/06.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 13,
+        "0.1": 18
+      },
+      "id": "logic-route/07.json"
+    },
+    {
+      "candidates": 3,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 3
+      },
+      "id": "memory-off/01.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 14,
+        "0.1": 24
+      },
+      "id": "memory-off/02.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 17,
+        "0.1": 23
+      },
+      "id": "memory-off/04.json"
+    },
+    {
+      "candidates": 3,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 2
+      },
+      "id": "memory-on/01.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 10,
+        "0.05": 25,
+        "0.1": 27
+      },
+      "id": "memory-on/02.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 2
+      },
+      "id": "memory-on/03.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 20,
+        "0.1": 22
+      },
+      "id": "memory-on/05.json"
+    },
+    {
+      "candidates": 6,
+      "changed": {
+        "0": 0,
+        "0.001": 10,
+        "0.01": 30,
+        "0.05": 32,
+        "0.1": 39
+      },
+      "id": "station-green/01.json"
+    },
+    {
+      "candidates": 5,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 19,
+        "0.1": 24
+      },
+      "id": "station-green/02.json"
+    },
+    {
+      "candidates": 4,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 16,
+        "0.1": 31
+      },
+      "id": "station-green/03.json"
+    },
+    {
+      "candidates": 3,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 19,
+        "0.1": 30
+      },
+      "id": "station-green/04.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 10,
+        "0.1": 20
+      },
+      "id": "station-green/05.json"
+    },
+    {
+      "candidates": 4,
+      "changed": {
+        "0": 0,
+        "0.001": 30,
+        "0.01": 30,
+        "0.05": 40,
+        "0.1": 44
+      },
+      "id": "station-green/07.json"
+    },
+    {
+      "candidates": 3,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 8
+      },
+      "id": "station-green/08.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 5,
+        "0.1": 15
+      },
+      "id": "station-red/01.json"
+    },
+    {
+      "candidates": 4,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 11
+      },
+      "id": "vote-equal/01.json"
+    },
+    {
+      "candidates": 3,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 21,
+        "0.1": 36
+      },
+      "id": "vote-equal/02.json"
+    },
+    {
+      "candidates": 6,
+      "changed": {
+        "0": 0,
+        "0.001": 33,
+        "0.01": 33,
+        "0.05": 38,
+        "0.1": 47
+      },
+      "id": "vote-majority/01.json"
+    },
+    {
+      "candidates": 5,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 16,
+        "0.1": 32
+      },
+      "id": "vote-majority/02.json"
+    },
+    {
+      "candidates": 5,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 20,
+        "0.1": 33
+      },
+      "id": "vote-majority/03.json"
+    },
+    {
+      "candidates": 4,
+      "changed": {
+        "0": 0,
+        "0.001": 29,
+        "0.01": 29,
+        "0.05": 37,
+        "0.1": 43
+      },
+      "id": "vote-majority/04.json"
+    },
+    {
+      "candidates": 3,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 27,
+        "0.1": 36
+      },
+      "id": "vote-majority/05.json"
+    },
+    {
+      "candidates": 2,
+      "changed": {
+        "0": 0,
+        "0.001": 30,
+        "0.01": 30,
+        "0.05": 30,
+        "0.1": 30
+      },
+      "id": "vote-majority/06.json"
+    },
+    {
+      "candidates": 5,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 7
+      },
+      "id": "vote-majority/07.json"
+    },
+    {
+      "candidates": 4,
+      "changed": {
+        "0": 0,
+        "0.001": 0,
+        "0.01": 10,
+        "0.05": 36,
+        "0.1": 39
+      },
+      "id": "vote-majority/08.json"
+    }
+  ],
+  "seeds": 64
+}

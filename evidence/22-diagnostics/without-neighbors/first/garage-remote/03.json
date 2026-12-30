@@ -1,0 +1,53 @@
+{
+  "action": {
+    "bind": "close_pb",
+    "site": "r3n1"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "pick": "A",
+    "prompt": "2c6a097c6ae98d3f3104e798c886984a6e42be29e8616f0a2e537ddb57dbd8bd"
+  },
+  "parent_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nFile: pous/programs/main.ld version 0. Contacts: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast edit: {\"bind\":\"bottom_limit\",\"site\":\"r3n1\"}. Last failure: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"bind\":\"close_pb\",\"site\":\"r3n1\"},\"B\":{\"bind\":\"motor_down\",\"site\":\"r3n1\"},\"C\":{\"bind\":\"motor_up\",\"site\":\"r3n1\"},\"D\":{\"bind\":\"open_pb\",\"site\":\"r3n1\"},\"E\":{\"bind\":\"ready\",\"site\":\"r3n1\"},\"F\":{\"bind\":\"remote_open\",\"site\":\"r3n1\"},\"G\":{\"bind\":\"stob_pb\",\"site\":\"r3n1\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "open_lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 1280,
+    "passed": false,
+    "states": 40,
+    "transitions": 2560
+  },
+  "round": 3,
+  "sha256": "1668d8e53ada3fa3392a7d1140aa4708ff72dc1abc49738ed9a2ecf3a5233a04"
+}

@@ -1,0 +1,46 @@
+{
+  "action": {
+    "site": "r1n2",
+    "variant": "negated"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "pick": "A",
+    "prompt": "3bf597b8dead107c309a5ddf21202cfa485d3eef3053e466d6aa5dd278a4d15b"
+  },
+  "parent_sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Change the two-way lamp H1_Licht to agreement, on when S1 and S2 have equal values.\nFile: pous/programs/main.ld version 0. Contacts: {\"r1n2\":[\"S1\",\"default\"],\"r1n3\":[\"S2\",\"negated\"],\"r1n4\":[\"S1\",\"negated\"],\"r1n5\":[\"S2\",\"default\"]}\nLast edit: null. Last failure: {\"delta\":{\"H1_Licht\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"H1_Licht\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n2\",\"variant\":\"negated\"},\"B\":{\"site\":\"r1n3\",\"variant\":\"default\"},\"C\":{\"site\":\"r1n4\",\"variant\":\"default\"},\"D\":{\"site\":\"r1n5\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H1_Licht": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 24,
+    "passed": false,
+    "states": 6,
+    "transitions": 48
+  },
+  "round": 1,
+  "sha256": "514c330f2450f6716601d904e9de4476c8726c1cf2c205992e160c66d13361b7"
+}

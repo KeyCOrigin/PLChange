@@ -1,0 +1,46 @@
+{
+  "action": {
+    "bind": "S3",
+    "site": "r2n3"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "c6680e8af8f93b113ed2b5ff6e314b156ef58474dce52d2a256b3095b73e075c"
+  },
+  "parent_sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nFile: pous/programs/main.ld version 0. Contacts: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast edit: {\"bind\":\"S2\",\"site\":\"r2n3\"}. Last failure: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"bind\":\"S3\",\"site\":\"r2n3\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    true,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Oder": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 32,
+    "passed": false,
+    "states": 8,
+    "transitions": 128
+  },
+  "round": 8,
+  "sha256": "e2c18ba5c4d6b0b1438452890d9ddc5bbbc55905d572ea5221de02c2f1af8c52"
+}

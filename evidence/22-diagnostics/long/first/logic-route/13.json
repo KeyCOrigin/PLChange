@@ -1,0 +1,392 @@
+{
+  "action": {
+    "site": "r2n2",
+    "variant": "negated"
+  },
+  "base": 12,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "pick": "A",
+    "prompt": "9955883d46e11197c1f858f7586273d8f95c8816bea7b312ac26ff384003d760"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": false,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": true,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": true,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": false,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": false,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": true,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": true,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": true,
+            "S3": false,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          true,
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          true,
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "witnesses": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "witnesses": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "3d9486ab7a29655dacdf9341320e21e49283025f1d80de4e43dd223ae8a98c5e",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nFile: pous/programs/main.ld version 12. Contacts: {\"r2n2\":[\"S4\",\"default\"],\"r2n3\":[\"S4\",\"negated\"]}\nLast edit: {\"bind\":\"S4\",\"site\":\"r2n2\"}. Last failure: {\"delta\":{\"H2_Oder\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"S1\":false,\"S2\":true,\"S3\":false,\"S4\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"H2_Oder\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"S1\":false,\"S2\":true,\"S3\":false,\"S4\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r2n2\",\"variant\":\"negated\"},\"B\":{\"bind\":\"S1\",\"site\":\"r2n3\"},\"C\":{\"bind\":\"S2\",\"site\":\"r2n3\"},\"D\":{\"bind\":\"S3\",\"site\":\"r2n3\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true,
+    false,
+    false,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Oder": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 120,
+    "passed": false,
+    "states": 15,
+    "transitions": 240
+  },
+  "round": 13,
+  "sha256": "e5e4969ec9266ea8da92d87ee19247cdfc59d6ff82681faa9796d33febe92a7a"
+}

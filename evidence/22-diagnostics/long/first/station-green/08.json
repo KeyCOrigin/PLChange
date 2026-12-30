@@ -1,0 +1,198 @@
+{
+  "action": {
+    "bind": "fail_flag",
+    "site": "r1n1"
+  },
+  "base": 4,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "pick": "A",
+    "prompt": "bdc639f940444311725b8f5763a24223f2ac7a7bf63106c9198691b88dbb79a6"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "beam_clear": true,
+            "fail_flag": false,
+            "pass_flag": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "beam_clear": true,
+            "fail_flag": true,
+            "pass_flag": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "beam_clear": false,
+            "fail_flag": true,
+            "pass_flag": false
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "cd339b45fb42ea150df5b3637ee207f03e33d2007d5a0d7ffe3da7a454f6e420",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nFile: pous/programs/main.ld version 4. Contacts: {\"r1n1\":[\"beam_clear\",\"default\"],\"r1n2\":[\"pass_flag\",\"negated\"]}\nLast edit: {\"site\":\"r1n1\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"green_out\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"green_out\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":true,\"pass_flag\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"bind\":\"fail_flag\",\"site\":\"r1n1\"},\"B\":{\"bind\":\"pass_flag\",\"site\":\"r1n1\"},\"C\":{\"bind\":\"beam_clear\",\"site\":\"r1n2\"},\"D\":{\"bind\":\"fail_flag\",\"site\":\"r1n2\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    true,
+    true,
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "green_out": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": true,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 20,
+    "passed": false,
+    "states": 5,
+    "transitions": 40
+  },
+  "round": 8,
+  "sha256": "595e9b0bbde6282ab3c0fa82f6f4cd800a33b975801460780b58c175f453eea3"
+}

@@ -1,0 +1,29 @@
+--- a/pous/programs/main.ld
++++ b/pous/programs/main.ld
+@@ -4237,7 +4237,7 @@
+                 }
+               }
+             ],
+-            "variant": "default",
++            "variant": "negated",
+             "inputHandles": [
+               {
+                 "glbPosition": {
+@@ -4312,16 +4312,7 @@
+             },
+             "numericId": "944420",
+             "variable": {
+-              "id": "",
+-              "name": "top_limit",
+-              "type": {
+-                "definition": "base-type",
+-                "value": "BOOL"
+-              },
+-              "class": "local",
+-              "location": "",
+-              "documentation": "",
+-              "debug": false
++              "name": "ready"
+             },
+             "executionOrder": 0,
+             "draggable": true,

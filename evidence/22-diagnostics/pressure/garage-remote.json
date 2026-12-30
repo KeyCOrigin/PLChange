@@ -1,0 +1,1962 @@
+{
+  "trials": [
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "path": [
+        16,
+        17,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13
+      ],
+      "seed": "first",
+      "solved": 16
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "path": [
+        16,
+        14,
+        12,
+        10,
+        8,
+        6,
+        4,
+        2,
+        0,
+        17,
+        15,
+        11,
+        9,
+        5,
+        3,
+        1,
+        13
+      ],
+      "seed": "reverse",
+      "solved": 16
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "path": [
+        16,
+        10,
+        12,
+        17,
+        4,
+        14,
+        8,
+        2,
+        6,
+        0,
+        11,
+        9,
+        3,
+        15,
+        5,
+        7,
+        1
+      ],
+      "seed": 0,
+      "solved": null
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        4
+      ],
+      "path": [
+        16,
+        2,
+        0,
+        6,
+        17,
+        12,
+        14,
+        8,
+        10,
+        4,
+        3,
+        1,
+        5,
+        13
+      ],
+      "seed": 1,
+      "solved": 13
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "path": [
+        16,
+        17,
+        2,
+        0,
+        8,
+        6,
+        12,
+        10,
+        4,
+        14,
+        5,
+        9,
+        15,
+        11,
+        7,
+        13
+      ],
+      "seed": 2,
+      "solved": 15
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "path": [
+        16,
+        4,
+        2,
+        6,
+        12,
+        10,
+        17,
+        14,
+        0,
+        8,
+        5,
+        3,
+        11,
+        13
+      ],
+      "seed": 3,
+      "solved": 13
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3
+      ],
+      "path": [
+        16,
+        4,
+        8,
+        17,
+        14,
+        10,
+        12,
+        0,
+        2,
+        6,
+        5,
+        9,
+        13
+      ],
+      "seed": 4,
+      "solved": 12
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        5,
+        6,
+        6,
+        6,
+        6
+      ],
+      "path": [
+        16,
+        6,
+        10,
+        14,
+        12,
+        8,
+        17,
+        2,
+        0,
+        4,
+        11,
+        15,
+        9,
+        7,
+        3,
+        5,
+        1
+      ],
+      "seed": 5,
+      "solved": null
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "path": [
+        16,
+        0,
+        14,
+        12,
+        4,
+        17,
+        2,
+        6,
+        10,
+        8,
+        1,
+        15,
+        5,
+        11,
+        7,
+        13
+      ],
+      "seed": 6,
+      "solved": 15
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        5,
+        5
+      ],
+      "path": [
+        16,
+        8,
+        2,
+        6,
+        14,
+        17,
+        0,
+        12,
+        4,
+        10,
+        9,
+        3,
+        15,
+        1,
+        13
+      ],
+      "seed": 7,
+      "solved": 14
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        6,
+        6
+      ],
+      "path": [
+        16,
+        4,
+        10,
+        6,
+        0,
+        2,
+        17,
+        8,
+        12,
+        14,
+        5,
+        11,
+        1,
+        3,
+        15,
+        9,
+        13
+      ],
+      "seed": 8,
+      "solved": 16
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        6
+      ],
+      "path": [
+        16,
+        12,
+        8,
+        2,
+        0,
+        4,
+        17,
+        10,
+        14,
+        6,
+        9,
+        3,
+        1,
+        5,
+        15,
+        13
+      ],
+      "seed": 9,
+      "solved": 15
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "path": [
+        16,
+        17,
+        12,
+        6,
+        10,
+        0,
+        4,
+        8,
+        14,
+        2,
+        5,
+        1,
+        13
+      ],
+      "seed": 10,
+      "solved": 12
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "path": [
+        16,
+        12,
+        14,
+        4,
+        8,
+        10,
+        0,
+        17,
+        6,
+        2,
+        15,
+        5,
+        9,
+        11,
+        1,
+        13
+      ],
+      "seed": 11,
+      "solved": 15
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8
+      ],
+      "path": [
+        16,
+        12,
+        6,
+        10,
+        8,
+        2,
+        0,
+        4,
+        17,
+        14,
+        11,
+        9,
+        3,
+        1,
+        5,
+        15,
+        7
+      ],
+      "seed": 12,
+      "solved": null
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8
+      ],
+      "path": [
+        16,
+        6,
+        8,
+        12,
+        14,
+        0,
+        2,
+        10,
+        17,
+        4,
+        9,
+        15,
+        1,
+        3,
+        11,
+        5,
+        13
+      ],
+      "seed": 13,
+      "solved": 16
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        8
+      ],
+      "path": [
+        16,
+        0,
+        6,
+        4,
+        14,
+        8,
+        10,
+        12,
+        17,
+        2,
+        1,
+        5,
+        15,
+        9,
+        11,
+        7,
+        3
+      ],
+      "seed": 14,
+      "solved": null
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "path": [
+        16,
+        4,
+        17,
+        10,
+        14,
+        0,
+        6,
+        2,
+        8,
+        12,
+        5,
+        15,
+        13
+      ],
+      "seed": 15,
+      "solved": 12
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "path": [
+        16,
+        8,
+        14,
+        4,
+        2,
+        10,
+        0,
+        6,
+        17,
+        12,
+        9,
+        15,
+        5,
+        3,
+        11,
+        1,
+        13
+      ],
+      "seed": 16,
+      "solved": 16
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        7
+      ],
+      "path": [
+        16,
+        14,
+        10,
+        12,
+        2,
+        4,
+        6,
+        17,
+        8,
+        0,
+        15,
+        11,
+        3,
+        5,
+        9,
+        13
+      ],
+      "seed": 17,
+      "solved": 15
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "path": [
+        16,
+        2,
+        0,
+        12,
+        8,
+        6,
+        4,
+        17,
+        14,
+        10,
+        3,
+        1,
+        9,
+        5,
+        13
+      ],
+      "seed": 18,
+      "solved": 14
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "path": [
+        16,
+        17,
+        2,
+        10,
+        4,
+        12,
+        8,
+        14,
+        6,
+        0,
+        9,
+        1,
+        7,
+        13
+      ],
+      "seed": 19,
+      "solved": 13
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "path": [
+        16,
+        2,
+        8,
+        12,
+        14,
+        17,
+        6,
+        10,
+        0,
+        4,
+        3,
+        9,
+        15,
+        1,
+        7,
+        11,
+        13
+      ],
+      "seed": 20,
+      "solved": 16
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "path": [
+        16,
+        2,
+        12,
+        10,
+        6,
+        4,
+        14,
+        17,
+        8,
+        0,
+        3,
+        11,
+        5,
+        15,
+        13
+      ],
+      "seed": 21,
+      "solved": 14
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "path": [
+        16,
+        2,
+        6,
+        17,
+        12,
+        10,
+        4,
+        14,
+        0,
+        8,
+        3,
+        5,
+        9,
+        1,
+        13
+      ],
+      "seed": 22,
+      "solved": 14
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "path": [
+        16,
+        6,
+        0,
+        17,
+        12,
+        8,
+        14,
+        4,
+        10,
+        2,
+        1,
+        7,
+        11,
+        3,
+        9,
+        15,
+        13
+      ],
+      "seed": 23,
+      "solved": 16
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "path": [
+        16,
+        10,
+        2,
+        0,
+        4,
+        6,
+        8,
+        14,
+        17,
+        12,
+        11,
+        3,
+        1,
+        5,
+        9,
+        15,
+        7
+      ],
+      "seed": 24,
+      "solved": null
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "path": [
+        16,
+        10,
+        17,
+        2,
+        6,
+        12,
+        0,
+        8,
+        4,
+        14,
+        11,
+        1,
+        13
+      ],
+      "seed": 25,
+      "solved": 12
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        5,
+        6,
+        6,
+        6
+      ],
+      "path": [
+        16,
+        4,
+        6,
+        8,
+        12,
+        14,
+        17,
+        0,
+        10,
+        2,
+        5,
+        9,
+        15,
+        11,
+        3,
+        13
+      ],
+      "seed": 26,
+      "solved": 15
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "path": [
+        16,
+        12,
+        6,
+        2,
+        0,
+        17,
+        4,
+        10,
+        14,
+        8,
+        3,
+        1,
+        7,
+        9,
+        11,
+        13
+      ],
+      "seed": 27,
+      "solved": 15
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        7,
+        7
+      ],
+      "path": [
+        16,
+        0,
+        4,
+        10,
+        12,
+        2,
+        6,
+        17,
+        14,
+        8,
+        1,
+        5,
+        11,
+        3,
+        9,
+        7,
+        13
+      ],
+      "seed": 28,
+      "solved": 16
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "path": [
+        16,
+        14,
+        0,
+        4,
+        10,
+        12,
+        6,
+        17,
+        8,
+        2,
+        15,
+        1,
+        5,
+        11,
+        13
+      ],
+      "seed": 29,
+      "solved": 14
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "path": [
+        16,
+        14,
+        6,
+        8,
+        17,
+        12,
+        2,
+        4,
+        0,
+        10,
+        15,
+        9,
+        1,
+        11,
+        3,
+        13
+      ],
+      "seed": 30,
+      "solved": 15
+    },
+    {
+      "parents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "path": [
+        16,
+        17,
+        14,
+        0,
+        8,
+        4,
+        2,
+        6,
+        10,
+        12,
+        5,
+        3,
+        15,
+        1,
+        7,
+        9,
+        11
+      ],
+      "seed": 31,
+      "solved": null
+    }
+  ],
+  "versions": [
+    {
+      "behavior": "1c24f70db4e06b01a3b5d66c7448c5354937beb0b7ff4204bcce9eb6ca00847d",
+      "digest": "7d06ea9bed3b073c93449f1ea2dedc3a8790d0ee8d63a70dd55408faa3e44d60",
+      "distance": 1,
+      "fields": [
+        [
+          "bottom_limit",
+          "default"
+        ]
+      ],
+      "id": 0,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": false,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 640,
+        "passed": false,
+        "states": 20,
+        "transitions": 1280
+      }
+    },
+    {
+      "behavior": "aae10a7fab907f735a26ac4a2ba6e6463d19583e32eaab9dcd027180c4cfbc33",
+      "digest": "2c7709ea3645f284ddb5f4605765669ff886173f89ad7e44a3189fb31b5a2a88",
+      "distance": 2,
+      "fields": [
+        [
+          "bottom_limit",
+          "negated"
+        ]
+      ],
+      "id": 1,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": true,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 672,
+        "passed": false,
+        "states": 21,
+        "transitions": 1344
+      }
+    },
+    {
+      "behavior": "2227abc4135ad5ee810a59c6042936e45f47d19219e58d967cce513c326b4985",
+      "digest": "1668d8e53ada3fa3392a7d1140aa4708ff72dc1abc49738ed9a2ecf3a5233a04",
+      "distance": 1,
+      "fields": [
+        [
+          "close_pb",
+          "default"
+        ]
+      ],
+      "id": 2,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": false,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 1280,
+        "passed": false,
+        "states": 40,
+        "transitions": 2560
+      }
+    },
+    {
+      "behavior": "8064c3516cc2ff97d0f938e15520724213bda643059cae435d6290dc693eed7a",
+      "digest": "b2ee20150b9b5d6fe63feb82f8e1b0a87718bbe8b030dc705c770e1acd8cf6f4",
+      "distance": 2,
+      "fields": [
+        [
+          "close_pb",
+          "negated"
+        ]
+      ],
+      "id": 3,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": true,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 1280,
+        "passed": false,
+        "states": 40,
+        "transitions": 2560
+      }
+    },
+    {
+      "behavior": "9793aeea94beffb12d52e36e3c94a4e16a534c1586a2e3d1b3858a13dcdb9796",
+      "digest": "a91f0593c29e2d11d37e6b0d467e9ae0d85c19c9342fc403cc832090ef39ae2b",
+      "distance": 1,
+      "fields": [
+        [
+          "motor_down",
+          "default"
+        ]
+      ],
+      "id": 4,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": false,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 634,
+        "passed": false,
+        "states": 20,
+        "transitions": 1280
+      }
+    },
+    {
+      "behavior": "c27340c032ee0a7b05efd63448e6b365dfe2f43dc0bb44482efcc427849bf0f0",
+      "digest": "11aa337f540763b4bc616319dfe0220edd71ebbe9b0d3bcc19e62b6784048f7b",
+      "distance": 2,
+      "fields": [
+        [
+          "motor_down",
+          "negated"
+        ]
+      ],
+      "id": 5,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": true,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 678,
+        "passed": false,
+        "states": 21,
+        "transitions": 1344
+      }
+    },
+    {
+      "behavior": "21e8b83cc49bc0f6b3344407d7532ed1bdcb6fa111e240a6bf28d5aaf1fcedf6",
+      "digest": "bd2540affc36206681c57dd0e16d164cafa35ca6f2ccb3d7783bcbde07e1c4a6",
+      "distance": 1,
+      "fields": [
+        [
+          "motor_up",
+          "default"
+        ]
+      ],
+      "id": 6,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": false,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 688,
+        "passed": false,
+        "states": 20,
+        "transitions": 1280
+      }
+    },
+    {
+      "behavior": "f291a5eef7c2f46d9c558c99076145c77d38f73aa37394842ef03bde4b2f10e6",
+      "digest": "19e06c8afdb0447ab1f52d7c2f8da088dcd1c0101a669354502b9a5751a814c3",
+      "distance": 2,
+      "fields": [
+        [
+          "motor_up",
+          "negated"
+        ]
+      ],
+      "id": 7,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": true,
+              "stob_pb": false,
+              "top_limit": true
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 620,
+        "passed": false,
+        "states": 21,
+        "transitions": 1344
+      }
+    },
+    {
+      "behavior": "d3a3d41f4f7529c51e06624fe4d5db75ca0a010e3ed33c3a2f35ad8732692bf3",
+      "digest": "5f7706c71bb0a422198f9d7f4772fee534f14a8312e31b93bcbd08c739ed5036",
+      "distance": 1,
+      "fields": [
+        [
+          "open_pb",
+          "default"
+        ]
+      ],
+      "id": 8,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": false,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 1280,
+        "passed": false,
+        "states": 40,
+        "transitions": 2560
+      }
+    },
+    {
+      "behavior": "46e1c4284e38916fdf09db264ff108d5c669367ef457d5a924b991190ee589b7",
+      "digest": "30368e162dcf9470eeaa3e1d24879aec928e76417a408458365ecf0841c2755d",
+      "distance": 2,
+      "fields": [
+        [
+          "open_pb",
+          "negated"
+        ]
+      ],
+      "id": 9,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": true,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 1280,
+        "passed": false,
+        "states": 40,
+        "transitions": 2560
+      }
+    },
+    {
+      "behavior": "ffb355733ca855a85b11a6e22649202f0a8aa37fecf550d72f7a5bd4ace46026",
+      "digest": "53d53742f948da2121f3df665f94751a1dc20eaf299de5defdd83ac99ed771a0",
+      "distance": 1,
+      "fields": [
+        [
+          "ready",
+          "default"
+        ]
+      ],
+      "id": 10,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": false,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 960,
+        "passed": false,
+        "states": 30,
+        "transitions": 1920
+      }
+    },
+    {
+      "behavior": "1250acd95792defd437cbce13dca0faa3e27f79d0bef1c83495939916e48b92f",
+      "digest": "537ea4d3c3989bbbc395ac83d8f1cf0f01055028a816b0fef61700bc14e7ab1d",
+      "distance": 2,
+      "fields": [
+        [
+          "ready",
+          "negated"
+        ]
+      ],
+      "id": 11,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": true,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 992,
+        "passed": false,
+        "states": 31,
+        "transitions": 1984
+      }
+    },
+    {
+      "behavior": "a92cfafb918290698547b9e935b072ffa638980d389b2d1f70619a069a344b41",
+      "digest": "b9a55d75ba8daa11a28d1438d3aae81199ed440b41c064eaf065fa673dfdfb85",
+      "distance": 1,
+      "fields": [
+        [
+          "remote_open",
+          "default"
+        ]
+      ],
+      "id": 12,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": false,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 1344,
+        "passed": false,
+        "states": 21,
+        "transitions": 1344
+      }
+    },
+    {
+      "behavior": "67021d4e9085cb048e8a661077b0ed351b9330515a8197fd3c341ce0e71c8a21",
+      "digest": "8c2a88fa9b7fa9700b88238729ed092acc8e3cf8ef996d2dc4e42e1d9ccb3965",
+      "distance": 2,
+      "fields": [
+        [
+          "remote_open",
+          "negated"
+        ]
+      ],
+      "id": 13,
+      "validation": {
+        "counterexample": null,
+        "mismatches": 0,
+        "passed": true,
+        "states": 20,
+        "transitions": 1280
+      }
+    },
+    {
+      "behavior": "5976f3fbd24373f59695b99868ade1695467d9e1e75340abb10ddb80c8242192",
+      "digest": "033a268a1ec64a6735765de5a3429eab64a74e99988e25080390cfd62c814349",
+      "distance": 1,
+      "fields": [
+        [
+          "stob_pb",
+          "default"
+        ]
+      ],
+      "id": 14,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": false,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 960,
+        "passed": false,
+        "states": 30,
+        "transitions": 1920
+      }
+    },
+    {
+      "behavior": "700088675f9931c8648a2c3cb530457479dd7111b2c828330eb435d454ad5c2c",
+      "digest": "93f97e85d7937d4045b5fa36b0a32e13599ca243e64eae48ced316c52f81d655",
+      "distance": 2,
+      "fields": [
+        [
+          "stob_pb",
+          "negated"
+        ]
+      ],
+      "id": 15,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": true,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 960,
+        "passed": false,
+        "states": 30,
+        "transitions": 1920
+      }
+    },
+    {
+      "behavior": "c86dbf54aac125a1334f63cd0883a54685ae75026784dc56e7a16798cc7a31f6",
+      "digest": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+      "distance": 0,
+      "fields": [
+        [
+          "top_limit",
+          "default"
+        ]
+      ],
+      "id": 16,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": false,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 800,
+        "passed": false,
+        "states": 25,
+        "transitions": 1600
+      }
+    },
+    {
+      "behavior": "55d5ec5fe922c31449938371db6f05002be673ac4ef01fd96022f5063abb7bce",
+      "digest": "afc680f5fd28c8d8f351cf99c631ca5745a7b17b44cc3569b665676d4c933828",
+      "distance": 1,
+      "fields": [
+        [
+          "top_limit",
+          "negated"
+        ]
+      ],
+      "id": 17,
+      "validation": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": true,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 768,
+        "passed": false,
+        "states": 24,
+        "transitions": 1536
+      }
+    }
+  ]
+}

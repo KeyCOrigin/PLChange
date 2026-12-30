@@ -1,0 +1,90 @@
+{
+  "action": {
+    "site": "r2n1",
+    "variant": "negated"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B"
+    ],
+    "pick": "A",
+    "prompt": "b64507806893c237653eabd8bd29f08110d992b09a0572c8fbbc976ed30410f7"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "beam_clear": true,
+            "fail_flag": false,
+            "pass_flag": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "beam_clear": false,
+            "fail_flag": true,
+            "pass_flag": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "beam_clear": false,
+            "fail_flag": false,
+            "pass_flag": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: On the red test indicator only, both beam_clear and fail_flag should be active-low. Both must be asserted.\nFile: pous/programs/main.ld version 0. Contacts: {\"r2n1\":[\"beam_clear\",\"default\"],\"r2n2\":[\"fail_flag\",\"default\"]}\nLast edit: null. Last failure: {\"delta\":{\"red_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"red_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r2n1\",\"variant\":\"negated\"},\"B\":{\"site\":\"r2n2\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "red_out": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 16,
+    "passed": false,
+    "states": 4,
+    "transitions": 32
+  },
+  "round": 1,
+  "sha256": "78128f53a1817be0083be84a384c3d8fb7158beb1e2b8c2f3a4c1e00f6c0f796"
+}

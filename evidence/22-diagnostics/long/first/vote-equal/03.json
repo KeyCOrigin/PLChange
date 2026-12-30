@@ -1,0 +1,112 @@
+{
+  "action": {
+    "site": "r1n4",
+    "variant": "default"
+  },
+  "base": 1,
+  "decision": {
+    "choices": [
+      "A",
+      "B"
+    ],
+    "pick": "A",
+    "prompt": "ea94af8b3a7212d4556bab2657a6bf817bbcd60a6183d45305d7d11e2eb64f46"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": false,
+            "S3": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": true,
+            "S3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "witnesses": [
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "514c330f2450f6716601d904e9de4476c8726c1cf2c205992e160c66d13361b7",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Change the two-way lamp H1_Licht to agreement, on when S1 and S2 have equal values.\nFile: pous/programs/main.ld version 1. Contacts: {\"r1n2\":[\"S1\",\"negated\"],\"r1n3\":[\"S2\",\"negated\"],\"r1n4\":[\"S1\",\"negated\"],\"r1n5\":[\"S2\",\"default\"]}\nLast edit: {\"site\":\"r1n3\",\"variant\":\"default\"}. Last failure: {\"delta\":{\"H1_Licht\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"H1_Licht\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"S1\":false,\"S2\":true,\"S3\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n4\",\"variant\":\"default\"},\"B\":{\"site\":\"r1n5\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 4,
+    "transitions": 32
+  },
+  "round": 3,
+  "sha256": "8957f20e9dc9749cda55a907d8ab0878b1a206fa0a8107c6f17d678e467f44c7"
+}

@@ -1,0 +1,179 @@
+{
+  "action": {
+    "site": "r5n2",
+    "variant": "default"
+  },
+  "base": 0,
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "bottom_limit": true,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": true,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": true,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": true,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": true,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "ranking": [
+    {
+      "action": {
+        "site": "r5n1",
+        "variant": "default"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 198,
+        "logits": {
+          "No": 22.843290328979492,
+          "Yes": 23.148000717163086
+        },
+        "pick": "Yes",
+        "prompt": "0ba01aa28177bcc3863115988664c0c244c9fc93ef79db292bbe104adfdd13f1"
+      },
+      "margin": 0.30471038818359375,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: On the ajar_lamp diagnostic display invert both limit inputs. Show high only when both top_limit and bottom_limit are high.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"ajar_lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}},\"passes\":false}]\nProposal for ajar_lamp: change top_limit (negated) to top_limit (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r5n2",
+        "variant": "default"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 198,
+        "logits": {
+          "No": 22.82386589050293,
+          "Yes": 23.172832489013672
+        },
+        "pick": "Yes",
+        "prompt": "0e8631c1a9def08289f3baa52fa6b61c11510a8e81199487d9ae64a204ea19eb"
+      },
+      "margin": 0.3489665985107422,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: On the ajar_lamp diagnostic display invert both limit inputs. Show high only when both top_limit and bottom_limit are high.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"ajar_lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}},\"passes\":false}]\nProposal for ajar_lamp: change bottom_limit (negated) to bottom_limit (default).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "ajar_lamp": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "bottom_limit": true,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 384,
+    "passed": false,
+    "states": 12,
+    "transitions": 768
+  },
+  "round": 1,
+  "sha256": "595c819292898c5f630b03ad096ceb102562565dd479f960c548179e7bae581e"
+}

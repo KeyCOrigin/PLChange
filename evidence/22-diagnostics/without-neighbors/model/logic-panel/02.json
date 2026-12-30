@@ -1,0 +1,81 @@
+{
+  "action": {
+    "site": "r4n2",
+    "variant": "negated"
+  },
+  "base": 0,
+  "parent_sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+  "ranking": [
+    {
+      "action": {
+        "site": "r4n2",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 266,
+        "logits": {
+          "No": 22.6324462890625,
+          "Yes": 23.574729919433594
+        },
+        "pick": "Yes",
+        "prompt": "e4914407c44ffca8896b263d5a72f7b92b4c558d6c1c53c4c9cdbe2bb655221d"
+      },
+      "margin": 0.9422836303710938,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: For H4_Kombi invert the polarities of S1, S2 and S3. Low on both S1 and S2, or low on S3, must turn it on.\nLast attempted change: {\"site\":\"r4n4\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":true,\"S4\":false}],\"retain\":{}},\"passes\":true}]\nProposal for H4_Kombi: change S1 (default) to S1 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r4n3",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 266,
+        "logits": {
+          "No": 22.638263702392578,
+          "Yes": 23.492502212524414
+        },
+        "pick": "Yes",
+        "prompt": "a801e72f5b443047042b99ecb8bfae5ead4674971dedce67a2dd820fa93a34d0"
+      },
+      "margin": 0.8542385101318359,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: For H4_Kombi invert the polarities of S1, S2 and S3. Low on both S1 and S2, or low on S3, must turn it on.\nLast attempted change: {\"site\":\"r4n4\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":true,\"S4\":false}],\"retain\":{}},\"passes\":true}]\nProposal for H4_Kombi: change S2 (default) to S2 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H4_Kombi": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 144,
+    "passed": false,
+    "states": 12,
+    "transitions": 192
+  },
+  "round": 2,
+  "sha256": "e3e5d6a025499095a4359a57f683d95d20b70b31db6ee970b75336275276f511"
+}

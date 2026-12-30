@@ -1,0 +1,11 @@
+--- a/pous/programs/main.ld
++++ b/pous/programs/main.ld
+@@ -376,7 +376,7 @@
+             "numericId": "4900409",
+             "variable": {
+               "id": "",
+-              "name": "pass_flag",
++              "name": "beam_clear",
+               "type": {
+                 "definition": "base-type",
+                 "value": "BOOL"

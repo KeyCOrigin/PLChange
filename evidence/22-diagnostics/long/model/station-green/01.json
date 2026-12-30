@@ -1,0 +1,209 @@
+{
+  "action": {
+    "site": "r1n1",
+    "variant": "negated"
+  },
+  "base": 0,
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "beam_clear": false,
+            "fail_flag": false,
+            "pass_flag": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "beam_clear": true,
+            "fail_flag": true,
+            "pass_flag": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "beam_clear": true,
+            "fail_flag": false,
+            "pass_flag": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+  "ranking": [
+    {
+      "action": {
+        "site": "r1n1",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 181,
+        "logits": {
+          "No": 22.70404815673828,
+          "Yes": 23.394981384277344
+        },
+        "pick": "Yes",
+        "prompt": "a688dc8544aa465af55a6776d70c9cfbed41d7a2c6acbd89a18a5cf0b1ea7c49"
+      },
+      "margin": 0.6909332275390625,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"green_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}},\"passes\":false}]\nProposal for green_out: change beam_clear (default) to beam_clear (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "fail_flag",
+        "site": "r1n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 180,
+        "logits": {
+          "No": 22.881576538085938,
+          "Yes": 23.457822799682617
+        },
+        "pick": "Yes",
+        "prompt": "f7910105bf880bdf946ecadb906f1d5c43bbda6a4259583674ec12e37a6e29e0"
+      },
+      "margin": 0.5762462615966797,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"green_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}},\"passes\":false}]\nProposal for green_out: change beam_clear (default) to fail_flag (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "pass_flag",
+        "site": "r1n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 180,
+        "logits": {
+          "No": 22.889616012573242,
+          "Yes": 23.408817291259766
+        },
+        "pick": "Yes",
+        "prompt": "fa6dd15e32a784548e656b5d53bc19135d9a014fe05d84c178e4f58b1dbdb263"
+      },
+      "margin": 0.5192012786865234,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"green_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}},\"passes\":false}]\nProposal for green_out: change beam_clear (default) to pass_flag (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n2",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 181,
+        "logits": {
+          "No": 22.823089599609375,
+          "Yes": 23.43768882751465
+        },
+        "pick": "Yes",
+        "prompt": "0b44509e6e9289c32be4ef29692f8112fbd4197ccddaf9de8c81e14556a56a08"
+      },
+      "margin": 0.6145992279052734,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"green_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}},\"passes\":false}]\nProposal for green_out: change pass_flag (default) to pass_flag (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "beam_clear",
+        "site": "r1n2"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 180,
+        "logits": {
+          "No": 22.840822219848633,
+          "Yes": 23.530685424804688
+        },
+        "pick": "Yes",
+        "prompt": "f095e6f385bb699a32efebc396fee4b18a95af527c66d1ff968b1e72941c77ee"
+      },
+      "margin": 0.6898632049560547,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"green_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}},\"passes\":false}]\nProposal for green_out: change pass_flag (default) to beam_clear (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "fail_flag",
+        "site": "r1n2"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 180,
+        "logits": {
+          "No": 23.0134220123291,
+          "Yes": 23.504619598388672
+        },
+        "pick": "Yes",
+        "prompt": "5afc23641bed2bcd6212d7851d44edf6e5efbbd31d1a9c8b7137049f4c599b32"
+      },
+      "margin": 0.4911975860595703,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"green_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}},\"passes\":false}]\nProposal for green_out: change pass_flag (default) to fail_flag (default).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "green_out": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 16,
+    "passed": false,
+    "states": 4,
+    "transitions": 32
+  },
+  "round": 1,
+  "sha256": "6285f7c5d4c598387be41e1e725aeb7b132e7c68c395d0cc68304a4403b3c5fc"
+}

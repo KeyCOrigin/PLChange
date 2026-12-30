@@ -1,0 +1,150 @@
+{
+  "action": {
+    "site": "r2n4",
+    "variant": "negated"
+  },
+  "base": 5,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "19313e13ce5bd38e7e1dee2ec4debd804733acb786e8f8b5f6929408b19d2f51"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S0_Aus": false,
+            "S1_Ein": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S0_Aus": false,
+            "S1_Ein": false
+          },
+          {
+            "S0_Aus": true,
+            "S1_Ein": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S0_Aus": false,
+            "S1_Ein": false
+          },
+          {
+            "S0_Aus": false,
+            "S1_Ein": false
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          false,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "5eebe3bae82a30bd8feab47577e7d138f390f95f8b5c7411f95cc3f188eec53a",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold.\nFile: pous/programs/main.ld version 5. Contacts: {\"r2n2\":[\"S1_Ein\",\"negated\"],\"r2n3\":[\"K2_Motor\",\"default\"],\"r2n4\":[\"S0_Aus\",\"default\"]}\nLast edit: {\"site\":\"r2n3\",\"variant\":\"default\"}. Last failure: {\"delta\":{\"K2_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false},{\"S0_Aus\":false,\"S1_Ein\":true}],\"retain\":{}}\nBase failure: {\"delta\":{\"K2_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false},{\"S0_Aus\":false,\"S1_Ein\":true}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r2n4\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 4,
+    "transitions": 16
+  },
+  "round": 6,
+  "sha256": "0153d16c6c743508a7d8fd44d5480a19aa4c2547dfafd237d6d64d92d7f1dbdc"
+}

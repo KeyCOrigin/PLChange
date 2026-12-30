@@ -1,0 +1,43 @@
+{
+  "action": {
+    "site": "r2n2",
+    "variant": "negated"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "4d87c23c3b2ed025ead1c02fb16e984ca286292989ee51b9458e5aa87c964080"
+  },
+  "parent_sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: On the red test indicator only, both beam_clear and fail_flag should be active-low. Both must be asserted.\nFile: pous/programs/main.ld version 0. Contacts: {\"r2n1\":[\"beam_clear\",\"default\"],\"r2n2\":[\"fail_flag\",\"default\"]}\nLast edit: {\"site\":\"r2n1\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"red_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"red_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r2n2\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "red_out": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 20,
+    "passed": false,
+    "states": 5,
+    "transitions": 40
+  },
+  "round": 2,
+  "sha256": "8ab2964403dbd381fa827c28c65f54cabfced463c6625bd9db45f3b999d2c68c"
+}

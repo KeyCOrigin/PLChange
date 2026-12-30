@@ -1,0 +1,121 @@
+{
+  "action": {
+    "site": "r1n4",
+    "variant": "default"
+  },
+  "base": 0,
+  "parent_sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c",
+  "ranking": [
+    {
+      "action": {
+        "site": "r1n2",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 180,
+        "logits": {
+          "No": 22.773548126220703,
+          "Yes": 23.022382736206055
+        },
+        "pick": "Yes",
+        "prompt": "5519557aeb51dff692de0dcb5157e805bfe0c98fabbc85ba3d5d626fe8810a0e"
+      },
+      "margin": 0.24883460998535156,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the two-way lamp H1_Licht to agreement, on when S1 and S2 have equal values.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"H1_Licht\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H1_Licht: change S1 (default) to S1 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n3",
+        "variant": "default"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 180,
+        "logits": {
+          "No": 22.777973175048828,
+          "Yes": 23.033143997192383
+        },
+        "pick": "Yes",
+        "prompt": "94cbfcdd92edd12d5af66b3fd1f8c0012d633de5985982cf8daea8e12ba0047b"
+      },
+      "margin": 0.2551708221435547,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the two-way lamp H1_Licht to agreement, on when S1 and S2 have equal values.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"H1_Licht\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H1_Licht: change S2 (negated) to S2 (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n4",
+        "variant": "default"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 180,
+        "logits": {
+          "No": 22.742427825927734,
+          "Yes": 23.104297637939453
+        },
+        "pick": "Yes",
+        "prompt": "4f009351b95faa5302dc44d41fb867d4e6a720b4ec6bdbb0d73665fe02588ef8"
+      },
+      "margin": 0.36186981201171875,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the two-way lamp H1_Licht to agreement, on when S1 and S2 have equal values.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"H1_Licht\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H1_Licht: change S1 (negated) to S1 (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n5",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 180,
+        "logits": {
+          "No": 22.801836013793945,
+          "Yes": 22.94488525390625
+        },
+        "pick": "Yes",
+        "prompt": "ebdc462a4289fec5e38bd1a8e8907f30b1aeb9586799e6b8a4aef9650b83df00"
+      },
+      "margin": 0.1430492401123047,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the two-way lamp H1_Licht to agreement, on when S1 and S2 have equal values.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"H1_Licht\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H1_Licht: change S2 (default) to S2 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H1_Licht": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 24,
+    "passed": false,
+    "states": 6,
+    "transitions": 48
+  },
+  "round": 1,
+  "sha256": "bac8c9064cf4823854777e7cbe58671c0f17a142fe09491ad9be63184c019f75"
+}

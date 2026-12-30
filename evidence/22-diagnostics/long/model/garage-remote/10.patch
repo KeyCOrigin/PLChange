@@ -1,0 +1,20 @@
+--- a/pous/programs/main.ld
++++ b/pous/programs/main.ld
+@@ -4237,7 +4237,7 @@
+                 }
+               }
+             ],
+-            "variant": "default",
++            "variant": "negated",
+             "inputHandles": [
+               {
+                 "glbPosition": {
+@@ -4313,7 +4313,7 @@
+             "numericId": "944420",
+             "variable": {
+               "id": "",
+-              "name": "top_limit",
++              "name": "bottom_limit",
+               "type": {
+                 "definition": "base-type",
+                 "value": "BOOL"

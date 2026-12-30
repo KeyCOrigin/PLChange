@@ -1,0 +1,47 @@
+{
+  "action": {
+    "site": "r5n1",
+    "variant": "default"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "4390bf0efc9b04187dcdf554101e0603930faf6668dc485447e35d02f2858858"
+  },
+  "parent_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: On the ajar_lamp diagnostic display invert both limit inputs. Show high only when both top_limit and bottom_limit are high.\nFile: pous/programs/main.ld version 0. Contacts: {\"r5n1\":[\"top_limit\",\"negated\"],\"r5n2\":[\"bottom_limit\",\"negated\"]}\nLast edit: {\"site\":\"r5n2\",\"variant\":\"default\"}. Last failure: {\"delta\":{\"ajar_lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"bottom_limit\":true,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"ajar_lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r5n1\",\"variant\":\"default\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "ajar_lamp": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 384,
+    "passed": false,
+    "states": 12,
+    "transitions": 768
+  },
+  "round": 2,
+  "sha256": "f33019a5fe9b313356f14df93aff37f7aea22191841cc92bccd9e3a092964380"
+}
