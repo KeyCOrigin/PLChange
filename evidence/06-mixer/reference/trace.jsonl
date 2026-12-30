@@ -1,0 +1,5 @@
+{"args":{},"decision":null,"result":{"added":["G"],"removed":[]},"step":1,"tool":"diff"}
+{"args":{},"decision":null,"result":{"equal_from_zero":true,"reachable_pairs":3},"step":2,"tool":"cold"}
+{"args":{"depth":1},"decision":null,"result":{"checked":48,"closed":false,"depth":1},"step":3,"tool":"search"}
+{"args":{"depth":2},"decision":null,"result":{"checked":64,"closed":true,"depth":2,"pairs":4,"starts":3},"step":4,"tool":"search"}
+{"args":{"verdict":"preserved"},"decision":null,"result":{"artifact":"report.json"},"step":5,"tool":"submit"}

@@ -136,14 +136,21 @@ def manifest(files):
     if not isinstance(source, dict) or not all(isinstance(source.get(k), str) and source[k].strip()
             for k in ("source", "rights", "id", "group", "split")):
         raise ValueError("Provide source, rights, id, group and split")
-    old_i, old_o, old = xml_ld(files["old.xml"])
-    new_i, new_o, new = xml_ld(files["new.xml"])
+    pair = files["old.xml"], files["new.xml"]
+    mapping = {}
+    if source.get("adapter") == "cyclic-bool-1":
+        from .cyclic import normalize
+        pair, mapping = normalize(*pair)
+    elif source.get("adapter", "exp4") != "exp4":
+        raise ValueError("Unknown XML adapter")
+    old_i, old_o, old = xml_ld(pair[0])
+    new_i, new_o, new = xml_ld(pair[1])
     if (old_i, old_o) != (new_i, new_o):
         raise ValueError("Incompatible interfaces")
     job = dict(I=old_i, O=old_o, old=old, new=new)
     Analysis(job)  # Verify material completeness and cold-start assumption.
     meta = dict(environment=VERSION, runtime="CPython >= 3.11, standard library", goal=GOAL,
-                rules=RULES, files={k: sha(v) for k, v in files.items()}, source=source, job=job)
+                rules=RULES, files={k: sha(v) for k, v in files.items()}, source=source, job=job, **mapping)
     return dict(meta, version=sha(dump(meta).encode()))
 
 

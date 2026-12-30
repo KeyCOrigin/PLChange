@@ -1,0 +1,10 @@
+{
+  "evidence": {
+    "checked": 64,
+    "closed": true,
+    "depth": 2,
+    "pairs": 4,
+    "starts": 3
+  },
+  "verdict": "preserved"
+}

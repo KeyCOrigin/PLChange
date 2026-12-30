@@ -1,0 +1,44 @@
+{
+  "environment": "plcbench-1",
+  "files": {
+    "new.xml": "5eda7dc6c6451665470640ea4510ff4333c88de171cd8eaf9be689325450f5a5",
+    "old.xml": "55fc893595e67ac22922d1ce97a45b91ae6bd0260dca21618b89b7a45e4e4be2",
+    "source.json": "52a5a4f4486d9aaea89f3cc1c5836eb249bdb9492659354686f255aeb9fda8b8"
+  },
+  "goal": "Audit a live update and submit report.json with a verdict and reproducible evidence.",
+  "job": {
+    "I": "ABCD",
+    "O": "EF",
+    "new": "G bAC;E G;F B",
+    "old": "E bAC;F B"
+  },
+  "period": "PT0.01S",
+  "rules": {
+    "comparison": "At each subsequent scan end compare switched outputs with NEW from startup.",
+    "deliverable": "report.json: risk + differing trace, preserved + exhaustive closure, rejected + removed coils",
+    "pass": "Correct verdict, recomputed evidence, matching tool record and artifact.",
+    "semantics": "Boolean, all zero initially, XML coil order, immediate writes. Bit 0 is first input.",
+    "switch": "Nonempty shared history. Reject removed locals, retain same names, initialize additions to zero."
+  },
+  "runtime": "CPython >= 3.11, standard library",
+  "source": {
+    "adapter": "cyclic-bool-1",
+    "archive_sha256": "e3a3bb3ce03fca1bce31cb182fa06d23d8d5a994a3e2b04496901c33dc872fd1",
+    "change": "Synthetic edit. Insert Permit before mixer. Preserve mixer and alarm behavior.",
+    "group": "g_batch_mixer",
+    "id": "mixer-permit-v1",
+    "rights": "ESBMC-PLC v1.0.0, P. Dantas, L. C. Cordeiro and W. Junior. https://github.com/pierredantas/esbmc-plc-benchmark-suite/releases/tag/v1.0.0 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "source": "PLChange/sources/benchmarks/chemical_batch/g_batch_mixer/clean.xml",
+    "split": "demo"
+  },
+  "symbols": {
+    "Permit": "G",
+    "alarm": "F",
+    "enable": "C",
+    "lid_open": "B",
+    "maint": "D",
+    "mix_cmd": "A",
+    "mixer": "E"
+  },
+  "version": "9ff9240b6db88e74c86ae5c71201fcae647340758e76d7ac7db76a708b4a8c2a"
+}
