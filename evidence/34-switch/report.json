@@ -1,0 +1,7556 @@
+{
+  "all_state_checks": 256,
+  "cold": [
+    {
+      "digest": "3ebb6b2844382f688aae394b4a459b2c5c790634bc6ce48f2b05e1fe38dbe96d",
+      "patch": "",
+      "result": {
+        "counterexample": {
+          "delta": {
+            "Anforderung": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "B2_Hoch": true,
+              "F1_Motorschutz_ok": false,
+              "S1_Hand_Ein": false,
+              "S5_Auto": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 328,
+        "passed": false,
+        "states": 33,
+        "transitions": 528
+      },
+      "sites": []
+    },
+    {
+      "digest": "67fc642273f203b671e590854d7d7703247c41a404e497651f9c765134394261",
+      "patch": "--- a/pous/programs/main.ld\n+++ b/pous/programs/main.ld\n@@ -1056,7 +1056,7 @@\n                 }\n               }\n             ],\n-            \"variant\": \"default\",\n+            \"variant\": \"negated\",\n             \"inputHandles\": [\n               {\n                 \"glbPosition\": {\n",
+      "result": {
+        "counterexample": {
+          "delta": {
+            "Anforderung": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "B2_Hoch": false,
+              "F1_Motorschutz_ok": false,
+              "S1_Hand_Ein": true,
+              "S5_Auto": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 278,
+        "passed": false,
+        "states": 33,
+        "transitions": 528
+      },
+      "sites": [
+        "r2n2"
+      ]
+    },
+    {
+      "digest": "41cab9199ceeed02a5a90f4201cc98cc64b9d68a84f53137b6b543f1d0af85a1",
+      "patch": "--- a/pous/programs/main.ld\n+++ b/pous/programs/main.ld\n@@ -1201,7 +1201,7 @@\n                 }\n               }\n             ],\n-            \"variant\": \"default\",\n+            \"variant\": \"negated\",\n             \"inputHandles\": [\n               {\n                 \"glbPosition\": {\n",
+      "result": {
+        "counterexample": {
+          "delta": {
+            "Anforderung": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "B2_Hoch": true,
+              "F1_Motorschutz_ok": false,
+              "S1_Hand_Ein": false,
+              "S5_Auto": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 328,
+        "passed": false,
+        "states": 33,
+        "transitions": 528
+      },
+      "sites": [
+        "r2n3"
+      ]
+    },
+    {
+      "digest": "6cb7ec338d2daac8c65269f65d067e4f44d441e882ce324020b32f2d2c2990e5",
+      "patch": "--- a/pous/programs/main.ld\n+++ b/pous/programs/main.ld\n@@ -1346,7 +1346,7 @@\n                 }\n               }\n             ],\n-            \"variant\": \"negated\",\n+            \"variant\": \"default\",\n             \"inputHandles\": [\n               {\n                 \"glbPosition\": {\n",
+      "result": {
+        "counterexample": {
+          "delta": {
+            "Anforderung": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "B2_Hoch": true,
+              "F1_Motorschutz_ok": false,
+              "S1_Hand_Ein": false,
+              "S5_Auto": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 278,
+        "passed": false,
+        "states": 33,
+        "transitions": 528
+      },
+      "sites": [
+        "r2n4"
+      ]
+    },
+    {
+      "digest": "ba7e6776984a25ed56fc392d42ea1739ca7233961b040ab13a1d5ddd1bf55dc3",
+      "patch": "--- a/pous/programs/main.ld\n+++ b/pous/programs/main.ld\n@@ -1491,7 +1491,7 @@\n                 }\n               }\n             ],\n-            \"variant\": \"default\",\n+            \"variant\": \"negated\",\n             \"inputHandles\": [\n               {\n                 \"glbPosition\": {\n",
+      "result": {
+        "counterexample": {
+          "delta": {
+            "Anforderung": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "B2_Hoch": false,
+              "F1_Motorschutz_ok": false,
+              "S1_Hand_Ein": false,
+              "S5_Auto": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 328,
+        "passed": false,
+        "states": 33,
+        "transitions": 528
+      },
+      "sites": [
+        "r2n5"
+      ]
+    },
+    {
+      "digest": "0aceda8fc603ddf2806366522b6a8926495c1850a4488ae2544d34276b8c32f0",
+      "patch": "--- a/pous/programs/main.ld\n+++ b/pous/programs/main.ld\n@@ -1056,7 +1056,7 @@\n                 }\n               }\n             ],\n-            \"variant\": \"default\",\n+            \"variant\": \"negated\",\n             \"inputHandles\": [\n               {\n                 \"glbPosition\": {\n@@ -1201,7 +1201,7 @@\n                 }\n               }\n             ],\n-            \"variant\": \"default\",\n+            \"variant\": \"negated\",\n             \"inputHandles\": [\n               {\n                 \"glbPosition\": {\n",
+      "result": {
+        "counterexample": {
+          "delta": {
+            "Anforderung": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "B2_Hoch": false,
+              "F1_Motorschutz_ok": false,
+              "S1_Hand_Ein": false,
+              "S5_Auto": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 378,
+        "passed": false,
+        "states": 33,
+        "transitions": 528
+      },
+      "sites": [
+        "r2n2",
+        "r2n3"
+      ]
+    },
+    {
+      "digest": "6a825684bd4208e48584521139b5f973c016be872a19aaa29e0846bc1df355fa",
+      "patch": "--- a/pous/programs/main.ld\n+++ b/pous/programs/main.ld\n@@ -1056,7 +1056,7 @@\n                 }\n               }\n             ],\n-            \"variant\": \"default\",\n+            \"variant\": \"negated\",\n             \"inputHandles\": [\n               {\n                 \"glbPosition\": {\n@@ -1346,7 +1346,7 @@\n                 }\n               }\n             ],\n-            \"variant\": \"negated\",\n+            \"variant\": \"default\",\n             \"inputHandles\": [\n               {\n                 \"glbPosition\": {\n",
+      "result": {
+        "counterexample": null,
+        "mismatches": 0,
+        "passed": true,
+        "states": 9,
+        "transitions": 144
+      },
+      "sites": [
+        "r2n2",
+        "r2n4"
+      ]
+    }
+  ],
+  "history_seeds": 64,
+  "inputs": [
+    "S1_Hand_Ein",
+    "S5_Auto",
+    "B2_Hoch",
+    "F1_Motorschutz_ok"
+  ],
+  "observers": {
+    "ctu-2": {
+      "Anforderung": {
+        "passed": true,
+        "states": 20,
+        "transitions": 128
+      },
+      "Freigabe": {
+        "after_switch": 3,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 1,
+            "right": 2
+          }
+        ],
+        "transitions": 561
+      },
+      "H1_Stoerung": {
+        "after_switch": 3,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 1,
+            "right": 2
+          }
+        ],
+        "transitions": 561
+      },
+      "K1_Pumpe": {
+        "after_switch": 3,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 1,
+            "right": 2
+          }
+        ],
+        "transitions": 369
+      },
+      "keep": {
+        "after_switch": 3,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 1,
+            "right": 2
+          }
+        ],
+        "transitions": 561
+      },
+      "zero": {
+        "after_switch": 3,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 1,
+            "right": 2
+          }
+        ],
+        "transitions": 241
+      }
+    },
+    "ctu-3": {
+      "Anforderung": {
+        "passed": true,
+        "states": 20,
+        "transitions": 128
+      },
+      "Freigabe": {
+        "after_switch": 5,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 2,
+            "right": 3
+          }
+        ],
+        "transitions": 817
+      },
+      "H1_Stoerung": {
+        "after_switch": 5,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 2,
+            "right": 3
+          }
+        ],
+        "transitions": 817
+      },
+      "K1_Pumpe": {
+        "after_switch": 5,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 2,
+            "right": 3
+          }
+        ],
+        "transitions": 625
+      },
+      "keep": {
+        "after_switch": 5,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 2,
+            "right": 3
+          }
+        ],
+        "transitions": 817
+      },
+      "zero": {
+        "after_switch": 5,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 2,
+            "right": 3
+          }
+        ],
+        "transitions": 369
+      }
+    },
+    "ton-1": {
+      "Anforderung": {
+        "passed": true,
+        "states": 20,
+        "transitions": 128
+      },
+      "Freigabe": {
+        "after_switch": 1,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          }
+        ],
+        "transitions": 17
+      },
+      "H1_Stoerung": {
+        "after_switch": 1,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          }
+        ],
+        "transitions": 17
+      },
+      "K1_Pumpe": {
+        "after_switch": 1,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          }
+        ],
+        "transitions": 17
+      },
+      "keep": {
+        "after_switch": 1,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          }
+        ],
+        "transitions": 17
+      },
+      "zero": {
+        "after_switch": 1,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 0,
+            "right": 1
+          }
+        ],
+        "transitions": 49
+      }
+    },
+    "ton-17": {
+      "Anforderung": {
+        "passed": true,
+        "states": 20,
+        "transitions": 128
+      },
+      "Freigabe": {
+        "after_switch": 17,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 3,
+            "right": 4
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 4,
+            "right": 5
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 5,
+            "right": 6
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 6,
+            "right": 7
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 7,
+            "right": 8
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 8,
+            "right": 9
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 9,
+            "right": 10
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 10,
+            "right": 11
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 11,
+            "right": 12
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 12,
+            "right": 13
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 13,
+            "right": 14
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 14,
+            "right": 15
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 15,
+            "right": 16
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 16,
+            "right": 17
+          }
+        ],
+        "transitions": 2353
+      },
+      "H1_Stoerung": {
+        "after_switch": 17,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 3,
+            "right": 4
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 4,
+            "right": 5
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 5,
+            "right": 6
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 6,
+            "right": 7
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 7,
+            "right": 8
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 8,
+            "right": 9
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 9,
+            "right": 10
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 10,
+            "right": 11
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 11,
+            "right": 12
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 12,
+            "right": 13
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 13,
+            "right": 14
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 14,
+            "right": 15
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 15,
+            "right": 16
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 16,
+            "right": 17
+          }
+        ],
+        "transitions": 2353
+      },
+      "K1_Pumpe": {
+        "after_switch": 17,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 3,
+            "right": 4
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 4,
+            "right": 5
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 5,
+            "right": 6
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 6,
+            "right": 7
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 7,
+            "right": 8
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 8,
+            "right": 9
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 9,
+            "right": 10
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 10,
+            "right": 11
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 11,
+            "right": 12
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 12,
+            "right": 13
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 13,
+            "right": 14
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 14,
+            "right": 15
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 15,
+            "right": 16
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 16,
+            "right": 17
+          }
+        ],
+        "transitions": 2161
+      },
+      "keep": {
+        "after_switch": 17,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 3,
+            "right": 4
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 4,
+            "right": 5
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 5,
+            "right": 6
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 6,
+            "right": 7
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 7,
+            "right": 8
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 8,
+            "right": 9
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 9,
+            "right": 10
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 10,
+            "right": 11
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 11,
+            "right": 12
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 12,
+            "right": 13
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 13,
+            "right": 14
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 14,
+            "right": 15
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 15,
+            "right": 16
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 16,
+            "right": 17
+          }
+        ],
+        "transitions": 2353
+      },
+      "zero": {
+        "after_switch": 17,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 3,
+            "right": 4
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 4,
+            "right": 5
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 5,
+            "right": 6
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 6,
+            "right": 7
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 7,
+            "right": 8
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 8,
+            "right": 9
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 9,
+            "right": 10
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 10,
+            "right": 11
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 11,
+            "right": 12
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 12,
+            "right": 13
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 13,
+            "right": 14
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 14,
+            "right": 15
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 15,
+            "right": 16
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 16,
+            "right": 17
+          }
+        ],
+        "transitions": 1137
+      }
+    },
+    "ton-32": {
+      "Anforderung": {
+        "passed": true,
+        "states": 20,
+        "transitions": 128
+      },
+      "Freigabe": {
+        "after_switch": 32,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 3,
+            "right": 4
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 4,
+            "right": 5
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 5,
+            "right": 6
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 6,
+            "right": 7
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 7,
+            "right": 8
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 8,
+            "right": 9
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 9,
+            "right": 10
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 10,
+            "right": 11
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 11,
+            "right": 12
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 12,
+            "right": 13
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 13,
+            "right": 14
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 14,
+            "right": 15
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 15,
+            "right": 16
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 16,
+            "right": 17
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 17,
+            "right": 18
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 18,
+            "right": 19
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 19,
+            "right": 20
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 20,
+            "right": 21
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 21,
+            "right": 22
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 22,
+            "right": 23
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 23,
+            "right": 24
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 24,
+            "right": 25
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 25,
+            "right": 26
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 26,
+            "right": 27
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 27,
+            "right": 28
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 28,
+            "right": 29
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 29,
+            "right": 30
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 30,
+            "right": 31
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 31,
+            "right": 32
+          }
+        ],
+        "transitions": 4273
+      },
+      "H1_Stoerung": {
+        "after_switch": 32,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 3,
+            "right": 4
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 4,
+            "right": 5
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 5,
+            "right": 6
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 6,
+            "right": 7
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 7,
+            "right": 8
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 8,
+            "right": 9
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 9,
+            "right": 10
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 10,
+            "right": 11
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 11,
+            "right": 12
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 12,
+            "right": 13
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 13,
+            "right": 14
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 14,
+            "right": 15
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 15,
+            "right": 16
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 16,
+            "right": 17
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 17,
+            "right": 18
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 18,
+            "right": 19
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 19,
+            "right": 20
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 20,
+            "right": 21
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 21,
+            "right": 22
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 22,
+            "right": 23
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 23,
+            "right": 24
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 24,
+            "right": 25
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 25,
+            "right": 26
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 26,
+            "right": 27
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 27,
+            "right": 28
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 28,
+            "right": 29
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 29,
+            "right": 30
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 30,
+            "right": 31
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 31,
+            "right": 32
+          }
+        ],
+        "transitions": 4273
+      },
+      "K1_Pumpe": {
+        "after_switch": 32,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 3,
+            "right": 4
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 4,
+            "right": 5
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 5,
+            "right": 6
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 6,
+            "right": 7
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 7,
+            "right": 8
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 8,
+            "right": 9
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 9,
+            "right": 10
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 10,
+            "right": 11
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 11,
+            "right": 12
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 12,
+            "right": 13
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 13,
+            "right": 14
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 14,
+            "right": 15
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 15,
+            "right": 16
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 16,
+            "right": 17
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 17,
+            "right": 18
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 18,
+            "right": 19
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 19,
+            "right": 20
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 20,
+            "right": 21
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 21,
+            "right": 22
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 22,
+            "right": 23
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 23,
+            "right": 24
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 24,
+            "right": 25
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 25,
+            "right": 26
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 26,
+            "right": 27
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 27,
+            "right": 28
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 28,
+            "right": 29
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 29,
+            "right": 30
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 30,
+            "right": 31
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 31,
+            "right": 32
+          }
+        ],
+        "transitions": 4081
+      },
+      "keep": {
+        "after_switch": 32,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 3,
+            "right": 4
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 4,
+            "right": 5
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 5,
+            "right": 6
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 6,
+            "right": 7
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 7,
+            "right": 8
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 8,
+            "right": 9
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 9,
+            "right": 10
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 10,
+            "right": 11
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 11,
+            "right": 12
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 12,
+            "right": 13
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 13,
+            "right": 14
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 14,
+            "right": 15
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 15,
+            "right": 16
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 16,
+            "right": 17
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 17,
+            "right": 18
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 18,
+            "right": 19
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 19,
+            "right": 20
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 20,
+            "right": 21
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 21,
+            "right": 22
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 22,
+            "right": 23
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 23,
+            "right": 24
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 24,
+            "right": 25
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 25,
+            "right": 26
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 26,
+            "right": 27
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 27,
+            "right": 28
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 28,
+            "right": 29
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 29,
+            "right": 30
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 30,
+            "right": 31
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 31,
+            "right": 32
+          }
+        ],
+        "transitions": 4273
+      },
+      "zero": {
+        "after_switch": 32,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 3,
+            "right": 4
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 4,
+            "right": 5
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 5,
+            "right": 6
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 6,
+            "right": 7
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 7,
+            "right": 8
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 8,
+            "right": 9
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 9,
+            "right": 10
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 10,
+            "right": 11
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 11,
+            "right": 12
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 12,
+            "right": 13
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 13,
+            "right": 14
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 14,
+            "right": 15
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 15,
+            "right": 16
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 16,
+            "right": 17
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 17,
+            "right": 18
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 18,
+            "right": 19
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 19,
+            "right": 20
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 20,
+            "right": 21
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 21,
+            "right": 22
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 22,
+            "right": 23
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 23,
+            "right": 24
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 24,
+            "right": 25
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 25,
+            "right": 26
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 26,
+            "right": 27
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 27,
+            "right": 28
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 28,
+            "right": 29
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 29,
+            "right": 30
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 30,
+            "right": 31
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 31,
+            "right": 32
+          }
+        ],
+        "transitions": 2097
+      }
+    },
+    "ton-4": {
+      "Anforderung": {
+        "passed": true,
+        "states": 20,
+        "transitions": 128
+      },
+      "Freigabe": {
+        "after_switch": 4,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 3,
+            "right": 4
+          }
+        ],
+        "transitions": 689
+      },
+      "H1_Stoerung": {
+        "after_switch": 4,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 3,
+            "right": 4
+          }
+        ],
+        "transitions": 689
+      },
+      "K1_Pumpe": {
+        "after_switch": 4,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 3,
+            "right": 4
+          }
+        ],
+        "transitions": 497
+      },
+      "keep": {
+        "after_switch": 4,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 3,
+            "right": 4
+          }
+        ],
+        "transitions": 689
+      },
+      "zero": {
+        "after_switch": 4,
+        "first_raw": 1,
+        "passed": false,
+        "prefix": [
+          [
+            false,
+            false,
+            true,
+            true
+          ]
+        ],
+        "suffix": [
+          {
+            "actual": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 0,
+            "right": 1
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 1,
+            "right": 2
+          },
+          {
+            "actual": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "expected": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "inputs": [
+              false,
+              false,
+              true,
+              true
+            ],
+            "left": 2,
+            "right": 3
+          },
+          {
+            "actual": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "expected": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "inputs": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "left": 3,
+            "right": 4
+          }
+        ],
+        "transitions": 305
+      }
+    }
+  },
+  "state": [
+    "K1_Pumpe",
+    "H1_Stoerung",
+    "Anforderung",
+    "Freigabe"
+  ]
+}
