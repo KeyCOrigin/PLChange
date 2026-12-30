@@ -5,6 +5,8 @@ from itertools import product
 
 def reference(name, previous, inputs, changed):
     """Specifications use no nodes, edges, edited fields or generated expressions."""
+    if callable(name):
+        return name(previous, inputs, changed)
     if name == "latch":
         start, stop = inputs["Start_Btn"], inputs["Stop_Btn"]
         if changed:

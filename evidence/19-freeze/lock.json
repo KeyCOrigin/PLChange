@@ -1,0 +1,35 @@
+{
+  "base": "b06e3e333e2ee3e703b5b219398031c423065519",
+  "budget": 8,
+  "control": {
+    "kind": "first"
+  },
+  "files": {
+    "experiment.py": "df5b73ea89d75e379b68b494ff4241f71138ec55c818ebdba7aad23882c26211",
+    "ldagent.py": "3e8865a2f4b4d09537ca1e0e049c230b9fb7685bf4dc576fa455171f8e2451f8",
+    "ldcheck.py": "cf9f0e5f7ce09c89917e0b6ba73c80c95a9e08963ad086de0e39caa6261a0072",
+    "logic.py": "c5edd21d8a2e40792238a2bd93937b5fdd09e76d9602502fb919192c2629dbae",
+    "model.py": "d342d176beefdd3bcc938d82a16d5294cf77dc492b0387a447295a3971f8e2d8",
+    "openplc.py": "b71fb0e02263f3021d0bc2d2cb16b7b9d0ab3d11566c90455dcac42e3a2b938d",
+    "workspace.py": "2743c433b945eed64c9ddb1c5841c6fea74ad8832081ee1f4f820f4c79ec02c4"
+  },
+  "mode": "probe",
+  "policy": {
+    "assets": {
+      "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+    },
+    "decoding": "rank edits by Yes minus No logits, one forward pass per alternative unless forced",
+    "device": "cpu",
+    "dtype": "float32",
+    "kind": "model",
+    "name": "Qwen/Qwen2.5-0.5B-Instruct",
+    "protocol": "interactive",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "threads": 4,
+    "torch": "2.8.0",
+    "transformers": "4.57.3",
+    "weights": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+  }
+}
