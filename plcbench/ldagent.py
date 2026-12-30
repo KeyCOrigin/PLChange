@@ -13,7 +13,7 @@ from .logic import equal
 from .openplc import FIXTURES, LD, Project
 from .workspace import dump, read, sha, write
 
-MODES = ("serial", "history", "ranked")
+MODES = ("serial", "history", "ranked", "retain")
 RANKING = "rank edits by Yes minus No logits, one forward pass per alternative unless forced"
 
 
@@ -35,8 +35,12 @@ def select_base(project, versions, visited, examples, mode):
         index = len(versions) - 1
         return index, list(proposals(project, versions[index], visited))
     # Only score versions that have already been written. No hidden states or
-    # total mismatches are available to the search policy. Ties prefer earlier files.
-    scores = [sum(passes_example(project.name, g, x) for x in examples) for g in versions]
+    # total mismatches are available to the search policy. In retain mode a tie
+    # first rewards keeping earlier counterexamples fixed, then the older file.
+    scores = []
+    for graph in versions:
+        passed = tuple(passes_example(project.name, graph, x) for x in examples)
+        scores.append((sum(passed), passed if mode == "retain" else ()))
     for index in sorted(range(len(versions)), key=scores.__getitem__, reverse=True):
         available = list(proposals(project, versions[index], visited))
         if available:
@@ -66,7 +70,7 @@ def prompt_for(project, graph, actions, history, base):
 
 def choose(project, parent, choices, examples, history, base, decisions, mode):
     actions = [a for a, _ in choices]
-    if mode != "ranked" or len(choices) == 1:
+    if mode not in ("ranked", "retain") or decisions.kind == "first" or len(choices) == 1:
         prompt, labels = prompt_for(project, parent, actions, history, base)
         pick = decisions.choose(prompt, labels)
         return choices[labels.index(pick)], dict(prompt=prompt, decision=decisions.items[-1])
@@ -160,7 +164,7 @@ def configuration(mode, split, budget, info):
         raise ValueError("Unknown edit experiment")
     if info.get("kind") == "model" and info.get("protocol") != "interactive":
         raise ValueError("Unexpected model protocol")
-    if mode == "ranked":
+    if mode == "ranked" or (mode == "retain" and info.get("kind") == "model"):
         if info.get("kind") != "model":
             raise ValueError("Ranking requires a local model")
         info = dict(info, decoding=RANKING)

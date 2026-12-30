@@ -1,0 +1,30 @@
+{
+  "action": null,
+  "result": {
+    "counterexample": {
+      "delta": {
+        "FAULT_LIGHT": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "FAULT_DETECTED": false,
+          "RESET_BUTTON": false,
+          "START_BUTTON": false,
+          "STOP_BUTTON": false
+        }
+      ],
+      "retain": {
+        "FAULT_LATCHED": false
+      }
+    },
+    "mismatches": 1032,
+    "passed": false,
+    "states": 86,
+    "transitions": 1376
+  },
+  "round": 0,
+  "sha256": "80c5107c5f7f6862042925dbd6d5a8afeb1d426258d7e76c51e81e09d78d0564"
+}

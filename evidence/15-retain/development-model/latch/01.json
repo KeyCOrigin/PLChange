@@ -1,0 +1,99 @@
+{
+  "action": {
+    "site": "r1n4",
+    "variant": "negated"
+  },
+  "base": 0,
+  "parent_sha256": "02591d712654dca5aff1ff769cadfaf5d00e48e1a3a58ee8f557e9653d0be8b5",
+  "ranking": [
+    {
+      "action": {
+        "site": "r1n1",
+        "variant": "default"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 188,
+        "logits": {
+          "No": 22.896373748779297,
+          "Yes": 23.073246002197266
+        },
+        "pick": "Yes",
+        "prompt": "b2dc66ac3c20d3856f37e541541e993852bbdb75e6311295f14bd43872bcd99e"
+      },
+      "margin": 0.17687225341796875,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline panel with active-low Start_Btn and Stop_Btn. A pressed stop always clears System_Active. A pressed start sets it, otherwise hold the previous state.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"System_Active\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":true}],\"retain\":{}},\"passes\":false}]\nProposal for System_Active: change Stop_Btn (negated) to Stop_Btn (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n3",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 188,
+        "logits": {
+          "No": 22.867433547973633,
+          "Yes": 23.209026336669922
+        },
+        "pick": "Yes",
+        "prompt": "cb9f1f95db09526824d10fecff8313a22bc0b7b734ef93249bf49b214a0e119f"
+      },
+      "margin": 0.34159278869628906,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline panel with active-low Start_Btn and Stop_Btn. A pressed stop always clears System_Active. A pressed start sets it, otherwise hold the previous state.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"System_Active\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":true}],\"retain\":{}},\"passes\":false}]\nProposal for System_Active: change Start_Btn (default) to Start_Btn (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n4",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 188,
+        "logits": {
+          "No": 22.91269874572754,
+          "Yes": 23.26884651184082
+        },
+        "pick": "Yes",
+        "prompt": "dc493662ab26f8e0abe28d0e85e363ab73b6666013ee0014bb2bc9d1444bbba0"
+      },
+      "margin": 0.35614776611328125,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline panel with active-low Start_Btn and Stop_Btn. A pressed stop always clears System_Active. A pressed start sets it, otherwise hold the previous state.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"System_Active\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":true}],\"retain\":{}},\"passes\":false}]\nProposal for System_Active: change System_Active (default) to System_Active (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "System_Active": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "Start_Btn": false,
+          "Stop_Btn": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 9,
+    "passed": false,
+    "states": 3,
+    "transitions": 12
+  },
+  "round": 1,
+  "sha256": "81d6653a07aacfdd39851e6d3d1003e03a155c4491bd3b4b6c7d22edd7faded8"
+}

@@ -1,0 +1,20 @@
+{
+  "latch": {
+    "artifact": "db6859587dd1fb6ffc91f2ba608fd6fc1ba3c350f3bc304df3a66487c3880bec",
+    "backtracks": 2,
+    "calls": 9,
+    "edits": 6,
+    "examples": 3,
+    "failures": 5,
+    "status": "verified"
+  },
+  "switches": {
+    "artifact": null,
+    "backtracks": 4,
+    "calls": 19,
+    "edits": 8,
+    "examples": 5,
+    "failures": 8,
+    "status": "budget"
+  }
+}

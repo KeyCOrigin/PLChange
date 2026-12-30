@@ -1,0 +1,20 @@
+--- a/pous/programs/main.ld
++++ b/pous/programs/main.ld
+@@ -5323,7 +5323,7 @@
+                 }
+               }
+             ],
+-            "variant": "default",
++            "variant": "negated",
+             "inputHandles": [
+               {
+                 "glbPosition": {
+@@ -5399,7 +5399,7 @@
+             "numericId": "10133048",
+             "variable": {
+               "id": "",
+-              "name": "FAULT_LATCHED",
++              "name": "FAULT_DETECTED",
+               "type": {
+                 "definition": "base-type",
+                 "value": "BOOL"

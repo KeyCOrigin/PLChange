@@ -1,0 +1,44 @@
+{
+  "action": {
+    "site": "r1n1",
+    "variant": "default"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pick": "A",
+    "prompt": "ab727fa15ffcde432c6aeb4df0623557874d5ead8dd8ae8ea83079b067afce62"
+  },
+  "parent_sha256": "02591d712654dca5aff1ff769cadfaf5d00e48e1a3a58ee8f557e9653d0be8b5",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Offline panel with active-low Start_Btn and Stop_Btn. A pressed stop always clears System_Active. A pressed start sets it, otherwise hold the previous state.\nFile: pous/programs/main.ld version 0. Contacts: {\"r1n1\":[\"Stop_Btn\",\"negated\"],\"r1n3\":[\"Start_Btn\",\"default\"],\"r1n4\":[\"System_Active\",\"default\"]}\nLast edit: null. Last failure: {\"delta\":{\"System_Active\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":true}],\"retain\":{}}\nBase failure: {\"delta\":{\"System_Active\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":true}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n1\",\"variant\":\"default\"},\"B\":{\"site\":\"r1n3\",\"variant\":\"negated\"},\"C\":{\"site\":\"r1n4\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "System_Active": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "Start_Btn": false,
+          "Stop_Btn": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 4,
+    "passed": false,
+    "states": 4,
+    "transitions": 16
+  },
+  "round": 1,
+  "sha256": "a546d4b387967e085c2fdcf6692c15d79d842ea2c1205d886765e9e3fe37187b"
+}
