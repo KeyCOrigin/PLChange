@@ -1,0 +1,77 @@
+{
+  "action": {
+    "site": "r1n2",
+    "variant": "negated"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pick": "A",
+    "prompt": "039cd7197a03d04eb85f13257510289e9f51c16e681fa862f1dd60bfbc7442e9"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S0_Aus": true,
+            "S1_Ein": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S0_Aus": false,
+            "S1_Ein": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Offline latch 1 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Clear wins, otherwise hold.\nFile: pous/programs/main.ld version 0. Contacts: {\"r1n2\":[\"S1_Ein\",\"default\"],\"r1n3\":[\"K1_Motor\",\"default\"],\"r1n5\":[\"S0_Aus\",\"default\"]}\nLast edit: null. Last failure: {\"delta\":{\"K1_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"K1_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n2\",\"variant\":\"negated\"},\"B\":{\"site\":\"r1n3\",\"variant\":\"negated\"},\"C\":{\"site\":\"r1n5\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K1_Motor": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 16,
+    "passed": false,
+    "states": 6,
+    "transitions": 24
+  },
+  "round": 1,
+  "sha256": "5cf356eacbf787062c6397f1661684c7ed44e971098e0b3e43f4e6a7a9450b56"
+}

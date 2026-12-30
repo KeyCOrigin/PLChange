@@ -1,0 +1,366 @@
+{
+  "action": {
+    "bind": "stob_pb",
+    "site": "r3n1"
+  },
+  "base": 0,
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "bottom_limit": true,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": true,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": true,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": true,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": false,
+            "stob_pb": false,
+            "top_limit": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": true,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": true,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": true,
+            "open_pb": false,
+            "remote_open": true,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": true,
+            "remote_open": true,
+            "stob_pb": false,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": true,
+            "stob_pb": true,
+            "top_limit": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "bottom_limit": false,
+            "close_pb": false,
+            "open_pb": false,
+            "remote_open": true,
+            "stob_pb": false,
+            "top_limit": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "witnesses": [
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "ranking": [
+    {
+      "action": {
+        "bind": "motor_down",
+        "site": "r3n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 263,
+        "logits": {
+          "No": 23.08057403564453,
+          "Yes": 23.31250762939453
+        },
+        "pick": "Yes",
+        "prompt": "a0baf667d171a70d7344592e6ef85497b7d995f1ba891fef9c4cfd52e8098ce8"
+      },
+      "margin": 0.23193359375,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nLast attempted change: {\"bind\":\"open_pb\",\"site\":\"r3n1\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"open_lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":true,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}},\"passes\":true}]\nProposal for open_lamp: change top_limit (default) to motor_down (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "motor_up",
+        "site": "r3n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 263,
+        "logits": {
+          "No": 23.05954360961914,
+          "Yes": 23.3099365234375
+        },
+        "pick": "Yes",
+        "prompt": "e0e7c57ed0e36960a0c4dff4e65b4a8476962abd870e503089b9bd2f12f5ab3f"
+      },
+      "margin": 0.2503929138183594,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nLast attempted change: {\"bind\":\"open_pb\",\"site\":\"r3n1\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"open_lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":true,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}},\"passes\":true}]\nProposal for open_lamp: change top_limit (default) to motor_up (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "stob_pb",
+        "site": "r3n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 264,
+        "logits": {
+          "No": 23.034467697143555,
+          "Yes": 23.42367172241211
+        },
+        "pick": "Yes",
+        "prompt": "f7d6ee43fdcb773c46a671514ecc2a727601ff2f69ea4ed78837755a410a56e7"
+      },
+      "margin": 0.3892040252685547,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nLast attempted change: {\"bind\":\"open_pb\",\"site\":\"r3n1\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"open_lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":true,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}},\"passes\":true}]\nProposal for open_lamp: change top_limit (default) to stob_pb (default).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "open_lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 960,
+    "passed": false,
+    "states": 30,
+    "transitions": 1920
+  },
+  "round": 7,
+  "sha256": "033a268a1ec64a6735765de5a3429eab64a74e99988e25080390cfd62c814349"
+}

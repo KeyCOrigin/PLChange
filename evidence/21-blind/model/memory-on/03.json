@@ -1,0 +1,129 @@
+{
+  "action": {
+    "site": "r2n4",
+    "variant": "negated"
+  },
+  "base": 2,
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S0_Aus": true,
+            "S1_Ein": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S0_Aus": false,
+            "S1_Ein": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          false,
+          false
+        ],
+        "witnesses": [
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false
+        ],
+        "witnesses": [
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false
+        ],
+        "witnesses": [
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "e5c4c797f053d67ecb041e334a64fcee31d12cec065e75131dc72c620c472b6b",
+  "ranking": [
+    {
+      "action": {
+        "site": "r2n2",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 201,
+        "logits": {
+          "No": 23.020673751831055,
+          "Yes": 23.406234741210938
+        },
+        "pick": "Yes",
+        "prompt": "00f6e6a49eec2a8d2cf1ea848843b6bf0cdd04f96ca460bb9e8f9a00a9e4d735"
+      },
+      "margin": 0.3855609893798828,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold.\nLast attempted change: {\"site\":\"r2n3\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"K2_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}},\"passes\":false}]\nProposal for K2_Motor: change S1_Ein (default) to S1_Ein (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r2n4",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 201,
+        "logits": {
+          "No": 22.952003479003906,
+          "Yes": 23.43732261657715
+        },
+        "pick": "Yes",
+        "prompt": "1fc27893daa9f04669b1d265bafca6903bd42fcfe8cc2f843faaab2879f752bb"
+      },
+      "margin": 0.4853191375732422,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold.\nLast attempted change: {\"site\":\"r2n3\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"K2_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}},\"passes\":false}]\nProposal for K2_Motor: change S0_Aus (default) to S0_Aus (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K2_Motor": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 18,
+    "passed": false,
+    "states": 6,
+    "transitions": 24
+  },
+  "round": 3,
+  "sha256": "ce40920533e50d0f3ff5e9f5ddf883269a13e27725c686c21f3ab0f2c89a1e40"
+}

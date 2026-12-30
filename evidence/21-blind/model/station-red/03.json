@@ -1,0 +1,94 @@
+{
+  "action": {
+    "site": "r2n2",
+    "variant": "negated"
+  },
+  "base": 1,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "0d2c0c7934fd187aab3ffe6c7c36f421175b1f71762e6edca4fd5610cb7bedfb"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "beam_clear": true,
+            "fail_flag": false,
+            "pass_flag": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "beam_clear": false,
+            "fail_flag": true,
+            "pass_flag": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "beam_clear": false,
+            "fail_flag": false,
+            "pass_flag": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          false
+        ],
+        "witnesses": [
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          false
+        ],
+        "witnesses": [
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "78128f53a1817be0083be84a384c3d8fb7158beb1e2b8c2f3a4c1e00f6c0f796",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: On the red test indicator only, both beam_clear and fail_flag should be active-low. Both must be asserted.\nFile: pous/programs/main.ld version 1. Contacts: {\"r2n1\":[\"beam_clear\",\"negated\"],\"r2n2\":[\"fail_flag\",\"default\"]}\nLast edit: {\"site\":\"r2n2\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"red_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"red_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r2n2\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 3,
+    "transitions": 24
+  },
+  "round": 3,
+  "sha256": "9e99ca01f74daf3a070644c146fbdbbfbb6b081f3469a83feb92c1fb75ab6ea6"
+}

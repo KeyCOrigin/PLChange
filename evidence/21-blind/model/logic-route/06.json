@@ -1,0 +1,258 @@
+{
+  "action": {
+    "bind": "S1",
+    "site": "r2n3"
+  },
+  "base": 0,
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": false,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": false,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": false,
+            "S3": true,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": false,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": false,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": false,
+            "S3": true,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+  "ranking": [
+    {
+      "action": {
+        "site": "r2n2",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 250,
+        "logits": {
+          "No": 22.800640106201172,
+          "Yes": 23.30605697631836
+        },
+        "pick": "Yes",
+        "prompt": "b9f15efb4e884e1b89404c98a486cd165029b13ab2caf4bc2419196288cc6da1"
+      },
+      "margin": 0.5054168701171875,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nLast attempted change: {\"bind\":\"S4\",\"site\":\"r2n2\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":true}],\"retain\":{}},\"passes\":true}]\nProposal for H2_Oder: change S3 (default) to S3 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "S1",
+        "site": "r2n2"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 249,
+        "logits": {
+          "No": 22.91297149658203,
+          "Yes": 23.294906616210938
+        },
+        "pick": "Yes",
+        "prompt": "3a32911989c00a3c74c220398c8e8841bee8c64479c6e3ea2fbb37c1acafe58e"
+      },
+      "margin": 0.38193511962890625,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nLast attempted change: {\"bind\":\"S4\",\"site\":\"r2n2\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":true}],\"retain\":{}},\"passes\":true}]\nProposal for H2_Oder: change S3 (default) to S1 (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "S1",
+        "site": "r2n3"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 249,
+        "logits": {
+          "No": 22.84957504272461,
+          "Yes": 23.391624450683594
+        },
+        "pick": "Yes",
+        "prompt": "469874120d23047c05434b67a63061bd5fda4241f0657c303394d5896dc69518"
+      },
+      "margin": 0.5420494079589844,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nLast attempted change: {\"bind\":\"S4\",\"site\":\"r2n2\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":true}],\"retain\":{}},\"passes\":true}]\nProposal for H2_Oder: change S4 (default) to S1 (default).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Oder": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 32,
+    "passed": false,
+    "states": 8,
+    "transitions": 128
+  },
+  "round": 6,
+  "sha256": "84621231a5d8f24d52c4eb8419886587d2014d2899d650afab1db37fc1d77973"
+}

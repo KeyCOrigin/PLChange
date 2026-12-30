@@ -1,0 +1,30 @@
+{
+  "corpus": "80b488e",
+  "manifest": {
+    "first": {
+      "ledger": "5b148a5ee6b6451a9ad3032728f30cca6dbc6f21ef9aa68e41253151cb082502",
+      "totals": {
+        "backtracks": 39,
+        "calls": 0,
+        "edits": 55,
+        "failures": 49,
+        "passed": 6,
+        "tasks": 10,
+        "tokens": 0
+      }
+    },
+    "model": {
+      "ledger": "3138ea7fb419fbc4fca970cddcd382554b9c1939c3f8007e4dfdb60cba35e8bf",
+      "totals": {
+        "backtracks": 38,
+        "calls": 174,
+        "edits": 55,
+        "failures": 49,
+        "passed": 6,
+        "tasks": 10,
+        "tokens": 39012
+      }
+    }
+  },
+  "protocol": "a8f984a"
+}

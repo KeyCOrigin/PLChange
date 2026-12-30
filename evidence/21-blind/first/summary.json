@@ -1,0 +1,122 @@
+{
+  "garage-ajar": {
+    "artifact": "482ef77e1b6a501e488cb3943950e1116c331e53e1af660ca6c75f7de75fc0ca",
+    "backtracks": 2,
+    "calls": 0,
+    "edits": 3,
+    "examples": 3,
+    "failures": 2,
+    "forced": 3,
+    "status": "verified",
+    "tokens": 0,
+    "validation_transitions": 2304
+  },
+  "garage-remote": {
+    "artifact": null,
+    "backtracks": 7,
+    "calls": 0,
+    "edits": 8,
+    "examples": 2,
+    "failures": 8,
+    "forced": 8,
+    "status": "budget",
+    "tokens": 0,
+    "validation_transitions": 13760
+  },
+  "logic-panel": {
+    "artifact": "a4ca028e73323e0e1338123e921a96413af7f759bbca310a4bbbd4738529371f",
+    "backtracks": 2,
+    "calls": 0,
+    "edits": 6,
+    "examples": 3,
+    "failures": 5,
+    "forced": 6,
+    "status": "verified",
+    "tokens": 0,
+    "validation_transitions": 1072
+  },
+  "logic-route": {
+    "artifact": null,
+    "backtracks": 7,
+    "calls": 0,
+    "edits": 8,
+    "examples": 3,
+    "failures": 8,
+    "forced": 8,
+    "status": "budget",
+    "tokens": 0,
+    "validation_transitions": 1360
+  },
+  "memory-off": {
+    "artifact": "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57",
+    "backtracks": 4,
+    "calls": 0,
+    "edits": 5,
+    "examples": 1,
+    "failures": 4,
+    "forced": 5,
+    "status": "verified",
+    "tokens": 0,
+    "validation_transitions": 112
+  },
+  "memory-on": {
+    "artifact": "0153d16c6c743508a7d8fd44d5480a19aa4c2547dfafd237d6d64d92d7f1dbdc",
+    "backtracks": 1,
+    "calls": 0,
+    "edits": 3,
+    "examples": 3,
+    "failures": 2,
+    "forced": 3,
+    "status": "verified",
+    "tokens": 0,
+    "validation_transitions": 64
+  },
+  "station-green": {
+    "artifact": null,
+    "backtracks": 7,
+    "calls": 0,
+    "edits": 8,
+    "examples": 6,
+    "failures": 8,
+    "forced": 8,
+    "status": "budget",
+    "tokens": 0,
+    "validation_transitions": 280
+  },
+  "station-red": {
+    "artifact": "9e99ca01f74daf3a070644c146fbdbbfbb6b081f3469a83feb92c1fb75ab6ea6",
+    "backtracks": 2,
+    "calls": 0,
+    "edits": 3,
+    "examples": 1,
+    "failures": 2,
+    "forced": 3,
+    "status": "verified",
+    "tokens": 0,
+    "validation_transitions": 96
+  },
+  "vote-equal": {
+    "artifact": "8957f20e9dc9749cda55a907d8ab0878b1a206fa0a8107c6f17d678e467f44c7",
+    "backtracks": 1,
+    "calls": 0,
+    "edits": 3,
+    "examples": 2,
+    "failures": 2,
+    "forced": 3,
+    "status": "verified",
+    "tokens": 0,
+    "validation_transitions": 128
+  },
+  "vote-majority": {
+    "artifact": null,
+    "backtracks": 6,
+    "calls": 0,
+    "edits": 8,
+    "examples": 2,
+    "failures": 8,
+    "forced": 8,
+    "status": "budget",
+    "tokens": 0,
+    "validation_transitions": 432
+  }
+}

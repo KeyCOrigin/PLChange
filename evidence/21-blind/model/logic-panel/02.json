@@ -1,0 +1,181 @@
+{
+  "action": {
+    "site": "r4n2",
+    "variant": "negated"
+  },
+  "base": 1,
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": false,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": false,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": false,
+            "S3": false,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": true,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": true,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": false,
+            "S3": true,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          true,
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "48d84481435ba69e12848486e0ef9de8d0d6b5a08f5f11905bdfcec3f8fe0499",
+  "ranking": [
+    {
+      "action": {
+        "site": "r4n2",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 266,
+        "logits": {
+          "No": 22.720945358276367,
+          "Yes": 23.576446533203125
+        },
+        "pick": "Yes",
+        "prompt": "0cbbed19937cdd65c3bebd7590b18e3511ea25a256ae01b1b110563c008c2d5d"
+      },
+      "margin": 0.8555011749267578,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: For H4_Kombi invert the polarities of S1, S2 and S3. Low on both S1 and S2, or low on S3, must turn it on.\nLast attempted change: {\"site\":\"r4n4\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":true},{\"example\":{\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":true,\"S4\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H4_Kombi: change S1 (default) to S1 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r4n3",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 266,
+        "logits": {
+          "No": 22.728382110595703,
+          "Yes": 23.488460540771484
+        },
+        "pick": "Yes",
+        "prompt": "14ea67c759fc89a85d7dc347ca5c9d7b377481870a6dcaa4f15b37440140a0d0"
+      },
+      "margin": 0.7600784301757812,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: For H4_Kombi invert the polarities of S1, S2 and S3. Low on both S1 and S2, or low on S3, must turn it on.\nLast attempted change: {\"site\":\"r4n4\",\"variant\":\"negated\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}},\"passes\":true},{\"example\":{\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":true,\"S4\":false}],\"retain\":{}},\"passes\":false}]\nProposal for H4_Kombi: change S2 (default) to S2 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H4_Kombi": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 44,
+    "passed": false,
+    "states": 11,
+    "transitions": 176
+  },
+  "round": 2,
+  "sha256": "bb5963ebdf12b86804874758ac2aa118cc98dbdf08fc5f5605126400314797fd"
+}

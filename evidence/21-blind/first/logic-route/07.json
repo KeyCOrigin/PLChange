@@ -1,0 +1,242 @@
+{
+  "action": {
+    "bind": "S2",
+    "site": "r2n3"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B"
+    ],
+    "pick": "A",
+    "prompt": "edfb9b64387520ecf3ac1932c4d2a4ed951521072504497a75ac774b2cd4d447"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": false,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": false,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": true,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": true,
+            "S4": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": false,
+            "S3": true,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": true,
+            "S2": false,
+            "S3": false,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S1": false,
+            "S2": true,
+            "S3": false,
+            "S4": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nFile: pous/programs/main.ld version 0. Contacts: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast edit: {\"bind\":\"S1\",\"site\":\"r2n3\"}. Last failure: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"bind\":\"S2\",\"site\":\"r2n3\"},\"B\":{\"bind\":\"S3\",\"site\":\"r2n3\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    true,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Oder": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 64,
+    "passed": false,
+    "states": 8,
+    "transitions": 128
+  },
+  "round": 7,
+  "sha256": "9385658ccf2c90c09fc30bc34792cba1e89856f5082c1d4a23a98f9cf2fd0033"
+}

@@ -1,0 +1,28 @@
+{
+  "action": null,
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Oder": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 48,
+    "passed": false,
+    "states": 12,
+    "transitions": 192
+  },
+  "round": 0,
+  "sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b"
+}

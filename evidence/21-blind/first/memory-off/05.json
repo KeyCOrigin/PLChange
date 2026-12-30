@@ -1,0 +1,97 @@
+{
+  "action": {
+    "site": "r1n5",
+    "variant": "negated"
+  },
+  "base": 1,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "019eb8f42304a187a0c10e0345357333d32437fa3a1917655c890261413e118a"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "S0_Aus": true,
+            "S1_Ein": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "S0_Aus": false,
+            "S1_Ein": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false
+        ],
+        "witnesses": [
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "5cf356eacbf787062c6397f1661684c7ed44e971098e0b3e43f4e6a7a9450b56",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Offline latch 1 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Clear wins, otherwise hold.\nFile: pous/programs/main.ld version 1. Contacts: {\"r1n2\":[\"S1_Ein\",\"negated\"],\"r1n3\":[\"K1_Motor\",\"default\"],\"r1n5\":[\"S0_Aus\",\"default\"]}\nLast edit: {\"site\":\"r1n3\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"K1_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"K1_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n5\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 4,
+    "transitions": 16
+  },
+  "round": 5,
+  "sha256": "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57"
+}

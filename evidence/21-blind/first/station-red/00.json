@@ -1,0 +1,27 @@
+{
+  "action": null,
+  "result": {
+    "counterexample": {
+      "delta": {
+        "red_out": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 20,
+    "passed": false,
+    "states": 5,
+    "transitions": 40
+  },
+  "round": 0,
+  "sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75"
+}

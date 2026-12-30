@@ -1,0 +1,26 @@
+{
+  "action": null,
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K1_Motor": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 13,
+    "passed": false,
+    "states": 5,
+    "transitions": 20
+  },
+  "round": 0,
+  "sha256": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f"
+}
