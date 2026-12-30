@@ -57,3 +57,36 @@ class DiscoveryTests(unittest.TestCase):
             write(folder / "hashes.json", checksums(folder))
             with self.assertRaisesRegex(ValueError, "Episode mismatch"):
                 check_run(folder, package)
+
+    def test_policy_can_choose_different_branches(self):
+        class Script:
+            def __init__(self, moves):
+                self.moves = iter(moves)
+
+            def choose(self, prompt, choices):
+                choice = next(self.moves)
+                if choice not in choices:
+                    raise AssertionError((choice, choices))
+                return choice
+
+        job = self.tasks["two-tick-history"][2]
+        root = ["history", "1"]
+        diverge = Script(root + ["before", "1", "extend", "0"])
+        same = Script(root + ["extend", "1", "history", "0"])
+        trajectory, result = trace_for(job, "agent", 3, diverge)
+        self.assertEqual(result, "witness")
+        self.assertEqual(trajectory[-1]["prefix"], [1, 1])
+        other, result = trace_for(job, "agent", 3, same)
+        self.assertEqual(result, "budget")
+        self.assertEqual(trajectory[0], other[0])
+        self.assertNotEqual(trajectory[1]["phase"], other[1]["phase"])
+
+    def test_agent_decision_replay(self):
+        with tempfile.TemporaryDirectory() as directory:
+            dest = Path(directory) / "run"
+            stats = run(dest, "agent", 12)
+            self.assertEqual(stats, check_run(dest))
+            for row in read_rows(dest):
+                self.assertEqual(len(row["trace"]) * 2, len(row["decisions"]))
+                for step, branch in zip(row["trace"], row["decisions"][::2], strict=True):
+                    self.assertEqual(step["strategy"], branch["pick"])

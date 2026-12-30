@@ -9,6 +9,37 @@ from .workspace import dump, read
 
 VERSION = "discover-v1"
 SYMBOLS = "0123456789abcdefghijklmnopqrstuv"  # one tokenizer token per 5-bit value
+MODES = ("blind", "feedback", "agent")
+
+
+def choose_branch(job, history, future, trace, remaining, decide):
+    """Let the policy trade off following a difference, backtracking, and setup."""
+    options = {}
+    if future:
+        options["extend"] = future[-1]
+        earlier = next((node for node in reversed(future[:-1]) if node[3]), None)
+        if earlier:
+            options["retry"] = earlier
+    if history:
+        options["history"] = history[0]
+        if len(history) > 1 and history[-1][3]:
+            options["before"] = history[-1]
+    if not options:
+        return None, None
+    details = {}
+    for name, (prefix, suffix, (a, b), values) in options.items():
+        details[name] = dict(prefix=prefix, suffix=suffix, delta=sorted(a ^ b), remaining=len(values))
+    prev = trace[-1]["observation"] if trace else {}
+    prompt = (
+        "Expose different observed outputs after a PLC update. Select the next simulation branch. "
+        "extend: propagate a difference through NEW. retry: try another input at an earlier switch "
+        "state. history: vary an old input. before: lengthen the most recent old history. "
+        "Choose based on previous feedback and remaining time.\n"
+        f"Programs: {dump(job)}. Last scan: {dump(prev)}. Remaining scans: {remaining}. "
+        f"Live branches: {dump(details)}. Return one branch name."
+    )
+    branch = decide.choose(prompt, list(options))
+    return branch, options[branch]
 
 
 def trace_for(job, mode, budget, decide):
@@ -36,7 +67,13 @@ def trace_for(job, mode, budget, decide):
                 future.pop()
             while history and not history[0][3]:
                 history.popleft()
-            if future:
+            if mode == "agent":
+                reason, node = choose_branch(job, history, future, trace, budget - len(trace), decide)
+                if node is None:
+                    return trace, "frontier-empty"
+                prefix, suffix, state, available = node
+                phase = "after" if reason in ("extend", "retry") else "before"
+            elif future:
                 prefix, suffix, state, available = future[-1]
                 phase = "after"
                 reason = "follow-delta" if not suffix else "extend-or-branch"
@@ -47,7 +84,7 @@ def trace_for(job, mode, budget, decide):
             else:
                 return trace, "frontier-empty"
         detail = ""
-        if mode == "feedback":
+        if mode != "blind":
             previous = trace[-1]["observation"] if trace else {}
             detail = (f"Switched side true bits: {sorted(state[0])}. Reference: {sorted(state[1])}. "
                       f"Last simulation: {dump(previous)}. Strategy: {reason}.\n")
@@ -132,7 +169,7 @@ def summary(rows):
 
 def run(folder, mode, budget, weights=None, package=None, check=False):
     validate_budget(budget)
-    if mode not in ("blind", "feedback"):
+    if mode not in MODES:
         raise ValueError("Unknown input strategy")
     tasks = cases(package)
     if check:
@@ -158,7 +195,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("folder", type=Path)
     p.add_argument("--package", type=Path)
-    p.add_argument("--mode", choices=("blind", "feedback"), default="feedback")
+    p.add_argument("--mode", choices=MODES, default="agent")
     p.add_argument("--budget", type=int, default=12)
     p.add_argument("--model", type=Path, help="local Qwen snapshot, otherwise first untried action")
     p.add_argument("--check", action="store_true")

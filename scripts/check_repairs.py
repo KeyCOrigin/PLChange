@@ -9,8 +9,8 @@ from plcbench.repair import check_repairs
 from scripts.check_discovery import SOURCE
 
 
-def check(folder):
-    summary = check_repairs(SOURCE / "feedback", folder)
+def check(folder, source=SOURCE / "feedback"):
+    summary = check_repairs(source, folder)
     tasks = cases()
     details = []
     for row in read_rows(folder):

@@ -1,0 +1,48 @@
+{
+  "checked_steps": 258,
+  "choices": {
+    "before": 154,
+    "extend": 49
+  },
+  "discovery": {
+    "dev": {
+      "found": 3,
+      "missed": [],
+      "model_calls": 386,
+      "risk": 3,
+      "steps": 223,
+      "termination": {
+        "budget": 15,
+        "frontier-empty": 4,
+        "rejected": 2,
+        "witness": 3
+      },
+      "total": 24
+    },
+    "fixture": {
+      "found": 3,
+      "missed": [],
+      "model_calls": 16,
+      "risk": 3,
+      "steps": 10,
+      "termination": {
+        "witness": 3
+      },
+      "total": 3
+    },
+    "regression": {
+      "found": 5,
+      "missed": [],
+      "model_calls": 45,
+      "risk": 5,
+      "steps": 25,
+      "termination": {
+        "witness": 5
+      },
+      "total": 5
+    }
+  },
+  "model_branch_calls": 203,
+  "model_input_calls": 244,
+  "risk_cases": 11
+}
