@@ -1,0 +1,21 @@
+{
+  "cohort": "pilot",
+  "feedback": [
+    true
+  ],
+  "policies": [
+    "qwen",
+    "rule",
+    "first",
+    "random"
+  ],
+  "seed": 0,
+  "tasks": [
+    "0067c1a7034eda87",
+    "01e0c533499eeeeb",
+    "0040a9cf7569c7d9",
+    "013f234254e4ff36",
+    "07c4a1deb274fbb1",
+    "01df376c0e578134"
+  ]
+}

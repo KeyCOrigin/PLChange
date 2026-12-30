@@ -1,0 +1,71 @@
+{
+  "first-feedback": {
+    "attempts": {
+      "failed": 17,
+      "verified": 2
+    },
+    "backtracks": 13,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 2,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 19
+  },
+  "qwen-feedback": {
+    "attempts": {
+      "duplicate_version": 17,
+      "failed": 11,
+      "tested": 8
+    },
+    "backtracks": 0,
+    "calls": 36,
+    "cost": "0.00189465",
+    "input": 11174,
+    "ms": 51526,
+    "output": 465,
+    "passed": 0,
+    "probes": 24,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 11
+  },
+  "random-feedback": {
+    "attempts": {
+      "failed": 21,
+      "verified": 2
+    },
+    "backtracks": 17,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 2,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 23
+  },
+  "rule-feedback": {
+    "attempts": {
+      "failed": 3,
+      "verified": 6
+    },
+    "backtracks": 3,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 6,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 9
+  }
+}
