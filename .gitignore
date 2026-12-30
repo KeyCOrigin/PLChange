@@ -4,3 +4,6 @@ exp6a/images/
 exp6a/results*/
 *.safetensors
 .env
+full/cache/
+full/results*/
+PLChange-Bench-v1/
