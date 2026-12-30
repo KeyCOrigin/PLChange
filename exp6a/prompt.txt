@@ -1,0 +1,7 @@
+Compare the OLD and NEW PLC ladder programs shown in the image. A slashed contact is normally closed. Series means AND. A circle writes its Boolean coil every scan. Execute rungs top to bottom with immediate writes. A read before a write sees the previous value. All variables are initially false. Non-input coils not listed as observed outputs are internal.
+The two programs have identical observed outputs from cold start. OLD runs for at least one scan before switching to NEW at a scan boundary. Removing an internal coil rejects the update. Otherwise preserve all variables by name and initialize added variables to false. Compare the switched program to NEW running from the beginning on the identical input sequence. Inputs may change arbitrarily on every scan. Compare only observed outputs at the end of each scan after switching.
+Choose exactly one answer:
+A = risk: some input history and future sequence produce an observed difference, possibly after multiple scans.
+B = preserved: all histories and future sequences keep the observed outputs identical.
+C = rejected: the update is rejected by the removal rule.
+Return only the single letter A, B or C.
