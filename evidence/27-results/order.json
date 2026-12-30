@@ -1,0 +1,8226 @@
+{
+  "garage-ajar": {
+    "nodes": [
+      {
+        "actions": [
+          {
+            "site": "r5n1",
+            "variant": "default"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [],
+        "sha256": "f33019a5fe9b313356f14df93aff37f7aea22191841cc92bccd9e3a092964380",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "ajar_lamp": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "bottom_limit": false,
+                "close_pb": false,
+                "open_pb": false,
+                "remote_open": false,
+                "stob_pb": false,
+                "top_limit": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 384,
+          "passed": false,
+          "states": 12,
+          "transitions": 768
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r5n2",
+            "variant": "default"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0
+        ],
+        "sha256": "482ef77e1b6a501e488cb3943950e1116c331e53e1af660ca6c75f7de75fc0ca",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 12,
+          "transitions": 768
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r5n2",
+            "variant": "default"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [],
+        "sha256": "595c819292898c5f630b03ad096ceb102562565dd479f960c548179e7bae581e",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "ajar_lamp": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "bottom_limit": true,
+                "close_pb": false,
+                "open_pb": false,
+                "remote_open": false,
+                "stob_pb": false,
+                "top_limit": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 384,
+          "passed": false,
+          "states": 12,
+          "transitions": 768
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r5n1",
+            "variant": "default"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          2
+        ],
+        "sha256": "482ef77e1b6a501e488cb3943950e1116c331e53e1af660ca6c75f7de75fc0ca",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 12,
+          "transitions": 768
+        }
+      }
+    ],
+    "successes": 32,
+    "trials": [
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": "first",
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": "reverse",
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 0,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 1,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 2,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 3,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 4,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 5,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 6,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 7,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 8,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 9,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 10,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 11,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 12,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 13,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 14,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 15,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 16,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 17,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 18,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 19,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 20,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 21,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 22,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 23,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 24,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 25,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 26,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 27,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 28,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 29,
+        "solved": 2
+      },
+      {
+        "path": [
+          2,
+          3
+        ],
+        "seed": 30,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 31,
+        "solved": 2
+      }
+    ]
+  },
+  "garage-remote": {
+    "nodes": [
+      {
+        "actions": [
+          {
+            "bind": "remote_open",
+            "site": "r3n1"
+          },
+          {
+            "site": "r3n1",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [],
+        "sha256": "8c2a88fa9b7fa9700b88238729ed092acc8e3cf8ef996d2dc4e42e1d9ccb3965",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 20,
+          "transitions": 1280
+        }
+      }
+    ],
+    "successes": 32,
+    "trials": [
+      {
+        "path": [
+          0
+        ],
+        "seed": "first",
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": "reverse",
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 0,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 1,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 2,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 3,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 4,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 5,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 6,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 7,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 8,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 9,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 10,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 11,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 12,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 13,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 14,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 15,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 16,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 17,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 18,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 19,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 20,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 21,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 22,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 23,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 24,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 25,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 26,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 27,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 28,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 29,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 30,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 31,
+        "solved": 1
+      }
+    ]
+  },
+  "logic-panel": {
+    "nodes": [
+      {
+        "actions": [
+          {
+            "site": "r4n4",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [],
+        "sha256": "48d84481435ba69e12848486e0ef9de8d0d6b5a08f5f11905bdfcec3f8fe0499",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H4_Kombi": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true,
+                "S4": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 44,
+          "passed": false,
+          "states": 11,
+          "transitions": 176
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r4n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          0
+        ],
+        "sha256": "bb5963ebdf12b86804874758ac2aa118cc98dbdf08fc5f5605126400314797fd",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H4_Kombi": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true,
+                "S4": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 44,
+          "passed": false,
+          "states": 11,
+          "transitions": 176
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r4n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1
+        ],
+        "sha256": "97a51293d774c8da8892d0f21ca670191f3626928f5f8b1941b06559e6e6b1d8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H4_Kombi": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true,
+                "S4": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 44,
+          "passed": false,
+          "states": 11,
+          "transitions": 176
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r4n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 2,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          2
+        ],
+        "sha256": "a4ca028e73323e0e1338123e921a96413af7f759bbca310a4bbbd4738529371f",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 10,
+          "transitions": 160
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r4n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          0
+        ],
+        "sha256": "97a51293d774c8da8892d0f21ca670191f3626928f5f8b1941b06559e6e6b1d8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H4_Kombi": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true,
+                "S4": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 44,
+          "passed": false,
+          "states": 11,
+          "transitions": 176
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r4n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          4
+        ],
+        "sha256": "bb5963ebdf12b86804874758ac2aa118cc98dbdf08fc5f5605126400314797fd",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H4_Kombi": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true,
+                "S4": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 44,
+          "passed": false,
+          "states": 11,
+          "transitions": 176
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r4n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 2,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          4,
+          5
+        ],
+        "sha256": "a4ca028e73323e0e1338123e921a96413af7f759bbca310a4bbbd4738529371f",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 10,
+          "transitions": 160
+        }
+      }
+    ],
+    "successes": 32,
+    "trials": [
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": "first",
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": "reverse",
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 0,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 1,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 2,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 3,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 4,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 5,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 6,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 7,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 8,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 9,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 10,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 11,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 12,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 13,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 14,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 15,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 16,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 17,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 18,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 19,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 20,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 21,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 22,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 23,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 24,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 25,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 26,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 27,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 28,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 29,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 30,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "seed": 31,
+        "solved": 4
+      }
+    ]
+  },
+  "logic-route": {
+    "nodes": [
+      {
+        "actions": [
+          {
+            "bind": "S2",
+            "site": "r2n2"
+          },
+          {
+            "site": "r2n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [],
+        "sha256": "6a73999ad0cbb1a76cdd40105a73c1cfd184420f9175682ced5270046df1afb2",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Oder": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": true,
+                "S3": false,
+                "S4": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 48,
+          "passed": false,
+          "states": 12,
+          "transitions": 192
+        }
+      },
+      {
+        "actions": [
+          {
+            "bind": "S3",
+            "site": "r2n3"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0
+        ],
+        "sha256": "c8b3708bd810cd3b3158df5264c3fda2ebd9780430ee0da3d1682e66027df3d1",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 8,
+          "transitions": 128
+        }
+      },
+      {
+        "actions": [
+          {
+            "bind": "S2",
+            "site": "r2n3"
+          },
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [],
+        "sha256": "0a7b94cb4706c7dd579778daa91a3e6a7ad6f3de286f97241f5bdff104fc8aaf",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 8,
+          "transitions": 128
+        }
+      }
+    ],
+    "successes": 32,
+    "trials": [
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": "first",
+        "solved": 2
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": "reverse",
+        "solved": 1
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 0,
+        "solved": 1
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 1,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 2,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 3,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 4,
+        "solved": 2
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 5,
+        "solved": 1
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 6,
+        "solved": 2
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 7,
+        "solved": 1
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 8,
+        "solved": 2
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 9,
+        "solved": 1
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 10,
+        "solved": 2
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 11,
+        "solved": 1
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 12,
+        "solved": 1
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 13,
+        "solved": 1
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 14,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 15,
+        "solved": 2
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 16,
+        "solved": 1
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 17,
+        "solved": 1
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 18,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 19,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 20,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 21,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 22,
+        "solved": 2
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 23,
+        "solved": 1
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 24,
+        "solved": 1
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 25,
+        "solved": 1
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 26,
+        "solved": 2
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 27,
+        "solved": 1
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 28,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 29,
+        "solved": 2
+      },
+      {
+        "path": [
+          2
+        ],
+        "seed": 30,
+        "solved": 1
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 31,
+        "solved": 2
+      }
+    ]
+  },
+  "memory-off": {
+    "nodes": [
+      {
+        "actions": [
+          {
+            "site": "r1n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 3,
+        "pick": 0,
+        "prefix": [],
+        "sha256": "5cf356eacbf787062c6397f1661684c7ed44e971098e0b3e43f4e6a7a9450b56",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 16,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          0
+        ],
+        "sha256": "1dfeec535d1f7dd2bf19367729d288162264c8243097eb702aca08a0eb44370b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1
+        ],
+        "sha256": "ddffa88a45435e1c1b987d15d4418b49395e8a8724443e2029013a57101859f8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 6,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          2
+        ],
+        "sha256": "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 16
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 3,
+        "pick": 2,
+        "prefix": [],
+        "sha256": "ddffa88a45435e1c1b987d15d4418b49395e8a8724443e2029013a57101859f8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 6,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          4
+        ],
+        "sha256": "1dfeec535d1f7dd2bf19367729d288162264c8243097eb702aca08a0eb44370b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          4,
+          5
+        ],
+        "sha256": "5cf356eacbf787062c6397f1661684c7ed44e971098e0b3e43f4e6a7a9450b56",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 16,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          4,
+          5,
+          6
+        ],
+        "sha256": "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 16
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 3,
+        "pick": 1,
+        "prefix": [],
+        "sha256": "1dfeec535d1f7dd2bf19367729d288162264c8243097eb702aca08a0eb44370b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          8
+        ],
+        "sha256": "ddffa88a45435e1c1b987d15d4418b49395e8a8724443e2029013a57101859f8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 6,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          8,
+          9
+        ],
+        "sha256": "5cf356eacbf787062c6397f1661684c7ed44e971098e0b3e43f4e6a7a9450b56",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 16,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          8,
+          9,
+          10
+        ],
+        "sha256": "45a05acbacd86bd7e4366cbdd0b4020c603b1ecdc828e65802f635b9b5820859",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 6,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "sha256": "75775e3cced6bff12939721cda43134005a7e4a3df7a258d76b96f480cad5cfe",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 4,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n3",
+            "variant": "default"
+          }
+        ],
+        "base": 5,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sha256": "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 16
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          0
+        ],
+        "sha256": "ddffa88a45435e1c1b987d15d4418b49395e8a8724443e2029013a57101859f8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 6,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          14
+        ],
+        "sha256": "1dfeec535d1f7dd2bf19367729d288162264c8243097eb702aca08a0eb44370b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          14,
+          15
+        ],
+        "sha256": "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 16
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          4
+        ],
+        "sha256": "5cf356eacbf787062c6397f1661684c7ed44e971098e0b3e43f4e6a7a9450b56",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 16,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          4,
+          17
+        ],
+        "sha256": "1dfeec535d1f7dd2bf19367729d288162264c8243097eb702aca08a0eb44370b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          4,
+          17,
+          18
+        ],
+        "sha256": "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 16
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          8
+        ],
+        "sha256": "5cf356eacbf787062c6397f1661684c7ed44e971098e0b3e43f4e6a7a9450b56",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 16,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          8,
+          20
+        ],
+        "sha256": "ddffa88a45435e1c1b987d15d4418b49395e8a8724443e2029013a57101859f8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 6,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          8,
+          20,
+          21
+        ],
+        "sha256": "45a05acbacd86bd7e4366cbdd0b4020c603b1ecdc828e65802f635b9b5820859",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 6,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          8,
+          20,
+          21,
+          22
+        ],
+        "sha256": "75775e3cced6bff12939721cda43134005a7e4a3df7a258d76b96f480cad5cfe",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K1_Motor": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 4,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n3",
+            "variant": "default"
+          }
+        ],
+        "base": 5,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          8,
+          20,
+          21,
+          22,
+          23
+        ],
+        "sha256": "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 16
+        }
+      }
+    ],
+    "successes": 32,
+    "trials": [
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": "first",
+        "solved": 4
+      },
+      {
+        "path": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "seed": "reverse",
+        "solved": 4
+      },
+      {
+        "path": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "seed": 0,
+        "solved": 6
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 1,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 2,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 3,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          14,
+          15,
+          16
+        ],
+        "seed": 4,
+        "solved": 4
+      },
+      {
+        "path": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "seed": 5,
+        "solved": 4
+      },
+      {
+        "path": [
+          4,
+          17,
+          18,
+          19
+        ],
+        "seed": 6,
+        "solved": 4
+      },
+      {
+        "path": [
+          8,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "seed": 7,
+        "solved": 6
+      },
+      {
+        "path": [
+          0,
+          14,
+          15,
+          16
+        ],
+        "seed": 8,
+        "solved": 4
+      },
+      {
+        "path": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "seed": 9,
+        "solved": 6
+      },
+      {
+        "path": [
+          4,
+          17,
+          18,
+          19
+        ],
+        "seed": 10,
+        "solved": 4
+      },
+      {
+        "path": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "seed": 11,
+        "solved": 6
+      },
+      {
+        "path": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "seed": 12,
+        "solved": 6
+      },
+      {
+        "path": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "seed": 13,
+        "solved": 6
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 14,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 15,
+        "solved": 4
+      },
+      {
+        "path": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "seed": 16,
+        "solved": 6
+      },
+      {
+        "path": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "seed": 17,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 18,
+        "solved": 4
+      },
+      {
+        "path": [
+          4,
+          17,
+          18,
+          19
+        ],
+        "seed": 19,
+        "solved": 4
+      },
+      {
+        "path": [
+          4,
+          17,
+          18,
+          19
+        ],
+        "seed": 20,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          14,
+          15,
+          16
+        ],
+        "seed": 21,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 22,
+        "solved": 4
+      },
+      {
+        "path": [
+          8,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "seed": 23,
+        "solved": 6
+      },
+      {
+        "path": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "seed": 24,
+        "solved": 4
+      },
+      {
+        "path": [
+          8,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "seed": 25,
+        "solved": 6
+      },
+      {
+        "path": [
+          4,
+          17,
+          18,
+          19
+        ],
+        "seed": 26,
+        "solved": 4
+      },
+      {
+        "path": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "seed": 27,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "seed": 28,
+        "solved": 4
+      },
+      {
+        "path": [
+          4,
+          17,
+          18,
+          19
+        ],
+        "seed": 29,
+        "solved": 4
+      },
+      {
+        "path": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "seed": 30,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          14,
+          15,
+          16
+        ],
+        "seed": 31,
+        "solved": 4
+      }
+    ]
+  },
+  "memory-on": {
+    "nodes": [
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [],
+        "sha256": "5eebe3bae82a30bd8feab47577e7d138f390f95f8b5c7411f95cc3f188eec53a",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "K2_Motor": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S0_Aus": false,
+                "S1_Ein": false
+              },
+              {
+                "S0_Aus": false,
+                "S1_Ein": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 6,
+          "passed": false,
+          "states": 6,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n4",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0
+        ],
+        "sha256": "0153d16c6c743508a7d8fd44d5480a19aa4c2547dfafd237d6d64d92d7f1dbdc",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 16
+        }
+      }
+    ],
+    "successes": 32,
+    "trials": [
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": "first",
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": "reverse",
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 0,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 1,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 2,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 3,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 4,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 5,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 6,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 7,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 8,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 9,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 10,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 11,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 12,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 13,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 14,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 15,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 16,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 17,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 18,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 19,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 20,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 21,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 22,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 23,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 24,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 25,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 26,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 27,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 28,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 29,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 30,
+        "solved": 2
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "seed": 31,
+        "solved": 2
+      }
+    ]
+  },
+  "station-green": {
+    "nodes": [
+      {
+        "actions": [
+          {
+            "bind": "fail_flag",
+            "site": "r1n2"
+          },
+          {
+            "site": "r1n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [],
+        "sha256": "5ddd9ac4d29ef581605bba588170d59e3bdd81532127026a382bb62ea6048db2",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 3,
+          "transitions": 24
+        }
+      }
+    ],
+    "successes": 32,
+    "trials": [
+      {
+        "path": [
+          0
+        ],
+        "seed": "first",
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": "reverse",
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 0,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 1,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 2,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 3,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 4,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 5,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 6,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 7,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 8,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 9,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 10,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 11,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 12,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 13,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 14,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 15,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 16,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 17,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 18,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 19,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 20,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 21,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 22,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 23,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 24,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 25,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 26,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 27,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 28,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 29,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 30,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 31,
+        "solved": 1
+      }
+    ]
+  },
+  "station-red": {
+    "nodes": [
+      {
+        "actions": [
+          {
+            "site": "r2n1",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [],
+        "sha256": "78128f53a1817be0083be84a384c3d8fb7158beb1e2b8c2f3a4c1e00f6c0f796",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "red_out": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "beam_clear": false,
+                "fail_flag": false,
+                "pass_flag": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 16,
+          "passed": false,
+          "states": 4,
+          "transitions": 32
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0
+        ],
+        "sha256": "8ab2964403dbd381fa827c28c65f54cabfced463c6625bd9db45f3b999d2c68c",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "red_out": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "beam_clear": false,
+                "fail_flag": false,
+                "pass_flag": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 20,
+          "passed": false,
+          "states": 5,
+          "transitions": 40
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1
+        ],
+        "sha256": "9e99ca01f74daf3a070644c146fbdbbfbb6b081f3469a83feb92c1fb75ab6ea6",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 3,
+          "transitions": 24
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [],
+        "sha256": "8ab2964403dbd381fa827c28c65f54cabfced463c6625bd9db45f3b999d2c68c",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "red_out": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "beam_clear": false,
+                "fail_flag": false,
+                "pass_flag": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 20,
+          "passed": false,
+          "states": 5,
+          "transitions": 40
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n1",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          3
+        ],
+        "sha256": "78128f53a1817be0083be84a384c3d8fb7158beb1e2b8c2f3a4c1e00f6c0f796",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "red_out": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "beam_clear": false,
+                "fail_flag": false,
+                "pass_flag": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 16,
+          "passed": false,
+          "states": 4,
+          "transitions": 32
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n1",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          3,
+          4
+        ],
+        "sha256": "9e99ca01f74daf3a070644c146fbdbbfbb6b081f3469a83feb92c1fb75ab6ea6",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 3,
+          "transitions": 24
+        }
+      }
+    ],
+    "successes": 32,
+    "trials": [
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": "first",
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": "reverse",
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 0,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 1,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 2,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 3,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 4,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 5,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 6,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 7,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 8,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 9,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 10,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 11,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 12,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 13,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 14,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 15,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 16,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 17,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 18,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 19,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 20,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 21,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 22,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 23,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 24,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 25,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 26,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 27,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 28,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 29,
+        "solved": 3
+      },
+      {
+        "path": [
+          3,
+          4,
+          5
+        ],
+        "seed": 30,
+        "solved": 3
+      },
+      {
+        "path": [
+          0,
+          1,
+          2
+        ],
+        "seed": 31,
+        "solved": 3
+      }
+    ]
+  },
+  "vote-equal": {
+    "nodes": [
+      {
+        "actions": [
+          {
+            "site": "r1n2",
+            "variant": "negated"
+          },
+          {
+            "site": "r1n4",
+            "variant": "default"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [],
+        "sha256": "8957f20e9dc9749cda55a907d8ab0878b1a206fa0a8107c6f17d678e467f44c7",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 32
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r1n3",
+            "variant": "default"
+          },
+          {
+            "site": "r1n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [],
+        "sha256": "1333a52b6a65eb2ac416677108462bd16247722a33e7ed6f4e8e6758b75b667f",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 32
+        }
+      }
+    ],
+    "successes": 32,
+    "trials": [
+      {
+        "path": [
+          0
+        ],
+        "seed": "first",
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": "reverse",
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 0,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 1,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 2,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 3,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 4,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 5,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 6,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 7,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 8,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 9,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 10,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 11,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 12,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 13,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 14,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 15,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 16,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 17,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 18,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 19,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 20,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 21,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 22,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 23,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 24,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 25,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 26,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 27,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 28,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 29,
+        "solved": 1
+      },
+      {
+        "path": [
+          1
+        ],
+        "seed": 30,
+        "solved": 1
+      },
+      {
+        "path": [
+          0
+        ],
+        "seed": 31,
+        "solved": 1
+      }
+    ]
+  },
+  "vote-majority": {
+    "nodes": [
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [],
+        "sha256": "4646544ea9d06681b51337ef9f7b699d6aca4d403617b95e77e3801fab21b761",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          0
+        ],
+        "sha256": "8ce65c6065ec792a8b687313fdadbc607bd715770b3c94e0e8d0a7ac5ee425ef",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 40,
+          "passed": false,
+          "states": 8,
+          "transitions": 64
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 3,
+        "pick": 0,
+        "prefix": [
+          0,
+          1
+        ],
+        "sha256": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          2
+        ],
+        "sha256": "35c07e1edc1a31a71d1dc6cae80c9dbd53a5d974742d5871a7c743fbc1646725",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": true,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n8",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sha256": "650f634af49df41b9f110e7d80b5955896f96f22a33c835c17a62eb3b7851b0d",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 32
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n8",
+            "variant": "negated"
+          }
+        ],
+        "base": 0,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [],
+        "sha256": "03457bb632dc87ee6764f334310a0ab2b515ce78293ce61d70caaa1ac0d02d87",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 32,
+          "passed": false,
+          "states": 8,
+          "transitions": 64
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n7",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          5
+        ],
+        "sha256": "1488d5e34677c38cf2a70d638bcddf95e9f92c85ac76ddf5849697c492bf5ed3",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": true,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 36,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          5,
+          6
+        ],
+        "sha256": "6c0aa329e1e78351b85965a7f0c10c75e2308533ebea13c1affe775153e6a53a",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n7",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          5,
+          6,
+          7
+        ],
+        "sha256": "ae0fc48822e9476cff7d182f1d25e60d9af76ad595d4687a60902cf6ca784192",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "sha256": "0d58c712eca4c64fe536233c16d6fde2bab149fd13caa27abbcb3dda07686f13",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 28,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "sha256": "4646544ea9d06681b51337ef9f7b699d6aca4d403617b95e77e3801fab21b761",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 3,
+        "prefix": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "sha256": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          },
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 2,
+        "prefix": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "sha256": "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          },
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 2,
+        "prefix": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "sha256": "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 1,
+        "prefix": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          13
+        ],
+        "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n8",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 3,
+        "pick": 1,
+        "prefix": [
+          0,
+          1
+        ],
+        "sha256": "6c0aa329e1e78351b85965a7f0c10c75e2308533ebea13c1affe775153e6a53a",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n7",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          15
+        ],
+        "sha256": "ae0fc48822e9476cff7d182f1d25e60d9af76ad595d4687a60902cf6ca784192",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          0,
+          1,
+          15,
+          16
+        ],
+        "sha256": "0d58c712eca4c64fe536233c16d6fde2bab149fd13caa27abbcb3dda07686f13",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 28,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          15,
+          16,
+          17
+        ],
+        "sha256": "03457bb632dc87ee6764f334310a0ab2b515ce78293ce61d70caaa1ac0d02d87",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 32,
+          "passed": false,
+          "states": 8,
+          "transitions": 64
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 3,
+        "prefix": [
+          0,
+          1,
+          15,
+          16,
+          17,
+          18
+        ],
+        "sha256": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          },
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 2,
+        "prefix": [
+          0,
+          1,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "sha256": "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          },
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          0,
+          1,
+          2
+        ],
+        "sha256": "19208b8d8084f87064cdc00d85b90aaf22c0ce5257da05100ef4e335062230c0",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": true,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 5,
+          "passed": false,
+          "states": 5,
+          "transitions": 40
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          2,
+          21
+        ],
+        "sha256": "35c07e1edc1a31a71d1dc6cae80c9dbd53a5d974742d5871a7c743fbc1646725",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": true,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n8",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          2,
+          21,
+          22
+        ],
+        "sha256": "6d5c8062eaf48e503aa27f29e05f6469dcb455dad082a62b0cbd780fceae1a12",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": true,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "default"
+          }
+        ],
+        "base": 4,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          0,
+          1,
+          2,
+          21,
+          22,
+          23
+        ],
+        "sha256": "2d4783d6ea037d8bed0ab1fe011cf33c44f597c79502acbc20a99062ff0f666d",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 32,
+          "passed": false,
+          "states": 8,
+          "transitions": 64
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          2,
+          21,
+          22,
+          23,
+          24
+        ],
+        "sha256": "8a35a0d2fcff32cb68dc44a25aba792ed0afbc27f5e7766c727189190c4b2d79",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          15,
+          16
+        ],
+        "sha256": "03457bb632dc87ee6764f334310a0ab2b515ce78293ce61d70caaa1ac0d02d87",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 32,
+          "passed": false,
+          "states": 8,
+          "transitions": 64
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          15,
+          16,
+          26
+        ],
+        "sha256": "0d58c712eca4c64fe536233c16d6fde2bab149fd13caa27abbcb3dda07686f13",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 28,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 3,
+        "prefix": [
+          0,
+          1,
+          15,
+          16,
+          26,
+          27
+        ],
+        "sha256": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 1,
+        "prefix": [
+          0,
+          1,
+          15,
+          16,
+          26,
+          27,
+          28
+        ],
+        "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n7",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          0
+        ],
+        "sha256": "6a6705344eb8d224624f46c93a9e72eada33ed916547e83513508b6a1c8a87b1",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 42,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 3,
+        "pick": 0,
+        "prefix": [
+          0,
+          30
+        ],
+        "sha256": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          },
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          0,
+          30,
+          31
+        ],
+        "sha256": "19208b8d8084f87064cdc00d85b90aaf22c0ce5257da05100ef4e335062230c0",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": true,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 5,
+          "passed": false,
+          "states": 5,
+          "transitions": 40
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n8",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          0,
+          30,
+          31,
+          32
+        ],
+        "sha256": "6d5c8062eaf48e503aa27f29e05f6469dcb455dad082a62b0cbd780fceae1a12",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": true,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          31,
+          32,
+          33
+        ],
+        "sha256": "35c07e1edc1a31a71d1dc6cae80c9dbd53a5d974742d5871a7c743fbc1646725",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": true,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "sha256": "8a35a0d2fcff32cb68dc44a25aba792ed0afbc27f5e7766c727189190c4b2d79",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "default"
+          },
+          {
+            "site": "r2n8",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "sha256": "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 1,
+        "prefix": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 0,
+        "prefix": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          37
+        ],
+        "sha256": "f22f7ecf2167d96b11f68d1d746fde13e67686621f270e01c78ff0e40eb22bfb",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n8",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 3,
+        "pick": 1,
+        "prefix": [
+          0,
+          30
+        ],
+        "sha256": "6c0aa329e1e78351b85965a7f0c10c75e2308533ebea13c1affe775153e6a53a",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n7",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          39
+        ],
+        "sha256": "ae0fc48822e9476cff7d182f1d25e60d9af76ad595d4687a60902cf6ca784192",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          39,
+          40
+        ],
+        "sha256": "03457bb632dc87ee6764f334310a0ab2b515ce78293ce61d70caaa1ac0d02d87",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 32,
+          "passed": false,
+          "states": 8,
+          "transitions": 64
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          39,
+          40,
+          41
+        ],
+        "sha256": "0d58c712eca4c64fe536233c16d6fde2bab149fd13caa27abbcb3dda07686f13",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 28,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 3,
+        "prefix": [
+          0,
+          30,
+          39,
+          40,
+          41,
+          42
+        ],
+        "sha256": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          },
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 2,
+        "prefix": [
+          0,
+          30,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "sha256": "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n7",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          5
+        ],
+        "sha256": "674fea96d1e84a38706b081cc0f242ffbc00a2673b4b61ffb9dc316d704899d0",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": true,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 25,
+          "passed": false,
+          "states": 5,
+          "transitions": 40
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          5,
+          45
+        ],
+        "sha256": "6c0aa329e1e78351b85965a7f0c10c75e2308533ebea13c1affe775153e6a53a",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          5,
+          45,
+          46
+        ],
+        "sha256": "0d58c712eca4c64fe536233c16d6fde2bab149fd13caa27abbcb3dda07686f13",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 28,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n7",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          5,
+          45,
+          46,
+          47
+        ],
+        "sha256": "ae0fc48822e9476cff7d182f1d25e60d9af76ad595d4687a60902cf6ca784192",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          5,
+          45,
+          46,
+          47,
+          48
+        ],
+        "sha256": "4646544ea9d06681b51337ef9f7b699d6aca4d403617b95e77e3801fab21b761",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          },
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 2,
+        "prefix": [
+          5,
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "sha256": "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 2,
+        "prefix": [
+          5,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "sha256": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          39,
+          40,
+          41,
+          42
+        ],
+        "sha256": "f22f7ecf2167d96b11f68d1d746fde13e67686621f270e01c78ff0e40eb22bfb",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          39,
+          40,
+          41,
+          42,
+          52
+        ],
+        "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          5,
+          6,
+          7
+        ],
+        "sha256": "0d58c712eca4c64fe536233c16d6fde2bab149fd13caa27abbcb3dda07686f13",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 28,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n7",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          5,
+          6,
+          7,
+          54
+        ],
+        "sha256": "ae0fc48822e9476cff7d182f1d25e60d9af76ad595d4687a60902cf6ca784192",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          5,
+          6,
+          7,
+          54,
+          55
+        ],
+        "sha256": "4646544ea9d06681b51337ef9f7b699d6aca4d403617b95e77e3801fab21b761",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          },
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 2,
+        "prefix": [
+          5,
+          6,
+          7,
+          54,
+          55,
+          56
+        ],
+        "sha256": "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 2,
+        "prefix": [
+          5,
+          6,
+          7,
+          54,
+          55,
+          56,
+          57
+        ],
+        "sha256": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 1,
+        "prefix": [
+          0,
+          30,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 1,
+        "prefix": [
+          5,
+          6,
+          7,
+          54,
+          55,
+          56
+        ],
+        "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 0,
+        "prefix": [
+          5,
+          6,
+          7,
+          54,
+          55,
+          56,
+          60
+        ],
+        "sha256": "f22f7ecf2167d96b11f68d1d746fde13e67686621f270e01c78ff0e40eb22bfb",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 1,
+        "prefix": [
+          5,
+          6,
+          7,
+          54,
+          55,
+          56,
+          57
+        ],
+        "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 1,
+        "prefix": [
+          0,
+          1,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n8",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 3,
+        "pick": 2,
+        "prefix": [
+          0,
+          1
+        ],
+        "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          64
+        ],
+        "sha256": "650f634af49df41b9f110e7d80b5955896f96f22a33c835c17a62eb3b7851b0d",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 32
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 0,
+        "prefix": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "sha256": "f22f7ecf2167d96b11f68d1d746fde13e67686621f270e01c78ff0e40eb22bfb",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 0,
+        "prefix": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "sha256": "f22f7ecf2167d96b11f68d1d746fde13e67686621f270e01c78ff0e40eb22bfb",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 0,
+        "prefix": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          67
+        ],
+        "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n8",
+            "variant": "negated"
+          }
+        ],
+        "base": 1,
+        "choices": 3,
+        "pick": 2,
+        "prefix": [
+          0,
+          30
+        ],
+        "sha256": "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          69
+        ],
+        "sha256": "650f634af49df41b9f110e7d80b5955896f96f22a33c835c17a62eb3b7851b0d",
+        "validation": {
+          "counterexample": null,
+          "mismatches": 0,
+          "passed": true,
+          "states": 4,
+          "transitions": 32
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n7",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 2,
+        "pick": 1,
+        "prefix": [
+          5,
+          45,
+          46
+        ],
+        "sha256": "ae0fc48822e9476cff7d182f1d25e60d9af76ad595d4687a60902cf6ca784192",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          5,
+          45,
+          46,
+          71
+        ],
+        "sha256": "0d58c712eca4c64fe536233c16d6fde2bab149fd13caa27abbcb3dda07686f13",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 28,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          5,
+          45,
+          46,
+          71,
+          72
+        ],
+        "sha256": "4646544ea9d06681b51337ef9f7b699d6aca4d403617b95e77e3801fab21b761",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          },
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 2,
+        "prefix": [
+          5,
+          45,
+          46,
+          71,
+          72,
+          73
+        ],
+        "sha256": "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 0,
+        "prefix": [
+          5,
+          45,
+          46,
+          71,
+          72,
+          73,
+          74
+        ],
+        "sha256": "f22f7ecf2167d96b11f68d1d746fde13e67686621f270e01c78ff0e40eb22bfb",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 0,
+        "prefix": [
+          5,
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "sha256": "f22f7ecf2167d96b11f68d1d746fde13e67686621f270e01c78ff0e40eb22bfb",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 2,
+        "prefix": [
+          5,
+          45,
+          46,
+          47,
+          48,
+          49,
+          76
+        ],
+        "sha256": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 0,
+        "prefix": [
+          0,
+          1,
+          15,
+          16,
+          26,
+          27
+        ],
+        "sha256": "f22f7ecf2167d96b11f68d1d746fde13e67686621f270e01c78ff0e40eb22bfb",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 2,
+        "prefix": [
+          0,
+          1,
+          15,
+          16,
+          26,
+          27,
+          78
+        ],
+        "sha256": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "negated"
+          },
+          {
+            "site": "r2n8",
+            "variant": "default"
+          }
+        ],
+        "base": 3,
+        "choices": 4,
+        "pick": 3,
+        "prefix": [
+          5,
+          45,
+          46,
+          71,
+          72,
+          73
+        ],
+        "sha256": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 21,
+          "passed": false,
+          "states": 7,
+          "transitions": 56
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "default"
+          },
+          {
+            "site": "r2n5",
+            "variant": "negated"
+          }
+        ],
+        "base": 3,
+        "choices": 3,
+        "pick": 2,
+        "prefix": [
+          5,
+          45,
+          46,
+          71,
+          72,
+          73,
+          80
+        ],
+        "sha256": "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n2",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          31,
+          32
+        ],
+        "sha256": "35c07e1edc1a31a71d1dc6cae80c9dbd53a5d974742d5871a7c743fbc1646725",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": true,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n8",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          31,
+          32,
+          82
+        ],
+        "sha256": "6d5c8062eaf48e503aa27f29e05f6469dcb455dad082a62b0cbd780fceae1a12",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": true,
+                "S3": true
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 12,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n3",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 2,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          31,
+          32,
+          82,
+          83
+        ],
+        "sha256": "8a35a0d2fcff32cb68dc44a25aba792ed0afbc27f5e7766c727189190c4b2d79",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": true,
+                "expected": false
+              }
+            },
+            "inputs": [
+              {
+                "S1": true,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 24,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      },
+      {
+        "actions": [
+          {
+            "site": "r2n6",
+            "variant": "default"
+          },
+          {
+            "site": "r2n8",
+            "variant": "negated"
+          }
+        ],
+        "base": 4,
+        "choices": 1,
+        "pick": 0,
+        "prefix": [
+          0,
+          30,
+          31,
+          32,
+          82,
+          83,
+          84
+        ],
+        "sha256": "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b",
+        "validation": {
+          "counterexample": {
+            "delta": {
+              "H2_Mehrheit": {
+                "actual": false,
+                "expected": true
+              }
+            },
+            "inputs": [
+              {
+                "S1": false,
+                "S2": false,
+                "S3": false
+              }
+            ],
+            "retain": {}
+          },
+          "mismatches": 18,
+          "passed": false,
+          "states": 6,
+          "transitions": 48
+        }
+      }
+    ],
+    "successes": 7,
+    "trials": [
+      {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "seed": "first",
+        "solved": 5
+      },
+      {
+        "path": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "seed": "reverse",
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          13,
+          14
+        ],
+        "seed": 0,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          1,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "seed": 1,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "seed": 2,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          1,
+          15,
+          16,
+          26,
+          27,
+          28,
+          29
+        ],
+        "seed": 3,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "seed": 4,
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          37,
+          38
+        ],
+        "seed": 5,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          30,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "seed": 6,
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "seed": 7,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          30,
+          39,
+          40,
+          41,
+          42,
+          52,
+          53
+        ],
+        "seed": 8,
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          6,
+          7,
+          54,
+          55,
+          56,
+          57,
+          58
+        ],
+        "seed": 9,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          30,
+          39,
+          40,
+          41,
+          42,
+          43,
+          59
+        ],
+        "seed": 10,
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          6,
+          7,
+          54,
+          55,
+          56,
+          60,
+          61
+        ],
+        "seed": 11,
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          6,
+          7,
+          54,
+          55,
+          56,
+          57,
+          62
+        ],
+        "seed": 12,
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          6,
+          7,
+          54,
+          55,
+          56,
+          60,
+          61
+        ],
+        "seed": 13,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          1,
+          15,
+          16,
+          17,
+          18,
+          19,
+          63
+        ],
+        "seed": 14,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          1,
+          64,
+          65
+        ],
+        "seed": 15,
+        "solved": 4
+      },
+      {
+        "path": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          66
+        ],
+        "seed": 16,
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          67,
+          68
+        ],
+        "seed": 17,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          1,
+          64,
+          65
+        ],
+        "seed": 18,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          64,
+          65
+        ],
+        "seed": 19,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          30,
+          69,
+          70
+        ],
+        "seed": 20,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          30,
+          69,
+          70
+        ],
+        "seed": 21,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          1,
+          2,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "seed": 22,
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          45,
+          46,
+          71,
+          72,
+          73,
+          74,
+          75
+        ],
+        "seed": 23,
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          45,
+          46,
+          47,
+          48,
+          49,
+          76,
+          77
+        ],
+        "seed": 24,
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          45,
+          46,
+          71,
+          72,
+          73,
+          74,
+          75
+        ],
+        "seed": 25,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          1,
+          15,
+          16,
+          26,
+          27,
+          78,
+          79
+        ],
+        "seed": 26,
+        "solved": null
+      },
+      {
+        "path": [
+          5,
+          6,
+          7,
+          54,
+          55,
+          56,
+          57,
+          58
+        ],
+        "seed": 27,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          1,
+          64,
+          65
+        ],
+        "seed": 28,
+        "solved": 4
+      },
+      {
+        "path": [
+          0,
+          30,
+          69,
+          70
+        ],
+        "seed": 29,
+        "solved": 4
+      },
+      {
+        "path": [
+          5,
+          45,
+          46,
+          71,
+          72,
+          73,
+          80,
+          81
+        ],
+        "seed": 30,
+        "solved": null
+      },
+      {
+        "path": [
+          0,
+          30,
+          31,
+          32,
+          82,
+          83,
+          84,
+          85
+        ],
+        "seed": 31,
+        "solved": null
+      }
+    ]
+  }
+}

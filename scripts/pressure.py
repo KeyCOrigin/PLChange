@@ -153,7 +153,7 @@ def dependency_checks():
     masks = []
     for vector in product((False, True), repeat=len(graph.inputs)):
         actual = graph.scan((False, False), vector)
-        fixed = graph.scan((vector[0], False), (vector[0], False, False))
+        fixed = graph.scan((False, False), (vector[0], False, False))
         masks.append(dict(external=vector, observed=actual, unwritten_zero=fixed, different=actual != fixed))
     return dict(missing_types=missing, strict_requires_type="reject" if missing else "pass",
                 registers=masks, changed=sum(r["different"] for r in masks))

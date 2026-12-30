@@ -1,0 +1,245 @@
+{
+  "all_runs": {
+    "edits": 642,
+    "failures": 530
+  },
+  "blind": {
+    "first": {
+      "calls": 0,
+      "edits": 55,
+      "failed": [
+        "garage-remote",
+        "logic-route",
+        "station-green",
+        "vote-majority"
+      ],
+      "failures": 49,
+      "passed": 6,
+      "preview_tests": 0,
+      "tasks": 10,
+      "tokens": 0,
+      "validation_transitions": 19608
+    },
+    "model": {
+      "calls": 174,
+      "edits": 55,
+      "failed": [
+        "garage-remote",
+        "logic-route",
+        "station-green",
+        "vote-majority"
+      ],
+      "failures": 49,
+      "passed": 6,
+      "preview_tests": 0,
+      "tasks": 10,
+      "tokens": 39012,
+      "validation_transitions": 20044
+    }
+  },
+  "files": {
+    "blind_failures": "c1c50dba1091793770afdd8ec7a7c133be4674d0f2943ebbd5b462476226b76f",
+    "regression": "76277e2f3d5af643c4cc86981c31e482cf73eca333dff4cd4ca19559ebc1b100"
+  },
+  "location": {
+    "calls": 38,
+    "changed": 3,
+    "collisions": 9,
+    "flips": {
+      "0": 0,
+      "0.001": 140,
+      "0.01": 253,
+      "0.05": 749,
+      "0.1": 1080
+    },
+    "rows": 44
+  },
+  "native": {
+    "mismatches": 0,
+    "native_sha256": "09cbe5b93fbfd24102e071d888b356fdedee1c5c6d7883a6cf0730ca4a0d80fc",
+    "scans": 108208,
+    "snapshots": 230,
+    "unique": 225
+  },
+  "regression": {
+    "balanced": {
+      "first": {
+        "calls": 0,
+        "edits": 25,
+        "failed": [],
+        "failures": 15,
+        "passed": 10,
+        "preview_tests": 721,
+        "tasks": 10,
+        "tokens": 0,
+        "validation_transitions": 4352
+      },
+      "individual": {
+        "calls": 22,
+        "edits": 30,
+        "failed": [],
+        "failures": 20,
+        "passed": 10,
+        "preview_tests": 723,
+        "tasks": 10,
+        "tokens": 4631,
+        "validation_transitions": 6160
+      },
+      "joint": {
+        "calls": 22,
+        "edits": 24,
+        "failed": [],
+        "failures": 14,
+        "passed": 10,
+        "preview_tests": 657,
+        "tasks": 10,
+        "tokens": 4836,
+        "validation_transitions": 4288
+      },
+      "no-preview": {
+        "calls": 208,
+        "edits": 41,
+        "failed": [
+          "logic-route",
+          "vote-majority"
+        ],
+        "failures": 33,
+        "passed": 8,
+        "preview_tests": 0,
+        "tasks": 10,
+        "tokens": 44598,
+        "validation_transitions": 6120
+      }
+    },
+    "long": {
+      "first": {
+        "calls": 0,
+        "edits": 82,
+        "failed": [
+          "logic-route",
+          "vote-majority"
+        ],
+        "failures": 74,
+        "passed": 8,
+        "preview_tests": 0,
+        "tasks": 10,
+        "tokens": 0,
+        "validation_transitions": 35904
+      },
+      "model": {
+        "calls": 207,
+        "edits": 71,
+        "failed": [
+          "vote-majority"
+        ],
+        "failures": 62,
+        "passed": 9,
+        "preview_tests": 0,
+        "tasks": 10,
+        "tokens": 48884,
+        "validation_transitions": 26556
+      }
+    },
+    "refit": {
+      "first": {
+        "calls": 0,
+        "edits": 29,
+        "failed": [
+          "vote-majority"
+        ],
+        "failures": 20,
+        "passed": 9,
+        "preview_tests": 745,
+        "tasks": 10,
+        "tokens": 0,
+        "validation_transitions": 5288
+      },
+      "individual": {
+        "calls": 54,
+        "edits": 50,
+        "failed": [
+          "garage-remote",
+          "logic-route",
+          "station-green"
+        ],
+        "failures": 43,
+        "passed": 7,
+        "preview_tests": 1337,
+        "tasks": 10,
+        "tokens": 10839,
+        "validation_transitions": 19640
+      },
+      "joint": {
+        "calls": 26,
+        "edits": 29,
+        "failed": [
+          "vote-majority"
+        ],
+        "failures": 20,
+        "passed": 9,
+        "preview_tests": 745,
+        "tasks": 10,
+        "tokens": 5795,
+        "validation_transitions": 5296
+      },
+      "no-preview": {
+        "calls": 193,
+        "edits": 39,
+        "failed": [
+          "logic-route",
+          "vote-majority"
+        ],
+        "failures": 31,
+        "passed": 8,
+        "preview_tests": 0,
+        "tasks": 10,
+        "tokens": 40992,
+        "validation_transitions": 6672
+      }
+    },
+    "without-neighbors": {
+      "first": {
+        "calls": 0,
+        "edits": 56,
+        "failed": [
+          "garage-remote",
+          "logic-route",
+          "station-green",
+          "vote-majority"
+        ],
+        "failures": 50,
+        "passed": 6,
+        "preview_tests": 0,
+        "tasks": 10,
+        "tokens": 0,
+        "validation_transitions": 19792
+      },
+      "model": {
+        "calls": 170,
+        "edits": 56,
+        "failed": [
+          "garage-remote",
+          "logic-route",
+          "station-green",
+          "vote-majority"
+        ],
+        "failures": 50,
+        "passed": 6,
+        "preview_tests": 0,
+        "tasks": 10,
+        "tokens": 37761,
+        "validation_transitions": 20428
+      }
+    }
+  },
+  "training_reference": {
+    "correct": 71,
+    "eligible": 35,
+    "groups": 44,
+    "loss": 0.7460426,
+    "n": 174,
+    "positive": 68,
+    "saturated": null,
+    "top1": 25
+  }
+}
