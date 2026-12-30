@@ -1,0 +1,33 @@
+{
+  "clone_clean": true,
+  "clone_python": "3.12.14",
+  "command": "python3 -B -S -m scripts.verify_local",
+  "commit": "a6a579c77caf07672d0246282b4fbf040765fcdf",
+  "equal_except_python": true,
+  "git_apply": {
+    "applied": 728,
+    "blind": 110,
+    "failed": 577,
+    "regression": 618
+  },
+  "host_python": "3.14.8",
+  "model_repeats": {
+    "24-balanced/joint": {
+      "identical_files": 61,
+      "manifest_sha256": "bb83d1ade272d19454cd03c27a55d7d759171dfe2764615034e6f35cd694624e"
+    },
+    "28-interaction/paired/joint": {
+      "identical_files": 55,
+      "manifest_sha256": "e2a397b884a8247da4cce02110921ec78eaf4e421612d0106b86a9b86ab937dd"
+    }
+  },
+  "rerun_native_identical": [
+    "bodies.json",
+    "build.json",
+    "cases.st",
+    "rounds.json",
+    "summary.json",
+    "vectors.bin.gz"
+  ],
+  "sha256": "acf44ecc25ae665dc068ca024ecc22c6827ca7d69b42d988b428f72e2a144373"
+}
