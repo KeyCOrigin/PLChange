@@ -1,0 +1,83 @@
+"""One-token tool policy. Import ML libraries only when running local inference."""
+import hashlib
+import math
+import string
+
+from .lab import options
+from .logic import equal
+from .workspace import dump, sha
+
+MODEL = "Qwen/Qwen2.5-0.5B-Instruct"
+REV = "7ae557604adf67be50417f59c2c2f167def9a775"
+WEIGHTS = "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+
+
+def menu(job, log, remaining, protocol):
+    if protocol != "open":
+        raise ValueError("Unknown policy protocol")
+    actions = options(log)
+    choices = dict(zip(string.ascii_uppercase, actions.values()))
+    labels = "\n".join(f"{key}. {text}" for key, text in zip(choices, actions))
+    prompt = (
+        "You are reviewing a PLC program update. Choose your next action. "
+        "A final report requires evidence. Inspect removed coils first, then check cold start. "
+        "If any internal coil was removed, submit rejected. Otherwise search for a difference. "
+        "If search gives a prefix and suffix, simulate them before submitting risk. "
+        "If search is closed without a difference, submit preserved. If search is incomplete, "
+        "increase depth. Budget includes submission.\n"
+        f"Program: {dump(job)}\nObservations: {dump(log)}\nRemaining: {remaining}\n"
+        f"{labels}\nRespond only with the letter of your next action."
+    )
+    return prompt, choices
+
+
+def verify_decision(job, log, remaining, config, event):
+    """Rebuild the menu and verify recorded selection, without claiming to rerun inference."""
+    prompt, choices = menu(job, log, remaining, config["protocol"])
+    d = event["decision"]
+    logits = d["logits"]
+    if (d["prompt_sha256"] != sha(prompt.encode()) or set(logits) != set(choices)
+            or not all(type(v) in (int, float) and math.isfinite(v) for v in logits.values())):
+        raise ValueError("Model context mismatch")
+    pick = max(choices, key=logits.get)
+    if pick != d["selected"] or not equal(choices[pick], [event["tool"], event["args"]]):
+        raise ValueError("Action differs from recorded selection")
+
+
+class LocalModel:
+    def __init__(self, folder, protocol):
+        import torch
+        import transformers
+        from transformers import AutoModelForCausalLM, AutoTokenizer
+
+        with (folder / "model.safetensors").open("rb") as stream:
+            digest = hashlib.file_digest(stream, "sha256").hexdigest()
+        if digest != WEIGHTS:
+            raise ValueError(f"Expected {MODEL} weights at {REV}")
+        torch.set_num_threads(4)
+        self.tokenizer = AutoTokenizer.from_pretrained(folder, local_files_only=True)
+        self.model = AutoModelForCausalLM.from_pretrained(
+            folder, local_files_only=True, dtype=torch.float32,
+            attn_implementation="sdpa", use_safetensors=True).eval()
+        self.config = dict(kind="model", name=MODEL, revision=REV, weights=digest, protocol=protocol,
+                           transformers=transformers.__version__, torch=str(torch.__version__),
+                           decoding="argmax over offered action letters; one forward pass per step",
+                           device="cpu", dtype="float32", threads=4,
+                           assets={k: sha((folder / k).read_bytes()) for k in
+                                   ("config.json", "tokenizer.json", "tokenizer_config.json")})
+
+    def __call__(self, job, log, remaining):
+        import torch
+        prompt, choices = menu(job, log, remaining, self.config["protocol"])
+        messages = [{"role": "user", "content": prompt}]
+        inputs = self.tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True,
+                                                    return_tensors="pt", return_dict=True)
+        with torch.inference_mode():
+            scores = self.model(**inputs, use_cache=False, logits_to_keep=1).logits[0, -1]
+        logits = {}
+        for letter in choices:
+            token, = self.tokenizer.encode(letter, add_special_tokens=False)
+            logits[letter] = float(scores[token])
+        chosen = max(logits, key=logits.get)
+        return (*choices[chosen], dict(selected=chosen, logits=logits, prompt_sha256=sha(prompt.encode()),
+                                       input_tokens=inputs["input_ids"].shape[-1]))
