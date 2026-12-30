@@ -2,6 +2,8 @@
 
 [English](README.md) · 简体中文
 
+本分支新增了离线 Agent 评测工具。见[课题 8.1 方案](docs/track81-plan.zh-CN.md)、[复现步骤](docs/track81-replay.zh-CN.md)和[本地验证报告](evidence/README.md)。在仓库根目录运行 `python3 -B -m scripts.verify_local` 可无模型复核。下文的零样本实验和 Agent 实验分开统计。
+
 PLChange 研究梯形图程序在线更新后，原有运行状态会不会引起输出变化。仓库提供**完整的 [PLChange-Bench v1.0 数据包](PLChange-Exp5D.zip)** 和 Qwen3-VL-8B-Instruct 本地零样本评测脚本。压缩包包含输入、答案、反例、来源索引、重建代码及前期实验归档。模型权重和本轮模型预测均不在仓库中。
 
 ## 评测范围

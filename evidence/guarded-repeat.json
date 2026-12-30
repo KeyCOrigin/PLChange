@@ -1,0 +1,11 @@
+{
+  "protocol": "guarded",
+  "runs": 2,
+  "procedure": "rerun local inference from all 24 dev packages then export both bundles",
+  "episodes_per_run": 24,
+  "identical": true,
+  "sha256": [
+    "b1271c6eaf7db6759de8137329650224ae09fda896639af4c07be3ccc49a8e57",
+    "b1271c6eaf7db6759de8137329650224ae09fda896639af4c07be3ccc49a8e57"
+  ]
+}

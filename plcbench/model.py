@@ -10,6 +10,11 @@ from .workspace import dump, sha
 MODEL = "Qwen/Qwen2.5-0.5B-Instruct"
 REV = "7ae557604adf67be50417f59c2c2f167def9a775"
 WEIGHTS = "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+ASSETS = {
+    "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+}
 PROTOCOLS = ("open", "guarded", "rotated", "words", "words-rotated")
 
 
@@ -77,19 +82,20 @@ class LocalModel:
 
         with (folder / "model.safetensors").open("rb") as stream:
             digest = hashlib.file_digest(stream, "sha256").hexdigest()
-        if digest != WEIGHTS:
-            raise ValueError(f"Expected {MODEL} weights at {REV}")
+        assets = {k: sha((folder / k).read_bytes()) for k in ASSETS}
+        if digest != WEIGHTS or assets != ASSETS:
+            raise ValueError(f"Expected {MODEL} weights and tokenizer at {REV}")
         torch.set_num_threads(4)
         self.tokenizer = AutoTokenizer.from_pretrained(folder, local_files_only=True)
         self.model = AutoModelForCausalLM.from_pretrained(
             folder, local_files_only=True, dtype=torch.float32,
             attn_implementation="sdpa", use_safetensors=True).eval()
+        unit = "tokens" if protocol.startswith("words") else "letters"
         self.config = dict(kind="model", name=MODEL, revision=REV, weights=digest, protocol=protocol,
                            transformers=transformers.__version__, torch=str(torch.__version__),
-                           decoding="argmax over offered action tokens; one forward pass per step",
+                           decoding=f"argmax over offered action {unit}; one forward pass per step",
                            device="cpu", dtype="float32", threads=4,
-                           assets={k: sha((folder / k).read_bytes()) for k in
-                                   ("config.json", "tokenizer.json", "tokenizer_config.json")})
+                           assets=assets)
 
     def __call__(self, job, log, remaining):
         import torch

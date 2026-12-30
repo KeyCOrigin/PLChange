@@ -2,6 +2,8 @@
 
 English · [简体中文](README.zh-CN.md)
 
+This branch adds an offline agent workspace for Boolean LD updates. Run `python3 -B -m scripts.verify_local` from this directory to check the archived trajectories and reports without model weights. See the [replay guide](docs/track81-replay.zh-CN.md) and [development results](evidence/README.md) in Chinese. The agent experiments are separate from the zero-shot evaluation below.
+
 Evaluate whether a PLC ladder logic change can alter observable behavior after an online update. This repository includes the **complete [PLChange-Bench v1.0 archive](PLChange-Exp5D.zip)** and a local zero-shot evaluation runner for Qwen3-VL-8B-Instruct. The archive contains inputs, gold labels, witnesses, source references, rebuild scripts and previous experiment artifacts. It does not include model weights or new model predictions.
 
 ## Coverage
