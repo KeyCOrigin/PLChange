@@ -1,0 +1,431 @@
+{
+  "events": [
+    {
+      "action": {},
+      "api": {
+        "answer_sha256": "bbfd10c7dcd03ba2331ffcd7fea1c4212536a627c7a041bef95d0cfeb0e6f8dc",
+        "charged": "6.846e-05",
+        "cost": 6.846e-05,
+        "finish": "stop",
+        "input": 306,
+        "invalid_json_or_schema": true,
+        "model": "qwen/qwen3.8-flash",
+        "ms": 1388,
+        "output": 48,
+        "provider": "Alibaba",
+        "request": "40c68d6a4537a6fe9f90b93169042f0ac7a03c734b712b86ddd65d196ff57abc"
+      },
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 1
+    },
+    {
+      "action": {},
+      "api": {
+        "answer_sha256": "7dd79aa99828b619b64e16bf03f8d595e559e387d41eb4bd8a7434e15f721b71",
+        "charged": "6.344e-05",
+        "cost": 6.344e-05,
+        "finish": "stop",
+        "input": 307,
+        "invalid_json_or_schema": true,
+        "model": "qwen/qwen3.8-flash",
+        "ms": 1349,
+        "output": 37,
+        "provider": "Alibaba",
+        "request": "5cb6f39464eae26b36dee64171f3d9fa9e6111ce2b61dd46e94b13b0067332b5"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 5,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 2
+    },
+    {
+      "action": {},
+      "api": {
+        "answer_sha256": "ba5b58670189f7447a11b0cf567423c38e6c12adf1f00e14b7b261bc4c9695ac",
+        "charged": "6.72e-05",
+        "cost": 6.72e-05,
+        "finish": "stop",
+        "input": 307,
+        "invalid_json_or_schema": true,
+        "model": "qwen/qwen3.8-flash",
+        "ms": 1555,
+        "output": 45,
+        "provider": "Alibaba",
+        "request": "e89730af0243edb5fdfd47e55a4390c64599d3839113d22475a4c44b92c438b6"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 4,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 3
+    },
+    {
+      "action": {},
+      "api": {
+        "answer_sha256": "181cb7af1f013b04598a8153027b8464a3a0fcf34609d2cc9aa42ff41b022aea",
+        "charged": "6.861e-05",
+        "cost": 6.861e-05,
+        "finish": "stop",
+        "input": 307,
+        "invalid_json_or_schema": true,
+        "model": "qwen/qwen3.8-flash",
+        "ms": 1668,
+        "output": 48,
+        "provider": "Alibaba",
+        "request": "a49328ee55cb68872efb4d6752327f154734ead6fa215fe4846aa2d281dad186"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 3,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 4
+    },
+    {
+      "action": {},
+      "api": {
+        "answer_sha256": "6c55895544f7a7ef730c79a53d351f6fe30646bd84f2b57c5d94f473afd1a866",
+        "charged": "6.861e-05",
+        "cost": 6.861e-05,
+        "finish": "stop",
+        "input": 307,
+        "invalid_json_or_schema": true,
+        "model": "qwen/qwen3.8-flash",
+        "ms": 1510,
+        "output": 48,
+        "provider": "Alibaba",
+        "request": "92d3db74e17912c3f0d3830def66714761ca992dd24009f6bf65513f9b7bab91"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 2,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 5
+    },
+    {
+      "action": {},
+      "api": {
+        "answer_sha256": "a64d43ec5dd5df73d3ff11ec0b5c66ae1c667e592f1afbcb3d9f7b0857626998",
+        "charged": "5.921e-05",
+        "cost": 5.921e-05,
+        "finish": "stop",
+        "input": 307,
+        "invalid_json_or_schema": true,
+        "model": "qwen/qwen3.8-flash",
+        "ms": 1214,
+        "output": 28,
+        "provider": "Alibaba",
+        "request": "38df9512b07ecd0bd68b44c119733c9d1694cbf34800048c155dd4d58b86cc15"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 1,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 6
+    }
+  ],
+  "feedback": true,
+  "id": "07c4a1deb274fbb1",
+  "policy": "qwen-tools",
+  "probes": 0,
+  "seed": 0,
+  "status": "budget",
+  "writes": 0
+}
