@@ -1,0 +1,48 @@
+{
+  "N": 80,
+  "overall_accuracy": 0.9375,
+  "binary": {
+    "N": 75,
+    "accuracy": 0.9333333333333333,
+    "positives": 9,
+    "TP": 4,
+    "FN": 5,
+    "precision": 1.0,
+    "recall": 0.4444444444444444,
+    "F1": 0.6153846153846154
+  },
+  "rejected_correct": 5,
+  "rejected_total": 5,
+  "by_origin": {
+    "augmented": {
+      "N": 8,
+      "accuracy": 1.0,
+      "positives": 2,
+      "TP": 2,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0
+    },
+    "public_derived": {
+      "N": 47,
+      "accuracy": 1.0,
+      "positives": 2,
+      "TP": 2,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0
+    },
+    "synthetic": {
+      "N": 20,
+      "accuracy": 0.75,
+      "positives": 5,
+      "TP": 0,
+      "FN": 5,
+      "precision": 0,
+      "recall": 0.0,
+      "F1": 0.0
+    }
+  }
+}
