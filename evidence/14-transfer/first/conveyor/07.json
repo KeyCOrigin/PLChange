@@ -1,0 +1,50 @@
+{
+  "action": {
+    "bind": "STARTUP_READY",
+    "site": "r7n1"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "pick": "A",
+    "prompt": "72882857e1399172f85a8a60de1142ed9b3848f242fe7d3ec9edd13dfe5566d7"
+  },
+  "parent_sha256": "80c5107c5f7f6862042925dbd6d5a8afeb1d426258d7e76c51e81e09d78d0564",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.\nFile: pous/programs/main.ld version 0. Contacts: {\"r7n1\":[\"FAULT_LATCHED\",\"default\"]}\nLast edit: {\"bind\":\"RESET_READY\",\"site\":\"r7n1\"}. Last failure: {\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}}\nBase failure: {\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}}\nAvailable edits: {\"A\":{\"bind\":\"STARTUP_READY\",\"site\":\"r7n1\"},\"B\":{\"bind\":\"START_BUTTON\",\"site\":\"r7n1\"},\"C\":{\"bind\":\"START_PULSE\",\"site\":\"r7n1\"},\"D\":{\"bind\":\"STOP_BUTTON\",\"site\":\"r7n1\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "FAULT_LIGHT": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "FAULT_DETECTED": false,
+          "RESET_BUTTON": false,
+          "START_BUTTON": false,
+          "STOP_BUTTON": false
+        }
+      ],
+      "retain": {
+        "FAULT_LATCHED": false
+      }
+    },
+    "mismatches": 688,
+    "passed": false,
+    "states": 86,
+    "transitions": 1376
+  },
+  "round": 7,
+  "sha256": "08680f48f770aad4b4eed160084e60515ae506c1d9bf2b98d8374530ef1f5286"
+}

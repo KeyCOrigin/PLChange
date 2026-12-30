@@ -1,0 +1,37 @@
+{
+  "action": {
+    "bind": "FAULT_DETECTED",
+    "site": "r7n1"
+  },
+  "base": 1,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "pick": "A",
+    "prompt": "367057ce78e7b9f85a79d35c35c127acc986a2b4fea7d5b28fc93a6f57bdab2c"
+  },
+  "parent_sha256": "7c55deccda7a58c7862a9fc132d1c918c61a5a34f6d8f0752b9eb170342b479c",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.\nFile: pous/programs/main.ld version 1. Contacts: {\"r7n1\":[\"FAULT_LATCHED\",\"negated\"]}\nLast edit: {\"bind\":\"STOP_BUTTON\",\"site\":\"r7n1\"}. Last failure: {\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}}\nBase failure: {\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":true}}\nAvailable edits: {\"A\":{\"bind\":\"FAULT_DETECTED\",\"site\":\"r7n1\"},\"B\":{\"bind\":\"MOTOR\",\"site\":\"r7n1\"},\"C\":{\"bind\":\"RESET_BUTTON\",\"site\":\"r7n1\"},\"D\":{\"bind\":\"RESET_PULSE\",\"site\":\"r7n1\"},\"E\":{\"bind\":\"RESET_READY\",\"site\":\"r7n1\"},\"F\":{\"bind\":\"STARTUP_READY\",\"site\":\"r7n1\"},\"G\":{\"bind\":\"START_BUTTON\",\"site\":\"r7n1\"},\"H\":{\"bind\":\"START_PULSE\",\"site\":\"r7n1\"},\"I\":{\"bind\":\"STOP_BUTTON\",\"site\":\"r7n1\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 86,
+    "transitions": 1376
+  },
+  "round": 11,
+  "sha256": "66f53ed53848738f2c489117da035ec595e60def087064c051ae057238c69039"
+}

@@ -1,0 +1,11 @@
+--- a/pous/programs/main.ld
++++ b/pous/programs/main.ld
+@@ -5399,7 +5399,7 @@
+             "numericId": "10133048",
+             "variable": {
+               "id": "",
+-              "name": "FAULT_LATCHED",
++              "name": "START_PULSE",
+               "type": {
+                 "definition": "base-type",
+                 "value": "BOOL"

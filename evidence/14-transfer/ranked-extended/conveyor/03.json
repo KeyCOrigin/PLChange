@@ -1,0 +1,209 @@
+{
+  "action": {
+    "bind": "RESET_BUTTON",
+    "site": "r7n1"
+  },
+  "base": 0,
+  "parent_sha256": "80c5107c5f7f6862042925dbd6d5a8afeb1d426258d7e76c51e81e09d78d0564",
+  "ranking": [
+    {
+      "action": {
+        "bind": "MOTOR",
+        "site": "r7n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 281,
+        "logits": {
+          "No": 22.98114013671875,
+          "Yes": 23.48346710205078
+        },
+        "pick": "Yes",
+        "prompt": "dfe1697eea834fddbc66448c7f2e9e6f8adae828b95ccc162035152371f45b22"
+      },
+      "margin": 0.5023269653320312,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.\nLast attempted change: {\"bind\":\"FAULT_DETECTED\",\"site\":\"r7n1\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}},\"passes\":false},{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":true}},\"passes\":true}]\nProposal for FAULT_LIGHT: change FAULT_LATCHED (default) to MOTOR (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "RESET_BUTTON",
+        "site": "r7n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 282,
+        "logits": {
+          "No": 23.00817108154297,
+          "Yes": 23.571889877319336
+        },
+        "pick": "Yes",
+        "prompt": "677d47b1e53f4774cb44ba093edf410fab220d04dbe6f25d609a96fa583eeb6b"
+      },
+      "margin": 0.5637187957763672,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.\nLast attempted change: {\"bind\":\"FAULT_DETECTED\",\"site\":\"r7n1\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}},\"passes\":false},{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":true}},\"passes\":true}]\nProposal for FAULT_LIGHT: change FAULT_LATCHED (default) to RESET_BUTTON (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "RESET_PULSE",
+        "site": "r7n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 283,
+        "logits": {
+          "No": 23.033226013183594,
+          "Yes": 23.512582778930664
+        },
+        "pick": "Yes",
+        "prompt": "2c124cb60e8cdd507c8ba3b968742435e3661b4d0039ca12bee1ebea5c6732f5"
+      },
+      "margin": 0.4793567657470703,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.\nLast attempted change: {\"bind\":\"FAULT_DETECTED\",\"site\":\"r7n1\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}},\"passes\":false},{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":true}},\"passes\":true}]\nProposal for FAULT_LIGHT: change FAULT_LATCHED (default) to RESET_PULSE (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "RESET_READY",
+        "site": "r7n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 282,
+        "logits": {
+          "No": 22.994781494140625,
+          "Yes": 23.51561737060547
+        },
+        "pick": "Yes",
+        "prompt": "85ff0a2679aaf7f94ed12a83d09e363a5d81a8776a71ff7b31808d70b25507b2"
+      },
+      "margin": 0.5208358764648438,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.\nLast attempted change: {\"bind\":\"FAULT_DETECTED\",\"site\":\"r7n1\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}},\"passes\":false},{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":true}},\"passes\":true}]\nProposal for FAULT_LIGHT: change FAULT_LATCHED (default) to RESET_READY (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "STARTUP_READY",
+        "site": "r7n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 283,
+        "logits": {
+          "No": 23.066659927368164,
+          "Yes": 23.477645874023438
+        },
+        "pick": "Yes",
+        "prompt": "828ccddc5cd77b74b8ce9410913993b1ab14cf7386ca13cdb97b4c7c32364e27"
+      },
+      "margin": 0.41098594665527344,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.\nLast attempted change: {\"bind\":\"FAULT_DETECTED\",\"site\":\"r7n1\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}},\"passes\":false},{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":true}},\"passes\":true}]\nProposal for FAULT_LIGHT: change FAULT_LATCHED (default) to STARTUP_READY (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "START_BUTTON",
+        "site": "r7n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 282,
+        "logits": {
+          "No": 23.08606719970703,
+          "Yes": 23.505474090576172
+        },
+        "pick": "Yes",
+        "prompt": "330bff4fbec3770ae6027fad81600b1ad077c39ac0076f54ffb8746a286aec3c"
+      },
+      "margin": 0.4194068908691406,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.\nLast attempted change: {\"bind\":\"FAULT_DETECTED\",\"site\":\"r7n1\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}},\"passes\":false},{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":true}},\"passes\":true}]\nProposal for FAULT_LIGHT: change FAULT_LATCHED (default) to START_BUTTON (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "START_PULSE",
+        "site": "r7n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 283,
+        "logits": {
+          "No": 23.09736442565918,
+          "Yes": 23.481367111206055
+        },
+        "pick": "Yes",
+        "prompt": "ac09cbf4e5ab4009585a971363168e6fdc63de2992cdffcd13019dc061b25759"
+      },
+      "margin": 0.384002685546875,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.\nLast attempted change: {\"bind\":\"FAULT_DETECTED\",\"site\":\"r7n1\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}},\"passes\":false},{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":true}},\"passes\":true}]\nProposal for FAULT_LIGHT: change FAULT_LATCHED (default) to START_PULSE (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "bind": "STOP_BUTTON",
+        "site": "r7n1"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 282,
+        "logits": {
+          "No": 23.08644676208496,
+          "Yes": 23.514236450195312
+        },
+        "pick": "Yes",
+        "prompt": "0f7643ffad770b74666aad380294bc9991d9f80df42a3b94bd21eefa9d6b2256"
+      },
+      "margin": 0.42778968811035156,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.\nLast attempted change: {\"bind\":\"FAULT_DETECTED\",\"site\":\"r7n1\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}},\"passes\":false},{\"example\":{\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":true}},\"passes\":true}]\nProposal for FAULT_LIGHT: change FAULT_LATCHED (default) to STOP_BUTTON (default).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "FAULT_LIGHT": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "FAULT_DETECTED": false,
+          "RESET_BUTTON": false,
+          "START_BUTTON": false,
+          "STOP_BUTTON": false
+        }
+      ],
+      "retain": {
+        "FAULT_LATCHED": false
+      }
+    },
+    "mismatches": 688,
+    "passed": false,
+    "states": 86,
+    "transitions": 1376
+  },
+  "round": 3,
+  "sha256": "cc38a9e56c438e1110a63603ad3eb7697f4dbb459e431d8eb87fb0cce14baa4d"
+}

@@ -1,0 +1,55 @@
+{
+  "action": {
+    "site": "r7n1",
+    "variant": "negated"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "pick": "A",
+    "prompt": "999a9fe5faf78e76f8fe4137884518501fc4422bc1abc0fcfbfca10aa510c3bd"
+  },
+  "parent_sha256": "80c5107c5f7f6862042925dbd6d5a8afeb1d426258d7e76c51e81e09d78d0564",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.\nFile: pous/programs/main.ld version 0. Contacts: {\"r7n1\":[\"FAULT_LATCHED\",\"default\"]}\nLast edit: null. Last failure: {\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}}\nBase failure: {\"delta\":{\"FAULT_LIGHT\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"FAULT_DETECTED\":false,\"RESET_BUTTON\":false,\"START_BUTTON\":false,\"STOP_BUTTON\":false}],\"retain\":{\"FAULT_LATCHED\":false}}\nAvailable edits: {\"A\":{\"site\":\"r7n1\",\"variant\":\"negated\"},\"B\":{\"bind\":\"FAULT_DETECTED\",\"site\":\"r7n1\"},\"C\":{\"bind\":\"MOTOR\",\"site\":\"r7n1\"},\"D\":{\"bind\":\"RESET_BUTTON\",\"site\":\"r7n1\"},\"E\":{\"bind\":\"RESET_PULSE\",\"site\":\"r7n1\"},\"F\":{\"bind\":\"RESET_READY\",\"site\":\"r7n1\"},\"G\":{\"bind\":\"STARTUP_READY\",\"site\":\"r7n1\"},\"H\":{\"bind\":\"START_BUTTON\",\"site\":\"r7n1\"},\"I\":{\"bind\":\"START_PULSE\",\"site\":\"r7n1\"},\"J\":{\"bind\":\"STOP_BUTTON\",\"site\":\"r7n1\"}}\nReply with the letter.",
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "FAULT_LIGHT": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "FAULT_DETECTED": false,
+          "RESET_BUTTON": false,
+          "START_BUTTON": false,
+          "STOP_BUTTON": false
+        }
+      ],
+      "retain": {
+        "FAULT_LATCHED": true
+      }
+    },
+    "mismatches": 344,
+    "passed": false,
+    "states": 86,
+    "transitions": 1376
+  },
+  "round": 1,
+  "sha256": "7c55deccda7a58c7862a9fc132d1c918c61a5a34f6d8f0752b9eb170342b479c"
+}
