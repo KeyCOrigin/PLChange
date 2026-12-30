@@ -2,6 +2,10 @@
 
 English · [简体中文](README.zh-CN.md)
 
+[PLCopen workbench and experiments 30–37](evidence/37-review/README.md) · [Reproduction guide](docs/workbench.zh-CN.md) · [Successful and failed XML edits](evidence/37-review/rework.zip)
+
+The development set contains 168 scoped Boolean editing tasks. In a separate six-task cross-repository evaluation, Qwen and DeepSeek each passed four tasks. A deterministic policy passed all six. Run `python3 -B -m scripts.verify_workbench` for offline replay without model weights or API credentials.
+
 [Frozen cross-repository evaluation](evidence/29-review/README.md) covers five projects in three new repositories. The first run passed 6/10 tasks. After changes to editing and search, regression passed 10/10 on those same tasks. [Reproduction guide](docs/research-transfer.zh-CN.md)
 
 [OpenPLC editing experiments](evidence/18-delivery/README.md) include three project packages, failed edits and native scan traces. Run `python3 -B -S -m scripts.export_openplc` for offline verification. [Reproduction guide in Chinese](docs/openplc-edit.zh-CN.md)

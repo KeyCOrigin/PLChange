@@ -1,0 +1,88 @@
+Checking verify_local
+test_budget (test_adaptive.AdaptiveTest.test_budget) ... ok
+test_command (test_adaptive.AdaptiveTest.test_command) ... ok
+test_observers (test_adaptive.AdaptiveTest.test_observers) ... ok
+test_switch (test_adaptive.AdaptiveTest.test_switch) ... ok
+test_agent_decision_replay (test_discovery.DiscoveryTests.test_agent_decision_replay) ... ok
+test_delay_backtrack_extend_and_stop (test_discovery.DiscoveryTests.test_delay_backtrack_extend_and_stop) ... ok
+test_experiment_replay_checks_feedback_even_with_new_hashes (test_discovery.DiscoveryTests.test_experiment_replay_checks_feedback_even_with_new_hashes) ... ok
+test_multiple_history_scans (test_discovery.DiscoveryTests.test_multiple_history_scans) ... ok
+test_new_state_and_coil_removal (test_discovery.DiscoveryTests.test_new_state_and_coil_removal) ... ok
+test_policy_can_choose_different_branches (test_discovery.DiscoveryTests.test_policy_can_choose_different_branches) ... ok
+test_delivery_rejects_a_changed_file (test_ldagent.FileAgent.test_delivery_rejects_a_changed_file) ... ok
+test_failed_candidate_replay_and_success_only_export (test_ldagent.FileAgent.test_failed_candidate_replay_and_success_only_export) ... ok
+test_feedback_chooses_earlier_parent_and_records_regression (test_ldagent.FileAgent.test_feedback_chooses_earlier_parent_and_records_regression) ... ok
+test_probe_retains_fix_for_both_retained_seeds (test_ldagent.FileAgent.test_probe_retains_fix_for_both_retained_seeds) ... ok
+test_recompute_feedback_and_patch_after_rehash (test_ldagent.FileAgent.test_recompute_feedback_and_patch_after_rehash) ... ok
+test_replay_scores_instead_of_trusting_winner (test_ldagent.FileAgent.test_replay_scores_instead_of_trusting_winner) ... ok
+test_save_previous_failure_when_next_action_is_interrupted (test_ldagent.FileAgent.test_save_previous_failure_when_next_action_is_interrupted) ... ok
+test_unsupported_schedule (test_mixer.Mixer.test_unsupported_schedule) ... ok
+test_workspace_swap_and_observations (test_mixer.Mixer.test_workspace_swap_and_observations) ... ok
+test_scan_order_and_tamper (test_native_openplc.NativeVectors.test_scan_order_and_tamper) ... ok
+test_can_pass_first_witness_but_fail_later (test_openplc.OpenPLC.test_can_pass_first_witness_but_fail_later) ... ok
+test_conveyor_edge_retain_reset_priority (test_openplc.OpenPLC.test_conveyor_edge_retain_reset_priority) ... ok
+test_latch_requires_memory_and_stop_dominates (test_openplc.OpenPLC.test_latch_requires_memory_and_stop_dominates) ... ok
+test_openplc_write_scope_and_reopen (test_openplc.OpenPLC.test_openplc_write_scope_and_reopen) ... ok
+test_pinned_originals_match_independent_scans (test_openplc.OpenPLC.test_pinned_originals_match_independent_scans) ... ok
+test_reject_broken_wire_unbound_and_duplicate_json (test_openplc.OpenPLC.test_reject_broken_wire_unbound_and_duplicate_json) ... ok
+test_reject_out_of_scope_contact_or_hidden_extra_file (test_openplc.OpenPLC.test_reject_out_of_scope_contact_or_hidden_extra_file) ... ok
+test_independent_xml_and_all_labels (test_plcbench.Bench.test_independent_xml_and_all_labels) ... ok
+test_invalid_materials (test_plcbench.Bench.test_invalid_materials) ... ok
+test_partial_alternate_incorrect (test_plcbench.Bench.test_partial_alternate_incorrect) ... ok
+test_reference_replay_and_tampering (test_plcbench.Bench.test_reference_replay_and_tampering) ... ok
+test_reset_and_integrity (test_plcbench.Bench.test_reset_and_integrity) ... ok
+test_timeout (test_plcbench.Bench.test_timeout) ... ok
+test_contracts_and_negative_controls (test_portable.PortableTest.test_contracts_and_negative_controls) ... ok
+test_invalid_rules (test_portable.PortableTest.test_invalid_rules) ... ok
+test_read_order (test_portable.PortableTest.test_read_order) ... ok
+test_reset_and_drift (test_portable.PortableTest.test_reset_and_drift) ... ok
+test_archived_model_evidence (test_records.Episodes.test_archived_model_evidence) ... ok
+test_guard_only_defers_submission (test_records.Episodes.test_guard_only_defers_submission) ... ok
+test_boolean_composition (test_repair.Repairs.test_boolean_composition) ... ok
+test_corrupt_or_cross_task_artifacts (test_repair.Repairs.test_corrupt_or_cross_task_artifacts) ... ok
+test_failed_attempts_not_exported (test_repair.Repairs.test_failed_attempts_not_exported) ... ok
+test_passes_seed_but_fails_another_history (test_repair.Repairs.test_passes_seed_but_fails_another_history) ... ok
+test_patches_only_modify_local_state (test_repair.Repairs.test_patches_only_modify_local_state) ... ok
+test_revision_and_negative_cases (test_repair.Repairs.test_revision_and_negative_cases) ... ok
+test_entity_rejected (test_slices.SlicesTest.test_entity_rejected) ... ok
+test_locality_and_negation (test_slices.SlicesTest.test_locality_and_negation) ... ok
+test_rebuild (test_slices.SlicesTest.test_rebuild) ... ok
+test_apply_simultaneous_bind_and_flip (test_transfer.Transfer.test_apply_simultaneous_bind_and_flip) ... ok
+test_probe_boundaries_and_escalation (test_transfer.Transfer.test_probe_boundaries_and_escalation) ... ok
+test_restricted_bytes_and_controls (test_transfer.Transfer.test_restricted_bytes_and_controls) ... ok
+test_seal_and_baselines (test_transfer.Transfer.test_seal_and_baselines) ... ok
+test_separate_training_and_clipping (test_transfer.Transfer.test_separate_training_and_clipping) ... ok
+test_tied_parents_choose_fewer_prior_attempts (test_transfer.Transfer.test_tied_parents_choose_fewer_prior_attempts) ... ok
+test_api_integrity (test_workbench.WorkbenchTest.test_api_integrity) ... ok
+test_group_separation (test_workbench.WorkbenchTest.test_group_separation) ... ok
+test_nested_and_standard (test_workbench.WorkbenchTest.test_nested_and_standard) ... ok
+test_task_directory_immutable (test_workbench.WorkbenchTest.test_task_directory_immutable) ... ok
+test_invalid_actions_bounded (test_xml_agent.AgentTest.test_invalid_actions_bounded) ... ok
+test_ledger (test_xml_agent.AgentTest.test_ledger) ... ok
+test_replay_and_visibility (test_xml_agent.AgentTest.test_replay_and_visibility) ... ok
+test_timeout_debits_reserve (test_xml_agent.AgentTest.test_timeout_debits_reserve) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 3.801s
+
+OK
+{"failures":{},"passed":104,"replayed":104,"status":{"passed":104},"steps":442,"total":104}
+Upstream 104 passed, 104 replayed
+Checking check_portable
+9 projects, 15 tasks, 34192 legacy comparisons
+Checking build_feeds
+Checking agent_xml evidence/32-agent
+Checking agent_xml evidence/33-compare/pilot
+Checking agent_xml evidence/33-compare/matched
+Checking agent_xml evidence/33-compare/local
+Checking agent_xml evidence/33-compare/single
+Checking probe_stress
+Checking switch_delay
+Checking failure_rank
+Checking sealed_xml
+Checking recover_xml
+Checking audit_model_runs
+{'experiment_calls': 418, 'smoke_requests': 4, 'smoke_ok': 2, 'experiment_usd': '0.02510879896', 'smoke_usd': '0.00000702', 'known_usd': '0.02511581896'}
+limit2-feedback {'tasks': 4, 'passed': 4, 'writes': 4, 'probes': 2, 'backtracks': 0, 'attempts': {'verified': 4, 'tested': 2}, 'calls': 0, 'input': 0, 'output': 0, 'ms': 0, 'cost': '0', 'unknown_cost': 0}
+limit2-feedback {'tasks': 4, 'passed': 4, 'writes': 4, 'probes': 2, 'backtracks': 0, 'attempts': {'verified': 4, 'tested': 2}, 'calls': 0, 'input': 0, 'output': 0, 'ms': 0, 'cost': '0', 'unknown_cost': 0}
+Offline replay passed.

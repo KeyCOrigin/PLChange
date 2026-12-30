@@ -2,7 +2,11 @@
 
 [English](README.md) · 简体中文
 
-[最新跨仓实验](evidence/29-review/README.md)先冻结策略，再对三个新仓库做首次评测。首测 6/10，改进后同题回归 10/10。包括[失败工程](evidence/27-results/blind-failures.zip)、[通过的工程](evidence/27-results/regression.zip)和[压力测试复核方法](docs/research-transfer.zh-CN.md)。
+[Exp30–37 实验报告](evidence/37-review/README.md) · [五步复现](docs/workbench.zh-CN.md) · [返工成功与失败的 XML 案例](evidence/37-review/rework.zip) · [开发计划](docs/roadmap.zh-CN.md)
+
+新增 168 个 PLCopen 局部编辑任务。在另行冻结的跨仓首测中，Qwen 和 DeepSeek 分别通过 4/6，规则组通过 6/6。运行 `python3 -B -m scripts.verify_workbench` 可离线复核，包含旧版评测和新实验，无需密钥或模型权重。
+
+[此前的整工程跨仓实验](evidence/29-review/README.md)先冻结策略，再对三个新仓库做首次评测。首测 6/10，改进后同题回归 10/10。包括[失败工程](evidence/27-results/blind-failures.zip)、[通过的工程](evidence/27-results/regression.zip)和[压力测试复核方法](docs/research-transfer.zh-CN.md)。
 
 新增[三个真实 OpenPLC 工程的离线编辑实验](evidence/18-delivery/README.md)。本地 Qwen 在副本中修改梯形图、接收反例并返工。运行 `python3 -B -S -m scripts.export_openplc` 可复核工程、失败记录和独立编译输出。[复现指南](docs/openplc-edit.zh-CN.md)
 
