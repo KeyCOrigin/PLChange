@@ -1,0 +1,117 @@
+{
+  "clean_checkout": true,
+  "command": "python3.12 -B -S -m scripts.verify_local",
+  "iteration_results": {
+    "08-literal": {
+      "after_revision": 4,
+      "checks": {
+        "new_failure": 19,
+        "verified": 4
+      },
+      "failed": [
+        "2b1b9a723b0d35a5",
+        "477f11210770faac",
+        "6b0763db6df85c41",
+        "a69538bff6ba13a2",
+        "bf6a1dec5bb73565",
+        "two-buffers",
+        "parity-cache"
+      ],
+      "first_try": 0,
+      "model_calls": 14,
+      "rounds": 23,
+      "status": {
+        "no-fitting-rule": 7,
+        "verified": 4
+      },
+      "tasks": 11
+    },
+    "09-boolean": {
+      "after_revision": 11,
+      "checks": {
+        "new_failure": 19,
+        "verified": 11
+      },
+      "failed": [],
+      "first_try": 0,
+      "model_calls": 23,
+      "rounds": 30,
+      "status": {
+        "verified": 11
+      },
+      "tasks": 11
+    },
+    "09-first": {
+      "after_revision": 11,
+      "checks": {
+        "new_failure": 21,
+        "verified": 11
+      },
+      "failed": [],
+      "first_try": 0,
+      "model_calls": 0,
+      "rounds": 32,
+      "status": {
+        "verified": 11
+      },
+      "tasks": 11
+    },
+    "agent": {
+      "checked_steps": 258,
+      "repairs": {
+        "after_revision": 11,
+        "checks": {
+          "new_failure": 19,
+          "verified": 11
+        },
+        "failed": [],
+        "first_try": 0,
+        "model_calls": 23,
+        "rounds": 30,
+        "status": {
+          "verified": 11
+        },
+        "tasks": 11
+      },
+      "risk_cases": 11,
+      "verified_end_to_end": 11
+    },
+    "boolean_exports": {
+      "reopened": 11,
+      "secondary": 11
+    },
+    "discovery": {
+      "blind": 306,
+      "feedback": 260,
+      "first": 266
+    }
+  },
+  "python": "3.12.14",
+  "reference": {
+    "failures": {},
+    "passed": 104,
+    "replayed": 104,
+    "status": {
+      "passed": 104
+    },
+    "steps": 442,
+    "total": 104
+  },
+  "results_identical": true,
+  "separate_model_repeat": {
+    "discovery": {
+      "canonical_full_sha256": "51dd4fd134ea6a4d8e551906ae76b408eb066989e04b5defc1912715f0debc60",
+      "canonical_single_sha256": "d603af2e25cca413c3b089376aa0132acee9eadc22b51d538d714f240e73d47f",
+      "id": "2b1b9a723b0d35a5",
+      "match_except_split": true
+    },
+    "repair": {
+      "canonical_full_sha256": "6a7b8efa07ffe24542db58e59a813a9242a3a7f3adf7ac3c71ed776be128efdb",
+      "canonical_single_sha256": "840c62394e30503b08b091eff52dd4f5d8133460ef5fe68d8fd22f09c4b12c82",
+      "id": "2b1b9a723b0d35a5",
+      "match_except_split": true
+    }
+  },
+  "source_commit": "f601d972cd0b68b27c2967cf39d5885b6273aad0",
+  "summary_sha256": "18d8084b1985e13d885b0585b29983379cafa058d190b98d9d7aa8ed21eae9d9"
+}
