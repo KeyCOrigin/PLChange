@@ -1,0 +1,54 @@
+{
+  "attempts": 155,
+  "episodes": 26,
+  "experiments": 17,
+  "failed_attempts": 138,
+  "native": {
+    "mismatches": 0,
+    "native_sha256": "9fa69c27bf9b27453ba3474e05dce973e91c3cb29f4ecb7beb1bf26227a80661",
+    "scans": 107032,
+    "snapshots": 181,
+    "unique": 35
+  },
+  "packages": {
+    "conveyor": {
+      "counterexample": null,
+      "edits": 2,
+      "failed": 1,
+      "ld_sha256": "66f53ed53848738f2c489117da035ec595e60def087064c051ae057238c69039",
+      "mismatches": 0,
+      "model_calls": 19,
+      "passed": true,
+      "run": "16-probe/transfer-model",
+      "states": 86,
+      "transitions": 1376,
+      "zip_sha256": "bdd87503cff7eb3642a5a5702476e3fe820e0ac8155c9446d646f20902755d77"
+    },
+    "latch": {
+      "counterexample": null,
+      "edits": 6,
+      "failed": 5,
+      "ld_sha256": "db6859587dd1fb6ffc91f2ba608fd6fc1ba3c350f3bc304df3a66487c3880bec",
+      "mismatches": 0,
+      "model_calls": 9,
+      "passed": true,
+      "run": "16-probe/development-model",
+      "states": 2,
+      "transitions": 8,
+      "zip_sha256": "ba3d50e5308f04525e60ce8715bc4cb346e99fe0f08a3a29a5563ff630c53cab"
+    },
+    "switches": {
+      "counterexample": null,
+      "edits": 7,
+      "failed": 6,
+      "ld_sha256": "b399bb4111b47d68f1a091a4b3c248abdae1fe7461aab498c65cdc4df3c8bbf2",
+      "mismatches": 0,
+      "model_calls": 14,
+      "passed": true,
+      "run": "16-probe/development-model",
+      "states": 2,
+      "transitions": 32,
+      "zip_sha256": "765e6a805c56bd8576c198c004653fa7c66820724b6fa23dd2a305a46973aacc"
+    }
+  }
+}

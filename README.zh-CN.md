@@ -2,7 +2,9 @@
 
 [English](README.md) · 简体中文
 
-最新实验让模型逐拍选择测试分支和输入，通过仿真反馈修改切换时的内部状态映射。见[反例与多轮修复实跑](evidence/10-agent/README.md)、[19 次失败尝试](evidence/10-agent/failures.json)和[复现说明](docs/agent-loop.zh-CN.md)。快速复核可运行 `python3 -B -m scripts.check_iterations`。
+新增[三个真实 OpenPLC 工程的离线编辑实验](evidence/18-delivery/README.md)。本地 Qwen 在副本中修改梯形图、接收反例并返工。运行 `python3 -B -S -m scripts.export_openplc` 可复核工程、失败记录和独立编译输出。[复现指南](docs/openplc-edit.zh-CN.md)
+
+此前实验让模型逐拍选择测试分支和输入，通过仿真反馈修改切换时的内部状态映射。见[反例与多轮修复实跑](evidence/10-agent/README.md)、[19 次失败尝试](evidence/10-agent/failures.json)和[复现说明](docs/agent-loop.zh-CN.md)。快速复核可运行 `python3 -B -m scripts.check_iterations`。
 
 本分支新增了离线 Agent 评测工具。见[课题 8.1 方案](docs/track81-plan.zh-CN.md)、[复现步骤](docs/track81-replay.zh-CN.md)和[本地验证报告](evidence/README.md)。在仓库根目录运行 `python3 -B -m scripts.verify_local` 可无模型复核。下文的零样本实验和 Agent 实验分开统计。
 

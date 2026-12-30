@@ -13,6 +13,7 @@ from plcbench.runs import replay
 from plcbench.workspace import ROOT, archived, create, materials, read
 from scripts.pair_decisions import compare
 from scripts.check_iterations import check as check_iterations
+from scripts.export_openplc import audit as audit_openplc
 from scripts.reproduce_upstream import check
 from scripts.swap_mixer import prepare
 
@@ -68,6 +69,7 @@ def main():
         summary["mixer"] = {p: replay(tmp / "mixer-task", evidence / "06-mixer" / p)
                             for p in ("reference", "agent")}
         summary["iterations"] = check_iterations()
+        summary["openplc"] = audit_openplc()
     print(json.dumps(summary, indent=2, sort_keys=True))
 
 

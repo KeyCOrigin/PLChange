@@ -84,3 +84,31 @@ class FileAgent(unittest.TestCase):
         self.assertEqual([sum(t["witnesses"]) for t in tests["results"]], [1, 1])
         self.assertEqual([sum(t["neighbors"]) for t in tests["results"]], [3, 5])
         self.assertEqual(rows[2]["result"]["transitions"], 1376)
+
+    def test_save_previous_failure_when_next_action_is_interrupted(self):
+        from unittest.mock import patch
+        from plcbench.ldagent import choose
+
+        calls = 0
+
+        def interrupt(*args):
+            nonlocal calls
+            calls += 1
+            if calls == 2:
+                raise InterruptedError("test interruption")
+            return choose(*args)
+
+        with patch("plcbench.ldagent.choose", interrupt):
+            with self.assertRaises(InterruptedError):
+                execute(self.run, self.options)
+        self.assertFalse(read(self.run / "latch/01.json")["result"]["passed"])
+        self.assertTrue((self.run / "latch/01.patch").is_file())
+        self.assertFalse((self.run / "summary.json").exists())
+
+    def test_delivery_rejects_a_changed_file(self):
+        from scripts.export_openplc import archive
+
+        package = self.path / "test.zip"
+        archive(package, {"project/pous/programs/main.ld": b"original"}, True)
+        with self.assertRaises(ValueError):
+            archive(package, {"project/pous/programs/main.ld": b"modified"}, False)

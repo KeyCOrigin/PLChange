@@ -139,7 +139,7 @@ def evaluate(project, graph, examples):
     return result, previous
 
 
-def episode(project, work, options, model, recorded=None):
+def episode(project, work, options, model, recorded=None, checkpoint=None):
     """Restore the chosen parent, edit the physical LD, then score only the reopened file."""
     shutil.copytree(project.src, work)
     initial = project.reopen(work)
@@ -148,6 +148,8 @@ def episode(project, work, options, model, recorded=None):
     examples = []
     result, _ = evaluate(project, initial, examples)
     history = [dict(round=0, action=None, sha256=sha(project.original), result=result)]
+    if checkpoint:
+        checkpoint(history[-1], initial)
     decisions = Decisions(options["policy"], model, recorded)
     reason = "budget"
     for i in range(1, options["budget"] + 1):
@@ -173,6 +175,8 @@ def episode(project, work, options, model, recorded=None):
         history.append(dict(round=i, base=base, parent_sha256=history[base]["sha256"],
                             **detail, action=action,
                             sha256=sha(raw), regressions=previous, result=result))
+        if checkpoint:
+            checkpoint(history[-1], graph)
         if result["passed"]:
             reason = "verified"
             break
@@ -224,23 +228,26 @@ def execute(folder, options, model=None, replay=False, export=None):
         else:
             sub.mkdir()
             recorded = None
+        def checkpoint(row, graph):
+            stem = f"{row['round']:02d}"
+            write(sub / (stem + ".json"), row)
+            if row["round"]:
+                diff = patch(project.original, graph.render()).encode()
+                (sub / (stem + ".patch")).write_bytes(diff)
+
         with TemporaryDirectory() as tmp:
             rows, versions, summary[name] = episode(project, Path(tmp)/"project", options,
-                                                    model, recorded)
+                                                    model, recorded, None if replay else checkpoint)
         if replay and not equal(rows, saved):
             raise ValueError(f"Replay diverged in {name}")
         for row, graph in zip(rows, versions, strict=True):
             stem = f"{row['round']:02d}"
             expected.add(f"{name}/{stem}.json")
-            if not replay:
-                write(sub / (stem + ".json"), row)
             if row["round"]:
                 diff = patch(project.original, graph.render()).encode()
                 expected.add(f"{name}/{stem}.patch")
                 location = sub / (stem + ".patch")
-                if not replay:
-                    location.write_bytes(diff)
-                elif location.read_bytes() != diff:
+                if location.read_bytes() != diff:
                     raise ValueError("Changed candidate diff")
         if export is not None:
             export[name] = (project, versions)

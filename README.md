@@ -2,6 +2,8 @@
 
 English · [简体中文](README.zh-CN.md)
 
+[OpenPLC editing experiments](evidence/18-delivery/README.md) include three project packages, failed edits and native scan traces. Run `python3 -B -S -m scripts.export_openplc` for offline verification. [Reproduction guide in Chinese](docs/openplc-edit.zh-CN.md)
+
 The [interactive experiments](evidence/10-agent/README.md) include stepwise witness generation, counterexample-guided state migration repairs and negative cases. Run `python3 -B -m scripts.check_iterations` for offline replay and independent checks. Mappings are for the simulator only.
 
 This branch adds an offline agent workspace for Boolean LD updates. Run `python3 -B -m scripts.verify_local` from this directory to check the archived trajectories and reports without model weights. See the [replay guide](docs/track81-replay.zh-CN.md) and [development results](evidence/README.md) in Chinese. The agent experiments are separate from the zero-shot evaluation below.
