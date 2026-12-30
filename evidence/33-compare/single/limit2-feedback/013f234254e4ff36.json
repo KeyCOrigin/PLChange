@@ -1,0 +1,258 @@
+{
+  "events": [
+    {
+      "action": {
+        "probe": [
+          "01000"
+        ]
+      },
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            3,
+            2,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            0
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ],
+          [
+            4,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "00001",
+            0
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 5,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "01000",
+          0
+        ]
+      ],
+      "status": "tested",
+      "turn": 1
+    },
+    {
+      "action": {
+        "probe": [
+          "10000"
+        ]
+      },
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            3,
+            2,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            0
+          ]
+        ],
+        "probes_left": 5,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ],
+          [
+            4,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "00001",
+            0
+          ],
+          [
+            "01000",
+            0
+          ]
+        ],
+        "turns_left": 5,
+        "versions": [
+          []
+        ],
+        "width": 5,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "10000",
+          1
+        ]
+      ],
+      "status": "tested",
+      "turn": 2
+    },
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          0,
+          4
+        ]
+      },
+      "mismatches": 0,
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            3,
+            2,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            0
+          ]
+        ],
+        "probes_left": 4,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ],
+          [
+            4,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "00001",
+            0
+          ],
+          [
+            "01000",
+            0
+          ],
+          [
+            "10000",
+            1
+          ]
+        ],
+        "turns_left": 4,
+        "versions": [
+          []
+        ],
+        "width": 5,
+        "writes_left": 4
+      },
+      "outputs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "99ae859254ea27b078efd9ab1c3530140f46fece21875a539ac343c61ced789b",
+      "sites": [
+        0,
+        4
+      ],
+      "status": "verified",
+      "turn": 3,
+      "version": 1
+    }
+  ],
+  "feedback": true,
+  "id": "013f234254e4ff36",
+  "policy": "limit2",
+  "probes": 2,
+  "seed": 0,
+  "status": "verified",
+  "writes": 1
+}

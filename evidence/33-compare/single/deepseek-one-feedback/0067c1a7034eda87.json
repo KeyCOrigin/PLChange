@@ -1,0 +1,415 @@
+{
+  "events": [
+    {
+      "action": {
+        "probe": [
+          "01",
+          "10",
+          "11"
+        ]
+      },
+      "api": {
+        "answer_sha256": "1194fa018472a1f0415e973f6b3481d59a801f4b770fd3ad2f8d4da6245def83",
+        "charged": "4.621e-05",
+        "cost": 4.621e-05,
+        "finish": "stop",
+        "input": 301,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "ms": 1008,
+        "output": 12,
+        "provider": "CoreWeave",
+        "request": "0d700ff9003d244c73af8566da64b63d3b5f8db68d68cd31360fab1909ba5868"
+      },
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            0,
+            1
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "00",
+            1
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 2,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "01",
+          0
+        ],
+        [
+          "10",
+          0
+        ],
+        [
+          "11",
+          0
+        ]
+      ],
+      "status": "tested",
+      "turn": 1
+    },
+    {
+      "action": {
+        "probe": [
+          "01",
+          "10",
+          "11"
+        ]
+      },
+      "api": {
+        "answer_sha256": "1194fa018472a1f0415e973f6b3481d59a801f4b770fd3ad2f8d4da6245def83",
+        "charged": "5.7208e-05",
+        "cost": 5.7208e-05,
+        "finish": "stop",
+        "input": 320,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "ms": 664,
+        "output": 12,
+        "provider": "Wafer",
+        "request": "753bc98bbf596a15b6c4b48256f3a24b75293bc7024f82793ea90de508552c75"
+      },
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            0,
+            1
+          ]
+        ],
+        "probes_left": 3,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "00",
+            1
+          ],
+          [
+            "01",
+            0
+          ],
+          [
+            "10",
+            0
+          ],
+          [
+            "11",
+            0
+          ]
+        ],
+        "turns_left": 5,
+        "versions": [
+          []
+        ],
+        "width": 2,
+        "writes_left": 4
+      },
+      "status": "invalid_probe",
+      "turn": 2
+    },
+    {
+      "action": {
+        "probe": [
+          "01",
+          "10",
+          "11"
+        ]
+      },
+      "api": {
+        "answer_sha256": "1194fa018472a1f0415e973f6b3481d59a801f4b770fd3ad2f8d4da6245def83",
+        "charged": "5.055e-05",
+        "cost": 5.055e-05,
+        "finish": "stop",
+        "input": 321,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "ms": 1503,
+        "output": 12,
+        "provider": "Relace",
+        "request": "71ba95d845a73d7c68c25b9b451f0ffbe3e2193bbdc09c60119f0dcb6df612bc"
+      },
+      "observation": {
+        "last": "invalid_probe",
+        "paths": [
+          [
+            0,
+            1
+          ]
+        ],
+        "probes_left": 3,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "00",
+            1
+          ],
+          [
+            "01",
+            0
+          ],
+          [
+            "10",
+            0
+          ],
+          [
+            "11",
+            0
+          ]
+        ],
+        "turns_left": 4,
+        "versions": [
+          []
+        ],
+        "width": 2,
+        "writes_left": 4
+      },
+      "status": "invalid_probe",
+      "turn": 3
+    },
+    {
+      "action": {
+        "probe": [
+          "00",
+          "01",
+          "10"
+        ]
+      },
+      "api": {
+        "answer_sha256": "cd204e866a0a50158a0772dc2cd1fb1d0aaa651fe214ae6b2e4f3a9d9dba8deb",
+        "charged": "4.881e-05",
+        "cost": 4.881e-05,
+        "finish": "stop",
+        "input": 321,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "ms": 815,
+        "output": 12,
+        "provider": "CoreWeave",
+        "request": "33719c8789ee877068617184ab75ee47e8d8c54b48396a87160f0560f1ad251b"
+      },
+      "observation": {
+        "last": "invalid_probe",
+        "paths": [
+          [
+            0,
+            1
+          ]
+        ],
+        "probes_left": 3,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "00",
+            1
+          ],
+          [
+            "01",
+            0
+          ],
+          [
+            "10",
+            0
+          ],
+          [
+            "11",
+            0
+          ]
+        ],
+        "turns_left": 3,
+        "versions": [
+          []
+        ],
+        "width": 2,
+        "writes_left": 4
+      },
+      "status": "invalid_probe",
+      "turn": 4
+    },
+    {
+      "action": {
+        "probe": [
+          "01",
+          "10",
+          "11"
+        ]
+      },
+      "api": {
+        "answer_sha256": "1194fa018472a1f0415e973f6b3481d59a801f4b770fd3ad2f8d4da6245def83",
+        "charged": "6.5835e-05",
+        "cost": 6.5835e-05,
+        "finish": "stop",
+        "input": 297,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "ms": 884,
+        "output": 12,
+        "provider": "Cohere",
+        "request": "32515a1e97a4f8beb5dbd00683fb5a8dc6dfcff4c92ddf2262d395495422c117"
+      },
+      "observation": {
+        "last": "invalid_probe",
+        "paths": [
+          [
+            0,
+            1
+          ]
+        ],
+        "probes_left": 3,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "00",
+            1
+          ],
+          [
+            "01",
+            0
+          ],
+          [
+            "10",
+            0
+          ],
+          [
+            "11",
+            0
+          ]
+        ],
+        "turns_left": 2,
+        "versions": [
+          []
+        ],
+        "width": 2,
+        "writes_left": 4
+      },
+      "status": "invalid_probe",
+      "turn": 5
+    },
+    {
+      "action": {
+        "probe": [
+          "01",
+          "10",
+          "11"
+        ]
+      },
+      "api": {
+        "answer_sha256": "1194fa018472a1f0415e973f6b3481d59a801f4b770fd3ad2f8d4da6245def83",
+        "charged": "3.7791e-05",
+        "cost": 3.7791e-05,
+        "finish": "stop",
+        "input": 297,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "ms": 951,
+        "output": 12,
+        "provider": "InferenceNet",
+        "request": "c12c2e40f956728a59db76f885eb49aebc4b4c2918e445e71de26845eff4138b"
+      },
+      "observation": {
+        "last": "invalid_probe",
+        "paths": [
+          [
+            0,
+            1
+          ]
+        ],
+        "probes_left": 3,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "00",
+            1
+          ],
+          [
+            "01",
+            0
+          ],
+          [
+            "10",
+            0
+          ],
+          [
+            "11",
+            0
+          ]
+        ],
+        "turns_left": 1,
+        "versions": [
+          []
+        ],
+        "width": 2,
+        "writes_left": 4
+      },
+      "status": "invalid_probe",
+      "turn": 6
+    }
+  ],
+  "feedback": true,
+  "id": "0067c1a7034eda87",
+  "policy": "deepseek-one",
+  "probes": 3,
+  "seed": 0,
+  "status": "budget",
+  "writes": 0
+}

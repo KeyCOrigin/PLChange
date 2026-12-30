@@ -1,0 +1,58 @@
+{
+  "deepseek-one-feedback": {
+    "attempts": {
+      "duplicate_version": 1,
+      "failed": 2,
+      "invalid_probe": 17,
+      "tested": 11,
+      "verified": 4
+    },
+    "backtracks": 1,
+    "calls": 35,
+    "cost": "0.001906722",
+    "input": 12975,
+    "ms": 46995,
+    "output": 453,
+    "passed": 4,
+    "probes": 32,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 6
+  },
+  "limit2-feedback": {
+    "attempts": {
+      "tested": 6,
+      "verified": 6
+    },
+    "backtracks": 0,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 6,
+    "probes": 6,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 6
+  },
+  "qwen-one-feedback": {
+    "attempts": {
+      "failed": 1,
+      "invalid_probe": 5,
+      "tested": 4,
+      "verified": 5
+    },
+    "backtracks": 0,
+    "calls": 15,
+    "cost": "0.00100016",
+    "input": 5875,
+    "ms": 23363,
+    "output": 253,
+    "passed": 5,
+    "probes": 9,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 6
+  }
+}
