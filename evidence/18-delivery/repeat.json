@@ -1,0 +1,25 @@
+{
+  "clean_clone": true,
+  "command": "python3 -B -S -m scripts.verify_local",
+  "git_apply_matching_sha256": 155,
+  "native_rebuild_identical_files": [
+    "bodies.json",
+    "build.json",
+    "cases.st",
+    "rounds.json",
+    "summary.json",
+    "vectors.bin.gz"
+  ],
+  "report_sha256": "0e2355495fd7d48ae7ed70466f75256f08974506c683c64ad37c3be021b96069",
+  "same_machine_model_repeat": {
+    "development": {
+      "identical_files": 31,
+      "manifest_sha256": "8766b9567b919deb81e10ff08c459be8a67c1c79e0d272be7c9237e4c003d84d"
+    },
+    "transfer": {
+      "identical_files": 8,
+      "manifest_sha256": "747119f23fa2e12480579eb8408a9173765cdbba4eca988cc50fd2c883be77b9"
+    }
+  },
+  "verified_commit": "e0189ff0c83b5577b1b30d7c7137f4adf2a6483c"
+}

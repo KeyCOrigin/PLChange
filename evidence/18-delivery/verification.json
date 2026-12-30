@@ -1,0 +1,834 @@
+{
+  "architecture": "arm64",
+  "calibration": [
+    {
+      "case": "recorded",
+      "checks": {
+        "evidence": true,
+        "expected": "risk",
+        "points": 3,
+        "status": "passed",
+        "supported": true,
+        "verdict": true,
+        "verification": {
+          "checked": 2561,
+          "closed": false,
+          "depth": 6,
+          "prefix": [
+            1
+          ],
+          "suffix": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "report": {
+        "evidence": {
+          "first": {
+            "outputs": {
+              "X": [
+                1,
+                0
+              ]
+            },
+            "scan": 6
+          },
+          "prefix": [
+            1
+          ],
+          "rows": [
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 1,
+              "switched": [
+                "U"
+              ]
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 2,
+              "switched": [
+                "T"
+              ]
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 3,
+              "switched": [
+                "S"
+              ]
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 4,
+              "switched": [
+                "Q"
+              ]
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 5,
+              "switched": [
+                "P"
+              ]
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 6,
+              "switched": [
+                "X"
+              ]
+            }
+          ],
+          "suffix": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "verdict": "risk"
+      }
+    },
+    {
+      "case": "other_inputs",
+      "checks": {
+        "evidence": true,
+        "expected": "risk",
+        "points": 3,
+        "status": "passed",
+        "supported": true,
+        "verdict": true,
+        "verification": {
+          "checked": 2561,
+          "closed": false,
+          "depth": 6,
+          "prefix": [
+            1
+          ],
+          "suffix": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "report": {
+        "evidence": {
+          "first": {
+            "outputs": {
+              "X": [
+                1,
+                0
+              ]
+            },
+            "scan": 6
+          },
+          "prefix": [
+            1
+          ],
+          "rows": [
+            {
+              "input": 1,
+              "reference": [],
+              "scan": 1,
+              "switched": [
+                "U"
+              ]
+            },
+            {
+              "input": 1,
+              "reference": [],
+              "scan": 2,
+              "switched": [
+                "T"
+              ]
+            },
+            {
+              "input": 1,
+              "reference": [],
+              "scan": 3,
+              "switched": [
+                "S"
+              ]
+            },
+            {
+              "input": 1,
+              "reference": [],
+              "scan": 4,
+              "switched": [
+                "Q"
+              ]
+            },
+            {
+              "input": 1,
+              "reference": [],
+              "scan": 5,
+              "switched": [
+                "P"
+              ]
+            },
+            {
+              "input": 1,
+              "reference": [],
+              "scan": 6,
+              "switched": [
+                "X"
+              ]
+            }
+          ],
+          "suffix": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "verdict": "risk"
+      }
+    },
+    {
+      "case": "too_short",
+      "checks": {
+        "evidence": false,
+        "expected": "risk",
+        "points": 1,
+        "status": "partial",
+        "supported": false,
+        "verdict": true,
+        "verification": {
+          "checked": 2561,
+          "closed": false,
+          "depth": 6,
+          "prefix": [
+            1
+          ],
+          "suffix": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "report": {
+        "evidence": {
+          "first": null,
+          "prefix": [
+            1
+          ],
+          "rows": [
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 1,
+              "switched": [
+                "U"
+              ]
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 2,
+              "switched": [
+                "T"
+              ]
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 3,
+              "switched": [
+                "S"
+              ]
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 4,
+              "switched": [
+                "Q"
+              ]
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 5,
+              "switched": [
+                "P"
+              ]
+            }
+          ],
+          "suffix": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "verdict": "risk"
+      }
+    },
+    {
+      "case": "no_difference",
+      "checks": {
+        "evidence": false,
+        "expected": "risk",
+        "points": 1,
+        "status": "partial",
+        "supported": false,
+        "verdict": true,
+        "verification": {
+          "checked": 2561,
+          "closed": false,
+          "depth": 6,
+          "prefix": [
+            1
+          ],
+          "suffix": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "report": {
+        "evidence": {
+          "first": null,
+          "prefix": [
+            0
+          ],
+          "rows": [
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 1,
+              "switched": []
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 2,
+              "switched": []
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 3,
+              "switched": []
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 4,
+              "switched": []
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 5,
+              "switched": []
+            },
+            {
+              "input": 0,
+              "reference": [],
+              "scan": 6,
+              "switched": []
+            }
+          ],
+          "suffix": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "verdict": "risk"
+      }
+    },
+    {
+      "case": "wrong_verdict",
+      "checks": {
+        "evidence": false,
+        "expected": "risk",
+        "points": 0,
+        "status": "failed",
+        "supported": false,
+        "verdict": false,
+        "verification": {
+          "checked": 2561,
+          "closed": false,
+          "depth": 6,
+          "prefix": [
+            1
+          ],
+          "suffix": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "report": {
+        "evidence": null,
+        "verdict": "preserved"
+      }
+    }
+  ],
+  "episodes": {
+    "02-open": {
+      "completion": {
+        "preserved -> failed": 19,
+        "rejected -> failed": 2,
+        "risk -> partial": 3
+      },
+      "confusion": {
+        "preserved -> risk": 19,
+        "rejected -> risk": 2,
+        "risk -> risk": 3
+      },
+      "failures": {
+        "agent": 24,
+        "environment_or_grader": 0,
+        "material": 0
+      },
+      "input_tokens": 9348,
+      "model_calls": 48,
+      "passed": 0,
+      "replayed": 24,
+      "single_option_calls": 0,
+      "status": {
+        "failed": 21,
+        "partial": 3
+      },
+      "tool_counts": {
+        "cold": 24,
+        "submit": 24
+      },
+      "total": 24,
+      "verdict_correct": 3
+    },
+    "03-guarded": {
+      "completion": {
+        "preserved -> passed": 19,
+        "rejected -> failed": 2,
+        "risk -> failed": 3
+      },
+      "confusion": {
+        "preserved -> preserved": 19,
+        "rejected -> risk": 2,
+        "risk -> preserved": 3
+      },
+      "failures": {
+        "agent": 5,
+        "environment_or_grader": 0,
+        "material": 0
+      },
+      "input_tokens": 19234,
+      "model_calls": 98,
+      "passed": 19,
+      "replayed": 24,
+      "single_option_calls": 25,
+      "status": {
+        "failed": 5,
+        "passed": 19
+      },
+      "tool_counts": {
+        "cold": 22,
+        "diff": 24,
+        "search": 25,
+        "simulate": 3,
+        "submit": 24
+      },
+      "total": 24,
+      "verdict_correct": 19
+    },
+    "04-rotated": {
+      "completion": {
+        "preserved -> failed": 12,
+        "preserved -> passed": 7,
+        "rejected -> failed": 2,
+        "risk -> failed": 3
+      },
+      "confusion": {
+        "preserved -> preserved": 7,
+        "preserved -> rejected": 12,
+        "rejected -> preserved": 2,
+        "risk -> preserved": 3
+      },
+      "failures": {
+        "agent": 17,
+        "environment_or_grader": 0,
+        "material": 0
+      },
+      "input_tokens": 19234,
+      "model_calls": 98,
+      "passed": 7,
+      "replayed": 24,
+      "single_option_calls": 25,
+      "status": {
+        "failed": 17,
+        "passed": 7
+      },
+      "tool_counts": {
+        "cold": 22,
+        "diff": 24,
+        "search": 25,
+        "simulate": 3,
+        "submit": 24
+      },
+      "total": 24,
+      "verdict_correct": 7
+    },
+    "05-words": {
+      "completion": {
+        "preserved -> failed": 19,
+        "rejected -> failed": 2,
+        "risk -> passed": 3
+      },
+      "confusion": {
+        "preserved -> risk": 19,
+        "rejected -> risk": 2,
+        "risk -> risk": 3
+      },
+      "failures": {
+        "agent": 21,
+        "environment_or_grader": 0,
+        "material": 0
+      },
+      "input_tokens": 18044,
+      "model_calls": 98,
+      "passed": 3,
+      "replayed": 24,
+      "single_option_calls": 25,
+      "status": {
+        "failed": 21,
+        "passed": 3
+      },
+      "tool_counts": {
+        "cold": 22,
+        "diff": 24,
+        "search": 25,
+        "simulate": 3,
+        "submit": 24
+      },
+      "total": 24,
+      "verdict_correct": 3
+    },
+    "05-words-rotated": {
+      "completion": {
+        "preserved -> failed": 19,
+        "rejected -> failed": 2,
+        "risk -> passed": 3
+      },
+      "confusion": {
+        "preserved -> risk": 19,
+        "rejected -> risk": 2,
+        "risk -> risk": 3
+      },
+      "failures": {
+        "agent": 21,
+        "environment_or_grader": 0,
+        "material": 0
+      },
+      "input_tokens": 18044,
+      "model_calls": 98,
+      "passed": 3,
+      "replayed": 24,
+      "single_option_calls": 25,
+      "status": {
+        "failed": 21,
+        "passed": 3
+      },
+      "tool_counts": {
+        "cold": 22,
+        "diff": 24,
+        "search": 25,
+        "simulate": 3,
+        "submit": 24
+      },
+      "total": 24,
+      "verdict_correct": 3
+    }
+  },
+  "inference": false,
+  "iterations": {
+    "08-literal": {
+      "after_revision": 4,
+      "checks": {
+        "new_failure": 19,
+        "verified": 4
+      },
+      "failed": [
+        "2b1b9a723b0d35a5",
+        "477f11210770faac",
+        "6b0763db6df85c41",
+        "a69538bff6ba13a2",
+        "bf6a1dec5bb73565",
+        "two-buffers",
+        "parity-cache"
+      ],
+      "first_try": 0,
+      "model_calls": 14,
+      "rounds": 23,
+      "status": {
+        "no-fitting-rule": 7,
+        "verified": 4
+      },
+      "tasks": 11
+    },
+    "09-boolean": {
+      "after_revision": 11,
+      "checks": {
+        "new_failure": 19,
+        "verified": 11
+      },
+      "failed": [],
+      "first_try": 0,
+      "model_calls": 23,
+      "rounds": 30,
+      "status": {
+        "verified": 11
+      },
+      "tasks": 11
+    },
+    "09-first": {
+      "after_revision": 11,
+      "checks": {
+        "new_failure": 21,
+        "verified": 11
+      },
+      "failed": [],
+      "first_try": 0,
+      "model_calls": 0,
+      "rounds": 32,
+      "status": {
+        "verified": 11
+      },
+      "tasks": 11
+    },
+    "agent": {
+      "checked_steps": 258,
+      "repairs": {
+        "after_revision": 11,
+        "checks": {
+          "new_failure": 19,
+          "verified": 11
+        },
+        "failed": [],
+        "first_try": 0,
+        "model_calls": 23,
+        "rounds": 30,
+        "status": {
+          "verified": 11
+        },
+        "tasks": 11
+      },
+      "risk_cases": 11,
+      "verified_end_to_end": 11
+    },
+    "boolean_exports": {
+      "reopened": 11,
+      "secondary": 11
+    },
+    "discovery": {
+      "blind": 306,
+      "feedback": 260,
+      "first": 266
+    }
+  },
+  "mixer": {
+    "agent": {
+      "evidence": true,
+      "expected": "preserved",
+      "points": 3,
+      "status": "passed",
+      "steps": 5,
+      "supported": true,
+      "termination": "submitted",
+      "verdict": true,
+      "verification": {
+        "checked": 64,
+        "closed": true,
+        "depth": 2,
+        "pairs": 4,
+        "starts": 3
+      }
+    },
+    "reference": {
+      "evidence": true,
+      "expected": "preserved",
+      "points": 3,
+      "status": "passed",
+      "steps": 5,
+      "supported": true,
+      "termination": "submitted",
+      "verdict": true,
+      "verification": {
+        "checked": 64,
+        "closed": true,
+        "depth": 2,
+        "pairs": 4,
+        "starts": 3
+      }
+    }
+  },
+  "openplc": {
+    "attempts": 155,
+    "episodes": 26,
+    "experiments": 17,
+    "failed_attempts": 138,
+    "native": {
+      "mismatches": 0,
+      "native_sha256": "9fa69c27bf9b27453ba3474e05dce973e91c3cb29f4ecb7beb1bf26227a80661",
+      "scans": 107032,
+      "snapshots": 181,
+      "unique": 35
+    },
+    "packages": {
+      "conveyor": {
+        "counterexample": null,
+        "edits": 2,
+        "failed": 1,
+        "ld_sha256": "66f53ed53848738f2c489117da035ec595e60def087064c051ae057238c69039",
+        "mismatches": 0,
+        "model_calls": 19,
+        "passed": true,
+        "run": "16-probe/transfer-model",
+        "states": 86,
+        "transitions": 1376,
+        "zip_sha256": "bdd87503cff7eb3642a5a5702476e3fe820e0ac8155c9446d646f20902755d77"
+      },
+      "latch": {
+        "counterexample": null,
+        "edits": 6,
+        "failed": 5,
+        "ld_sha256": "db6859587dd1fb6ffc91f2ba608fd6fc1ba3c350f3bc304df3a66487c3880bec",
+        "mismatches": 0,
+        "model_calls": 9,
+        "passed": true,
+        "run": "16-probe/development-model",
+        "states": 2,
+        "transitions": 8,
+        "zip_sha256": "ba3d50e5308f04525e60ce8715bc4cb346e99fe0f08a3a29a5563ff630c53cab"
+      },
+      "switches": {
+        "counterexample": null,
+        "edits": 7,
+        "failed": 6,
+        "ld_sha256": "b399bb4111b47d68f1a091a4b3c248abdae1fe7461aab498c65cdc4df3c8bbf2",
+        "mismatches": 0,
+        "model_calls": 14,
+        "passed": true,
+        "run": "16-probe/development-model",
+        "states": 2,
+        "transitions": 32,
+        "zip_sha256": "765e6a805c56bd8576c198c004653fa7c66820724b6fa23dd2a305a46973aacc"
+      }
+    }
+  },
+  "p067": {
+    "evidence": true,
+    "expected": "risk",
+    "points": 3,
+    "status": "passed",
+    "steps": 10,
+    "supported": true,
+    "termination": "submitted",
+    "verdict": true,
+    "verification": {
+      "checked": 2561,
+      "closed": false,
+      "depth": 6,
+      "prefix": [
+        1
+      ],
+      "suffix": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "paired": [
+    {
+      "changed": 14,
+      "conditions": [
+        "03-guarded",
+        "04-rotated"
+      ],
+      "ids": [
+        "309e07d3dc6c7860",
+        "6f513ae2590890bd",
+        "71d07e1224aef012",
+        "854367d2d58927a7",
+        "948018886703337b",
+        "9952b6f17954413b",
+        "9e2be2bb3294389d",
+        "b024b72764e4aaa6",
+        "b31fa3b4691cfefe",
+        "b66067cc7e062ec6",
+        "c5e06ab60115bae7",
+        "ce722cd8630c493b",
+        "e8105da1ff1ced18",
+        "f9d0ff556bd0197b"
+      ],
+      "matched": 24
+    },
+    {
+      "changed": 0,
+      "conditions": [
+        "05-words",
+        "05-words-rotated"
+      ],
+      "ids": [],
+      "matched": 24
+    }
+  ],
+  "platform": "Darwin",
+  "python": "3.12.14",
+  "reference": {
+    "failures": {},
+    "passed": 104,
+    "replayed": 104,
+    "status": {
+      "passed": 104
+    },
+    "steps": 442,
+    "total": 104
+  },
+  "tests": "passed",
+  "upstream": "matching metrics, missed cases and runtime example"
+}
