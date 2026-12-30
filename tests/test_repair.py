@@ -61,3 +61,34 @@ class Repairs(unittest.TestCase):
         impossible = self.attempt("parity-cache")
         self.assertEqual(impossible["status"], "no-fitting-rule")
         self.assertIsNone(impossible["artifact"])
+
+    def test_boolean_composition(self):
+        for key, expected in (("parity-cache", {"P": "M^N"}),
+                              ("two-buffers", {"M": "M&R", "N": "N&R"}),
+                              (DELAY[-1], {"M": "M&N"})):
+            row = self.attempt(key, "boolean")
+            self.assertEqual(row["artifact"]["mapping"], expected)
+            self.assertGreater(len(row["attempts"]), 1)
+
+    def test_corrupt_or_cross_task_artifacts(self):
+        from plcbench.patches import retest
+        key = DELAY[-1]
+        patch = self.attempt(key, "boolean")["artifact"]
+        case = (key, *self.tasks[key])
+        self.assertTrue(retest(case, patch)["secondary"])
+        with self.assertRaisesRegex(ValueError, "different task"):
+            retest((DELAY[0], *self.tasks[DELAY[0]]), patch)
+        with self.assertRaisesRegex(ValueError, "still fails"):
+            retest(case, dict(patch, mapping={"M": "0"}))
+
+    def test_failed_attempts_not_exported(self):
+        import tempfile
+        from plcbench.patches import process
+        with tempfile.TemporaryDirectory() as d:
+            dest = Path(d) / "patches"
+            folder = ROOT / "evidence/08-literal"
+            self.assertEqual(process(SOURCE, folder, dest)["reopened"], 4)
+            self.assertFalse((dest / "parity-cache.json").exists())
+            (dest / "extra.json").write_text("{}")
+            with self.assertRaisesRegex(ValueError, "file set"):
+                process(SOURCE, folder, dest, check=True)

@@ -1,0 +1,15 @@
+{
+  "after_revision": 11,
+  "checks": {
+    "new_failure": 19,
+    "verified": 11
+  },
+  "failed": [],
+  "first_try": 0,
+  "model_calls": 23,
+  "rounds": 30,
+  "status": {
+    "verified": 11
+  },
+  "tasks": 11
+}

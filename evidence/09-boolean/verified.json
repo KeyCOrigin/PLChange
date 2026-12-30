@@ -1,0 +1,174 @@
+{
+  "independent": [
+    {
+      "id": "08aba552f69e9ec9",
+      "mapping": {
+        "M": "X"
+      },
+      "proof": {
+        "checked": 8,
+        "histories": 4,
+        "pairs": 2
+      },
+      "rounds": 2,
+      "split": "dev",
+      "status": "verified"
+    },
+    {
+      "id": "2b1b9a723b0d35a5",
+      "mapping": {
+        "M": "M&N"
+      },
+      "proof": {
+        "checked": 768,
+        "histories": 256,
+        "pairs": 192
+      },
+      "rounds": 3,
+      "split": "regression",
+      "status": "verified"
+    },
+    {
+      "id": "477f11210770faac",
+      "mapping": {
+        "M": "M&N"
+      },
+      "proof": {
+        "checked": 384,
+        "histories": 128,
+        "pairs": 96
+      },
+      "rounds": 3,
+      "split": "regression",
+      "status": "verified"
+    },
+    {
+      "id": "6b0763db6df85c41",
+      "mapping": {
+        "M": "M&N"
+      },
+      "proof": {
+        "checked": 192,
+        "histories": 64,
+        "pairs": 48
+      },
+      "rounds": 2,
+      "split": "regression",
+      "status": "verified"
+    },
+    {
+      "id": "86cb529e1da39f3d",
+      "mapping": {
+        "M": "X"
+      },
+      "proof": {
+        "checked": 8,
+        "histories": 4,
+        "pairs": 2
+      },
+      "rounds": 2,
+      "split": "dev",
+      "status": "verified"
+    },
+    {
+      "id": "a69538bff6ba13a2",
+      "mapping": {
+        "M": "M&N"
+      },
+      "proof": {
+        "checked": 48,
+        "histories": 16,
+        "pairs": 12
+      },
+      "rounds": 3,
+      "split": "regression",
+      "status": "verified"
+    },
+    {
+      "id": "bf6a1dec5bb73565",
+      "mapping": {
+        "M": "M&N"
+      },
+      "proof": {
+        "checked": 96,
+        "histories": 32,
+        "pairs": 24
+      },
+      "rounds": 3,
+      "split": "regression",
+      "status": "verified"
+    },
+    {
+      "id": "eafb01bbdb2c3bcc",
+      "mapping": {
+        "M": "X"
+      },
+      "proof": {
+        "checked": 8,
+        "histories": 2,
+        "pairs": 2
+      },
+      "rounds": 2,
+      "split": "dev",
+      "status": "verified"
+    },
+    {
+      "id": "two-tick-history",
+      "mapping": {
+        "M": "Y"
+      },
+      "proof": {
+        "checked": 12,
+        "histories": 5,
+        "pairs": 6
+      },
+      "rounds": 2,
+      "split": "fixture",
+      "status": "verified"
+    },
+    {
+      "id": "two-buffers",
+      "mapping": {
+        "M": "M&R",
+        "N": "N&R"
+      },
+      "proof": {
+        "checked": 640,
+        "histories": 128,
+        "pairs": 80
+      },
+      "rounds": 5,
+      "split": "fixture",
+      "status": "verified"
+    },
+    {
+      "id": "parity-cache",
+      "mapping": {
+        "P": "M^N"
+      },
+      "proof": {
+        "checked": 32,
+        "histories": 8,
+        "pairs": 8
+      },
+      "rounds": 3,
+      "split": "fixture",
+      "status": "verified"
+    }
+  ],
+  "summary": {
+    "after_revision": 11,
+    "checks": {
+      "new_failure": 19,
+      "verified": 11
+    },
+    "failed": [],
+    "first_try": 0,
+    "model_calls": 23,
+    "rounds": 30,
+    "status": {
+      "verified": 11
+    },
+    "tasks": 11
+  }
+}

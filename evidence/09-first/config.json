@@ -1,0 +1,23 @@
+{
+  "budget": 8,
+  "experiment": "repair-v1",
+  "grammar": "boolean",
+  "ids": [
+    "08aba552f69e9ec9",
+    "2b1b9a723b0d35a5",
+    "477f11210770faac",
+    "6b0763db6df85c41",
+    "86cb529e1da39f3d",
+    "a69538bff6ba13a2",
+    "bf6a1dec5bb73565",
+    "eafb01bbdb2c3bcc",
+    "two-tick-history",
+    "two-buffers",
+    "parity-cache"
+  ],
+  "policy": {
+    "kind": "first"
+  },
+  "python": "3.12.14",
+  "source": "16aef1c27b8913c9f3a2ef46583c67ce8278005459738fc275880a8f704abfb3"
+}

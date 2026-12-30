@@ -1,0 +1,25 @@
+test_delay_backtrack_extend_and_stop (test_discovery.DiscoveryTests.test_delay_backtrack_extend_and_stop) ... ok
+test_experiment_replay_checks_feedback_even_with_new_hashes (test_discovery.DiscoveryTests.test_experiment_replay_checks_feedback_even_with_new_hashes) ... ok
+test_multiple_history_scans (test_discovery.DiscoveryTests.test_multiple_history_scans) ... ok
+test_new_state_and_coil_removal (test_discovery.DiscoveryTests.test_new_state_and_coil_removal) ... ok
+test_unsupported_schedule (test_mixer.Mixer.test_unsupported_schedule) ... ok
+test_workspace_swap_and_observations (test_mixer.Mixer.test_workspace_swap_and_observations) ... ok
+test_independent_xml_and_all_labels (test_plcbench.Bench.test_independent_xml_and_all_labels) ... ok
+test_invalid_materials (test_plcbench.Bench.test_invalid_materials) ... ok
+test_partial_alternate_incorrect (test_plcbench.Bench.test_partial_alternate_incorrect) ... ok
+test_reference_replay_and_tampering (test_plcbench.Bench.test_reference_replay_and_tampering) ... ok
+test_reset_and_integrity (test_plcbench.Bench.test_reset_and_integrity) ... ok
+test_timeout (test_plcbench.Bench.test_timeout) ... ok
+test_archived_model_evidence (test_records.Episodes.test_archived_model_evidence) ... ok
+test_guard_only_defers_submission (test_records.Episodes.test_guard_only_defers_submission) ... ok
+test_boolean_composition (test_repair.Repairs.test_boolean_composition) ... ok
+test_corrupt_or_cross_task_artifacts (test_repair.Repairs.test_corrupt_or_cross_task_artifacts) ... ok
+test_failed_attempts_not_exported (test_repair.Repairs.test_failed_attempts_not_exported) ... ok
+test_passes_seed_but_fails_another_history (test_repair.Repairs.test_passes_seed_but_fails_another_history) ... ok
+test_patches_only_modify_local_state (test_repair.Repairs.test_patches_only_modify_local_state) ... ok
+test_revision_and_negative_cases (test_repair.Repairs.test_revision_and_negative_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.321s
+
+OK

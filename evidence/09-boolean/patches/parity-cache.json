@@ -1,0 +1,8 @@
+{
+  "format": "simultaneous-switch-v1",
+  "mapping": {
+    "P": "M^N"
+  },
+  "original_witness": "0a5eb1bf9cab5c7c82137be2f0bba3a9f56906587db0d995444c77a2072e301d",
+  "task": "271de2ecb838d18788c9ce5972f280415515de18e9d04ce73d6a7c7c0832a463"
+}
