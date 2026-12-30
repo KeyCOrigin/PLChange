@@ -1,0 +1,401 @@
+{
+  "events": [
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "928bbd7d388fd6d903bb9b2ca87c7263ad86a5cafd20b21db66fa03e5a4d190b",
+        "input": 285,
+        "invalid_json_or_schema": true,
+        "ms": 1709,
+        "output": 37,
+        "prompt": "a13b0a09996bbcf1f415141ec0aa523ef18c6f56fc2ce18a6cc992ab15201342"
+      },
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 1
+    },
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "928bbd7d388fd6d903bb9b2ca87c7263ad86a5cafd20b21db66fa03e5a4d190b",
+        "input": 286,
+        "invalid_json_or_schema": true,
+        "ms": 1700,
+        "output": 37,
+        "prompt": "997227563751c49432db600cec4aad90c45d9df2293534663e6d4c09aee6110e"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 5,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 2
+    },
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "497d1cf48b0998abc5f17b004f603aa746ea906e8ee362d7d9a6cbb20c0efc00",
+        "input": 286,
+        "invalid_json_or_schema": true,
+        "ms": 2049,
+        "output": 47,
+        "prompt": "d20c104e58ae81a033695d6cf82668c186070ac714c39a2622d3fede4a63e344"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 4,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 3
+    },
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "928bbd7d388fd6d903bb9b2ca87c7263ad86a5cafd20b21db66fa03e5a4d190b",
+        "input": 286,
+        "invalid_json_or_schema": true,
+        "ms": 1696,
+        "output": 37,
+        "prompt": "3ac2094ebf7b13a9b1cafeefc4d0c0df03a0df4783bb69af75c92f494219e1b2"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 3,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 4
+    },
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "928bbd7d388fd6d903bb9b2ca87c7263ad86a5cafd20b21db66fa03e5a4d190b",
+        "input": 286,
+        "invalid_json_or_schema": true,
+        "ms": 1710,
+        "output": 37,
+        "prompt": "67cf30769dd1b5ee54d0d612dd1da81fbe2022b367368f66104dfcf19fce2921"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 2,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 5
+    },
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "928bbd7d388fd6d903bb9b2ca87c7263ad86a5cafd20b21db66fa03e5a4d190b",
+        "input": 286,
+        "invalid_json_or_schema": true,
+        "ms": 1729,
+        "output": 37,
+        "prompt": "8ac62537a0541406ceb3322b43989d9887e88ab3e2a926b797401aa7dafd9d03"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ],
+          [
+            4,
+            true
+          ],
+          [
+            5,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "110100",
+            1
+          ]
+        ],
+        "turns_left": 1,
+        "versions": [
+          []
+        ],
+        "width": 6,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 6
+    }
+  ],
+  "feedback": true,
+  "id": "07c4a1deb274fbb1",
+  "policy": "local-plain",
+  "probes": 0,
+  "seed": 0,
+  "status": "budget",
+  "writes": 0
+}

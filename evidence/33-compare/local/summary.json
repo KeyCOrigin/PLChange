@@ -1,0 +1,34 @@
+{
+  "local-plain-feedback": {
+    "attempts": {
+      "invalid_action": 36
+    },
+    "backtracks": 0,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 0,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 0
+  },
+  "local-tools-feedback": {
+    "attempts": {
+      "invalid_action": 36
+    },
+    "backtracks": 0,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 0,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 0
+  }
+}

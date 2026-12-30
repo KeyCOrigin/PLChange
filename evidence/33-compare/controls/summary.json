@@ -1,0 +1,140 @@
+{
+  "active-binary": {
+    "attempts": {
+      "failed": 28,
+      "tested": 344,
+      "verified": 140
+    },
+    "backtracks": 0,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 140,
+    "probes": 344,
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 168
+  },
+  "active-feedback": {
+    "attempts": {
+      "failed": 28,
+      "tested": 344,
+      "verified": 140
+    },
+    "backtracks": 0,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 140,
+    "probes": 344,
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 168
+  },
+  "first-binary": {
+    "attempts": {
+      "failed": 439,
+      "verified": 78
+    },
+    "backtracks": 349,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 78,
+    "probes": 0,
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 517
+  },
+  "first-feedback": {
+    "attempts": {
+      "failed": 439,
+      "verified": 78
+    },
+    "backtracks": 349,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 78,
+    "probes": 0,
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 517
+  },
+  "random-binary": {
+    "attempts": {
+      "failed": 442,
+      "verified": 77
+    },
+    "backtracks": 351,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 77,
+    "probes": 0,
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 519
+  },
+  "random-feedback": {
+    "attempts": {
+      "failed": 442,
+      "verified": 77
+    },
+    "backtracks": 351,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 77,
+    "probes": 0,
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 519
+  },
+  "rule-binary": {
+    "attempts": {
+      "failed": 242,
+      "verified": 123
+    },
+    "backtracks": 197,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 123,
+    "probes": 0,
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 365
+  },
+  "rule-feedback": {
+    "attempts": {
+      "failed": 169,
+      "verified": 150
+    },
+    "backtracks": 151,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 150,
+    "probes": 0,
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 319
+  }
+}

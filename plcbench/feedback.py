@@ -51,8 +51,28 @@ def explain(obs, tools=False):
 
 
 def variant(obs, policy, default):
+    if policy.endswith("-one"):
+        intro = explain(obs, tools=True).rsplit("\n", 1)[0]
+        return intro + ('\n只输出一个 JSON，唯一键为 cmd，值为一个字符串。二选一，禁止组合。'
+                        '提交编辑格式 {"cmd":"E 0 2 3"} 表示从版本0翻转触点2、3，'
+                        'E 后先写父版本号，再写1到4个触点号。'
+                        '或补测格式 {"cmd":"P 011 110"}，P 后写1到3个未测的输入串，'
+                        f'本题每串长度为{obs["width"]}。最后一轮只能编辑。')
     if policy.endswith("-plain"):
         return explain(obs)
     if policy.endswith("-tools"):
         return explain(obs, tools=True)
     return default
+
+
+def decode_command(obj):
+    if not isinstance(obj, dict) or set(obj) != {"cmd"} or not isinstance(obj["cmd"], str):
+        return {}
+    tokens = obj["cmd"].split()
+    if not 2 <= len(tokens) <= 6:
+        return {}
+    if tokens[0] == "P":
+        return {"probe": tokens[1:]}
+    if tokens[0] == "E" and all(t.isascii() and t.isdigit() and len(t) <= 2 for t in tokens[1:]):
+        return {"base": int(tokens[1]), "flip": list(map(int, tokens[2:]))}
+    return {}

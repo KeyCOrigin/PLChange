@@ -1,0 +1,311 @@
+{
+  "events": [
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "c4c339886715e1d691214daa4f918f3afd69d1c526f83f0b70427d9796b67afa",
+        "input": 255,
+        "invalid_json_or_schema": true,
+        "ms": 1688,
+        "output": 38,
+        "prompt": "d53f2b8d8c78bb0467f1fa0f8bd1f656214d0f14786f02ff623fe2436ef11ff4"
+      },
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "100",
+            0
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 3,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 1
+    },
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "c4c339886715e1d691214daa4f918f3afd69d1c526f83f0b70427d9796b67afa",
+        "input": 256,
+        "invalid_json_or_schema": true,
+        "ms": 1717,
+        "output": 38,
+        "prompt": "0603f5a54ce0c4500beb8b237dec671d6ce449d90935d5416879918196ee0851"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "100",
+            0
+          ]
+        ],
+        "turns_left": 5,
+        "versions": [
+          []
+        ],
+        "width": 3,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 2
+    },
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "c4c339886715e1d691214daa4f918f3afd69d1c526f83f0b70427d9796b67afa",
+        "input": 256,
+        "invalid_json_or_schema": true,
+        "ms": 1761,
+        "output": 38,
+        "prompt": "2df0d2c08a33e2ea1bf472bdf3f4ead9cd89bd4d75a2db75da0e505b477455cb"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "100",
+            0
+          ]
+        ],
+        "turns_left": 4,
+        "versions": [
+          []
+        ],
+        "width": 3,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 3
+    },
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "c4c339886715e1d691214daa4f918f3afd69d1c526f83f0b70427d9796b67afa",
+        "input": 256,
+        "invalid_json_or_schema": true,
+        "ms": 1723,
+        "output": 38,
+        "prompt": "bffd63bf999566ffe3ef0112f5ae65fe45c62752074fff3729791b5c9f0b2399"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "100",
+            0
+          ]
+        ],
+        "turns_left": 3,
+        "versions": [
+          []
+        ],
+        "width": 3,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 4
+    },
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "c4c339886715e1d691214daa4f918f3afd69d1c526f83f0b70427d9796b67afa",
+        "input": 256,
+        "invalid_json_or_schema": true,
+        "ms": 1671,
+        "output": 38,
+        "prompt": "08025fba6d859fea9b976e136c92484d38f98121a5a1d86e8128f909d137dbde"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "100",
+            0
+          ]
+        ],
+        "turns_left": 2,
+        "versions": [
+          []
+        ],
+        "width": 3,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 5
+    },
+    {
+      "action": {},
+      "local": {
+        "answer_sha256": "c4c339886715e1d691214daa4f918f3afd69d1c526f83f0b70427d9796b67afa",
+        "input": 256,
+        "invalid_json_or_schema": true,
+        "ms": 1693,
+        "output": 38,
+        "prompt": "8dbed18e0fac4c597ef8f456685f48d2d5622d857ecedaef0019d9663b074092"
+      },
+      "observation": {
+        "last": "invalid_action",
+        "paths": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "100",
+            0
+          ]
+        ],
+        "turns_left": 1,
+        "versions": [
+          []
+        ],
+        "width": 3,
+        "writes_left": 4
+      },
+      "status": "invalid_action",
+      "turn": 6
+    }
+  ],
+  "feedback": true,
+  "id": "01e0c533499eeeeb",
+  "policy": "local-plain",
+  "probes": 0,
+  "seed": 0,
+  "status": "budget",
+  "writes": 0
+}

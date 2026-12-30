@@ -7,7 +7,7 @@ import random
 from tempfile import TemporaryDirectory
 
 from .router import MODELS, request
-from .feedback import active, variant
+from .feedback import active, decode_command, variant
 from .slices import reload_feed
 from .workspace import dump, sha
 
@@ -45,6 +45,9 @@ def options(obs):
 def control(obs, policy, rng):
     if policy == "active":
         return active(obs)
+    if policy in {f"limit{k}" for k in range(TURNS)}:
+        used = PROBES - obs["probes_left"]
+        return active(dict(obs, probes_left=max(0, int(policy[-1])-used)))
     actions = options(obs)
     if not actions:
         return {"stop": True}
@@ -59,12 +62,14 @@ def control(obs, policy, rng):
     return dict(base=0, flip=action)
 
 
-def public_answer(result):
+def public_answer(result, single=False):
     record = {k: v for k, v in result.items() if k != "answer"}
     text = result.get("answer", "")
     record["answer_sha256"] = sha(text.encode())
     try:
         obj = json.loads(text)
+        if single:
+            return decode_command(obj), record
         if isinstance(obj, dict) and set(obj) in ({"base", "flip"}, {"probe"}):
             return obj, record
     except (ValueError, TypeError):
@@ -138,7 +143,8 @@ def execute(raw, task, policy, *, feedback=True, seed=0, router=None, recorded=N
                 action = chooser(deepcopy(obs))
             elif model in MODELS:
                 action, row["api"] = public_answer(router.call(model, message,
-                                                   [trial, task["id"], policy, feedback, seed, turn]))
+                                                   [trial, task["id"], policy, feedback, seed, turn]),
+                                                   single=policy.endswith("-one"))
             else:
                 action = control(obs, policy, rng)
             row["action"] = action
