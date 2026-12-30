@@ -242,8 +242,8 @@ def execute(folder, options, model=None, replay=False, export=None):
                     location.write_bytes(diff)
                 elif location.read_bytes() != diff:
                     raise ValueError("Changed candidate diff")
-        if export and export[0] == name:
-            export.append((project, versions))
+        if export is not None:
+            export[name] = (project, versions)
     if replay:
         if not equal(summary, read(folder / "summary.json")) or set(checksums(folder)) != expected:
             raise ValueError("Unexpected result or file list")
@@ -262,11 +262,11 @@ def verify(folder, export=None):
 
 
 def restore(folder, name, target, step=None):
-    selected = [name]
+    selected = {}
     summary = verify(folder, selected)
     if name not in summary or (step is None and not summary[name]["artifact"]):
         raise ValueError("No verified artifact. Specify a recorded round for diagnosis.")
-    project, versions = selected[1]
+    project, versions = selected[name]
     if step is None:
         step = len(versions) - 1
     if not 0 <= step < len(versions):

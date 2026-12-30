@@ -1,0 +1,14 @@
+{
+  "commit": "e4781242bc839853f43cc5c170bda6210681c0b9",
+  "files": {
+    "backend/shared/transpilers/st-transpiler/core/modifiers.ts": "395582511f1a9d21a3db17da9083443f4ead83eb0c5ef6e27b6f604ce5a9ca05",
+    "backend/shared/transpilers/st-transpiler/core/path-tree.ts": "d024ad7910fdd41f9cfe20b12f4439db2a72b79c4674636e26ceb65da45ff331",
+    "backend/shared/transpilers/st-transpiler/walker/connection-types.ts": "08e79e782a7c049044b8baa6a259f76330c2a00ffc8421d7754507031190440b",
+    "backend/shared/transpilers/st-transpiler/walker/ld.ts": "4a492c4fca1869bd526680529f45886b714e5da71124c309f07a86223f023025",
+    "backend/shared/transpilers/st-transpiler/walker/narrow.ts": "cbd73d30bc4f6b39beb9f5e46c7c3a5a2c37b6989a31c7bc9acee95864fb4259",
+    "frontend/utils/PLC/edge-trigger-instance.ts": "79e46bf1d433e3a8ecd2edbf301ab05e8c6f928e4be3bb6326f5523bf7a04fbe",
+    "middleware/shared/utils/ladder-layout/node-data.ts": "52d71f8806c1f332ed1717d141a92c6278255206cc1d1d728521e298889b5ac7",
+    "middleware/shared/utils/ladder-layout/sink-order.ts": "4d6effbc885cfaa174333a36377ab1acd0c1aa1caaae8e8373bf652c20261cf0"
+  },
+  "repository": "Autonomy-Logic/openplc-editor"
+}

@@ -1,0 +1,9 @@
+{
+  "clang": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "editor": "e4781242bc839853f43cc5c170bda6210681c0b9",
+  "harness_sha256": "2c91a7fa3b0416fb42ed72d6c191790b67a9d7d1c6bd08b4ac595d382a70eaf0",
+  "matiec": "dd35fae5004b5c678a8e31d0afe96fd504f7166b",
+  "node": "v24.24.0",
+  "st_sha256": "3895eae1c72bf359d6a1bf8b3601750c4d19df8a2140481e981fe0418565157c",
+  "version": "matiec version 0.1\nchangeset id: dd35fae5004b"
+}

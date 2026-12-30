@@ -1,0 +1,659 @@
+{
+  "files": {
+    "02591d712654dca5aff1ff769cadfaf5d00e48e1a3a58ee8f557e9653d0be8b5": {
+      "block": "LD_LATCH_02591D712654",
+      "bytes": 8,
+      "inputs": [
+        "Start_Btn",
+        "Stop_Btn"
+      ],
+      "offset": 0,
+      "scans": 8,
+      "sha256": "877884ab08bf1552dd19849b42c6cd3565172ac84bacaf2e10b881338ffe75fd",
+      "state": [
+        "System_Active"
+      ]
+    },
+    "08680f48f770aad4b4eed160084e60515ae506c1d9bf2b98d8374530ef1f5286": {
+      "block": "LD_CONVEYOR_08680F48F770",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 8,
+      "scans": 8192,
+      "sha256": "3ccba5af79f3ca5cfce719226d289f3bde8d4974b00f6d37fbcefea62140404b",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "098315ea60ce1acd14e6a7d3d186260034c6f5ea51c9b262cd2b5cddff8d79c2": {
+      "block": "LD_SWITCHES_098315EA60CE",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 73736,
+      "scans": 32,
+      "sha256": "d04cb8fdbd64b10c29ba2f102c9370c26ab0cc109fbe5c0bd8738530c8380b30",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "1eb1b4dcba17beb86eb545c2aba7fcde56d1a05c69872b645ce43d5c581358bf": {
+      "block": "LD_SWITCHES_1EB1B4DCBA17",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 73768,
+      "scans": 32,
+      "sha256": "d0b193e2f409d033523da0794bd69d117136cd6ad2d9022605340b6d31cf53eb",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "20996e15f30b4e019c32188549b04673ff966b3a3b82c2fe36caf602f0c57841": {
+      "block": "LD_CONVEYOR_20996E15F30B",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 73800,
+      "scans": 8192,
+      "sha256": "00e1ddc2b90c913417823c83421a97c26949c9107d1809faa447ac339542a672",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "21c5352a940b5b140a8cef639924234736d909ab6ad04f05ae33190f0a208a9d": {
+      "block": "LD_SWITCHES_21C5352A940B",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 147528,
+      "scans": 32,
+      "sha256": "592c5806cca233ea5d0736d4c272bc23214df26ce9921940e86cc094786f4053",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "24f16b7916fddce7d271477ce2034f40c09e273e21be5e013d75220832c6654f": {
+      "block": "LD_SWITCHES_24F16B7916FD",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 147560,
+      "scans": 32,
+      "sha256": "e3df3181d395ebc1225d840e0a17666ecc9630ac9e9c690a2575b83cacc1bb55",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "2dd518a8ad4a2dfa1d95a763ae284e144cb87a0c1c131c1c7e535e36d21f4156": {
+      "block": "LD_LATCH_2DD518A8AD4A",
+      "bytes": 8,
+      "inputs": [
+        "Start_Btn",
+        "Stop_Btn"
+      ],
+      "offset": 147592,
+      "scans": 8,
+      "sha256": "b0bfc6ef828fb6f95dc8fdb716e2fa5943624473cf613fd8980bcd2350ffe2c8",
+      "state": [
+        "System_Active"
+      ]
+    },
+    "34bd521b4e4c961781c1065b5eef69d2fee0da1203ee90f89f31f79261e74f63": {
+      "block": "LD_SWITCHES_34BD521B4E4C",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 147600,
+      "scans": 32,
+      "sha256": "4374a8d059cc88ba314e2eb604f2d781af1beb9d5e699fc7a516e6c4d562522a",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "3c0d42c9cc720643d5088f0c73c92bc8dca62dfc649760080cc37a452e5d6940": {
+      "block": "LD_CONVEYOR_3C0D42C9CC72",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 147632,
+      "scans": 8192,
+      "sha256": "1e05578a725314477b55607d849702bb8a3d68de0144e3a5c7b54cffa7d09a0f",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "3e4bc4fe52f8d113d1ef588f86c53fcfe785a762cd60b520751600d0cb9ec34c": {
+      "block": "LD_SWITCHES_3E4BC4FE52F8",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 221360,
+      "scans": 32,
+      "sha256": "d68fe6129c9dfd16448b611cde2bd7f2340e3b84d6f734b7c2f603d865fbd384",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "42f9c7df75309f5b2a11e4c6e90b19d1db407951fe860e13dfef8bf2b85dcf5f": {
+      "block": "LD_SWITCHES_42F9C7DF7530",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 221392,
+      "scans": 32,
+      "sha256": "1760be0311f5075cd82b88b1698bcac8abea41dcaaeb87dc2868391d8ef4f261",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "5436a290e9f8e7e6214d7406078c4f8d9f5d4eac6cb5d7656ac0d6ee717506e9": {
+      "block": "LD_LATCH_5436A290E9F8",
+      "bytes": 8,
+      "inputs": [
+        "Start_Btn",
+        "Stop_Btn"
+      ],
+      "offset": 221424,
+      "scans": 8,
+      "sha256": "92b857b62970eed529e36b806f0f913cb05bf515427a85fbb8280dc0dfc6151e",
+      "state": [
+        "System_Active"
+      ]
+    },
+    "62d4a1c52a27abab2d4a17f7c49d753499a09e044be13d60ea45bccee094865b": {
+      "block": "LD_CONVEYOR_62D4A1C52A27",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 221432,
+      "scans": 8192,
+      "sha256": "8659c6e3c0ddfe2f2fc9668def45ecf229faca0376e46266db649a8adc0637dd",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "667a57356365b77482e5a9dfd9700bb346627a490b61d68af319b54decece4c2": {
+      "block": "LD_SWITCHES_667A57356365",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 295160,
+      "scans": 32,
+      "sha256": "5b325e9b35e1613921c65cd19587aa1a3f344e857cc43076bf7a8945be523126",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "66f53ed53848738f2c489117da035ec595e60def087064c051ae057238c69039": {
+      "block": "LD_CONVEYOR_66F53ED53848",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 295192,
+      "scans": 8192,
+      "sha256": "2f265388e973f80620645f6b3b17205fe1de9d4e0f38feafc9646a032caf472a",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "7205ff3444bcc0d2fbd2a81128e5110c566bbe1637341d90e8760dbbc2ee8a8e": {
+      "block": "LD_CONVEYOR_7205FF3444BC",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 368920,
+      "scans": 8192,
+      "sha256": "505eac2f0bebeac48d44c56c6a7b2c40ff97c2e03fd2aea90f2658ee6def144e",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "75ca5555a974e9d4891cfac1ddafcc4b57e70fb2af9492150968ddf937fc4e39": {
+      "block": "LD_SWITCHES_75CA5555A974",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 442648,
+      "scans": 32,
+      "sha256": "2e80ce343b69dfe19e8c5994a0cd098ab168e9f4224533763b1988d0e23b502c",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "7c55deccda7a58c7862a9fc132d1c918c61a5a34f6d8f0752b9eb170342b479c": {
+      "block": "LD_CONVEYOR_7C55DECCDA7A",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 442680,
+      "scans": 8192,
+      "sha256": "0cbbf95d41a92924c48f0a80590ed1df9b77a85affaebe67c53dd94813dc651e",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "80c5107c5f7f6862042925dbd6d5a8afeb1d426258d7e76c51e81e09d78d0564": {
+      "block": "LD_CONVEYOR_80C5107C5F7F",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 516408,
+      "scans": 8192,
+      "sha256": "c607ee53b3c90e2bfb7d045aa66427dd0a99518e85246acdaf3d9805ed47c6cf",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "81d6653a07aacfdd39851e6d3d1003e03a155c4491bd3b4b6c7d22edd7faded8": {
+      "block": "LD_LATCH_81D6653A07AA",
+      "bytes": 8,
+      "inputs": [
+        "Start_Btn",
+        "Stop_Btn"
+      ],
+      "offset": 590136,
+      "scans": 8,
+      "sha256": "dc4869aed81410212a9dddad601024dffca8e9a6524b75b82fed4a586ea2a725",
+      "state": [
+        "System_Active"
+      ]
+    },
+    "8cc71d62b12c673f12b5a5dd5802ad45e03522a52262baabf89e3457728e59e4": {
+      "block": "LD_CONVEYOR_8CC71D62B12C",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 590144,
+      "scans": 8192,
+      "sha256": "a02a0b4de8d079cd12a7989d051df246811748545018025490fe9e13afd7fa83",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "951ec298c9155b17501ec3dbf144f232b2ad2809faac40f3111b525b292a6455": {
+      "block": "LD_SWITCHES_951EC298C915",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 663872,
+      "scans": 32,
+      "sha256": "830f75b006bc311e85b38a9a11bbca88fb733ca69fd7eb1f98de010f843775bc",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "9fb984434c5af7338cb42aed4d94c7bbce868418469b601e1b6f6571b02fdff1": {
+      "block": "LD_SWITCHES_9FB984434C5A",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 663904,
+      "scans": 32,
+      "sha256": "1b87181ad36e66debde3dd5d4ac77c0096c48d7bfb34f6c861b01e26f0aa77da",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "a08b6ef7f4ae97efeeca234847b5efc292052f608cd5e5f6e0eb6ea858a9d6ef": {
+      "block": "LD_CONVEYOR_A08B6EF7F4AE",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 663936,
+      "scans": 8192,
+      "sha256": "15a6fcec7e10dd930cd6a5dad8009824cda9e327a12103ce730800cd8eef8fea",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "a546d4b387967e085c2fdcf6692c15d79d842ea2c1205d886765e9e3fe37187b": {
+      "block": "LD_LATCH_A546D4B38796",
+      "bytes": 8,
+      "inputs": [
+        "Start_Btn",
+        "Stop_Btn"
+      ],
+      "offset": 737664,
+      "scans": 8,
+      "sha256": "5097197192ab300f177d7cccf23a0e784e1b82fb39d0a6f8301ad055f28cfbfa",
+      "state": [
+        "System_Active"
+      ]
+    },
+    "b399bb4111b47d68f1a091a4b3c248abdae1fe7461aab498c65cdc4df3c8bbf2": {
+      "block": "LD_SWITCHES_B399BB4111B4",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 737672,
+      "scans": 32,
+      "sha256": "acae51c75f9a91fbac6f3458d2f307610b771eee8ecddd198085cd4e168305bb",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "c3b082e60749555a9067164f979deeab41ccb29bb0d4ca4c76175d438821c19a": {
+      "block": "LD_SWITCHES_C3B082E60749",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 737704,
+      "scans": 32,
+      "sha256": "04acbef81cf69b45d8d8e5d4b3fb522a5f3996823669faf8963255e8ce8aee66",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "cc38a9e56c438e1110a63603ad3eb7697f4dbb459e431d8eb87fb0cce14baa4d": {
+      "block": "LD_CONVEYOR_CC38A9E56C43",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 737736,
+      "scans": 8192,
+      "sha256": "a7bdfe0af71dd97d6e9b1af63c6a96ab5472919f5a6e7426eba6f8d0595f7c56",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "d21d66b4ce650c53aa60dfd971cd70f728e55770b312e887d64906e9431c1710": {
+      "block": "LD_SWITCHES_D21D66B4CE65",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 811464,
+      "scans": 32,
+      "sha256": "0edf5a76a273f05c1c72345dbe860fccf62d05091b12bf9c0791703c0c152d13",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "d6974f1b7fde27ab233ec094285b8514f995a9fdec439a41ebd033fe3dceda4e": {
+      "block": "LD_CONVEYOR_D6974F1B7FDE",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 811496,
+      "scans": 8192,
+      "sha256": "c3da67d01b1bbc9281a4fcb23976532a0fcb9dcb08ec495104fdbaf42f3ba139",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "db6859587dd1fb6ffc91f2ba608fd6fc1ba3c350f3bc304df3a66487c3880bec": {
+      "block": "LD_LATCH_DB6859587DD1",
+      "bytes": 8,
+      "inputs": [
+        "Start_Btn",
+        "Stop_Btn"
+      ],
+      "offset": 885224,
+      "scans": 8,
+      "sha256": "c972af6b4ef0d2916d4ddd35ece3550fef2cf3d1fd20ebda15114eb2bbbb0b2a",
+      "state": [
+        "System_Active"
+      ]
+    },
+    "e1c247e9a59366d0a585cf5fe45f9d4f357c3afeb4ac962cccbfef26e3e457a6": {
+      "block": "LD_SWITCHES_E1C247E9A593",
+      "bytes": 32,
+      "inputs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "Master_Stop"
+      ],
+      "offset": 885232,
+      "scans": 32,
+      "sha256": "5c54b5b17f9ba4a974b9fbc81cd9724956d2d772c952594899d44108ecacaa15",
+      "state": [
+        "Lamp"
+      ]
+    },
+    "e2506603b858036ea3074e30fc1223744c7d82d5e0699479986671d2b80dbbbd": {
+      "block": "LD_CONVEYOR_E2506603B858",
+      "bytes": 73728,
+      "inputs": [
+        "START_BUTTON",
+        "STOP_BUTTON",
+        "FAULT_DETECTED",
+        "RESET_BUTTON"
+      ],
+      "offset": 885264,
+      "scans": 8192,
+      "sha256": "4e266afbcd415d9ec7ea9970455ac81fcaea9b03a3d7dba7e9958e8ca29626a8",
+      "state": [
+        "MOTOR",
+        "FAULT_LIGHT",
+        "START_PULSE",
+        "STARTUP_READY",
+        "RESET_PULSE",
+        "RESET_READY",
+        "StartEdge",
+        "ResetEdge",
+        "FAULT_LATCHED"
+      ]
+    },
+    "f359af9cfb1c5f0141c86712727334b36aac7b14bebc824dc959dc756eefcbc5": {
+      "block": "LD_LATCH_F359AF9CFB1C",
+      "bytes": 8,
+      "inputs": [
+        "Start_Btn",
+        "Stop_Btn"
+      ],
+      "offset": 958992,
+      "scans": 8,
+      "sha256": "f135435df33ea0f522be42c447669a7c036c54073189d82aaa466ec2956be0d8",
+      "state": [
+        "System_Active"
+      ]
+    }
+  },
+  "mismatches": 0,
+  "native_sha256": "9fa69c27bf9b27453ba3474e05dce973e91c3cb29f4ecb7beb1bf26227a80661",
+  "scans": 107032,
+  "snapshots": 181,
+  "unique": 35
+}
