@@ -98,8 +98,15 @@ class LocalModel:
                            assets=assets)
 
     def __call__(self, job, log, remaining):
-        import torch
         prompt, choices = menu(job, log, remaining, self.config["protocol"])
+        logits, n = self.rank(prompt, choices)
+        chosen = max(logits, key=logits.get)
+        return (*choices[chosen], dict(selected=chosen, logits=logits, prompt_sha256=sha(prompt.encode()),
+                                       input_tokens=n))
+
+    def rank(self, prompt, choices):
+        """Score arbitrary single-token actions without building an audit menu."""
+        import torch
         messages = [{"role": "user", "content": prompt}]
         inputs = self.tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True,
                                                     return_tensors="pt", return_dict=True)
@@ -109,6 +116,4 @@ class LocalModel:
         for letter in choices:
             token, = self.tokenizer.encode(letter, add_special_tokens=False)
             logits[letter] = float(scores[token])
-        chosen = max(logits, key=logits.get)
-        return (*choices[chosen], dict(selected=chosen, logits=logits, prompt_sha256=sha(prompt.encode()),
-                                       input_tokens=inputs["input_ids"].shape[-1]))
+        return logits, inputs["input_ids"].shape[-1]

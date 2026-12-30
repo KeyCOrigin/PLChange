@@ -1,0 +1,43 @@
+{
+  "dev": {
+    "found": 0,
+    "missed": [
+      "08aba552f69e9ec9",
+      "86cb529e1da39f3d",
+      "eafb01bbdb2c3bcc"
+    ],
+    "model_calls": 264,
+    "risk": 3,
+    "steps": 264,
+    "termination": {
+      "budget": 22,
+      "rejected": 2
+    },
+    "total": 24
+  },
+  "fixture": {
+    "found": 2,
+    "missed": [
+      "two-tick-history"
+    ],
+    "model_calls": 16,
+    "risk": 3,
+    "steps": 17,
+    "termination": {
+      "budget": 1,
+      "witness": 2
+    },
+    "total": 3
+  },
+  "regression": {
+    "found": 5,
+    "missed": [],
+    "model_calls": 25,
+    "risk": 5,
+    "steps": 25,
+    "termination": {
+      "witness": 5
+    },
+    "total": 5
+  }
+}

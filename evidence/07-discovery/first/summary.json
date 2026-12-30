@@ -1,0 +1,38 @@
+{
+  "dev": {
+    "found": 3,
+    "missed": [],
+    "model_calls": 0,
+    "risk": 3,
+    "steps": 222,
+    "termination": {
+      "budget": 15,
+      "frontier-empty": 4,
+      "rejected": 2,
+      "witness": 3
+    },
+    "total": 24
+  },
+  "fixture": {
+    "found": 3,
+    "missed": [],
+    "model_calls": 0,
+    "risk": 3,
+    "steps": 14,
+    "termination": {
+      "witness": 3
+    },
+    "total": 3
+  },
+  "regression": {
+    "found": 5,
+    "missed": [],
+    "model_calls": 0,
+    "risk": 5,
+    "steps": 30,
+    "termination": {
+      "witness": 5
+    },
+    "total": 5
+  }
+}

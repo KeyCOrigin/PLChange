@@ -1,0 +1,8 @@
+{
+  "included_in_metrics": false,
+  "stage": "blind, initial attempt",
+  "failure": "environment",
+  "completed_rows": 3,
+  "detail": "ValueError: too many values to unpack (expected 1). The local Qwen tokenizer splits decimal input 10 into two tokens. The run stopped at the first 4-input case.",
+  "resolution": "Use a fixed one-token code for each of the 32 possible input values. Restart all conditions from the first task."
+}
