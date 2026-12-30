@@ -1,0 +1,3954 @@
+{
+  "files": {
+    "0153d16c6c743508a7d8fd44d5480a19aa4c2547dfafd237d6d64d92d7f1dbdc": {
+      "block": "LD_MEMORY_0153D16C6C74",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 0,
+      "scans": 16,
+      "sha256": "72878c0f4c2b18033f0f04bea964649ab9282d6cc12cdce22cdb6460ff1d6f10",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "033a268a1ec64a6735765de5a3429eab64a74e99988e25080390cfd62c814349": {
+      "block": "LD_GARAGE_033A268A1EC6",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 32,
+      "scans": 4096,
+      "sha256": "5976f3fbd24373f59695b99868ade1695467d9e1e75340abb10ddb80c8242192",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "03457bb632dc87ee6764f334310a0ab2b515ce78293ce61d70caaa1ac0d02d87": {
+      "block": "LD_VOTE_03457BB632DC",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 24608,
+      "scans": 32,
+      "sha256": "4f4501cf317e6a46a854509c6fc696db0f75a015f0d4b29fa9efb1bd3ab161f5",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "0385141278ef3d690d49d54c4ce04fa6274e7778fe0be24229676d438618e945": {
+      "block": "LD_LOGIC_0385141278EF",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 24672,
+      "scans": 256,
+      "sha256": "5fa8e02f7e54a03c103a4b53ddb034959cbd15f0743250b6b9edd81c30d9456a",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "03eb120e4be0c7f20eca2586306eb50bd934c27a4e8b57d72cd2855890bb3ca4": {
+      "block": "LD_STATION_03EB120E4BE0",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 25696,
+      "scans": 32,
+      "sha256": "04f30d2bd11493e0ac399e66375f5f7460364950c1771eb58e211bd41caadbe2",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "055849c4053968b36aa6f8dca498bdf4c84528b3216650a5d655a05bafb7c054": {
+      "block": "LD_VOTE_055849C40539",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 25760,
+      "scans": 32,
+      "sha256": "570d05ef5bd00b51fc75227e546b4bb72b2af60b1127c62847c65fd76c00a14e",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "0629c55d9642789f7df602b24b95ed6c299c751f400a9a12ccad946ecd52dd93": {
+      "block": "LD_LOGIC_0629C55D9642",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 25824,
+      "scans": 256,
+      "sha256": "dde291cdc588451395f4a1d671f9cfde7d940ba96be5d32b8d365e64462652f2",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "07f6f82ac5e0162b798dca87c252512550f608492249813fe80b6d25733d6ed2": {
+      "block": "LD_LOGIC_07F6F82AC5E0",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 26848,
+      "scans": 256,
+      "sha256": "08065150ae4f25dc37af87f7fbbafe430cb3dbb34563d8e58b84f8342002abf0",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "08100ad6a6d5fbff0ad65350312b750bb517308678f4511b6f59529fb82e1c51": {
+      "block": "LD_STATION_08100AD6A6D5",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 27872,
+      "scans": 32,
+      "sha256": "328f9389457075d2ecd02cb2cebd5fd79fef022ffcabe00dcb77136523c8bd4f",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "0885eb95325b11643525d3115f7d90610a5694edaf4ee3be5ceb266f3ae54699": {
+      "block": "LD_LOGIC_0885EB95325B",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 27936,
+      "scans": 256,
+      "sha256": "cfced1e53351fab2fa0e1323c5062681202660c2d98d7eb750a09d514e4e527c",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "0a62e06c9175698f06374689d43a8e4dde1f147031fc60dcb0094018db7d5e2d": {
+      "block": "LD_LOGIC_0A62E06C9175",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 28960,
+      "scans": 256,
+      "sha256": "75e9d3802af17e157658915e2d6c904be52fc8035a3557ecff3f6959935a8c46",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "0a7b94cb4706c7dd579778daa91a3e6a7ad6f3de286f97241f5bdff104fc8aaf": {
+      "block": "LD_LOGIC_0A7B94CB4706",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 29984,
+      "scans": 256,
+      "sha256": "85aa933780d523ac93009cc68a25cb62c9c88dd88876ab84ee5cf30500e32175",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "0c6c3087242776de3579f28bc7607f73ec3eee1c5729a4af4e41d5b2b6c1ac4f": {
+      "block": "LD_STATION_0C6C30872427",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 31008,
+      "scans": 32,
+      "sha256": "1ee913a86a2c49a6dbc94b5a2b19049fcdf8316bdfaa1656f2513f7dfc944275",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "0c96df6097816d456dc35e2d1681083e5406555f23014a0ca8014d02539cc752": {
+      "block": "LD_VOTE_0C96DF609781",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 31072,
+      "scans": 32,
+      "sha256": "530ee3dafa535b3538ab76a480d06a44f564d32bc5cff3b939d1877297c257ed",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "0d58c712eca4c64fe536233c16d6fde2bab149fd13caa27abbcb3dda07686f13": {
+      "block": "LD_VOTE_0D58C712ECA4",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 31136,
+      "scans": 32,
+      "sha256": "a033c29ef4754d5e4e625efec92fccc052c54a542c748b5d8f8953d6f7549ce6",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "0dc0c83cafdbe55fbfcaf72e4cca94c9e3c0407b8607f39993788a36ee7074ae": {
+      "block": "LD_VOTE_0DC0C83CAFDB",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 31200,
+      "scans": 32,
+      "sha256": "982dc342f5d1d57c6cceed73a8e790088a8fa54189bd550c76ccf68cb17848be",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "0ea3f530b9df2b038925915458880c0fa721005983da45379170423d9fdc3fde": {
+      "block": "LD_LOGIC_0EA3F530B9DF",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 31264,
+      "scans": 256,
+      "sha256": "b796f1a618fc138c18a77ff816576ac1281a01c74f202f4f188064c9e7f7854a",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "0f0f45ce8f426d9daa65b4288dbd51aa98a5ec4cdf5a7ffa3141fe8d29e06f17": {
+      "block": "LD_LOGIC_0F0F45CE8F42",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 32288,
+      "scans": 256,
+      "sha256": "75e9d3802af17e157658915e2d6c904be52fc8035a3557ecff3f6959935a8c46",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "1120d34ffee8d772b303d121d74fb728d4c77f7392435e7c53b0ce538c19915a": {
+      "block": "LD_LOGIC_1120D34FFEE8",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 33312,
+      "scans": 256,
+      "sha256": "e3afc1249e728d355d2392d922b3627459e64916720fb69496784c8261ee3b3d",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "116cd88368c7dd9055b682072a3b7294deccbfe5017889c8685e4c20efcb1293": {
+      "block": "LD_LOGIC_116CD88368C7",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 34336,
+      "scans": 256,
+      "sha256": "7fe8fa8d35e3b617538cd1e62471bae80b9dce6540dc0a11c26cdfa3feb00380",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "11aa337f540763b4bc616319dfe0220edd71ebbe9b0d3bcc19e62b6784048f7b": {
+      "block": "LD_GARAGE_11AA337F5407",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 35360,
+      "scans": 4096,
+      "sha256": "c27340c032ee0a7b05efd63448e6b365dfe2f43dc0bb44482efcc427849bf0f0",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "1333a52b6a65eb2ac416677108462bd16247722a33e7ed6f4e8e6758b75b667f": {
+      "block": "LD_VOTE_1333A52B6A65",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 59936,
+      "scans": 32,
+      "sha256": "c369f357d52a7147b79a16811e02aa108784f251a70843d9a5996a8bf5c40dd9",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "1488d5e34677c38cf2a70d638bcddf95e9f92c85ac76ddf5849697c492bf5ed3": {
+      "block": "LD_VOTE_1488D5E34677",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 60000,
+      "scans": 32,
+      "sha256": "aaab1b31a32ca0d72c50a33a036af7b570261b255ab263c1a4dc754f8afe0104",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "1668d8e53ada3fa3392a7d1140aa4708ff72dc1abc49738ed9a2ecf3a5233a04": {
+      "block": "LD_GARAGE_1668D8E53ADA",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 60064,
+      "scans": 4096,
+      "sha256": "2227abc4135ad5ee810a59c6042936e45f47d19219e58d967cce513c326b4985",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "16ea37eab78f515b05de396fea55e1649d98d46a40c8b7ee9ff03e8057e7610d": {
+      "block": "LD_STATION_16EA37EAB78F",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 84640,
+      "scans": 32,
+      "sha256": "9995ca0d05621efdd505e2f1aec6fc76718658cb19275f489e383c764f98489a",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "16fccc644c7c7baec70d0e73995c676bb31a4c65de698b94a4f5acbca52c0021": {
+      "block": "LD_STATION_16FCCC644C7C",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 84704,
+      "scans": 32,
+      "sha256": "9f0dc203dc2cab3db087a484562869a9a8e610753a8a800c02b6c19f679353fb",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "182a059f23c12d07d9c716cc6d7c2b5bfa5dda7781af988e1425f976f623916f": {
+      "block": "LD_VOTE_182A059F23C1",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 84768,
+      "scans": 32,
+      "sha256": "595fddbb171d34d84936932876050fea7c258344078431f49bad228d38c4eb47",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "18a707f6d60289b79e59a492b67e7a0471cc3f927eddd045ed11d846573229ea": {
+      "block": "LD_STATION_18A707F6D602",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 84832,
+      "scans": 32,
+      "sha256": "2a7f02779b7979ff342b96a13fe26d6939366b8be3521e4850e4ada2434d57d0",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "19208b8d8084f87064cdc00d85b90aaf22c0ce5257da05100ef4e335062230c0": {
+      "block": "LD_VOTE_19208B8D8084",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 84896,
+      "scans": 32,
+      "sha256": "d767667967f7a822eabd4bc64418c5b0128c94d60dd155c9b9b92aaf99a5bb2d",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "19d05132033d19f996c38f8b5fbfed71c9a2d6b77acca7945e45b74db67c2506": {
+      "block": "LD_VOTE_19D05132033D",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 84960,
+      "scans": 32,
+      "sha256": "07b3867fb03862c44ec4642632f8d5e2d2b03b2f8f980cc285f4a1aef814038a",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "19e06c8afdb0447ab1f52d7c2f8da088dcd1c0101a669354502b9a5751a814c3": {
+      "block": "LD_GARAGE_19E06C8AFDB0",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 85024,
+      "scans": 4096,
+      "sha256": "f291a5eef7c2f46d9c558c99076145c77d38f73aa37394842ef03bde4b2f10e6",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "1bb067ae52b127fdea14d95a52b18387365b74c73b7a5ed8c17065f07199cbc5": {
+      "block": "LD_STATION_1BB067AE52B1",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 109600,
+      "scans": 32,
+      "sha256": "4543418be426440deb9b27b658a3850debdc7876a524e8e80fe6e83da616417e",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "1cc41655fecda2f6276db4c3ed91784bbac052a700e6f0645b02d83d2e029f06": {
+      "block": "LD_STATION_1CC41655FECD",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 109664,
+      "scans": 32,
+      "sha256": "2a7f02779b7979ff342b96a13fe26d6939366b8be3521e4850e4ada2434d57d0",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "1dfeec535d1f7dd2bf19367729d288162264c8243097eb702aca08a0eb44370b": {
+      "block": "LD_MEMORY_1DFEEC535D1F",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 109728,
+      "scans": 16,
+      "sha256": "3ade1cdc9b7f2198bbc7df96a09d7bda2f43a28d047063bc83f92b9a7dd2a21b",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7": {
+      "block": "LD_GARAGE_1E1E4B908A06",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 109760,
+      "scans": 4096,
+      "sha256": "c86dbf54aac125a1334f63cd0883a54685ae75026784dc56e7a16798cc7a31f6",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "1f95457756d1063381aa99e9330790d8fd86bd29f721763fbbe031785e865923": {
+      "block": "LD_STATION_1F95457756D1",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 134336,
+      "scans": 32,
+      "sha256": "677f5ec10bf99d5ac10b1d6301f024b51b82cecd1c82d2a37d665d043a1e7962",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "223fdb5f9ddab2b6cd60f5ef64263d881a31ef93e950c9dbca988c10a1c3454f": {
+      "block": "LD_LOGIC_223FDB5F9DDA",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 134400,
+      "scans": 256,
+      "sha256": "727b06701c70f647156a77f21946d357000e06c3dd5235d540d710133050c373",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "226e3dca9861b32ceaec0ccf623ae0e1de021177a74a7798e1db06cace5fe8bb": {
+      "block": "LD_LOGIC_226E3DCA9861",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 135424,
+      "scans": 256,
+      "sha256": "6bee0a51e537260c31d494fcec87c58d7b2eeee5d8734d4a7b5794ee52b5d85a",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "232b030cef91f30c5be57e5efcf89eecdb2a769bf55854dc8c4e8386cd3415e6": {
+      "block": "LD_VOTE_232B030CEF91",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 136448,
+      "scans": 32,
+      "sha256": "0e1763ae2fbfa82e2741a0aceb9dc6fb5e6ff7747479a6def9df1be31a258720",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "277e4ada586764c93db6d584e182755d6863ba8e86c17df5861228d5481d4473": {
+      "block": "LD_STATION_277E4ADA5867",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 136512,
+      "scans": 32,
+      "sha256": "496b2c3327099ae83077db683ff70d41711ec8600df58143e642bd0524cae1e5",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "27a4325353eed744c94625dc7b3d923815421fbd7f5af3fce78e173a32125d28": {
+      "block": "LD_LOGIC_27A4325353EE",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 136576,
+      "scans": 256,
+      "sha256": "6bee0a51e537260c31d494fcec87c58d7b2eeee5d8734d4a7b5794ee52b5d85a",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57": {
+      "block": "LD_MEMORY_2872EC6A11B3",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 137600,
+      "scans": 16,
+      "sha256": "55beb7223b5c22e364d8f9354a814598bfa9806c626af1cfec34a661c621c056",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "2a4bf3cf61455bb65e54ecfcdbd1a1f7d4aa6140d8bacfcc5a379bfc6804f3dd": {
+      "block": "LD_LOGIC_2A4BF3CF6145",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 137632,
+      "scans": 256,
+      "sha256": "df088d15033f213586cc442a68ab5225436cc9a12e2613cb8fd552f44303f3ee",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "2b1a8752fb43351522f2b1054cb190f5ca8124aae1d4daa9cc7e638605dddcfc": {
+      "block": "LD_LOGIC_2B1A8752FB43",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 138656,
+      "scans": 256,
+      "sha256": "a4ab531fdf9473fb1f866a3babc2dcbaa2a48659628ac79f2f2f24a72cc4468b",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "2bd2e8f2d38c8228e165986804638a11d55e9bb10414333cca8c804456ca0d1a": {
+      "block": "LD_VOTE_2BD2E8F2D38C",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 139680,
+      "scans": 32,
+      "sha256": "3e36ae2f55f4e160e464eeb6d91a50a1061ade0c34144892ca6066fe6a2220a6",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "2c7709ea3645f284ddb5f4605765669ff886173f89ad7e44a3189fb31b5a2a88": {
+      "block": "LD_GARAGE_2C7709EA3645",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 139744,
+      "scans": 4096,
+      "sha256": "aae10a7fab907f735a26ac4a2ba6e6463d19583e32eaab9dcd027180c4cfbc33",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "2d4783d6ea037d8bed0ab1fe011cf33c44f597c79502acbc20a99062ff0f666d": {
+      "block": "LD_VOTE_2D4783D6EA03",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 164320,
+      "scans": 32,
+      "sha256": "2e82a07a5bf65e1516f67a86586be424141d335efd5473a204562ccbad2ae605",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "2decab987d2975c8b6c52060f899000dcdd7746d3acaaca98442aff5ccde7880": {
+      "block": "LD_VOTE_2DECAB987D29",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 164384,
+      "scans": 32,
+      "sha256": "ddc435f7d9daaa21a8bb423cfe98ed5ef2419df06832b33c5ca4e08424210366",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "2f65b2e3b1686efbb39287ca10928b7b6f5b868774dc3ad53de7e4427ea94a0a": {
+      "block": "LD_VOTE_2F65B2E3B168",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 164448,
+      "scans": 32,
+      "sha256": "3dacae85bf9244932f7a5edc08e5a0319eb4369b0874b19e8b1e9e7ac1051826",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "2ff4c3da27066cfb6195492b5cd91aff64e3d4821b72886db2187d83e3e62e5a": {
+      "block": "LD_MEMORY_2FF4C3DA2706",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 164512,
+      "scans": 16,
+      "sha256": "16785821ebbd7857b0e257ad44e2db88c50373f3a47bda4ccffc7030009b9cc9",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "30368e162dcf9470eeaa3e1d24879aec928e76417a408458365ecf0841c2755d": {
+      "block": "LD_GARAGE_30368E162DCF",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 164544,
+      "scans": 4096,
+      "sha256": "46e1c4284e38916fdf09db264ff108d5c669367ef457d5a924b991190ee589b7",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "318628d3bf77b35e1dfa5d5ded77f6b49bd4d2fb0059978d522ad55010ecd950": {
+      "block": "LD_STATION_318628D3BF77",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 189120,
+      "scans": 32,
+      "sha256": "75bc4bb0903485c2db1854267b902b522f6ddf7c8aa3d193b3d63a9e05808f6d",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "34c5bdffacf13fe7ff27c5b54917f1e8756caf2a6fb47a926ff374dc035d2bbe": {
+      "block": "LD_STATION_34C5BDFFACF1",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 189184,
+      "scans": 32,
+      "sha256": "fdeb2d19c4d1265706b144588fa0e2225549afda4c486980e62571b134a9b5f5",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "3512043e1ac42f5fc65bf5713b9e44b61788939abc4be2100f7301e6d6569207": {
+      "block": "LD_STATION_3512043E1AC4",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 189248,
+      "scans": 32,
+      "sha256": "29bf6b4e2c6f24b1fe6419a4de4a33a378b7d84a28568db0da99353245b4d088",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "35c07e1edc1a31a71d1dc6cae80c9dbd53a5d974742d5871a7c743fbc1646725": {
+      "block": "LD_VOTE_35C07E1EDC1A",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 189312,
+      "scans": 32,
+      "sha256": "c79e7cf659224f9ca6835f103124a006fe06b83f66407fe2f007fc25fb234ba6",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "368a29a66b7e15b7ff3cb259ca31259b9f5b2325b29b3999ee4f8521a7c05557": {
+      "block": "LD_LOGIC_368A29A66B7E",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 189376,
+      "scans": 256,
+      "sha256": "b796f1a618fc138c18a77ff816576ac1281a01c74f202f4f188064c9e7f7854a",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "385087fb8cbfd3fd145dff37c225afac027d9bbd946aeda386638bc925db4fe8": {
+      "block": "LD_LOGIC_385087FB8CBF",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 190400,
+      "scans": 256,
+      "sha256": "b36bfbbac123aebc65aff6befb7d27bcd225b570e4a661cd79a8d01fbacd5525",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "39d9ef8631eb7046e015d4d6e64cbe95b6552205b7e93f9285a59ea68b59823e": {
+      "block": "LD_VOTE_39D9EF8631EB",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 191424,
+      "scans": 32,
+      "sha256": "a033c29ef4754d5e4e625efec92fccc052c54a542c748b5d8f8953d6f7549ce6",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "3a6975bcbe30162bf17b93673ac7a7e5708a27da148a06727d939449a1ed4699": {
+      "block": "LD_VOTE_3A6975BCBE30",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 191488,
+      "scans": 32,
+      "sha256": "2c9a7482167159aa72d4ff605f280373beda76ccd62254bc8ce330f0816f74c0",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "3b63ae9658a8fb2e91c9029b3e299e5a653ac6586b4a9685711c117806b12a21": {
+      "block": "LD_LOGIC_3B63AE9658A8",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 191552,
+      "scans": 256,
+      "sha256": "08065150ae4f25dc37af87f7fbbafe430cb3dbb34563d8e58b84f8342002abf0",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "3d9486ab7a29655dacdf9341320e21e49283025f1d80de4e43dd223ae8a98c5e": {
+      "block": "LD_LOGIC_3D9486AB7A29",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 192576,
+      "scans": 256,
+      "sha256": "08065150ae4f25dc37af87f7fbbafe430cb3dbb34563d8e58b84f8342002abf0",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "3ed2d5c074829a327680fc1a2872bbefaa31fc79d5dc42bf779d91c905d7f9fe": {
+      "block": "LD_LOGIC_3ED2D5C07482",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 193600,
+      "scans": 256,
+      "sha256": "1b16144e24b0b675559d0e428bc61fcfa6aab79dedc19fdc8b69908d05b27273",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "40cb2e57cec810c434b7bfd40f218f617fcb11306302bb2bd3a0d16bad0b3a43": {
+      "block": "LD_LOGIC_40CB2E57CEC8",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 194624,
+      "scans": 256,
+      "sha256": "3f5d1b3b3db9668e383263f9e063ceb0b1dc3de04c1e853544f9d9d6fee12181",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "41da378ed36216aa3a9b9a29bd48e65ecef51bbd4d5973a2c382ed2403285c2e": {
+      "block": "LD_VOTE_41DA378ED362",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 195648,
+      "scans": 32,
+      "sha256": "173933fa305b8c6ab346300420c72e52348ae8502dab263d3cea9bbc919b8fce",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "431d07703f41f7f387ef67689306d64ef70a967a7422f862c52c26f038ef5248": {
+      "block": "LD_STATION_431D07703F41",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 195712,
+      "scans": 32,
+      "sha256": "1e10d3c371c6b63a38ded34ee4cccd2476e244a33f9ecd3d4ba0bc05998000b3",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "45a05acbacd86bd7e4366cbdd0b4020c603b1ecdc828e65802f635b9b5820859": {
+      "block": "LD_MEMORY_45A05ACBACD8",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 195776,
+      "scans": 16,
+      "sha256": "2924613ac00ebc8021b5e37b03bb15d745a7311875919ddb9af365fba6f4aeaa",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "45cff27d9ad363ff9e27318e8ced771dc7e069b419fca31619f8bf7853055833": {
+      "block": "LD_LOGIC_45CFF27D9AD3",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 195808,
+      "scans": 256,
+      "sha256": "f60f181ad69d943a90ab05b4d0ed18acaeed51bc804562a3e82073af8631e1b7",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "4646544ea9d06681b51337ef9f7b699d6aca4d403617b95e77e3801fab21b761": {
+      "block": "LD_VOTE_4646544EA9D0",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 196832,
+      "scans": 32,
+      "sha256": "1a7ff473b973110ce925093c4d972a14ebe7413f01834fa68b396a98347ecc76",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "46776667980a771d87fb3deb899491b435e12432578a198de8e7d61bd849f689": {
+      "block": "LD_STATION_46776667980A",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 196896,
+      "scans": 32,
+      "sha256": "4a0ff64e3dfe5750e5e6008866168a9a0e0d86179610832baac330982a8f0fa4",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "47b0c8768df1abc3bfdff1acd8d5e8d1457cd8db2d3db3b80ad595099aa2c3c6": {
+      "block": "LD_STATION_47B0C8768DF1",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 196960,
+      "scans": 32,
+      "sha256": "2a7f02779b7979ff342b96a13fe26d6939366b8be3521e4850e4ada2434d57d0",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "482ef77e1b6a501e488cb3943950e1116c331e53e1af660ca6c75f7de75fc0ca": {
+      "block": "LD_GARAGE_482EF77E1B6A",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 197024,
+      "scans": 4096,
+      "sha256": "b4957c422ba68d6f016b304efb970f9229ac380faa5e0d712c836f3f14f5dae4",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "48d84481435ba69e12848486e0ef9de8d0d6b5a08f5f11905bdfcec3f8fe0499": {
+      "block": "LD_LOGIC_48D84481435B",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 221600,
+      "scans": 256,
+      "sha256": "7ada7eab0f703d7023b44985ad8490f2c449a46a5d6de34efb614609c6d7199b",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "5032cd63e700e74ddc74e608867f6c698432e2d33233b598b0febc183ab133f6": {
+      "block": "LD_VOTE_5032CD63E700",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 222624,
+      "scans": 32,
+      "sha256": "07b3867fb03862c44ec4642632f8d5e2d2b03b2f8f980cc285f4a1aef814038a",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "514c330f2450f6716601d904e9de4476c8726c1cf2c205992e160c66d13361b7": {
+      "block": "LD_VOTE_514C330F2450",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 222688,
+      "scans": 32,
+      "sha256": "3dacae85bf9244932f7a5edc08e5a0319eb4369b0874b19e8b1e9e7ac1051826",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "52a1c626c09361244f5c717273de056728a5092533ce3b1ee25174713d0ffbe1": {
+      "block": "LD_VOTE_52A1C626C093",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 222752,
+      "scans": 32,
+      "sha256": "f7e1ef0148d9fe76915867784375476e6f42dcbfd39602da525e0d1b5a08cc10",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "52a687139e6cc43d2357f42035db70eaff533c4c94f9d7cb31073d58c7fc0786": {
+      "block": "LD_VOTE_52A687139E6C",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 222816,
+      "scans": 32,
+      "sha256": "8b0bee23960ba83c81139bb54dfeecb1ba8d0fddcef27582c278e8de0897f39d",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "537ea4d3c3989bbbc395ac83d8f1cf0f01055028a816b0fef61700bc14e7ab1d": {
+      "block": "LD_GARAGE_537EA4D3C398",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 222880,
+      "scans": 4096,
+      "sha256": "1250acd95792defd437cbce13dca0faa3e27f79d0bef1c83495939916e48b92f",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "53d53742f948da2121f3df665f94751a1dc20eaf299de5defdd83ac99ed771a0": {
+      "block": "LD_GARAGE_53D53742F948",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 247456,
+      "scans": 4096,
+      "sha256": "ffb355733ca855a85b11a6e22649202f0a8aa37fecf550d72f7a5bd4ace46026",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "595c819292898c5f630b03ad096ceb102562565dd479f960c548179e7bae581e": {
+      "block": "LD_GARAGE_595C81929289",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 272032,
+      "scans": 4096,
+      "sha256": "3380666effaec76a5425d8ea33c4a354bd7f0000489bb65a3bdb40e4ff6b8fa5",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "595e9b0bbde6282ab3c0fa82f6f4cd800a33b975801460780b58c175f453eea3": {
+      "block": "LD_STATION_595E9B0BBDE6",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 296608,
+      "scans": 32,
+      "sha256": "e11deed885731a8e52d64da433f7f697086286c3727b9c9274185d1570245a05",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "5b579cec831f178930a54648eeb52850127b73ceb99dccdb2f6ec59d0247fbc3": {
+      "block": "LD_LOGIC_5B579CEC831F",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 296672,
+      "scans": 256,
+      "sha256": "6a4979b6e717ff486811bbdbf3f41423fe4441e696308bb44ccd3494c127ce7d",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "5ba96ea0ee777e9e57427cf8818cf60e78f3e05ed0e5205b9f42b11dcbe59d36": {
+      "block": "LD_VOTE_5BA96EA0EE77",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 297696,
+      "scans": 32,
+      "sha256": "ae72a44ce974eddd2f7c1a4eb6c2e4946521e1e55fa98de3c074686b59a34dfa",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "5cf356eacbf787062c6397f1661684c7ed44e971098e0b3e43f4e6a7a9450b56": {
+      "block": "LD_MEMORY_5CF356EACBF7",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 297760,
+      "scans": 16,
+      "sha256": "a285bcc6534c5719d3bdc4a8fb5acef7f0cac82fe3aa85a5c3b8150f03309f3a",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "5d8aef18389bba2e65916917441a42d66ffa961dbe3b1417dab408799420fdc0": {
+      "block": "LD_VOTE_5D8AEF18389B",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 297792,
+      "scans": 32,
+      "sha256": "eb372d84d2a60afe308847a04e6b5c351f504288c6e9241e11b60d63b867068e",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "5ddd9ac4d29ef581605bba588170d59e3bdd81532127026a382bb62ea6048db2": {
+      "block": "LD_STATION_5DDD9AC4D29E",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 297856,
+      "scans": 32,
+      "sha256": "04f30d2bd11493e0ac399e66375f5f7460364950c1771eb58e211bd41caadbe2",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "5e5c052dd5676c6c3c7f905205cab92aaed2c85b97eba7bb3e847c9fc333b1ba": {
+      "block": "LD_LOGIC_5E5C052DD567",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 297920,
+      "scans": 256,
+      "sha256": "868905a5ab594a41b756b9e3a4fe80b0d4b1543f9d32cf4b0dc07e0ccf5423da",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "5e946a3ac6b954ac98379feca86b7be5246f003c98c0fbb1557d793c0a27e5ff": {
+      "block": "LD_VOTE_5E946A3AC6B9",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 298944,
+      "scans": 32,
+      "sha256": "30e55da143c404c6cf6bbba40309d55a04f1ef865a31cc6e67eec6baa3ecd587",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "5eebe3bae82a30bd8feab47577e7d138f390f95f8b5c7411f95cc3f188eec53a": {
+      "block": "LD_MEMORY_5EEBE3BAE82A",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 299008,
+      "scans": 16,
+      "sha256": "9a5c3955e877bbcc497849973fe8cad923540e4d3c9093cc0acc699e9c65ddfb",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "5f7706c71bb0a422198f9d7f4772fee534f14a8312e31b93bcbd08c739ed5036": {
+      "block": "LD_GARAGE_5F7706C71BB0",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 299040,
+      "scans": 4096,
+      "sha256": "d3a3d41f4f7529c51e06624fe4d5db75ca0a010e3ed33c3a2f35ad8732692bf3",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "6285f7c5d4c598387be41e1e725aeb7b132e7c68c395d0cc68304a4403b3c5fc": {
+      "block": "LD_STATION_6285F7C5D4C5",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 323616,
+      "scans": 32,
+      "sha256": "496b2c3327099ae83077db683ff70d41711ec8600df58143e642bd0524cae1e5",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "63d94666bb4eed74abc69bff4b35baad8db5505e071dc9dd2a164e65b5259a9f": {
+      "block": "LD_STATION_63D94666BB4E",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 323680,
+      "scans": 32,
+      "sha256": "75bc4bb0903485c2db1854267b902b522f6ddf7c8aa3d193b3d63a9e05808f6d",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "650f634af49df41b9f110e7d80b5955896f96f22a33c835c17a62eb3b7851b0d": {
+      "block": "LD_VOTE_650F634AF49D",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 323744,
+      "scans": 32,
+      "sha256": "ce88914f1e78a8a5d8a55bcfafc6686207fb0727b619f753777d5ecc7597408e",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "674fea96d1e84a38706b081cc0f242ffbc00a2673b4b61ffb9dc316d704899d0": {
+      "block": "LD_VOTE_674FEA96D1E8",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 323808,
+      "scans": 32,
+      "sha256": "b3f614ea36cbde639e4e1e79aaa32b389428126b4ebd48a9c42b1deb0037b54b",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "6a6705344eb8d224624f46c93a9e72eada33ed916547e83513508b6a1c8a87b1": {
+      "block": "LD_VOTE_6A6705344EB8",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 323872,
+      "scans": 32,
+      "sha256": "a4b759493501d2c31becb4ec9c9c1696eb63c3a30d155ce47a15e6192eed0394",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "6a73999ad0cbb1a76cdd40105a73c1cfd184420f9175682ced5270046df1afb2": {
+      "block": "LD_LOGIC_6A73999AD0CB",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 323936,
+      "scans": 256,
+      "sha256": "e13afe7bb48197dcb4e04cbb82d67a01f4ce5cdf95ad203987a8c155c2bbcc96",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "6bb0038fe5fb0ae86ae1db1ad817709ae3b4f42f997c72b96e96b02cf9a1b0c5": {
+      "block": "LD_LOGIC_6BB0038FE5FB",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 324960,
+      "scans": 256,
+      "sha256": "de234209abab5c8f4fc8c78214f4ccbe6d57c7bb7c1305eb6d469c244864648d",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "6c0aa329e1e78351b85965a7f0c10c75e2308533ebea13c1affe775153e6a53a": {
+      "block": "LD_VOTE_6C0AA329E1E7",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 325984,
+      "scans": 32,
+      "sha256": "9a637c5bee377b982400e77f5d87e30bd9a9354a9f7a6079f33078b74fb58d6c",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "6d5c8062eaf48e503aa27f29e05f6469dcb455dad082a62b0cbd780fceae1a12": {
+      "block": "LD_VOTE_6D5C8062EAF4",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 326048,
+      "scans": 32,
+      "sha256": "eab8ff9c77ac6943df6513bf2a6506668e55d0aebd28e8affd29dacfb9381bca",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "6eb7ec8016813233a95c2c23b9175b7504b71b45be6a3d61f3f78a04bc67bce8": {
+      "block": "LD_VOTE_6EB7EC801681",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 326112,
+      "scans": 32,
+      "sha256": "52ac14e96f6d767e955af49ac4369f0352450c9ce29235fbfd4f9ec78d22b8c2",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "70e1eae7e4bbb23ebd37ad771d34394862b32f16fc835e92a1bd4fd51f9bf92e": {
+      "block": "LD_VOTE_70E1EAE7E4BB",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 326176,
+      "scans": 32,
+      "sha256": "ced64549355f4c395ce9c6331134052208e0072b5a908856c275f337aa9c2559",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "722769c0ae9b4c1c0bc4a95fef3a88c6a12a61cf021795edf5bdb75519fb36d0": {
+      "block": "LD_LOGIC_722769C0AE9B",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 326240,
+      "scans": 256,
+      "sha256": "08065150ae4f25dc37af87f7fbbafe430cb3dbb34563d8e58b84f8342002abf0",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "73faa2550bf6acb5846139c48c0c6e51a894399771265ee1afc8d88ee48bdd11": {
+      "block": "LD_LOGIC_73FAA2550BF6",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 327264,
+      "scans": 256,
+      "sha256": "08065150ae4f25dc37af87f7fbbafe430cb3dbb34563d8e58b84f8342002abf0",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "75775e3cced6bff12939721cda43134005a7e4a3df7a258d76b96f480cad5cfe": {
+      "block": "LD_MEMORY_75775E3CCED6",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 328288,
+      "scans": 16,
+      "sha256": "da891a04c9224f8e95ad29f095820ce99071e12fbfc232e449d516434df957d8",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "78128f53a1817be0083be84a384c3d8fb7158beb1e2b8c2f3a4c1e00f6c0f796": {
+      "block": "LD_STATION_78128F53A181",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 328320,
+      "scans": 32,
+      "sha256": "0e47b2e9f8489e0569310d182279efc92dcab85a0cb2d068ae2675639e71a350",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "7d06ea9bed3b073c93449f1ea2dedc3a8790d0ee8d63a70dd55408faa3e44d60": {
+      "block": "LD_GARAGE_7D06EA9BED3B",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 328384,
+      "scans": 4096,
+      "sha256": "1c24f70db4e06b01a3b5d66c7448c5354937beb0b7ff4204bcce9eb6ca00847d",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "7d1f29fdcda760ca415f1337704524f17cc42abd5f5c20f6e95f5ae0dbdfa5cd": {
+      "block": "LD_LOGIC_7D1F29FDCDA7",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 352960,
+      "scans": 256,
+      "sha256": "cbb3418cbe1a1590adc20efb8c2325aeb19d37425686771a455b2f6dc971a767",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "7ff0b0efa03eac0ba39469fe006f31b701997b788356934d88d6700ffbff5fe0": {
+      "block": "LD_LOGIC_7FF0B0EFA03E",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 353984,
+      "scans": 256,
+      "sha256": "9c478a7c6844993a9e08f05ebe1cdc7f7f0fb985f43065fc8667c6fd413e4470",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "80026d28efb1a45f8bc697b805564e6b2bb1c608fe4c5e4a4ec6deb338e7c5e0": {
+      "block": "LD_LOGIC_80026D28EFB1",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 355008,
+      "scans": 256,
+      "sha256": "ad7c670ca168a5c09168b61388f5fcfec9bf68189287e85a13f8586c83eb2679",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "80cef6673bd6336eb7ae2ff85fce642e6f9103923d5f8ec6f20d7b596df21b42": {
+      "block": "LD_VOTE_80CEF6673BD6",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 356032,
+      "scans": 32,
+      "sha256": "4af94f72d5f8660c90a38dd767301b4f2c937577b82f90e8c7a8fd0b887fd951",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "82e889c68efcb8249e8e51432acb1c07690f8f6252bb475e24e40010f08cd9ad": {
+      "block": "LD_LOGIC_82E889C68EFC",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 356096,
+      "scans": 256,
+      "sha256": "fc37239b74347f87fc583807fd7c5ed6cd58b42ced52decdd01f08c6809283c0",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "843b4991b617ba6d7199fe5e7b664a5d0bc814fb82b2768945747b5743164975": {
+      "block": "LD_LOGIC_843B4991B617",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 357120,
+      "scans": 256,
+      "sha256": "7fe8fa8d35e3b617538cd1e62471bae80b9dce6540dc0a11c26cdfa3feb00380",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "84621231a5d8f24d52c4eb8419886587d2014d2899d650afab1db37fc1d77973": {
+      "block": "LD_LOGIC_84621231A5D8",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 358144,
+      "scans": 256,
+      "sha256": "ad7c670ca168a5c09168b61388f5fcfec9bf68189287e85a13f8586c83eb2679",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "84d5f76dafc85b7eb198ede2e7d0fca1a2a2887a7ed36132dc6a529b26da7b3f": {
+      "block": "LD_LOGIC_84D5F76DAFC8",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 359168,
+      "scans": 256,
+      "sha256": "f37a3d420c5f71f196be4ea413ee887fb40e2c6e17e500261fa458d7578eb70b",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "85a3b27bc35987bbf7c787cdedc125da8088c37848d588098f04e149ddcb7f1d": {
+      "block": "LD_VOTE_85A3B27BC359",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 360192,
+      "scans": 32,
+      "sha256": "0c077993581c1a14e9de86caf6ef41698f6d602fa99f080bc777547a5b3481e0",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "86f97ac296c98e7a76503712a36c1006458f3182b763299d9eab007fca73a380": {
+      "block": "LD_VOTE_86F97AC296C9",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 360256,
+      "scans": 32,
+      "sha256": "032ea14b3186fd862e1238e74b0679b50abd60afd56baf30482cfead64cff5dc",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "8957f20e9dc9749cda55a907d8ab0878b1a206fa0a8107c6f17d678e467f44c7": {
+      "block": "LD_VOTE_8957F20E9DC9",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 360320,
+      "scans": 32,
+      "sha256": "c369f357d52a7147b79a16811e02aa108784f251a70843d9a5996a8bf5c40dd9",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "89ae0c79982e3ecd074528b60d8545916013135692da7bc543e6ccd9637cad1a": {
+      "block": "LD_LOGIC_89AE0C79982E",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 360384,
+      "scans": 256,
+      "sha256": "fc37239b74347f87fc583807fd7c5ed6cd58b42ced52decdd01f08c6809283c0",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75": {
+      "block": "LD_STATION_8A100FA7C756",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 361408,
+      "scans": 32,
+      "sha256": "9f0dc203dc2cab3db087a484562869a9a8e610753a8a800c02b6c19f679353fb",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "8a35a0d2fcff32cb68dc44a25aba792ed0afbc27f5e7766c727189190c4b2d79": {
+      "block": "LD_VOTE_8A35A0D2FCFF",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 361472,
+      "scans": 32,
+      "sha256": "40065d8ac356fbc42a83cc4d873fba161e80b63a7861d8c580985badd4269806",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "8ab2964403dbd381fa827c28c65f54cabfced463c6625bd9db45f3b999d2c68c": {
+      "block": "LD_STATION_8AB2964403DB",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 361536,
+      "scans": 32,
+      "sha256": "74e8a55b6901753c63a378f9db5657663d7c6f1326412c2647921d425d41a9dc",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "8b0b3964c458204d30bf09ef36f2645f78fd294cba122febdacc6d34ba52d485": {
+      "block": "LD_VOTE_8B0B3964C458",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 361600,
+      "scans": 32,
+      "sha256": "e9bf12f4f7a0a706f341aef86f4e89619dc6caba043de157a5db5a25bbd0efc0",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "8c2a88fa9b7fa9700b88238729ed092acc8e3cf8ef996d2dc4e42e1d9ccb3965": {
+      "block": "LD_GARAGE_8C2A88FA9B7F",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 361664,
+      "scans": 4096,
+      "sha256": "67021d4e9085cb048e8a661077b0ed351b9330515a8197fd3c341ce0e71c8a21",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "8ce65c6065ec792a8b687313fdadbc607bd715770b3c94e0e8d0a7ac5ee425ef": {
+      "block": "LD_VOTE_8CE65C6065EC",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 386240,
+      "scans": 32,
+      "sha256": "46a8cff21c8a37fcff571247fb9c350897f24172141de05b98cc14ef64bfcf59",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "8e541b895e0b469702c2fba4a9e2ebe6e9d696d5bbfcd1fec45337b442ee5632": {
+      "block": "LD_LOGIC_8E541B895E0B",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 386304,
+      "scans": 256,
+      "sha256": "719898a34d0c38d2eea998e5127fd3923742c6352e4170729fd74d89822299a9",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "8f4f7a0c9fd91f26f99c703df194216472941bed4acef1efb4e8a05201171516": {
+      "block": "LD_VOTE_8F4F7A0C9FD9",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 387328,
+      "scans": 32,
+      "sha256": "28ca612a26c312ceb2a23c089d21c2af5ea9728280b63fbb37feb615c37db294",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "91b5d78af8e59a04800467134b239d8e3f8826e2f0e3aaf8ecb3138b2c83f739": {
+      "block": "LD_LOGIC_91B5D78AF8E5",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 387392,
+      "scans": 256,
+      "sha256": "6a4979b6e717ff486811bbdbf3f41423fe4441e696308bb44ccd3494c127ce7d",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "9385658ccf2c90c09fc30bc34792cba1e89856f5082c1d4a23a98f9cf2fd0033": {
+      "block": "LD_LOGIC_9385658CCF2C",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 388416,
+      "scans": 256,
+      "sha256": "b36bfbbac123aebc65aff6befb7d27bcd225b570e4a661cd79a8d01fbacd5525",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "939caeca84240b85a071d2587ea330f2d7978083eea7d1372bb5a2dcf3fc5a3e": {
+      "block": "LD_VOTE_939CAECA8424",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 389440,
+      "scans": 32,
+      "sha256": "d0fc1c84b588aa9b41fa77681fb83cd09222d8a4555f13486ed9ebb51c44a5b4",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "93f97e85d7937d4045b5fa36b0a32e13599ca243e64eae48ced316c52f81d655": {
+      "block": "LD_GARAGE_93F97E85D793",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 389504,
+      "scans": 4096,
+      "sha256": "700088675f9931c8648a2c3cb530457479dd7111b2c828330eb435d454ad5c2c",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "9497b5d1ebb57f8a3b9c86f227891c2caeda8ed58b5f0fe560f7bc94cf869006": {
+      "block": "LD_STATION_9497B5D1EBB5",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 414080,
+      "scans": 32,
+      "sha256": "328f9389457075d2ecd02cb2cebd5fd79fef022ffcabe00dcb77136523c8bd4f",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "979a0ff46a51539c42ee962db1b7458605880de83b13cf8269d1e56033519794": {
+      "block": "LD_VOTE_979A0FF46A51",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 414144,
+      "scans": 32,
+      "sha256": "b5582b5da332b39bd524eaee6e49d4e1cd190d5c910e7bf661295fc30923b27f",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "97a51293d774c8da8892d0f21ca670191f3626928f5f8b1941b06559e6e6b1d8": {
+      "block": "LD_LOGIC_97A51293D774",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 414208,
+      "scans": 256,
+      "sha256": "52ef4b2ef7b543286c3352013636ce29cbe7bab881e1e0654e38be523ce8a8d0",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "9917711286c5d2f6f001f25ab33ef76dc7fcc5fa313017c76eccb9f1c43926b7": {
+      "block": "LD_VOTE_9917711286C5",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 415232,
+      "scans": 32,
+      "sha256": "cb87d4577ca1f5b22e939cbae346401f4f0ff31dbe6d06e841aeef3a07867a72",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "99ec1908b66a0c9ee13f547a112c2aedce8a21fd920371172d13336985c1944b": {
+      "block": "LD_LOGIC_99EC1908B66A",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 415296,
+      "scans": 256,
+      "sha256": "3f5d1b3b3db9668e383263f9e063ceb0b1dc3de04c1e853544f9d9d6fee12181",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "99ec321f2cdb3aabb85abdc2b4cfeb4134d2c9a59653b1c0058c6c5796118a66": {
+      "block": "LD_LOGIC_99EC321F2CDB",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 416320,
+      "scans": 256,
+      "sha256": "868905a5ab594a41b756b9e3a4fe80b0d4b1543f9d32cf4b0dc07e0ccf5423da",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "9a22be6ecd27df747800257177c7b2ceaaa098512e32d523046f284c9fa76154": {
+      "block": "LD_VOTE_9A22BE6ECD27",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 417344,
+      "scans": 32,
+      "sha256": "f859424487e94bbfe3513b6180d77a8c3c6e188d3a63dd234ef27d0088defc26",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "9e99ca01f74daf3a070644c146fbdbbfbb6b081f3469a83feb92c1fb75ab6ea6": {
+      "block": "LD_STATION_9E99CA01F74D",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 417408,
+      "scans": 32,
+      "sha256": "7fb891fa8a109189d11b1597a3a1c5466062dfc57900e01d162423fbdf3cbffe",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "9f232e0ec78d7c5bccaa72bd46b455ba07b3bcb1827c39c91800596046326905": {
+      "block": "LD_VOTE_9F232E0EC78D",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 417472,
+      "scans": 32,
+      "sha256": "6ddd98d89a22e6ac71175306283348b5464fa920b695ae8ebe4c8bb07c7a42dc",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b": {
+      "block": "LD_VOTE_9F48F816ED8D",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 417536,
+      "scans": 32,
+      "sha256": "8877328ccc17bf621d59b8e89775c4490401d72876d370fea64828f0476a8dde",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "a0e8b020e8846666b16ecfcf1419d9ebe345bd184bc69253b3851bdd50f14c0e": {
+      "block": "LD_STATION_A0E8B020E884",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 417600,
+      "scans": 32,
+      "sha256": "2a7f02779b7979ff342b96a13fe26d6939366b8be3521e4850e4ada2434d57d0",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "a431d24ad4d6eaaf79a2dfb7a7a3ab9c4d3ca73c1c4f2384070e4b31a97a4605": {
+      "block": "LD_VOTE_A431D24AD4D6",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 417664,
+      "scans": 32,
+      "sha256": "173933fa305b8c6ab346300420c72e52348ae8502dab263d3cea9bbc919b8fce",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "a4ca028e73323e0e1338123e921a96413af7f759bbca310a4bbbd4738529371f": {
+      "block": "LD_LOGIC_A4CA028E7332",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 417728,
+      "scans": 256,
+      "sha256": "0982e5480ea9278b7d1aed43fc95e6a4c3c9543f0a3d5e9f8af48794c1a491be",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "a89c53b6eb1dfef104abc79c85d6ad5c3fb68e6c1e8e4f725927bd47dd0519fb": {
+      "block": "LD_VOTE_A89C53B6EB1D",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 418752,
+      "scans": 32,
+      "sha256": "58424e7e1158b00cb1f5a172de212bd2cd2245ee9950b95d03a3abdc91cef5be",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "a91f0593c29e2d11d37e6b0d467e9ae0d85c19c9342fc403cc832090ef39ae2b": {
+      "block": "LD_GARAGE_A91F0593C29E",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 418816,
+      "scans": 4096,
+      "sha256": "9793aeea94beffb12d52e36e3c94a4e16a534c1586a2e3d1b3858a13dcdb9796",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "aaf9e0843da65b4ad3c68402fef25dfba3a3b3fbf6edb158a5a94571ae83c9a6": {
+      "block": "LD_VOTE_AAF9E0843DA6",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 443392,
+      "scans": 32,
+      "sha256": "094bfab0f9c36a712fb1fc493a6e9d3686522455c52b26b70482dd378f32bb89",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b": {
+      "block": "LD_LOGIC_AB1FC11E7306",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 443456,
+      "scans": 256,
+      "sha256": "df088d15033f213586cc442a68ab5225436cc9a12e2613cb8fd552f44303f3ee",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "ad6bdd70b0189b0b2db94901d330c906a8b304725320ff117bb0a9c517fee1e6": {
+      "block": "LD_STATION_AD6BDD70B018",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 444480,
+      "scans": 32,
+      "sha256": "29bf6b4e2c6f24b1fe6419a4de4a33a378b7d84a28568db0da99353245b4d088",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "ae0fc48822e9476cff7d182f1d25e60d9af76ad595d4687a60902cf6ca784192": {
+      "block": "LD_VOTE_AE0FC48822E9",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 444544,
+      "scans": 32,
+      "sha256": "40065d8ac356fbc42a83cc4d873fba161e80b63a7861d8c580985badd4269806",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "afc680f5fd28c8d8f351cf99c631ca5745a7b17b44cc3569b665676d4c933828": {
+      "block": "LD_GARAGE_AFC680F5FD28",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 444608,
+      "scans": 4096,
+      "sha256": "55d5ec5fe922c31449938371db6f05002be673ac4ef01fd96022f5063abb7bce",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "b21c26d80499d058705355ae54b275fe4a7ab2685842db7af0c8e2437a1798f6": {
+      "block": "LD_VOTE_B21C26D80499",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 469184,
+      "scans": 32,
+      "sha256": "d0fc1c84b588aa9b41fa77681fb83cd09222d8a4555f13486ed9ebb51c44a5b4",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "b239b13ed705db24dc4456056649752b861c07b12ca59138dc889bfd420020fd": {
+      "block": "LD_VOTE_B239B13ED705",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 469248,
+      "scans": 32,
+      "sha256": "8e3a8ba4d3e3beea39482119c78c9e6d0c779c894b996fdb5d03f87753524253",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "b2ee20150b9b5d6fe63feb82f8e1b0a87718bbe8b030dc705c770e1acd8cf6f4": {
+      "block": "LD_GARAGE_B2EE20150B9B",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 469312,
+      "scans": 4096,
+      "sha256": "8064c3516cc2ff97d0f938e15520724213bda643059cae435d6290dc693eed7a",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "b3812b3b950b93025c14cf6a17fe7539a9034e8ff9a0027086efa1bec957a440": {
+      "block": "LD_MEMORY_B3812B3B950B",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 493888,
+      "scans": 16,
+      "sha256": "cfc24d2fa40748f7fba2b2c1a81ebda15b4a06066a3c802017cc748dc5dbc0e8",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "b502cf9bc91ab3e6adc2e369cdb2dd405ee0188d78bb9d6f375a88288522b446": {
+      "block": "LD_LOGIC_B502CF9BC91A",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 493920,
+      "scans": 256,
+      "sha256": "08065150ae4f25dc37af87f7fbbafe430cb3dbb34563d8e58b84f8342002abf0",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "b6dc495661f1137be7e67551cb79389135ebb7a1dd0ac8bece54409a27d0c819": {
+      "block": "LD_LOGIC_B6DC495661F1",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 494944,
+      "scans": 256,
+      "sha256": "cfced1e53351fab2fa0e1323c5062681202660c2d98d7eb750a09d514e4e527c",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8": {
+      "block": "LD_VOTE_B731B7DB86DE",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 495968,
+      "scans": 32,
+      "sha256": "1e1364fd12ba1a7a1655d4b3c06aa49dac0bc855476eede33da0e07f0a845e3c",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "b84a2fa8e28f3b3cee86fb5140e2541b528c296513b5b8b8945fdf0ac496ba1b": {
+      "block": "LD_LOGIC_B84A2FA8E28F",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 496032,
+      "scans": 256,
+      "sha256": "fad6b7d45bf866b4db1f2b1927416b43d6ded16a03edce35dc90a0fb92e6e10c",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "b95e0f63c9f42f7d54c24f8076682b1cdc11f3e59bc480efcb736c08f93cb592": {
+      "block": "LD_VOTE_B95E0F63C9F4",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 497056,
+      "scans": 32,
+      "sha256": "15ef9abdfa6020d768ba64129d4e4d4f7cd6f6dd704c446d52424dc56394f4c3",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "b9909449a476ce072b604c0fa7e87f8911d550648caf624a4150befb9557f834": {
+      "block": "LD_LOGIC_B9909449A476",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 497120,
+      "scans": 256,
+      "sha256": "94e2ae056f10487a8ca87acc05530e57477471b2b5adb2d7936982f1158766f5",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "b9a55d75ba8daa11a28d1438d3aae81199ed440b41c064eaf065fa673dfdfb85": {
+      "block": "LD_GARAGE_B9A55D75BA8D",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 498144,
+      "scans": 4096,
+      "sha256": "a92cfafb918290698547b9e935b072ffa638980d389b2d1f70619a069a344b41",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "b9ebc4e608774cecd7de23a04e7edf8b6f2d3c05208a869a84d111bd44bdef84": {
+      "block": "LD_STATION_B9EBC4E60877",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 522720,
+      "scans": 32,
+      "sha256": "13d9b08e7c6cb1ef5fb3545b3963c8da128e5ad8c784e4b1225c3a93e3b23190",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "ba31e744852aac5969cd0261f6253e90bddb91427e13c49266501053cf66acdc": {
+      "block": "LD_LOGIC_BA31E744852A",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 522784,
+      "scans": 256,
+      "sha256": "98f5e72ec3656f3f4915f14f8eb2143859ec9c9547a7d67f3c1472096162a6d7",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "bac8c9064cf4823854777e7cbe58671c0f17a142fe09491ad9be63184c019f75": {
+      "block": "LD_VOTE_BAC8C9064CF4",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 523808,
+      "scans": 32,
+      "sha256": "982dc342f5d1d57c6cceed73a8e790088a8fa54189bd550c76ccf68cb17848be",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "bb5963ebdf12b86804874758ac2aa118cc98dbdf08fc5f5605126400314797fd": {
+      "block": "LD_LOGIC_BB5963EBDF12",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 523872,
+      "scans": 256,
+      "sha256": "b8d678c49f06dc2d460fdaabc8211aae722ccb30230b87334f1693908ff1f19b",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "bd2540affc36206681c57dd0e16d164cafa35ca6f2ccb3d7783bcbde07e1c4a6": {
+      "block": "LD_GARAGE_BD2540AFFC36",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 524896,
+      "scans": 4096,
+      "sha256": "21e8b83cc49bc0f6b3344407d7532ed1bdcb6fa111e240a6bf28d5aaf1fcedf6",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "be73cd6623c5202e655d3b0681d598da8691a78b6b5eb9b7f137176d8235cf5f": {
+      "block": "LD_LOGIC_BE73CD6623C5",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 549472,
+      "scans": 256,
+      "sha256": "719898a34d0c38d2eea998e5127fd3923742c6352e4170729fd74d89822299a9",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "be83c6cb3654c3346762523dd91978f64c9209f1eb3430b19da685c9eb0c20cf": {
+      "block": "LD_LOGIC_BE83C6CB3654",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 550496,
+      "scans": 256,
+      "sha256": "1b16144e24b0b675559d0e428bc61fcfa6aab79dedc19fdc8b69908d05b27273",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "c0b80e2f51fa74e607833883f0e6913b84e879f1b34f3ba58fd8bfc1d52e2a76": {
+      "block": "LD_VOTE_C0B80E2F51FA",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 551520,
+      "scans": 32,
+      "sha256": "be7cbf0e63be90c28352ca0af0fa4f89c4ec99aa82569635fc17bd4d7bc3c0dc",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "c1d1dcbed8d6aa465af9b5a006e6624c404ae7dfbb1c3fe66f978d91233174dd": {
+      "block": "LD_VOTE_C1D1DCBED8D6",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 551584,
+      "scans": 32,
+      "sha256": "4d67c0ae31b078502119e37adcf13a8127ad78c193cedea13959d8fd15f42875",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "c4da6d3b215054fa184e6c4f008b7c2ee8e9751a5408f0d52ee0d12aed74e366": {
+      "block": "LD_VOTE_C4DA6D3B2150",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 551648,
+      "scans": 32,
+      "sha256": "b609ec0cd1f198bd70929f72f259dd9d0322aa52ac76c1c16bdf632c2f5ccb0a",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "c66a9988010ab67d65526213d11ed493e511ab55c6454148f1635e4611f40230": {
+      "block": "LD_MEMORY_C66A9988010A",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 551712,
+      "scans": 16,
+      "sha256": "c1145b3be1dda7f77c48d42e002c9c101f1b351d7cd805d2a73cf70ee9dd835f",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "c866ee81121d22151c7693c15473ab39860d5e7d1dc9ef14df230e271e9d6b0c": {
+      "block": "LD_STATION_C866EE81121D",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 551744,
+      "scans": 32,
+      "sha256": "1ee913a86a2c49a6dbc94b5a2b19049fcdf8316bdfaa1656f2513f7dfc944275",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "c8b3708bd810cd3b3158df5264c3fda2ebd9780430ee0da3d1682e66027df3d1": {
+      "block": "LD_LOGIC_C8B3708BD810",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 551808,
+      "scans": 256,
+      "sha256": "85aa933780d523ac93009cc68a25cb62c9c88dd88876ab84ee5cf30500e32175",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "cbf3844dd5288a8c701b528a6c5865b3ed9b94c0ca0c1b7b8b0c45648f777338": {
+      "block": "LD_LOGIC_CBF3844DD528",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 552832,
+      "scans": 256,
+      "sha256": "f60f181ad69d943a90ab05b4d0ed18acaeed51bc804562a3e82073af8631e1b7",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "cd339b45fb42ea150df5b3637ee207f03e33d2007d5a0d7ffe3da7a454f6e420": {
+      "block": "LD_STATION_CD339B45FB42",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 553856,
+      "scans": 32,
+      "sha256": "4543418be426440deb9b27b658a3850debdc7876a524e8e80fe6e83da616417e",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "cded59b806a5d1ecec68129812f89b721a037b250b305b057149b96089fc4836": {
+      "block": "LD_LOGIC_CDED59B806A5",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 553920,
+      "scans": 256,
+      "sha256": "18abcf5c2ae6fa3478dca4574945b0e2fb2f8dc5cd67e828c90cd9d888bede63",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "ce40920533e50d0f3ff5e9f5ddf883269a13e27725c686c21f3ab0f2c89a1e40": {
+      "block": "LD_MEMORY_CE40920533E5",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 554944,
+      "scans": 16,
+      "sha256": "3242a6f65819107e45bf22eefdc68fdc72064b30549d4ad5e33ef17db37cef05",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "cecb8117cbce16d0e42d63c0faec9cd461a5a0cde297401e9aca458c53be3dd6": {
+      "block": "LD_LOGIC_CECB8117CBCE",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 554976,
+      "scans": 256,
+      "sha256": "f37a3d420c5f71f196be4ea413ee887fb40e2c6e17e500261fa458d7578eb70b",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "cef3465e1d34c243d288568fe970304b8d18f3bb996be739757ca6b9a5285440": {
+      "block": "LD_MEMORY_CEF3465E1D34",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 556000,
+      "scans": 16,
+      "sha256": "2e97685d151ade52911dd046ffc94fd2df5cc55966c913f96a9472a0e8fa122b",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "d098155e67f733542ccc62d92924dda881cfd030c28ec93015d5edc2ecd8a18b": {
+      "block": "LD_VOTE_D098155E67F7",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 556032,
+      "scans": 32,
+      "sha256": "5b850e2d3bf126db06afef4acab8c11f48a180547ed5a2266b6f5e0813007267",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "d16aabcecb6f6930d93250d54f5221a0243b708c0bff619f5cbd67008de7a11d": {
+      "block": "LD_LOGIC_D16AABCECB6F",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 556096,
+      "scans": 256,
+      "sha256": "de234209abab5c8f4fc8c78214f4ccbe6d57c7bb7c1305eb6d469c244864648d",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "d1916d57674d8c422243934aa0b1b6cab23cb556fab1ee687fd4fde4bebb8c2e": {
+      "block": "LD_LOGIC_D1916D57674D",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 557120,
+      "scans": 256,
+      "sha256": "a4ab531fdf9473fb1f866a3babc2dcbaa2a48659628ac79f2f2f24a72cc4468b",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "d2389bcab23b75221c643983dc9bbefc41e08a18c66d029be50b02d347574317": {
+      "block": "LD_LOGIC_D2389BCAB23B",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 558144,
+      "scans": 256,
+      "sha256": "cbb3418cbe1a1590adc20efb8c2325aeb19d37425686771a455b2f6dc971a767",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "d6be6fa1f42a5e70b2b0d733c3b1482e609c071ad9e84a6b61f1290907d64a8d": {
+      "block": "LD_VOTE_D6BE6FA1F42A",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 559168,
+      "scans": 32,
+      "sha256": "3379fa97cd1224d22d74e531d292f2e0b9f494a1656131fb248ad944b5f844fa",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "d717efd6b4376024235cb439a22913af4698f36c6ac3f896bdb85b5846e9314a": {
+      "block": "LD_VOTE_D717EFD6B437",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 559232,
+      "scans": 32,
+      "sha256": "e650c253e860a38cf1e07404cf9b6ea977a1c2091f8ec079da58080bb36360bf",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "d750f2e794fc4262bc52f96554c8b374498406d8f11fba43ab1d1ae26bf3c248": {
+      "block": "LD_LOGIC_D750F2E794FC",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 559296,
+      "scans": 256,
+      "sha256": "08065150ae4f25dc37af87f7fbbafe430cb3dbb34563d8e58b84f8342002abf0",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "d7b5bde80b8b8548788d08e478329ac391c236759b962aeea9e83137599ac95d": {
+      "block": "LD_LOGIC_D7B5BDE80B8B",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 560320,
+      "scans": 256,
+      "sha256": "08065150ae4f25dc37af87f7fbbafe430cb3dbb34563d8e58b84f8342002abf0",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "d8fd024add17b865fc798b85f243174bdad0bb8f8c8a8755b640954a43c5d941": {
+      "block": "LD_STATION_D8FD024ADD17",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 561344,
+      "scans": 32,
+      "sha256": "2a7f02779b7979ff342b96a13fe26d6939366b8be3521e4850e4ada2434d57d0",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "d977691f918357d172b6ec3c10f504fa05949868447dcd5d38e50e8610b56bfd": {
+      "block": "LD_STATION_D977691F9183",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 561408,
+      "scans": 32,
+      "sha256": "e11deed885731a8e52d64da433f7f697086286c3727b9c9274185d1570245a05",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "dbedfe60ff220302d85001e4f583b4118b3ec57e910ccf54b4c95b575916a8ec": {
+      "block": "LD_VOTE_DBEDFE60FF22",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 561472,
+      "scans": 32,
+      "sha256": "95737bb9a93b0b1161870ef5eaac02057046fb449824f99da33793554ee1b486",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "dcf825e972bdc0eb35bf1f216848d9a482821028f178b9dec7ffc13e36609c41": {
+      "block": "LD_VOTE_DCF825E972BD",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 561536,
+      "scans": 32,
+      "sha256": "e354bbc41cf6d3d39093d0f009ce669ecb42f5018e363a6c0bcfceff1854fb80",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "dd1557e1de14a1d356e8eff217fe1786cf52908dabf5e65a792cf4c1c44112a9": {
+      "block": "LD_STATION_DD1557E1DE14",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 561600,
+      "scans": 32,
+      "sha256": "bf657f68d763f64829cabbf5656e82e02c420b3e9e35ab3bb2c94717531f263e",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "ddffa88a45435e1c1b987d15d4418b49395e8a8724443e2029013a57101859f8": {
+      "block": "LD_MEMORY_DDFFA88A4543",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 561664,
+      "scans": 16,
+      "sha256": "b66db8b3719d1a7bc0432ba9b21fcb72166c1f26705fbd0414a521c9e4615ced",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "de66a89002f6b02e780803c4d554c6b4af32be69d69c844b9c1fd5dae33086ce": {
+      "block": "LD_VOTE_DE66A89002F6",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 561696,
+      "scans": 32,
+      "sha256": "3b25c21ccfd570cddcb53d8eaf31d2cdde01aac12de850779f5ae1e79fdfdee9",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "def2f3d78c7e3439ec380a67ac78563ec06e4b6d7a27edd16a90e0a47fcaad3d": {
+      "block": "LD_VOTE_DEF2F3D78C7E",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 561760,
+      "scans": 32,
+      "sha256": "45afdbe397cb28df1511799bb01523dcc5283146fd2ccbfd83bc5619073b578c",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "df041f2ee5d5b101f3202ac1088de9c0d518942bf3218b56737f8ca02f5e366d": {
+      "block": "LD_LOGIC_DF041F2EE5D5",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 561824,
+      "scans": 256,
+      "sha256": "98f5e72ec3656f3f4915f14f8eb2143859ec9c9547a7d67f3c1472096162a6d7",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "e09e38acedd3168cfe6b6a08e10073e53c88e45f3bbdd85cbdedfe57b36341e9": {
+      "block": "LD_VOTE_E09E38ACEDD3",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 562848,
+      "scans": 32,
+      "sha256": "405c32390e5ce66e47d1c8151aea26b578f9703e8587a3dc1cab3acd4f423530",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "e2c18ba5c4d6b0b1438452890d9ddc5bbbc55905d572ea5221de02c2f1af8c52": {
+      "block": "LD_LOGIC_E2C18BA5C4D6",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 562912,
+      "scans": 256,
+      "sha256": "f6055ccff5b0ef0d7fa871946c6ffdbb02a94ae1ec7bf8e488b67c84dded1144",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "e3e5d6a025499095a4359a57f683d95d20b70b31db6ee970b75336275276f511": {
+      "block": "LD_LOGIC_E3E5D6A02549",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 563936,
+      "scans": 256,
+      "sha256": "41cca2aa00b4b97231b5d96e6796d62e64562f584962c70bdcfc85134fa546f6",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "e3f286f27eb943ef6066ae7e7e1246ad68b13b7b5db746f419e9167d9478d506": {
+      "block": "LD_VOTE_E3F286F27EB9",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 564960,
+      "scans": 32,
+      "sha256": "82dd7ea51bbb59117a903a226d2b0840f5ccc0d2647c7b095cefa5e047dcb259",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "e559a48fdc8800fd817755d69aa86b9129ee8bb42b3d94ee3cd09e7926888bb8": {
+      "block": "LD_LOGIC_E559A48FDC88",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 565024,
+      "scans": 256,
+      "sha256": "18abcf5c2ae6fa3478dca4574945b0e2fb2f8dc5cd67e828c90cd9d888bede63",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "e5c4c797f053d67ecb041e334a64fcee31d12cec065e75131dc72c620c472b6b": {
+      "block": "LD_MEMORY_E5C4C797F053",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 566048,
+      "scans": 16,
+      "sha256": "80f2e244cb5731e930a3ceeb17fbbfd955f3b30effad092d105b63a18b58c46d",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "e5e4969ec9266ea8da92d87ee19247cdfc59d6ff82681faa9796d33febe92a7a": {
+      "block": "LD_LOGIC_E5E4969EC926",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 566080,
+      "scans": 256,
+      "sha256": "15043407025a07d0059b7cb657f84c94c2f3324a637f82756c4446a655a27165",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "e63bb268176cf62bdc8fd048cd5e58132c84d79fbc40d2df6c14b10483cd2977": {
+      "block": "LD_STATION_E63BB268176C",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 567104,
+      "scans": 32,
+      "sha256": "2a7f02779b7979ff342b96a13fe26d6939366b8be3521e4850e4ada2434d57d0",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c": {
+      "block": "LD_VOTE_E6F163253C77",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 567168,
+      "scans": 32,
+      "sha256": "ae72a44ce974eddd2f7c1a4eb6c2e4946521e1e55fa98de3c074686b59a34dfa",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "e85e85c8b12c4524e64c66340e3c1717acd55e0ee89a691d01fa067ffbf194e8": {
+      "block": "LD_STATION_E85E85C8B12C",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 567232,
+      "scans": 32,
+      "sha256": "fdeb2d19c4d1265706b144588fa0e2225549afda4c486980e62571b134a9b5f5",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "ea91eee9639e71ea5b37b6b55ecd56cd01a502e6825b550da43dfb1d9deb99c2": {
+      "block": "LD_LOGIC_EA91EEE9639E",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 567296,
+      "scans": 256,
+      "sha256": "3aba0be83e19c8964f4a37da9b39cc2bfc29ff673d5f6c28b3636d467879a504",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "eaa3dca0ceffc0f61d63e898196a7c10e5a58ad8a2ddfa33a20a7ccb4e44ae0e": {
+      "block": "LD_VOTE_EAA3DCA0CEFF",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 568320,
+      "scans": 32,
+      "sha256": "a01e01ba283c3adeb924c177032814af38ff7aa2493b31717e6cd347e62677cd",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "eb28f234d85486a0d268d10e430b162abb3e02570183819da5a98f3478dca6c2": {
+      "block": "LD_VOTE_EB28F234D854",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 568384,
+      "scans": 32,
+      "sha256": "8441d9820519f8ba6913cc2825cbb3ff7154cacdca650a76495a2f6c3e83ea0b",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "ecb2379df567a915ccf8747f81c6d80c78506bcdb3bb6e105289066357c93a4e": {
+      "block": "LD_LOGIC_ECB2379DF567",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 568448,
+      "scans": 256,
+      "sha256": "423939b1a38746b79c8f30f20d7ebf60d69ea1fa49e7cd393740c460eedbf880",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "f067b7a86fdcbe866374c8ed43460795c570da26dae254fb2e84816d72afe461": {
+      "block": "LD_LOGIC_F067B7A86FDC",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 569472,
+      "scans": 256,
+      "sha256": "5fa8e02f7e54a03c103a4b53ddb034959cbd15f0743250b6b9edd81c30d9456a",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "f22f7ecf2167d96b11f68d1d746fde13e67686621f270e01c78ff0e40eb22bfb": {
+      "block": "LD_VOTE_F22F7ECF2167",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 570496,
+      "scans": 32,
+      "sha256": "eee4a1d5e66c732af85675888ed63dfed61d991b18979efb94431695171748c2",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "f27e9f6bf902ce4bb5a18839776233fb16953bc9c52cfa5b4c13c2317ce766eb": {
+      "block": "LD_VOTE_F27E9F6BF902",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 570560,
+      "scans": 32,
+      "sha256": "65bd41b68ff93126849dee740b811e88cd16f17b355aba9c49764a74c36e16ef",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "f2c3056af40670e80b665b45a69745c94e86d679895c073d73fa85323e44f126": {
+      "block": "LD_STATION_F2C3056AF406",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 570624,
+      "scans": 32,
+      "sha256": "13d9b08e7c6cb1ef5fb3545b3963c8da128e5ad8c784e4b1225c3a93e3b23190",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "f33019a5fe9b313356f14df93aff37f7aea22191841cc92bccd9e3a092964380": {
+      "block": "LD_GARAGE_F33019A5FE9B",
+      "bytes": 24576,
+      "inputs": [
+        "open_pb",
+        "close_pb",
+        "stob_pb",
+        "top_limit",
+        "bottom_limit",
+        "remote_open"
+      ],
+      "offset": 570688,
+      "scans": 4096,
+      "sha256": "355877d3f36f9c0be1dd25e29f22f322dc95f50e7a6d9b56c2215059f9c24756",
+      "state": [
+        "motor_up",
+        "motor_down",
+        "open_lamp",
+        "shut_lamp",
+        "ajar_lamp",
+        "ready"
+      ]
+    },
+    "f55b4be76cf8d71a052179ddd28199fb6393ade1373178e54c589217b784e18d": {
+      "block": "LD_STATION_F55B4BE76CF8",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 595264,
+      "scans": 32,
+      "sha256": "096445f872ac86381cdfc48ac9d005347f822264a8110e7c71c3a7483fdb5f93",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f": {
+      "block": "LD_MEMORY_F7E490E57331",
+      "bytes": 32,
+      "inputs": [
+        "S1_Ein",
+        "S0_Aus"
+      ],
+      "offset": 595328,
+      "scans": 16,
+      "sha256": "f050a787240d43f989561185c1db5f2f55e4ad6aa6360d49334a4eca1aceddd4",
+      "state": [
+        "K1_Motor",
+        "K2_Motor"
+      ]
+    },
+    "f97271dcfb4413dd588c4975a10e6fbc3d4cfa426a02c51f7bc64cef5d55f85a": {
+      "block": "LD_LOGIC_F97271DCFB44",
+      "bytes": 1024,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "offset": 595360,
+      "scans": 256,
+      "sha256": "e13afe7bb48197dcb4e04cbb82d67a01f4ce5cdf95ad203987a8c155c2bbcc96",
+      "state": [
+        "H1_Und",
+        "H2_Oder",
+        "H3_Nicht",
+        "H4_Kombi"
+      ]
+    },
+    "fa0afdc2eb81945d38df20265592be04a24e7669572f47ee855663df992e6334": {
+      "block": "LD_VOTE_FA0AFDC2EB81",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 596384,
+      "scans": 32,
+      "sha256": "072dc091764279f1cd9248656b6445976e025fcda1cc38c94041c5ecfffb0ef2",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "fb0bf98ade7763a7558d9e062ea25fb90e39c0d780ade816e3a3d55386e5590c": {
+      "block": "LD_VOTE_FB0BF98ADE77",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 596448,
+      "scans": 32,
+      "sha256": "b3960950f7921bc199bff112634564dd7f7ba7219be458a2d5484b24e0ae489b",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "fc68426a0c390dab552b61229a09eda51b2725d51b77742431b1ea40ed5ab2d8": {
+      "block": "LD_VOTE_FC68426A0C39",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 596512,
+      "scans": 32,
+      "sha256": "747b0b3a1aaf11e523be1720e238b6b9000bad722805d7a4786ce31ce757e116",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "fc7e8338826d3333459627bdfb4006c009f8d8e3a2bbbebc71d44fc638eb1734": {
+      "block": "LD_VOTE_FC7E8338826D",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 596576,
+      "scans": 32,
+      "sha256": "1e312dcca5449dc30c5d02cad8ae405ad6cfc74e352c2de1613ce67869bfcfbd",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    },
+    "fd122adb0541a521911db9c060cb97859a0b6c358fad9c9b9e492b72d6b2a503": {
+      "block": "LD_STATION_FD122ADB0541",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 596640,
+      "scans": 32,
+      "sha256": "959e23fcc7d8f33b9a0d66816f7a9fb09569f7ae897b6659ef624b3049d1efb3",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "fd53b532121c98289c47ac951c9920e9bd3f7f45476dc833eb1bdfa404c2014b": {
+      "block": "LD_STATION_FD53B532121C",
+      "bytes": 64,
+      "inputs": [
+        "beam_clear",
+        "pass_flag",
+        "fail_flag"
+      ],
+      "offset": 596704,
+      "scans": 32,
+      "sha256": "4a0ff64e3dfe5750e5e6008866168a9a0e0d86179610832baac330982a8f0fa4",
+      "state": [
+        "green_out",
+        "red_out"
+      ]
+    },
+    "fdfe0d5a03438c43031971888d35c2f213e1091dc7a39fff5f38b9f610014d5a": {
+      "block": "LD_VOTE_FDFE0D5A0343",
+      "bytes": 64,
+      "inputs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "offset": 596768,
+      "scans": 32,
+      "sha256": "58424e7e1158b00cb1f5a172de212bd2cd2245ee9950b95d03a3abdc91cef5be",
+      "state": [
+        "H1_Licht",
+        "H2_Mehrheit"
+      ]
+    }
+  },
+  "mismatches": 0,
+  "native_sha256": "09cbe5b93fbfd24102e071d888b356fdedee1c5c6d7883a6cf0730ca4a0d80fc",
+  "scans": 108208,
+  "snapshots": 230,
+  "unique": 225
+}
