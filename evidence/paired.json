@@ -1,0 +1,35 @@
+[
+  {
+    "conditions": [
+      "03-guarded",
+      "04-rotated"
+    ],
+    "matched": 24,
+    "changed": 14,
+    "ids": [
+      "309e07d3dc6c7860",
+      "6f513ae2590890bd",
+      "71d07e1224aef012",
+      "854367d2d58927a7",
+      "948018886703337b",
+      "9952b6f17954413b",
+      "9e2be2bb3294389d",
+      "b024b72764e4aaa6",
+      "b31fa3b4691cfefe",
+      "b66067cc7e062ec6",
+      "c5e06ab60115bae7",
+      "ce722cd8630c493b",
+      "e8105da1ff1ced18",
+      "f9d0ff556bd0197b"
+    ]
+  },
+  {
+    "conditions": [
+      "05-words",
+      "05-words-rotated"
+    ],
+    "matched": 24,
+    "changed": 0,
+    "ids": []
+  }
+]

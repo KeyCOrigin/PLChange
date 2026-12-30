@@ -10,23 +10,37 @@ from .workspace import dump, sha
 MODEL = "Qwen/Qwen2.5-0.5B-Instruct"
 REV = "7ae557604adf67be50417f59c2c2f167def9a775"
 WEIGHTS = "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+PROTOCOLS = ("open", "guarded", "rotated", "words", "words-rotated")
 
 
 def menu(job, log, remaining, protocol):
-    if protocol not in ("open", "guarded", "rotated"):
+    if protocol not in PROTOCOLS:
         raise ValueError("Unknown policy protocol")
     actions = options(log)
-    if protocol in ("guarded", "rotated"):
+    if protocol != "open":
         # Only defer submission. When it is available, never suppress a verdict.
         ready = (log.get("diff", {}).get("removed") or log.get("search", {}).get("closed")
                  or log.get("simulate", {}).get("first"))
         if not ready:
             actions = {k: v for k, v in actions.items() if v[0] != "submit"}
-        elif protocol == "rotated":
+        elif protocol.endswith("rotated"):
             # Counterfactual: rotate just the three terminal options, keeping tools unchanged.
             actions["Submit risk"] = actions.pop("Submit risk")
         if not actions:
             raise ValueError("No supported action within the scan limit")
+        if ready and protocol.startswith("words"):
+            tokens = {"Submit risk": "risk", "Submit preserved": "same",
+                      "Submit rejected": "reject", "Check both versions from initial state": "check"}
+            choices = {tokens[k]: v for k, v in actions.items()}
+            prompt = (
+                "Audit the PLC update. Classify the measured evidence. "
+                "Use reject when a variable was removed. Use risk for a first differing output "
+                "during simulation. Use same when exhaustive search is closed with no difference. "
+                "The optional check action compares cold starts.\n"
+                f"Program: {dump(job)}\nObservations: {dump(log)}\nRemaining: {remaining}\n"
+                f"Select one word from: {', '.join(choices)}."
+            )
+            return prompt, choices
     choices = dict(zip(string.ascii_uppercase, actions.values()))
     labels = "\n".join(f"{key}. {text}" for key, text in zip(choices, actions))
     prompt = (
@@ -72,7 +86,7 @@ class LocalModel:
             attn_implementation="sdpa", use_safetensors=True).eval()
         self.config = dict(kind="model", name=MODEL, revision=REV, weights=digest, protocol=protocol,
                            transformers=transformers.__version__, torch=str(torch.__version__),
-                           decoding="argmax over offered action letters; one forward pass per step",
+                           decoding="argmax over offered action tokens; one forward pass per step",
                            device="cpu", dtype="float32", threads=4,
                            assets={k: sha((folder / k).read_bytes()) for k in
                                    ("config.json", "tokenizer.json", "tokenizer_config.json")})

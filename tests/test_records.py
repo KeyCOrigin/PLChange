@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class Episodes(unittest.TestCase):
     def test_archived_model_evidence(self):
-        for name in ("02-open", "03-guarded", "04-rotated"):
+        for name in ("02-open", "03-guarded", "04-rotated", "05-words", "05-words-rotated"):
             with self.subTest(name=name):
                 result = verify(ROOT / "evidence" / name)
                 self.assertEqual(result["replayed"], 24)

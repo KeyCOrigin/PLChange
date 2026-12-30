@@ -6,6 +6,7 @@ from tempfile import TemporaryDirectory
 from xml.etree.ElementTree import ParseError
 
 from .lab import reference
+from .model import PROTOCOLS
 from .runs import execute, replay
 from .workspace import archived, create, dump, materials, read, reset, write
 
@@ -80,7 +81,7 @@ def main():
         if name != "replay":
             p.add_argument("--budget", type=int, default=12)
             p.add_argument("--model", type=Path, help="local Qwen2.5-0.5B-Instruct snapshot")
-            p.add_argument("--protocol", choices=["open", "guarded", "rotated"], default="open")
+            p.add_argument("--protocol", choices=PROTOCOLS, default="open")
     args = parser.parse_args()
     if args.command == "example":
         files = archived()[args.id]

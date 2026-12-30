@@ -1,0 +1,35 @@
+{
+  "completion": {
+    "preserved -> failed": 19,
+    "rejected -> failed": 2,
+    "risk -> passed": 3
+  },
+  "confusion": {
+    "preserved -> risk": 19,
+    "rejected -> risk": 2,
+    "risk -> risk": 3
+  },
+  "failures": {
+    "agent": 21,
+    "environment_or_grader": 0,
+    "material": 0
+  },
+  "input_tokens": 18044,
+  "model_calls": 98,
+  "passed": 3,
+  "replayed": 24,
+  "single_option_calls": 25,
+  "status": {
+    "failed": 21,
+    "passed": 3
+  },
+  "tool_counts": {
+    "cold": 22,
+    "diff": 24,
+    "search": 25,
+    "simulate": 3,
+    "submit": 24
+  },
+  "total": 24,
+  "verdict_correct": 3
+}
