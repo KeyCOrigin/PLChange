@@ -1,0 +1,490 @@
+{
+  "edits": [
+    {
+      "edits": [
+        0
+      ],
+      "sha256": "c9434186592e49b3477bdc23c827c78ce468941c7c3870c10b8ce026211aa7a6",
+      "status": "verified",
+      "task": "9903bb589e5c2613",
+      "version": 1
+    },
+    {
+      "edits": [
+        0
+      ],
+      "sha256": "80ef78a9aceb81d02c69bf970292b35e23789b0e29af37e9023ce997d8ba97a4",
+      "status": "verified",
+      "task": "8a326b1e7406960b",
+      "version": 1
+    },
+    {
+      "edits": [
+        1
+      ],
+      "sha256": "9fd5f28947fac88584b81202315aeac380e4771881b1bd19f77ea6015314e91f",
+      "status": "verified",
+      "task": "631e5b6d5fdd2709",
+      "version": 1
+    },
+    {
+      "edits": [
+        0,
+        1
+      ],
+      "sha256": "0c4addee3967e978a0cf4e0bc7c9aeca216f388aa25f74a22342d234fe772c37",
+      "status": "verified",
+      "task": "f4ce2fc8df7a10b3",
+      "version": 1
+    }
+  ],
+  "excluded": [
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "4.In2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "3.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "3.In2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "11.In2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "10.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "10.In2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "19.In2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "18.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "18.In2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "27.In2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "26.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "26.In2"
+    }
+  ],
+  "meta": {
+    "nested": true,
+    "original": "9799e0e82a512ca1f5b8dd11d8e9ab0d12dab49e9a4096464ca4524cbefd0d5a",
+    "view": "037fbef28ddc4169c1be46748895250c0f2c0c74ded880a018eb981b7f7d92b9"
+  },
+  "summary": {
+    "limit2-feedback": {
+      "attempts": {
+        "tested": 2,
+        "verified": 4
+      },
+      "backtracks": 0,
+      "calls": 0,
+      "cost": "0",
+      "input": 0,
+      "ms": 0,
+      "output": 0,
+      "passed": 4,
+      "probes": 2,
+      "tasks": 4,
+      "unknown_cost": 0,
+      "writes": 4
+    }
+  },
+  "traces": [
+    {
+      "events": [
+        {
+          "action": {
+            "probe": [
+              "00"
+            ]
+          },
+          "observation": {
+            "last": "start",
+            "paths": [
+              [
+                0,
+                1
+              ]
+            ],
+            "probes_left": 6,
+            "sites": [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                true
+              ]
+            ],
+            "tests": [
+              [
+                "10",
+                0
+              ]
+            ],
+            "turns_left": 6,
+            "versions": [
+              []
+            ],
+            "width": 2,
+            "writes_left": 4
+          },
+          "response": [
+            [
+              "00",
+              0
+            ]
+          ],
+          "status": "tested",
+          "turn": 1
+        },
+        {
+          "action": {
+            "probe": [
+              "01"
+            ]
+          },
+          "observation": {
+            "last": "tested",
+            "paths": [
+              [
+                0,
+                1
+              ]
+            ],
+            "probes_left": 5,
+            "sites": [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                true
+              ]
+            ],
+            "tests": [
+              [
+                "10",
+                0
+              ],
+              [
+                "00",
+                0
+              ]
+            ],
+            "turns_left": 5,
+            "versions": [
+              []
+            ],
+            "width": 2,
+            "writes_left": 4
+          },
+          "response": [
+            [
+              "01",
+              0
+            ]
+          ],
+          "status": "tested",
+          "turn": 2
+        },
+        {
+          "action": {
+            "base": 0,
+            "flip": [
+              1
+            ]
+          },
+          "mismatches": 0,
+          "observation": {
+            "last": "tested",
+            "paths": [
+              [
+                0,
+                1
+              ]
+            ],
+            "probes_left": 4,
+            "sites": [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                true
+              ]
+            ],
+            "tests": [
+              [
+                "10",
+                0
+              ],
+              [
+                "00",
+                0
+              ],
+              [
+                "01",
+                0
+              ]
+            ],
+            "turns_left": 4,
+            "versions": [
+              []
+            ],
+            "width": 2,
+            "writes_left": 4
+          },
+          "outputs": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "sha256": "fcf406e555b3bc990ec493c9d1d1dd5992b59157b2ecfe3596cda33db490d808",
+          "sites": [
+            1
+          ],
+          "status": "verified",
+          "turn": 3,
+          "version": 1
+        }
+      ],
+      "feedback": true,
+      "id": "631e5b6d5fdd2709",
+      "policy": "limit2",
+      "probes": 2,
+      "seed": 0,
+      "status": "verified",
+      "writes": 1
+    },
+    {
+      "events": [
+        {
+          "action": {
+            "base": 0,
+            "flip": [
+              0
+            ]
+          },
+          "mismatches": 0,
+          "observation": {
+            "last": "start",
+            "paths": [
+              [
+                0,
+                1
+              ]
+            ],
+            "probes_left": 6,
+            "sites": [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                true
+              ]
+            ],
+            "tests": [
+              [
+                "00",
+                1
+              ]
+            ],
+            "turns_left": 6,
+            "versions": [
+              []
+            ],
+            "width": 2,
+            "writes_left": 4
+          },
+          "outputs": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "sha256": "3eb7e2dca77db8ed0b60ba97539d2111291b64ae9ee6f0b973587e7aa45bdaa2",
+          "sites": [
+            0
+          ],
+          "status": "verified",
+          "turn": 1,
+          "version": 1
+        }
+      ],
+      "feedback": true,
+      "id": "8a326b1e7406960b",
+      "policy": "limit2",
+      "probes": 0,
+      "seed": 0,
+      "status": "verified",
+      "writes": 1
+    },
+    {
+      "events": [
+        {
+          "action": {
+            "base": 0,
+            "flip": [
+              0
+            ]
+          },
+          "mismatches": 0,
+          "observation": {
+            "last": "start",
+            "paths": [
+              [
+                0
+              ]
+            ],
+            "probes_left": 6,
+            "sites": [
+              [
+                0,
+                false
+              ]
+            ],
+            "tests": [
+              [
+                "0",
+                1
+              ]
+            ],
+            "turns_left": 6,
+            "versions": [
+              []
+            ],
+            "width": 1,
+            "writes_left": 4
+          },
+          "outputs": [
+            1,
+            0
+          ],
+          "sha256": "ecba985eaceb0048d18028a6070fc96a43e7b5dee468df2fc6fcbcacd1d9e260",
+          "sites": [
+            0
+          ],
+          "status": "verified",
+          "turn": 1,
+          "version": 1
+        }
+      ],
+      "feedback": true,
+      "id": "9903bb589e5c2613",
+      "policy": "limit2",
+      "probes": 0,
+      "seed": 0,
+      "status": "verified",
+      "writes": 1
+    },
+    {
+      "events": [
+        {
+          "action": {
+            "base": 0,
+            "flip": [
+              0,
+              1
+            ]
+          },
+          "mismatches": 0,
+          "observation": {
+            "last": "start",
+            "paths": [
+              [
+                0,
+                1
+              ]
+            ],
+            "probes_left": 6,
+            "sites": [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                true
+              ]
+            ],
+            "tests": [
+              [
+                "01",
+                1
+              ]
+            ],
+            "turns_left": 6,
+            "versions": [
+              []
+            ],
+            "width": 2,
+            "writes_left": 4
+          },
+          "outputs": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "sha256": "f405c0ef79f6ca696446cd9b8e53657b89bdb37a35d2b53c15c2085b98e9b35e",
+          "sites": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "turn": 1,
+          "version": 1
+        }
+      ],
+      "feedback": true,
+      "id": "f4ce2fc8df7a10b3",
+      "policy": "limit2",
+      "probes": 0,
+      "seed": 0,
+      "status": "verified",
+      "writes": 1
+    }
+  ]
+}
