@@ -1,0 +1,46 @@
+{
+  "action": {
+    "site": "r1n3",
+    "variant": "negated"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pick": "A",
+    "prompt": "f592576ba1c8482e9ab430a6e4f4c808a01e88ec2a7af7de88319b4e3f9f0e51"
+  },
+  "parent_sha256": "951ec298c9155b17501ec3dbf144f232b2ad2809faac40f3111b525b292a6455",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nFile: pous/programs/main.ld version 0. Contacts: {\"r1n1\":[\"Master_Stop\",\"negated\"],\"r1n3\":[\"SW1\",\"default\"],\"r1n5\":[\"SW2\",\"default\"],\"r1n6\":[\"SW3\",\"default\"]}\nLast edit: {\"site\":\"r1n1\",\"variant\":\"default\"}. Last failure: {\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n3\",\"variant\":\"negated\"},\"B\":{\"site\":\"r1n5\",\"variant\":\"negated\"},\"C\":{\"site\":\"r1n6\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "Lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "Master_Stop": false,
+          "SW1": true,
+          "SW2": false,
+          "SW3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 8,
+    "passed": false,
+    "states": 4,
+    "transitions": 64
+  },
+  "round": 2,
+  "sha256": "34bd521b4e4c961781c1065b5eef69d2fee0da1203ee90f89f31f79261e74f63"
+}

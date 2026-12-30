@@ -13,7 +13,8 @@ from .logic import equal
 from .openplc import FIXTURES, LD, Project
 from .workspace import dump, read, sha, write
 
-MODES = ("serial",)
+MODES = ("serial", "history", "ranked")
+RANKING = "rank edits by Yes minus No logits, one forward pass per alternative unless forced"
 
 
 def patch(original, candidate):
@@ -30,11 +31,20 @@ def proposals(project, graph, visited):
 
 
 def select_base(project, versions, visited, examples, mode):
-    index = len(versions) - 1
-    return index, list(proposals(project, versions[index], visited))
+    if mode == "serial":
+        index = len(versions) - 1
+        return index, list(proposals(project, versions[index], visited))
+    # Only score versions that have already been written. No hidden states or
+    # total mismatches are available to the search policy. Ties prefer earlier files.
+    scores = [sum(passes_example(project.name, g, x) for x in examples) for g in versions]
+    for index in sorted(range(len(versions)), key=scores.__getitem__, reverse=True):
+        available = list(proposals(project, versions[index], visited))
+        if available:
+            return index, available
+    return 0, []
 
 
-def prompt_for(project, graph, actions, examples, history, base):
+def prompt_for(project, graph, actions, history, base):
     contacts = {site: [d["variable"]["name"], d["variant"]]
                 for site, d in graph.contacts(project.output)}
     menu = dict(zip(string.ascii_uppercase, actions))
@@ -52,6 +62,39 @@ def prompt_for(project, graph, actions, examples, history, base):
         f"Available edits: {dump(menu)}\nReply with the letter."
     )
     return prompt, list(menu)
+
+
+def choose(project, parent, choices, examples, history, base, decisions, mode):
+    actions = [a for a, _ in choices]
+    if mode != "ranked" or len(choices) == 1:
+        prompt, labels = prompt_for(project, parent, actions, history, base)
+        pick = decisions.choose(prompt, labels)
+        return choices[labels.index(pick)], dict(prompt=prompt, decision=decisions.items[-1])
+
+    contacts = dict(parent.contacts(project.output))
+    known = [dict(example=x, passes=passes_example(project.name, parent, x)) for x in examples]
+    scores = []
+    for action in actions:
+        node = contacts[action["site"]]
+        old = node["variable"]["name"]
+        new = action.get("bind", old)
+        before, after = node["variant"], action.get("variant", node["variant"])
+        prompt = (
+            "Review one proposed change to a simulated PLC ladder. A default contact passes high. "
+            "A negated contact passes low. The change may be one part of a larger fix.\n"
+            f"Request: {project.job['ticket']}\n"
+            f"Last attempted change: {dump(history[-1]['action'])}\n"
+            f"Observed examples and current results: {dump(known)}\n"
+            f"Proposal for {project.output}: change {old} ({before}) to {new} ({after}).\n"
+            "Does this edit help implement the request? Answer Yes or No."
+        )
+        decisions.choose(prompt, ["Yes", "No"])
+        decision = decisions.items[-1]
+        logits = decision["logits"]
+        scores.append(dict(prompt=prompt, action=action, decision=decision,
+                           margin=logits["Yes"] - logits["No"]))
+    index = max(range(len(scores)), key=lambda i: scores[i]["margin"])
+    return choices[index], dict(ranking=scores)
 
 
 def evaluate(project, graph, examples):
@@ -89,9 +132,8 @@ def episode(project, work, options, model, recorded=None):
         path = work / LD
         path.write_bytes(versions[base].render())
         parent = project.reopen(work)
-        prompt, labels = prompt_for(project, parent, [a for a, _ in choices], examples, history, base)
-        pick = decisions.choose(prompt, labels)
-        action, candidate = choices[labels.index(pick)]
+        (action, candidate), detail = choose(project, parent, choices, examples, history,
+                                             base, decisions, options["mode"])
         path.write_bytes(candidate)
         graph = project.reopen(work)
         raw = graph.render()
@@ -99,7 +141,7 @@ def episode(project, work, options, model, recorded=None):
         visited.add(sha(raw))
         versions.append(graph)
         history.append(dict(round=i, base=base, parent_sha256=history[base]["sha256"],
-                            prompt=prompt, decision=decisions.items[-1], action=action,
+                            **detail, action=action,
                             sha256=sha(raw), regressions=previous, result=result))
         if result["passed"]:
             reason = "verified"
@@ -118,6 +160,10 @@ def configuration(mode, split, budget, info):
         raise ValueError("Unknown edit experiment")
     if info.get("kind") == "model" and info.get("protocol") != "interactive":
         raise ValueError("Unexpected model protocol")
+    if mode == "ranked":
+        if info.get("kind") != "model":
+            raise ValueError("Ranking requires a local model")
+        info = dict(info, decoding=RANKING)
     return dict(format="openplc-edit-v1", mode=mode, split=split, budget=budget, policy=info,
                 sources=fingerprint(read(FIXTURES / "sources.json")),
                 tickets=fingerprint(read(FIXTURES / "jobs.json")))
@@ -144,7 +190,7 @@ def execute(folder, options, model=None, replay=False, export=None):
         sub = folder / name
         if replay:
             saved = [read(p) for p in sorted(sub.glob("*.json"))]
-            recorded = [r["decision"] for r in saved[1:]]
+            recorded = [item["decision"] for r in saved[1:] for item in r.get("ranking", [r])]
         else:
             sub.mkdir()
             recorded = None

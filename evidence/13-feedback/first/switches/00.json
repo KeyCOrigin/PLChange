@@ -1,0 +1,28 @@
+{
+  "action": null,
+  "result": {
+    "counterexample": {
+      "delta": {
+        "Lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "Master_Stop": false,
+          "SW1": false,
+          "SW2": false,
+          "SW3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 8,
+    "passed": false,
+    "states": 4,
+    "transitions": 64
+  },
+  "round": 0,
+  "sha256": "951ec298c9155b17501ec3dbf144f232b2ad2809faac40f3111b525b292a6455"
+}

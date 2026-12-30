@@ -48,3 +48,25 @@ class FileAgent(unittest.TestCase):
         write(self.run / "hashes.json", checksums(self.run))
         with self.assertRaises(ValueError):
             verify(self.run)
+
+    def test_feedback_chooses_earlier_parent_and_records_regression(self):
+        options = configuration("history", "development", 5, {"kind": "first"})
+        result = execute(self.run, options)
+        self.assertGreater(result["switches"]["backtracks"], 0)
+        second = read(self.run / "switches/02.json")
+        self.assertEqual(second["base"], 0)
+        self.assertEqual(second["regressions"], [True])
+        self.assertEqual(result, verify(self.run))
+
+    def test_replay_scores_instead_of_trusting_winner(self):
+        from plcbench.workspace import ROOT
+        import shutil
+        shutil.copytree(ROOT / "evidence/13-feedback/ranked", self.run)
+        self.assertEqual(verify(self.run)["latch"]["status"], "verified")
+        file = self.run / "latch/01.json"
+        data = read(file)
+        data["ranking"][0]["decision"]["logits"]["Yes"] = 100
+        write(file, data)
+        write(self.run / "hashes.json", checksums(self.run))
+        with self.assertRaises(ValueError):
+            verify(self.run)

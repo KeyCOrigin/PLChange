@@ -1,0 +1,79 @@
+{
+  "action": {
+    "site": "r1n4",
+    "variant": "negated"
+  },
+  "base": 3,
+  "parent_sha256": "a546d4b387967e085c2fdcf6692c15d79d842ea2c1205d886765e9e3fe37187b",
+  "ranking": [
+    {
+      "action": {
+        "site": "r1n3",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 239,
+        "logits": {
+          "No": 22.869304656982422,
+          "Yes": 23.790199279785156
+        },
+        "pick": "Yes",
+        "prompt": "69390d95a82a358470859bf437ad84a86149cad212bb7064550ad57efc4a8199"
+      },
+      "margin": 0.9208946228027344,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline panel with active-low Start_Btn and Stop_Btn. A pressed stop always clears System_Active. A pressed start sets it, otherwise hold the previous state.\nLast attempted change: {\"site\":\"r1n1\",\"variant\":\"default\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"System_Active\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":true}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"System_Active\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":false}],\"retain\":{}},\"passes\":true}]\nProposal for System_Active: change Start_Btn (default) to Start_Btn (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n4",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 239,
+        "logits": {
+          "No": 22.872051239013672,
+          "Yes": 23.8222713470459
+        },
+        "pick": "Yes",
+        "prompt": "7b21cadf00e63bd1379f75657ea11017ed120bb5ab0160b917d9fa49bf97e3e0"
+      },
+      "margin": 0.9502201080322266,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: Offline panel with active-low Start_Btn and Stop_Btn. A pressed stop always clears System_Active. A pressed start sets it, otherwise hold the previous state.\nLast attempted change: {\"site\":\"r1n1\",\"variant\":\"default\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"System_Active\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":true}],\"retain\":{}},\"passes\":false},{\"example\":{\"delta\":{\"System_Active\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":false}],\"retain\":{}},\"passes\":true}]\nProposal for System_Active: change System_Active (default) to System_Active (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "System_Active": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "Start_Btn": true,
+          "Stop_Btn": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 4,
+    "passed": false,
+    "states": 4,
+    "transitions": 16
+  },
+  "round": 4,
+  "sha256": "5436a290e9f8e7e6214d7406078c4f8d9f5d4eac6cb5d7656ac0d6ee717506e9"
+}

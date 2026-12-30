@@ -1,0 +1,26 @@
+{
+  "action": null,
+  "result": {
+    "counterexample": {
+      "delta": {
+        "System_Active": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "Start_Btn": false,
+          "Stop_Btn": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 8,
+    "passed": false,
+    "states": 3,
+    "transitions": 12
+  },
+  "round": 0,
+  "sha256": "02591d712654dca5aff1ff769cadfaf5d00e48e1a3a58ee8f557e9653d0be8b5"
+}
