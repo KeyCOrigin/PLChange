@@ -1,0 +1,37 @@
+{
+  "external": [
+    "pass_flag",
+    "fail_flag"
+  ],
+  "ld_sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+  "scan": [
+    [
+      "green_out",
+      "beam_clear and pass_flag"
+    ],
+    [
+      "red_out",
+      "beam_clear and fail_flag"
+    ]
+  ],
+  "source": {
+    "commit": "f1ca63df9298efa8e76d2db057e592b6f08ab94d",
+    "license": "MIT",
+    "repository": "Vic-Wele/label-inspection-station",
+    "root": "plc/station_plc"
+  },
+  "tasks": {
+    "station-green": {
+      "change": {
+        "green_out": "beam_clear and not fail_flag"
+      },
+      "ticket": "Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low."
+    },
+    "station-red": {
+      "change": {
+        "red_out": "not beam_clear and not fail_flag"
+      },
+      "ticket": "On the red test indicator only, both beam_clear and fail_flag should be active-low. Both must be asserted."
+    }
+  }
+}

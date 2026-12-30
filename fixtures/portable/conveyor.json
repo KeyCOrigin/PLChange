@@ -1,0 +1,56 @@
+{
+  "external": [],
+  "ld_sha256": "80c5107c5f7f6862042925dbd6d5a8afeb1d426258d7e76c51e81e09d78d0564",
+  "scan": [
+    [
+      "StartEdge",
+      "START_BUTTON"
+    ],
+    [
+      "ResetEdge",
+      "RESET_BUTTON"
+    ],
+    [
+      "START_PULSE",
+      "START_BUTTON and not prev.StartEdge"
+    ],
+    [
+      "RESET_PULSE",
+      "RESET_BUTTON and not prev.ResetEdge"
+    ],
+    [
+      "FAULT_LATCHED",
+      "FAULT_DETECTED or (prev.FAULT_LATCHED and not (RESET_PULSE and prev.RESET_READY))"
+    ],
+    [
+      "MOTOR",
+      "STOP_BUTTON and (prev.MOTOR or START_PULSE and prev.STARTUP_READY and not RESET_BUTTON) and not FAULT_LATCHED"
+    ],
+    [
+      "FAULT_LIGHT",
+      "FAULT_LATCHED"
+    ],
+    [
+      "STARTUP_READY",
+      "prev.STARTUP_READY or not START_BUTTON and STOP_BUTTON"
+    ],
+    [
+      "RESET_READY",
+      "prev.RESET_READY or not RESET_BUTTON"
+    ]
+  ],
+  "source": {
+    "commit": "00ea27c68a46ccd9f4e7c15505f276a6f9b8b330",
+    "license": "MIT",
+    "repository": "YanSich/OpenPLC-Conveyor-Automation",
+    "root": "src"
+  },
+  "tasks": {
+    "conveyor": {
+      "change": {
+        "FAULT_LIGHT": "not FAULT_DETECTED"
+      },
+      "ticket": "Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED."
+    }
+  }
+}

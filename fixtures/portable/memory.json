@@ -1,0 +1,34 @@
+{
+  "external": [],
+  "ld_sha256": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f",
+  "scan": [
+    [
+      "K1_Motor",
+      "S0_Aus and (S1_Ein or prev.K1_Motor)"
+    ],
+    [
+      "K2_Motor",
+      "S1_Ein or S0_Aus and prev.K2_Motor"
+    ]
+  ],
+  "source": {
+    "commit": "f3b8b37d456335efb0edb52a261362213e60812b",
+    "license": "MIT",
+    "repository": "HaithemJebali/sps-kontaktplan-openplc",
+    "root": "projekte/k05_selbsthaltung"
+  },
+  "tasks": {
+    "memory-off": {
+      "change": {
+        "K1_Motor": "not S0_Aus and (not S1_Ein or prev.K1_Motor)"
+      },
+      "ticket": "Offline latch 1 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Clear wins, otherwise hold."
+    },
+    "memory-on": {
+      "change": {
+        "K2_Motor": "not S1_Ein or not S0_Aus and prev.K2_Motor"
+      },
+      "ticket": "Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold."
+    }
+  }
+}

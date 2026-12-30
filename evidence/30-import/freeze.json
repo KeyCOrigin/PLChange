@@ -1,0 +1,26 @@
+{
+  "commit": "3380630e7ca6efdedf92082632f2707624171d2e",
+  "files": {
+    "plcbench/__init__.py": "170cd868f12eccdbecfc54c754bc36f1ef3e0bd5d7452023a43ac45865a981b6",
+    "plcbench/__main__.py": "fedd97860b7b3af3d45237cf539c3fc1e059a9c6124a99e492d9eefa3fee53e2",
+    "plcbench/crosscheck.py": "80f7e15a2140637657c9d01a81e37954e36e6788c15cd2f462c0c8553095937a",
+    "plcbench/cyclic.py": "3b6d20565a558c9ee97d4ee8da3e46eb997b7666e0e354b418dbe400f53b17d4",
+    "plcbench/discover.py": "8c31ca8848fe46fe54cdec88804ab63e90cb2eba5bc3eb3f2f6ccb755c442127",
+    "plcbench/experiment.py": "df5b73ea89d75e379b68b494ff4241f71138ec55c818ebdba7aad23882c26211",
+    "plcbench/lab.py": "07bd099513cc004cebeba23640ffd3b54451b5dd857330c029926f1a49a78e79",
+    "plcbench/ldagent.py": "3e8865a2f4b4d09537ca1e0e049c230b9fb7685bf4dc576fa455171f8e2451f8",
+    "plcbench/ldcheck.py": "cf9f0e5f7ce09c89917e0b6ba73c80c95a9e08963ad086de0e39caa6261a0072",
+    "plcbench/logic.py": "c5edd21d8a2e40792238a2bd93937b5fdd09e76d9602502fb919192c2629dbae",
+    "plcbench/migration.py": "8e8c10d2db232d683e927e4bc54aa4b002aeb184f57ad2f3e3f16b30ae0d950e",
+    "plcbench/model.py": "d342d176beefdd3bcc938d82a16d5294cf77dc492b0387a447295a3971f8e2d8",
+    "plcbench/openplc.py": "b71fb0e02263f3021d0bc2d2cb16b7b9d0ab3d11566c90455dcac42e3a2b938d",
+    "plcbench/patches.py": "a2be80698f6cfc6a97eda56f8978c3d0ec58fa23c6761af103e3d4bf006cf768",
+    "plcbench/records.py": "d360a6c558aef0a66fb02ebee4163eda264c48dd0a4c5b7b91f5bb8a060bf7ff",
+    "plcbench/refit.py": "049fe32aa0f324fd8aa8cb25a023cc553ea40b08645ad3f1772672cb1f50c8f4",
+    "plcbench/repair.py": "3b8d3a454b4f173720dec0ed3b2743ca803c8c38d6ee83428975a0e200283077",
+    "plcbench/runs.py": "c680ac4aadd218e8c038ece6ec6fdf3b7cb4dabed0e26d94ddcfb91ed17d0c96",
+    "plcbench/transfer.py": "164bc23bde931b7dd9401350ee8094586268bcf60bc437acf63f666855b71313",
+    "plcbench/workspace.py": "2743c433b945eed64c9ddb1c5841c6fea74ad8832081ee1f4f820f4c79ec02c4"
+  },
+  "previous_result": "f14b4fe267c24c32f250a4fd82355d435eea3ef6bab682e2fbe347ed73a2df72"
+}

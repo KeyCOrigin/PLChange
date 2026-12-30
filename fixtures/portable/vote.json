@@ -1,0 +1,34 @@
+{
+  "external": [],
+  "ld_sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c",
+  "scan": [
+    [
+      "H1_Licht",
+      "S1 != S2"
+    ],
+    [
+      "H2_Mehrheit",
+      "S1 and S2 or S2 and S3 or S1 and S3"
+    ]
+  ],
+  "source": {
+    "commit": "f3b8b37d456335efb0edb52a261362213e60812b",
+    "license": "MIT",
+    "repository": "HaithemJebali/sps-kontaktplan-openplc",
+    "root": "projekte/k03_uebungen"
+  },
+  "tasks": {
+    "vote-equal": {
+      "change": {
+        "H1_Licht": "S1 == S2"
+      },
+      "ticket": "Change the two-way lamp H1_Licht to agreement, on when S1 and S2 have equal values."
+    },
+    "vote-majority": {
+      "change": {
+        "H2_Mehrheit": "not S1 and S2 or S2 and not S3 or not S1 and not S3"
+      },
+      "ticket": "Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high."
+    }
+  }
+}

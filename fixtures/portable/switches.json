@@ -1,0 +1,24 @@
+{
+  "external": [],
+  "ld_sha256": "951ec298c9155b17501ec3dbf144f232b2ad2809faac40f3111b525b292a6455",
+  "scan": [
+    [
+      "Lamp",
+      "(SW1 or SW2 or SW3) and not Master_Stop"
+    ]
+  ],
+  "source": {
+    "commit": "e8527a2bdbf6eb8b9adfcf8ea5c76cf3000bdef5",
+    "license": "MIT",
+    "repository": "Basil-Saad/openplc-ladder-logic-exercises",
+    "root": "openplc/exercise-07-master-control-switch"
+  },
+  "tasks": {
+    "switches": {
+      "change": {
+        "Lamp": "(not SW1 or SW2 or not SW3) and not Master_Stop"
+      },
+      "ticket": "On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high."
+    }
+  }
+}

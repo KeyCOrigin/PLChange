@@ -1,0 +1,42 @@
+{
+  "external": [],
+  "ld_sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+  "scan": [
+    [
+      "H1_Und",
+      "S1 and S2"
+    ],
+    [
+      "H2_Oder",
+      "S3 or S4"
+    ],
+    [
+      "H3_Nicht",
+      "not S1"
+    ],
+    [
+      "H4_Kombi",
+      "(S1 and S2) or S3"
+    ]
+  ],
+  "source": {
+    "commit": "f3b8b37d456335efb0edb52a261362213e60812b",
+    "license": "MIT",
+    "repository": "HaithemJebali/sps-kontaktplan-openplc",
+    "root": "projekte/k03_logik"
+  },
+  "tasks": {
+    "logic-panel": {
+      "change": {
+        "H4_Kombi": "(not S1 and not S2) or not S3"
+      },
+      "ticket": "For H4_Kombi invert the polarities of S1, S2 and S3. Low on both S1 and S2, or low on S3, must turn it on."
+    },
+    "logic-route": {
+      "change": {
+        "H2_Oder": "S3 or not S2"
+      },
+      "ticket": "Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high."
+    }
+  }
+}

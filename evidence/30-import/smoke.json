@@ -1,0 +1,116 @@
+[
+  {
+    "request": {
+      "model": "qwen/qwen3.8-flash",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return just the word OK."
+        }
+      ],
+      "max_tokens": 32,
+      "reasoning": {
+        "effort": "none"
+      },
+      "provider": {
+        "max_price": {
+          "prompt": 1,
+          "completion": 3
+        }
+      }
+    },
+    "http": 200,
+    "actual": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "ok": true,
+    "finish": "stop",
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 1,
+      "cost": 5.12e-06
+    },
+    "ms": 1360
+  },
+  {
+    "request": {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return just the word OK."
+        }
+      ],
+      "max_tokens": 32,
+      "reasoning": {
+        "effort": "none"
+      },
+      "provider": {
+        "max_price": {
+          "prompt": 1,
+          "completion": 3
+        }
+      }
+    },
+    "http": 200,
+    "actual": "deepseek/deepseek-v4.1-flash",
+    "provider": "Relace",
+    "ok": true,
+    "finish": "stop",
+    "usage": {
+      "prompt_tokens": 10,
+      "completion_tokens": 2,
+      "cost": 1.9e-06
+    },
+    "ms": 2527
+  },
+  {
+    "request": {
+      "model": "openai/gpt-5.4-nano",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return just the word OK."
+        }
+      ],
+      "max_tokens": 32,
+      "reasoning": {
+        "effort": "none"
+      },
+      "provider": {
+        "max_price": {
+          "prompt": 1,
+          "completion": 3
+        }
+      }
+    },
+    "http": 403,
+    "ok": false,
+    "reason": "provider_error",
+    "ms": 678
+  },
+  {
+    "request": {
+      "model": "google/gemini-3.1-flash-lite",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return just the word OK."
+        }
+      ],
+      "max_tokens": 32,
+      "reasoning": {
+        "effort": "none"
+      },
+      "provider": {
+        "max_price": {
+          "prompt": 1,
+          "completion": 3
+        }
+      }
+    },
+    "http": 403,
+    "ok": false,
+    "reason": "provider_error",
+    "ms": 387
+  }
+]

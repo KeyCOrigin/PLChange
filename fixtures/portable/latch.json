@@ -1,0 +1,24 @@
+{
+  "external": [],
+  "ld_sha256": "02591d712654dca5aff1ff769cadfaf5d00e48e1a3a58ee8f557e9653d0be8b5",
+  "scan": [
+    [
+      "System_Active",
+      "not Stop_Btn and (Start_Btn or prev.System_Active)"
+    ]
+  ],
+  "source": {
+    "commit": "e8527a2bdbf6eb8b9adfcf8ea5c76cf3000bdef5",
+    "license": "MIT",
+    "repository": "Basil-Saad/openplc-ladder-logic-exercises",
+    "root": "openplc/exercise-03-latching-circuit"
+  },
+  "tasks": {
+    "latch": {
+      "change": {
+        "System_Active": "Stop_Btn and (not Start_Btn or prev.System_Active)"
+      },
+      "ticket": "Offline panel with active-low Start_Btn and Stop_Btn. A pressed stop always clears System_Active. A pressed start sets it, otherwise hold the previous state."
+    }
+  }
+}

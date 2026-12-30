@@ -1,0 +1,981 @@
+{
+  "conveyor": {
+    "baseline": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 65,
+      "transitions": 1040
+    },
+    "dependencies": [
+      {
+        "reads": [
+          "START_BUTTON"
+        ],
+        "write": "START_PULSE"
+      },
+      {
+        "reads": [
+          "FAULT_DETECTED"
+        ],
+        "write": "FAULT_LATCHED"
+      },
+      {
+        "reads": [
+          "RESET_BUTTON"
+        ],
+        "write": "RESET_PULSE"
+      },
+      {
+        "reads": [
+          "RESET_PULSE",
+          "FAULT_DETECTED",
+          "RESET_READY"
+        ],
+        "write": "FAULT_LATCHED"
+      },
+      {
+        "reads": [
+          "START_PULSE",
+          "STARTUP_READY",
+          "RESET_BUTTON",
+          "MOTOR",
+          "STOP_BUTTON",
+          "FAULT_LATCHED"
+        ],
+        "write": "MOTOR"
+      },
+      {
+        "reads": [
+          "START_BUTTON",
+          "STOP_BUTTON"
+        ],
+        "write": "STARTUP_READY"
+      },
+      {
+        "reads": [
+          "FAULT_LATCHED"
+        ],
+        "write": "FAULT_LIGHT"
+      },
+      {
+        "reads": [
+          "RESET_BUTTON"
+        ],
+        "write": "RESET_READY"
+      }
+    ],
+    "files": {
+      "datatypes/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "devices/configuration.json": "87d77682f8ae7c05961908182d707208af7aca37095d043fdae7a7fbe3dccad9",
+      "devices/pin-mapping.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "devices/remote/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "devices/servers/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pous/function-blocks/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pous/functions/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pous/programs/main.ld": "80c5107c5f7f6862042925dbd6d5a8afeb1d426258d7e76c51e81e09d78d0564",
+      "project.json": "57e9fdd28d4d1c54bfbe647e2ce5b2fd42c629fadf48a4469d33d1850097165f"
+    },
+    "inferred": [],
+    "inputs": [
+      "START_BUTTON",
+      "STOP_BUTTON",
+      "FAULT_DETECTED",
+      "RESET_BUTTON"
+    ],
+    "legacy_checks": 16384,
+    "rejected": {
+      "invalid_wire_type": "Rung 1: Unsupported node unknown"
+    },
+    "reset": true,
+    "source": {
+      "commit": "00ea27c68a46ccd9f4e7c15505f276a6f9b8b330",
+      "license": "MIT",
+      "repository": "YanSich/OpenPLC-Conveyor-Automation",
+      "root": "src"
+    },
+    "state": [
+      "MOTOR",
+      "FAULT_LIGHT",
+      "START_PULSE",
+      "STARTUP_READY",
+      "RESET_PULSE",
+      "RESET_READY",
+      "StartEdge",
+      "ResetEdge",
+      "FAULT_LATCHED"
+    ],
+    "tasks": {
+      "conveyor": {
+        "counterexample": {
+          "delta": {
+            "FAULT_LIGHT": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "FAULT_DETECTED": false,
+              "RESET_BUTTON": false,
+              "START_BUTTON": false,
+              "STOP_BUTTON": false
+            }
+          ],
+          "retain": {
+            "FAULT_LATCHED": false
+          }
+        },
+        "mismatches": 1032,
+        "passed": false,
+        "states": 86,
+        "transitions": 1376
+      }
+    }
+  },
+  "garage": {
+    "baseline": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 13,
+      "transitions": 832
+    },
+    "dependencies": [
+      {
+        "reads": [
+          "open_pb",
+          "motor_up",
+          "remote_open",
+          "stob_pb",
+          "top_limit",
+          "motor_down"
+        ],
+        "write": "motor_up"
+      },
+      {
+        "reads": [
+          "close_pb",
+          "ready",
+          "motor_down",
+          "stob_pb",
+          "bottom_limit",
+          "motor_up"
+        ],
+        "write": "motor_down"
+      },
+      {
+        "reads": [
+          "top_limit"
+        ],
+        "write": "open_lamp"
+      },
+      {
+        "reads": [
+          "bottom_limit"
+        ],
+        "write": "shut_lamp"
+      },
+      {
+        "reads": [
+          "top_limit",
+          "bottom_limit"
+        ],
+        "write": "ajar_lamp"
+      },
+      {
+        "reads": [
+          "motor_up",
+          "motor_down",
+          "open_pb",
+          "close_pb",
+          "remote_open",
+          "stob_pb"
+        ],
+        "write": "ready"
+      },
+      {
+        "reads": [
+          "motor_up",
+          "motor_down"
+        ],
+        "write": "ready"
+      }
+    ],
+    "files": {
+      "datatypes/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "devices/configuration.json": "2b485f4348cce3a61d6712c15be2438605fbdd0e337d496b581bf76a415a0118",
+      "devices/pin-mapping.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "devices/remote/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "devices/servers/modbus.json": "9c9b2f234a04b0c60bf05635e48c69603c4b87a4f3a9c1ccc7837624ce17f277",
+      "pous/function-blocks/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pous/functions/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pous/programs/main.ld": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+      "project.json": "89d53d9d39819b4b2b8932948d2e151d76bd168f63112d92512b943d318faa20"
+    },
+    "inferred": [
+      [
+        2,
+        "ready"
+      ],
+      [
+        6,
+        "ready"
+      ]
+    ],
+    "inputs": [
+      "open_pb",
+      "close_pb",
+      "stob_pb",
+      "top_limit",
+      "bottom_limit",
+      "remote_open"
+    ],
+    "legacy_checks": 16384,
+    "rejected": {
+      "invalid_wire_type": "Rung 1: Unsupported node unknown",
+      "missing_external": "Declare read-only bits explicitly: ['bottom_limit', 'remote_open', 'top_limit']"
+    },
+    "reset": true,
+    "source": {
+      "commit": "2c08ab176bb514fda83af6ca029d6fb3585cfdb3",
+      "license": "MIT",
+      "repository": "gigimcc4/PLC-yolo-garagedoor",
+      "root": "."
+    },
+    "state": [
+      "motor_up",
+      "motor_down",
+      "open_lamp",
+      "shut_lamp",
+      "ajar_lamp",
+      "ready"
+    ],
+    "tasks": {
+      "garage-ajar": {
+        "counterexample": {
+          "delta": {
+            "ajar_lamp": {
+              "actual": true,
+              "expected": false
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": false,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 416,
+        "passed": false,
+        "states": 13,
+        "transitions": 832
+      },
+      "garage-remote": {
+        "counterexample": {
+          "delta": {
+            "open_lamp": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "bottom_limit": false,
+              "close_pb": false,
+              "open_pb": false,
+              "remote_open": false,
+              "stob_pb": false,
+              "top_limit": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 800,
+        "passed": false,
+        "states": 25,
+        "transitions": 1600
+      }
+    }
+  },
+  "latch": {
+    "baseline": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 2,
+      "transitions": 8
+    },
+    "dependencies": [
+      {
+        "reads": [
+          "Stop_Btn",
+          "Start_Btn",
+          "System_Active"
+        ],
+        "write": "System_Active"
+      }
+    ],
+    "files": {
+      "devices/configuration.json": "303d528d15a93747e541aa8f14d551c62c602a20d02240df2cbbde328e9caf2c",
+      "devices/pin-mapping.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "pous/programs/main.ld": "02591d712654dca5aff1ff769cadfaf5d00e48e1a3a58ee8f557e9653d0be8b5",
+      "project.json": "375ee62481a85408c173e3a9e7d7e9981127950a830da2e8569d76c2c2358929"
+    },
+    "inferred": [],
+    "inputs": [
+      "Start_Btn",
+      "Stop_Btn"
+    ],
+    "legacy_checks": 16,
+    "rejected": {
+      "invalid_wire_type": "Rung 1: Unsupported node unknown"
+    },
+    "reset": true,
+    "source": {
+      "commit": "e8527a2bdbf6eb8b9adfcf8ea5c76cf3000bdef5",
+      "license": "MIT",
+      "repository": "Basil-Saad/openplc-ladder-logic-exercises",
+      "root": "openplc/exercise-03-latching-circuit"
+    },
+    "state": [
+      "System_Active"
+    ],
+    "tasks": {
+      "latch": {
+        "counterexample": {
+          "delta": {
+            "System_Active": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "Start_Btn": false,
+              "Stop_Btn": true
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 8,
+        "passed": false,
+        "states": 3,
+        "transitions": 12
+      }
+    }
+  },
+  "logic": {
+    "baseline": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 8,
+      "transitions": 128
+    },
+    "dependencies": [
+      {
+        "reads": [
+          "S1",
+          "S2"
+        ],
+        "write": "H1_Und"
+      },
+      {
+        "reads": [
+          "S3",
+          "S4"
+        ],
+        "write": "H2_Oder"
+      },
+      {
+        "reads": [
+          "S1"
+        ],
+        "write": "H3_Nicht"
+      },
+      {
+        "reads": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "write": "H4_Kombi"
+      }
+    ],
+    "files": {
+      "devices/configuration.json": "4ccd8659566f4f5ad8de88e3a1a1e6c522a4e81f3d1147afbcd4e32dbf132a1b",
+      "devices/pin-mapping.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "pous/programs/main.ld": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+      "project.json": "f7e466ff1135df9786bfa853c44d8f86c49f60f4b01fcc19e5cb89d6f85bb59d"
+    },
+    "inferred": [],
+    "inputs": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "legacy_checks": 1024,
+    "rejected": {
+      "invalid_wire_type": "Rung 1: Unsupported node unknown"
+    },
+    "reset": true,
+    "source": {
+      "commit": "f3b8b37d456335efb0edb52a261362213e60812b",
+      "license": "MIT",
+      "repository": "HaithemJebali/sps-kontaktplan-openplc",
+      "root": "projekte/k03_logik"
+    },
+    "state": [
+      "H1_Und",
+      "H2_Oder",
+      "H3_Nicht",
+      "H4_Kombi"
+    ],
+    "tasks": {
+      "logic-panel": {
+        "counterexample": {
+          "delta": {
+            "H4_Kombi": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "S1": false,
+              "S2": false,
+              "S3": false,
+              "S4": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 132,
+        "passed": false,
+        "states": 11,
+        "transitions": 176
+      },
+      "logic-route": {
+        "counterexample": {
+          "delta": {
+            "H2_Oder": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "S1": false,
+              "S2": false,
+              "S3": false,
+              "S4": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 48,
+        "passed": false,
+        "states": 12,
+        "transitions": 192
+      }
+    }
+  },
+  "memory": {
+    "baseline": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 3,
+      "transitions": 12
+    },
+    "dependencies": [
+      {
+        "reads": [
+          "S1_Ein",
+          "K1_Motor",
+          "S0_Aus"
+        ],
+        "write": "K1_Motor"
+      },
+      {
+        "reads": [
+          "S1_Ein",
+          "K2_Motor",
+          "S0_Aus"
+        ],
+        "write": "K2_Motor"
+      }
+    ],
+    "files": {
+      "devices/configuration.json": "4ccd8659566f4f5ad8de88e3a1a1e6c522a4e81f3d1147afbcd4e32dbf132a1b",
+      "devices/pin-mapping.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "pous/programs/main.ld": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f",
+      "project.json": "cfab21c700ad4d498e2b425f93d561dec7ca243ed1a84a0b89839dff66ced6bd"
+    },
+    "inferred": [],
+    "inputs": [
+      "S1_Ein",
+      "S0_Aus"
+    ],
+    "legacy_checks": 64,
+    "rejected": {
+      "invalid_wire_type": "Rung 1: Unsupported node unknown"
+    },
+    "reset": true,
+    "source": {
+      "commit": "f3b8b37d456335efb0edb52a261362213e60812b",
+      "license": "MIT",
+      "repository": "HaithemJebali/sps-kontaktplan-openplc",
+      "root": "projekte/k05_selbsthaltung"
+    },
+    "state": [
+      "K1_Motor",
+      "K2_Motor"
+    ],
+    "tasks": {
+      "memory-off": {
+        "counterexample": {
+          "delta": {
+            "K1_Motor": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "S0_Aus": false,
+              "S1_Ein": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 13,
+        "passed": false,
+        "states": 5,
+        "transitions": 20
+      },
+      "memory-on": {
+        "counterexample": {
+          "delta": {
+            "K2_Motor": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "S0_Aus": false,
+              "S1_Ein": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 17,
+        "passed": false,
+        "states": 6,
+        "transitions": 24
+      }
+    }
+  },
+  "sequence": {
+    "baseline": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 9,
+      "transitions": 144
+    },
+    "dependencies": [
+      {
+        "reads": [
+          "Anforderung",
+          "Freigabe"
+        ],
+        "write": "K1_Pumpe"
+      },
+      {
+        "reads": [
+          "S5_Auto",
+          "B2_Hoch",
+          "S5_Auto",
+          "S1_Hand_Ein"
+        ],
+        "write": "Anforderung"
+      },
+      {
+        "reads": [
+          "F1_Motorschutz_ok"
+        ],
+        "write": "Freigabe"
+      },
+      {
+        "reads": [
+          "F1_Motorschutz_ok"
+        ],
+        "write": "H1_Stoerung"
+      }
+    ],
+    "files": {
+      "devices/configuration.json": "4ccd8659566f4f5ad8de88e3a1a1e6c522a4e81f3d1147afbcd4e32dbf132a1b",
+      "devices/pin-mapping.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "pous/programs/main.ld": "3ebb6b2844382f688aae394b4a459b2c5c790634bc6ce48f2b05e1fe38dbe96d",
+      "project.json": "9af3548ed63706d7ec81100a36e7943c2da094b30903b223b45a6026c2f8f0f7"
+    },
+    "inferred": [],
+    "inputs": [
+      "S1_Hand_Ein",
+      "S5_Auto",
+      "B2_Hoch",
+      "F1_Motorschutz_ok"
+    ],
+    "legacy_checks": 0,
+    "rejected": {
+      "invalid_wire_type": "Rung 1: Unsupported node unknown"
+    },
+    "reset": true,
+    "source": {
+      "commit": "f3b8b37d456335efb0edb52a261362213e60812b",
+      "license": "MIT",
+      "repository": "HaithemJebali/sps-kontaktplan-openplc",
+      "root": "projekte/a04_reihenfolge"
+    },
+    "state": [
+      "K1_Pumpe",
+      "H1_Stoerung",
+      "Anforderung",
+      "Freigabe"
+    ],
+    "tasks": {
+      "sequence-display": {
+        "counterexample": {
+          "delta": {
+            "H1_Stoerung": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "B2_Hoch": false,
+              "F1_Motorschutz_ok": true,
+              "S1_Hand_Ein": false,
+              "S5_Auto": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 72,
+        "passed": false,
+        "states": 9,
+        "transitions": 144
+      },
+      "sequence-select": {
+        "counterexample": {
+          "delta": {
+            "Anforderung": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "B2_Hoch": true,
+              "F1_Motorschutz_ok": false,
+              "S1_Hand_Ein": false,
+              "S5_Auto": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 328,
+        "passed": false,
+        "states": 33,
+        "transitions": 528
+      }
+    }
+  },
+  "station": {
+    "baseline": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 4,
+      "transitions": 32
+    },
+    "dependencies": [
+      {
+        "reads": [
+          "beam_clear",
+          "pass_flag"
+        ],
+        "write": "green_out"
+      },
+      {
+        "reads": [
+          "beam_clear",
+          "fail_flag"
+        ],
+        "write": "red_out"
+      }
+    ],
+    "files": {
+      "devices/configuration.json": "5cfc5eae56443d783ae6340dfebdad5d0e6ac85db6cff2fa0f5dc17d1baa4edb",
+      "devices/pin-mapping.json": "f43b22aff67c4d2dc2ccbaa98da500e335100b5ffa5037c15295449dfb3cc2df",
+      "devices/servers/modbus_usb.json": "978e888aa76771f3e6c78c5dabeb8ece118cc90f20d28b8b5fa8421860be91d5",
+      "pous/programs/main.ld": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+      "project.json": "47ef81de06b3356b89949026ff690f47905eea65a5932df57e5e318be1f3126d"
+    },
+    "inferred": [],
+    "inputs": [
+      "beam_clear",
+      "pass_flag",
+      "fail_flag"
+    ],
+    "legacy_checks": 128,
+    "rejected": {
+      "invalid_wire_type": "Rung 1: Unsupported node unknown",
+      "missing_external": "Declare read-only bits explicitly: ['fail_flag', 'pass_flag']"
+    },
+    "reset": true,
+    "source": {
+      "commit": "f1ca63df9298efa8e76d2db057e592b6f08ab94d",
+      "license": "MIT",
+      "repository": "Vic-Wele/label-inspection-station",
+      "root": "plc/station_plc"
+    },
+    "state": [
+      "green_out",
+      "red_out"
+    ],
+    "tasks": {
+      "station-green": {
+        "counterexample": {
+          "delta": {
+            "green_out": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "beam_clear": true,
+              "fail_flag": false,
+              "pass_flag": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 10,
+        "passed": false,
+        "states": 5,
+        "transitions": 40
+      },
+      "station-red": {
+        "counterexample": {
+          "delta": {
+            "red_out": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "beam_clear": false,
+              "fail_flag": false,
+              "pass_flag": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 20,
+        "passed": false,
+        "states": 5,
+        "transitions": 40
+      }
+    }
+  },
+  "switches": {
+    "baseline": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 2,
+      "transitions": 32
+    },
+    "dependencies": [
+      {
+        "reads": [
+          "Master_Stop",
+          "SW1",
+          "SW2",
+          "SW3"
+        ],
+        "write": "Lamp"
+      }
+    ],
+    "files": {
+      "devices/configuration.json": "303d528d15a93747e541aa8f14d551c62c602a20d02240df2cbbde328e9caf2c",
+      "devices/pin-mapping.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "pous/programs/main.ld": "951ec298c9155b17501ec3dbf144f232b2ad2809faac40f3111b525b292a6455",
+      "project.json": "39d10e4bf9fc067231c9acd7ef6ec4b22e0cb6da412c2c781f7a77028ab73859"
+    },
+    "inferred": [],
+    "inputs": [
+      "SW1",
+      "SW2",
+      "SW3",
+      "Master_Stop"
+    ],
+    "legacy_checks": 64,
+    "rejected": {
+      "invalid_wire_type": "Rung 1: Unsupported node unknown"
+    },
+    "reset": true,
+    "source": {
+      "commit": "e8527a2bdbf6eb8b9adfcf8ea5c76cf3000bdef5",
+      "license": "MIT",
+      "repository": "Basil-Saad/openplc-ladder-logic-exercises",
+      "root": "openplc/exercise-07-master-control-switch"
+    },
+    "state": [
+      "Lamp"
+    ],
+    "tasks": {
+      "switches": {
+        "counterexample": {
+          "delta": {
+            "Lamp": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "Master_Stop": false,
+              "SW1": false,
+              "SW2": false,
+              "SW3": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 8,
+        "passed": false,
+        "states": 4,
+        "transitions": 64
+      }
+    }
+  },
+  "vote": {
+    "baseline": {
+      "counterexample": null,
+      "mismatches": 0,
+      "passed": true,
+      "states": 4,
+      "transitions": 32
+    },
+    "dependencies": [
+      {
+        "reads": [
+          "S1",
+          "S2",
+          "S1",
+          "S2"
+        ],
+        "write": "H1_Licht"
+      },
+      {
+        "reads": [
+          "S1",
+          "S2",
+          "S1",
+          "S3",
+          "S2",
+          "S3"
+        ],
+        "write": "H2_Mehrheit"
+      }
+    ],
+    "files": {
+      "devices/configuration.json": "4ccd8659566f4f5ad8de88e3a1a1e6c522a4e81f3d1147afbcd4e32dbf132a1b",
+      "devices/pin-mapping.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "pous/programs/main.ld": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c",
+      "project.json": "5d14e425d7d4ab8343c72207ba94853b66f689c40338180a002f8a59427cab06"
+    },
+    "inferred": [],
+    "inputs": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "legacy_checks": 128,
+    "rejected": {
+      "invalid_wire_type": "Rung 1: Unsupported node unknown"
+    },
+    "reset": true,
+    "source": {
+      "commit": "f3b8b37d456335efb0edb52a261362213e60812b",
+      "license": "MIT",
+      "repository": "HaithemJebali/sps-kontaktplan-openplc",
+      "root": "projekte/k03_uebungen"
+    },
+    "state": [
+      "H1_Licht",
+      "H2_Mehrheit"
+    ],
+    "tasks": {
+      "vote-equal": {
+        "counterexample": {
+          "delta": {
+            "H1_Licht": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "S1": false,
+              "S2": false,
+              "S3": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 40,
+        "passed": false,
+        "states": 5,
+        "transitions": 40
+      },
+      "vote-majority": {
+        "counterexample": {
+          "delta": {
+            "H2_Mehrheit": {
+              "actual": false,
+              "expected": true
+            }
+          },
+          "inputs": [
+            {
+              "S1": false,
+              "S2": false,
+              "S3": false
+            }
+          ],
+          "retain": {}
+        },
+        "mismatches": 32,
+        "passed": false,
+        "states": 8,
+        "transitions": 64
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "external": [
+    "top_limit",
+    "bottom_limit",
+    "remote_open"
+  ],
+  "ld_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "scan": [
+    [
+      "motor_up",
+      "(open_pb or prev.motor_up or remote_open) and not (stob_pb or top_limit or prev.motor_down)"
+    ],
+    [
+      "motor_down",
+      "((close_pb and prev.ready) or prev.motor_down) and not (stob_pb or bottom_limit or motor_up)"
+    ],
+    [
+      "ready",
+      "(prev.ready or not (open_pb or close_pb or remote_open or stob_pb)) and not (motor_up or motor_down)"
+    ],
+    [
+      "shut_lamp",
+      "bottom_limit"
+    ],
+    [
+      "open_lamp",
+      "top_limit"
+    ],
+    [
+      "ajar_lamp",
+      "not (top_limit or bottom_limit)"
+    ]
+  ],
+  "source": {
+    "commit": "2c08ab176bb514fda83af6ca029d6fb3585cfdb3",
+    "license": "MIT",
+    "repository": "gigimcc4/PLC-yolo-garagedoor",
+    "root": "."
+  },
+  "tasks": {
+    "garage-ajar": {
+      "change": {
+        "ajar_lamp": "top_limit and bottom_limit"
+      },
+      "ticket": "On the ajar_lamp diagnostic display invert both limit inputs. Show high only when both top_limit and bottom_limit are high."
+    },
+    "garage-remote": {
+      "change": {
+        "open_lamp": "not remote_open"
+      },
+      "ticket": "Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "external": [],
+  "ld_sha256": "3ebb6b2844382f688aae394b4a459b2c5c790634bc6ce48f2b05e1fe38dbe96d",
+  "scan": [
+    [
+      "K1_Pumpe",
+      "prev.Anforderung and prev.Freigabe"
+    ],
+    [
+      "Anforderung",
+      "(S5_Auto and B2_Hoch) or (not S5_Auto and S1_Hand_Ein)"
+    ],
+    [
+      "Freigabe",
+      "F1_Motorschutz_ok"
+    ],
+    [
+      "H1_Stoerung",
+      "not F1_Motorschutz_ok"
+    ]
+  ],
+  "source": {
+    "commit": "f3b8b37d456335efb0edb52a261362213e60812b",
+    "license": "MIT",
+    "repository": "HaithemJebali/sps-kontaktplan-openplc",
+    "root": "projekte/a04_reihenfolge"
+  },
+  "tasks": {
+    "sequence-display": {
+      "change": {
+        "H1_Stoerung": "not Anforderung"
+      },
+      "ticket": "In this offline simulation H1_Stoerung displays the inverted stored request from this scan, not the fault contact."
+    },
+    "sequence-select": {
+      "change": {
+        "Anforderung": "(not S5_Auto and B2_Hoch) or (S5_Auto and S1_Hand_Ein)"
+      },
+      "ticket": "Offline selector on Anforderung now chooses the automatic path when S5_Auto is low, and the manual path when high. Keep the one-cycle delay."
+    }
+  }
+}
