@@ -1,0 +1,75 @@
+{
+  "evidence": {
+    "first": {
+      "outputs": {
+        "X": [
+          1,
+          0
+        ]
+      },
+      "scan": 6
+    },
+    "prefix": [
+      1
+    ],
+    "rows": [
+      {
+        "input": 0,
+        "reference": [],
+        "scan": 1,
+        "switched": [
+          "U"
+        ]
+      },
+      {
+        "input": 0,
+        "reference": [],
+        "scan": 2,
+        "switched": [
+          "T"
+        ]
+      },
+      {
+        "input": 0,
+        "reference": [],
+        "scan": 3,
+        "switched": [
+          "S"
+        ]
+      },
+      {
+        "input": 0,
+        "reference": [],
+        "scan": 4,
+        "switched": [
+          "Q"
+        ]
+      },
+      {
+        "input": 0,
+        "reference": [],
+        "scan": 5,
+        "switched": [
+          "P"
+        ]
+      },
+      {
+        "input": 0,
+        "reference": [],
+        "scan": 6,
+        "switched": [
+          "X"
+        ]
+      }
+    ],
+    "suffix": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "verdict": "risk"
+}

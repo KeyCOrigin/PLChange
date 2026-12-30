@@ -1,0 +1,10 @@
+{"args":{},"decision":null,"result":{"added":[],"removed":[]},"step":1,"tool":"diff"}
+{"args":{},"decision":null,"result":{"equal_from_zero":true,"reachable_pairs":256},"step":2,"tool":"cold"}
+{"args":{"depth":1},"decision":null,"result":{"checked":1024,"closed":false,"depth":1},"step":3,"tool":"search"}
+{"args":{"depth":2},"decision":null,"result":{"checked":1408,"closed":false,"depth":2},"step":4,"tool":"search"}
+{"args":{"depth":3},"decision":null,"result":{"checked":1792,"closed":false,"depth":3},"step":5,"tool":"search"}
+{"args":{"depth":4},"decision":null,"result":{"checked":2176,"closed":false,"depth":4},"step":6,"tool":"search"}
+{"args":{"depth":5},"decision":null,"result":{"checked":2560,"closed":false,"depth":5},"step":7,"tool":"search"}
+{"args":{"depth":6},"decision":null,"result":{"checked":2561,"closed":false,"depth":6,"prefix":[1],"suffix":[0,0,0,0,0,0]},"step":8,"tool":"search"}
+{"args":{"prefix":[1],"suffix":[0,0,0,0,0,0]},"decision":null,"result":{"first":{"outputs":{"X":[1,0]},"scan":6},"prefix":[1],"rows":[{"input":0,"reference":[],"scan":1,"switched":["U"]},{"input":0,"reference":[],"scan":2,"switched":["T"]},{"input":0,"reference":[],"scan":3,"switched":["S"]},{"input":0,"reference":[],"scan":4,"switched":["Q"]},{"input":0,"reference":[],"scan":5,"switched":["P"]},{"input":0,"reference":[],"scan":6,"switched":["X"]}],"suffix":[0,0,0,0,0,0]},"step":9,"tool":"simulate"}
+{"args":{"verdict":"risk"},"decision":null,"result":{"artifact":"report.json"},"step":10,"tool":"submit"}

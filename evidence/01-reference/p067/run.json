@@ -1,0 +1,12 @@
+{
+  "attempt": 1,
+  "budget": 12,
+  "environment": "plcbench-1",
+  "id": "2b1b9a723b0d35a5",
+  "policy": {
+    "algorithm": "incremental-bfs-1",
+    "kind": "reference"
+  },
+  "python": "3.12.14",
+  "task": "27dfb5cdc2175c33767d8ffa23f085e8d6ef0042bc51ef04c14666af683f77f0"
+}

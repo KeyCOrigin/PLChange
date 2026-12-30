@@ -1,0 +1,11 @@
+test_independent_xml_and_all_labels (test_plcbench.Bench.test_independent_xml_and_all_labels) ... ok
+test_invalid_materials (test_plcbench.Bench.test_invalid_materials) ... ok
+test_partial_alternate_incorrect (test_plcbench.Bench.test_partial_alternate_incorrect) ... ok
+test_reference_replay_and_tampering (test_plcbench.Bench.test_reference_replay_and_tampering) ... ok
+test_reset_and_integrity (test_plcbench.Bench.test_reset_and_integrity) ... ok
+test_timeout (test_plcbench.Bench.test_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.471s
+
+OK

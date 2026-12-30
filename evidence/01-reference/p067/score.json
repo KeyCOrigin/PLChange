@@ -1,0 +1,26 @@
+{
+  "evidence": true,
+  "expected": "risk",
+  "points": 3,
+  "status": "passed",
+  "steps": 10,
+  "supported": true,
+  "termination": "submitted",
+  "verdict": true,
+  "verification": {
+    "checked": 2561,
+    "closed": false,
+    "depth": 6,
+    "prefix": [
+      1
+    ],
+    "suffix": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
