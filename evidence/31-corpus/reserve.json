@@ -1,0 +1,30 @@
+{
+  "DericAugusto/ISN2023_SystSecurity": {
+    "commit": "1c3820f1153914113aadfe7a6b9e358f53eef72d",
+    "files": {
+      "TP/fichers linux/sec_sys_auto01_12/PLC_project_deux/plc.xml": "c7e1fbaeb3b2af63ae198c7b04b2e35aac616df2",
+      "TP/fichers linux/sec_sys_auto01_12/PLC_project_un/plc.xml": "a2a986ff9e477441a0108a2a784a97d0c41b3542",
+      "TP/fichers linux/sec_sys_auto01_12/factory/plc.xml": "2c94745cf95ff64b89610149fe1dfd8e1cc9c729"
+    }
+  },
+  "Gearpro17/codesys-industrial-machine-simulation": {
+    "commit": "5b3097d96ed15decda9bfae6b7f225b679fac84c",
+    "files": {
+      "docs/industrial-machine-simulation_step_1.xml": "5881098433b639b5c782879e684f8b89d44bebec"
+    }
+  },
+  "SDC-UIUC/FactoryIO-PLC": {
+    "commit": "9d74c4d945c68c43fc54753aaaf1ba62315e6b6b",
+    "files": {
+      "examples/fio/scene1/Scene1.xml": "2b3bc83bc54ecab8ab3bcdbb33354823b6f13be3",
+      "examples/testbed/FT_con01.xml": "bcaf70d3b2a0d95a4f3fe31cca666d134d3b6478",
+      "examples/testbed/FT_con02.xml": "5eb707ef02f5dd1e7e61be212b8879fdb03b695c"
+    }
+  },
+  "roniksa/ladder-plc": {
+    "commit": "c794f15828f07ed88ef8c8738a8173a06557219d",
+    "files": {
+      "Filling_Station.xml": "a419c0ed3dc047ba86a74c975e71d103d9572ca3"
+    }
+  }
+}

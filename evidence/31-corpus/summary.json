@@ -1,0 +1,60 @@
+{
+  "by_repository": {
+    "Dan-Blanchette/CS-566-PLCs": {
+      "distinct": 156,
+      "generated": 172,
+      "kept": 32
+    },
+    "HEYAHONG/HCppBox": {
+      "distinct": 1,
+      "generated": 1,
+      "kept": 1
+    },
+    "Wherriea2333/ICS_Water_testbed": {
+      "distinct": 1,
+      "generated": 7,
+      "kept": 1
+    },
+    "fatiwk123/scada-station-pompage-openplc": {
+      "distinct": 21,
+      "generated": 33,
+      "kept": 21
+    },
+    "jjv432/SeniorDesign": {
+      "distinct": 75,
+      "generated": 158,
+      "kept": 32
+    },
+    "khandaghiamir-gif/PLC_Ladder_Logic_Portfolio": {
+      "distinct": 243,
+      "generated": 334,
+      "kept": 32
+    },
+    "sakunamary/Roaster_s7-200": {
+      "distinct": 1,
+      "generated": 2,
+      "kept": 1
+    },
+    "sarincr/PLC-Programming-using-OpenPLC": {
+      "distinct": 3,
+      "generated": 3,
+      "kept": 3
+    },
+    "solarfiretech/Pallas": {
+      "distinct": 52,
+      "generated": 70,
+      "kept": 32
+    },
+    "virajdesai0309/OpenPLC_Tutorials": {
+      "distinct": 13,
+      "generated": 13,
+      "kept": 13
+    }
+  },
+  "distinct_template_targets": 137,
+  "excluded": 229,
+  "files": 13,
+  "kept": 168,
+  "repositories": 10,
+  "templates": 37
+}

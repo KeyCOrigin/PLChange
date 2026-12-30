@@ -1,0 +1,1167 @@
+{
+  "Dan-Blanchette/1.xml": [
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "8.S"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "8.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "12.S"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "12.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "72"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "74"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "78"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "79"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "80"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "81"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "82"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "83"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "86"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "87"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "88"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "89"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "90"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "91"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "92"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "18.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "103"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "3.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "15"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "114"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "16.S"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "16.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "33"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "35.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "36.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "126"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "127"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "130"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "26"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "28.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "43"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "45.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "52"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "54.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "56.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "59"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "60"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "155"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "67.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "163"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "75.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "96"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "69.S"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "69.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "177"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "97.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "100.S"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "100.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "104.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "115"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "125"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "143"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "147.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "199"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "150"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "164.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "168"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "170.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "205.S"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "205.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "216.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "255"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "271.R"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "271.PV"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "281"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "282"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "190"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "307.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "241.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "322"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "171.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "172.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "181.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "328"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "288.R1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "291"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "191.R"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "191.PV"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "211.R"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "211.PV"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "332.PT"
+    }
+  ],
+  "HEYAHONG/1.xml": [
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "3.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "3.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "4.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "4.IN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "4.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "6"
+    }
+  ],
+  "Wherriea2333/1.xml": [],
+  "fatiwk123/1.xml": [],
+  "jjv432/1.xml": [
+    {
+      "error": "Over six signals",
+      "ld": 0,
+      "terminal": "34"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "50.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "53"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "58.PV"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "36.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "63"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "69"
+    },
+    {
+      "error": "Over six signals",
+      "ld": 0,
+      "terminal": "7"
+    }
+  ],
+  "jjv432/2.xml": [
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "18.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "19"
+    }
+  ],
+  "khandaghiamir-gif/1.xml": [
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "46.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "46.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "46.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "50.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "50.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "50.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "51.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "51.IN"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "55.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "55.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "55.IN2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "60.IN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "60.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "63"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "65.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "65.IN"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "68.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "68.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "68.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "72.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "72.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "72.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "78.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "78.IN"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "81.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "81.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "81.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "85.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "85.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "85.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "90.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "90.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "90.IN2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "93"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "58.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "58.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "58.IN2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "99"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "103"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "104.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "104.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "104.IN2"
+    },
+    {
+      "error": "Over six signals",
+      "ld": 0,
+      "terminal": "115"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "144.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "157"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "166.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "169"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "176.IN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "180.PV"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "180.SP"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "180.X0"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "180.KP"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "180.TR"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "180.TD"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "180.CYCLE"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "191.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "191.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "191.IN2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "196.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "196.IN"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "202.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "202.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "202.IN2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "206.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "206.IN"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "209.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "209.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "209.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "214.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "214.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "214.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "218.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "218.IN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "222.IN"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "227.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "227.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "227.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "233.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "233.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "233.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "237.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "237.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "237.IN2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "246.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "249"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "253.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "253.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "253.IN2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "259.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "262"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "292"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "300"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "305.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "307"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "336.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "336.IN2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "342.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "342.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "348.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "348.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "348.IN2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "355.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "355.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "355.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "361.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "361.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "361.IN2"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "366.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "366.IN1"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "366.IN2"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "370"
+    }
+  ],
+  "khandaghiamir-gif/2.xml": [
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "20.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "23"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "27.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "30"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "56"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "67"
+    }
+  ],
+  "sakunamary/1.xml": [
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "16.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "25"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "48"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "52"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "57"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "9"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "11"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "67"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "33"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "36"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "58"
+    }
+  ],
+  "sarincr/1.xml": [],
+  "solarfiretech/1.xml": [],
+  "virajdesai0309/1.xml": [],
+  "virajdesai0309/2.xml": []
+}

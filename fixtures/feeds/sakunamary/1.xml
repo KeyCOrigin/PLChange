@@ -1,0 +1,2983 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project xmlns:ns1="http://www.plcopen.org/xml/tc6_0201" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.plcopen.org/xml/tc6_0201">
+  <fileHeader companyName="未知" productName="HB-M2s控制板" productVersion="1" creationDateTime="2023-06-26T21:53:33"/>
+  <contentHeader name="HB-M2s控制板" modificationDateTime="2023-07-28T15:55:33" language="zh-CN">
+    <coordinateInfo>
+      <fbd>
+        <scaling x="10" y="10"/>
+      </fbd>
+      <ld>
+        <scaling x="10" y="10"/>
+      </ld>
+      <sfc>
+        <scaling x="10" y="10"/>
+      </sfc>
+    </coordinateInfo>
+  </contentHeader>
+  <types>
+    <dataTypes/>
+    <pous>
+      <pou name="PT_Calc" pouType="functionBlock">
+        <interface>
+          <inputVars>
+            <variable name="Rtd">
+              <type>
+                <REAL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[Value from MAX Chip]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="R_0_Grad">
+              <type>
+                <REAL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[Resistance at  0° C; PT100=100R; PT1000=1000R]]></xhtml:p>
+              </documentation>
+            </variable>
+          </inputVars>
+          <localVars>
+            <variable name="R_0_Norm">
+              <type>
+                <REAL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[Normalized to 100R; Enables to use PT100 und PT1000 ]]></xhtml:p>
+              </documentation>
+            </variable>
+          </localVars>
+          <inputVars>
+            <variable name="R_Ref">
+              <type>
+                <REAL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[Referance resistor; PT100=430R; PT1000=4300R]]></xhtml:p>
+              </documentation>
+            </variable>
+          </inputVars>
+          <outputVars>
+            <variable name="Ratio">
+              <type>
+                <REAL/>
+              </type>
+            </variable>
+            <variable name="R_Ist">
+              <type>
+                <REAL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[actual resistance]]></xhtml:p>
+              </documentation>
+            </variable>
+          </outputVars>
+          <localVars constant="true">
+            <variable name="K_32768">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="32768.0"/>
+              </initialValue>
+            </variable>
+            <variable name="a">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="3.9083E-03"/>
+              </initialValue>
+            </variable>
+            <variable name="b">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="-5.7750E-07"/>
+              </initialValue>
+            </variable>
+            <variable name="c">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="-4.1830E-12"/>
+              </initialValue>
+            </variable>
+            <variable name="K_2">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="2.0"/>
+              </initialValue>
+            </variable>
+            <variable name="K_3">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="3.0"/>
+              </initialValue>
+            </variable>
+            <variable name="K_4">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="4.0"/>
+              </initialValue>
+            </variable>
+            <variable name="K_5">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="5.0"/>
+              </initialValue>
+            </variable>
+            <variable name="K_100">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="100.0"/>
+              </initialValue>
+            </variable>
+            <variable name="K_min1">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="-1.0"/>
+              </initialValue>
+            </variable>
+          </localVars>
+          <outputVars>
+            <variable name="Temp">
+              <type>
+                <REAL/>
+              </type>
+            </variable>
+          </outputVars>
+          <localVars constant="true">
+            <variable name="K_a_kl0">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="2.2228"/>
+              </initialValue>
+              <documentation>
+                <xhtml:p><![CDATA[Temp < 0°C]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="K_b_kl0">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="2.5859E-3"/>
+              </initialValue>
+              <documentation>
+                <xhtml:p><![CDATA[Temp < 0°C]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="K_c_kl0">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="4.8260E-6"/>
+              </initialValue>
+              <documentation>
+                <xhtml:p><![CDATA[Temp < 0°C]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="K_d_kl0">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="2.8183E-8"/>
+              </initialValue>
+              <documentation>
+                <xhtml:p><![CDATA[Temp < 0°C]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="K_e_kl0">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="1.5243E-10"/>
+              </initialValue>
+              <documentation>
+                <xhtml:p><![CDATA[Temp < 0°C]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="K_242_02">
+              <type>
+                <REAL/>
+              </type>
+              <initialValue>
+                <simpleValue value="242.02"/>
+              </initialValue>
+              <documentation>
+                <xhtml:p><![CDATA[Temp < 0°C]]></xhtml:p>
+              </documentation>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <FBD>
+            <inVariable localId="1" executionOrderId="0" height="30" width="40" negated="false">
+              <position x="80" y="40"/>
+              <connectionPointOut>
+                <relPosition x="40" y="20"/>
+              </connectionPointOut>
+              <expression>Rtd</expression>
+            </inVariable>
+            <inVariable localId="2" executionOrderId="0" height="30" width="70" negated="false">
+              <position x="50" y="70"/>
+              <connectionPointOut>
+                <relPosition x="70" y="20"/>
+              </connectionPointOut>
+              <expression>K_32768</expression>
+            </inVariable>
+            <block localId="3" typeName="DIV" executionOrderId="0" height="60" width="70">
+              <position x="150" y="30"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="1">
+                      <position x="150" y="60"/>
+                      <position x="120" y="60"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="2">
+                      <position x="150" y="80"/>
+                      <position x="135" y="80"/>
+                      <position x="135" y="90"/>
+                      <position x="120" y="90"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <outVariable localId="4" executionOrderId="0" height="30" width="60" negated="false">
+              <position x="260" y="40"/>
+              <connectionPointIn>
+                <relPosition x="0" y="20"/>
+                <connection refLocalId="3" formalParameter="OUT">
+                  <position x="260" y="60"/>
+                  <position x="220" y="60"/>
+                </connection>
+              </connectionPointIn>
+              <expression>Ratio</expression>
+            </outVariable>
+            <inVariable localId="5" executionOrderId="0" height="30" width="60" negated="false">
+              <position x="380" y="40"/>
+              <connectionPointOut>
+                <relPosition x="60" y="10"/>
+              </connectionPointOut>
+              <expression>Ratio</expression>
+            </inVariable>
+            <inVariable localId="6" executionOrderId="0" height="30" width="60" negated="false">
+              <position x="380" y="70"/>
+              <connectionPointOut>
+                <relPosition x="60" y="20"/>
+              </connectionPointOut>
+              <expression>R_Ref</expression>
+            </inVariable>
+            <outVariable localId="7" executionOrderId="0" height="30" width="60" negated="false">
+              <position x="590" y="50"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="8" formalParameter="OUT">
+                  <position x="590" y="60"/>
+                  <position x="550" y="60"/>
+                </connection>
+              </connectionPointIn>
+              <expression>R_Ist</expression>
+            </outVariable>
+            <block localId="8" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="480" y="30"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="5">
+                      <position x="480" y="60"/>
+                      <position x="440" y="60"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="6">
+                      <position x="480" y="80"/>
+                      <position x="440" y="80"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="9" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="50" y="400"/>
+              <connectionPointOut>
+                <relPosition x="80" y="10"/>
+              </connectionPointOut>
+              <expression>R_0_Grad</expression>
+            </inVariable>
+            <inVariable localId="10" executionOrderId="0" height="30" width="60" negated="false">
+              <position x="70" y="430"/>
+              <connectionPointOut>
+                <relPosition x="60" y="20"/>
+              </connectionPointOut>
+              <expression>R_Ist</expression>
+            </inVariable>
+            <block localId="11" typeName="SUB" executionOrderId="0" height="60" width="70">
+              <position x="160" y="380"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="9">
+                      <position x="160" y="410"/>
+                      <position x="130" y="410"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="10">
+                      <position x="160" y="430"/>
+                      <position x="145" y="430"/>
+                      <position x="145" y="450"/>
+                      <position x="130" y="450"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="13" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="260" y="380"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="11" formalParameter="OUT">
+                      <position x="260" y="410"/>
+                      <position x="230" y="410"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="14">
+                      <position x="260" y="430"/>
+                      <position x="245" y="430"/>
+                      <position x="245" y="450"/>
+                      <position x="230" y="450"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="14" executionOrderId="0" height="30" width="20" negated="false">
+              <position x="210" y="440"/>
+              <connectionPointOut>
+                <relPosition x="20" y="10"/>
+              </connectionPointOut>
+              <expression>b</expression>
+            </inVariable>
+            <block localId="15" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="360" y="380"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="13" formalParameter="OUT">
+                      <position x="360" y="410"/>
+                      <position x="330" y="410"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="17">
+                      <position x="360" y="430"/>
+                      <position x="345" y="430"/>
+                      <position x="345" y="450"/>
+                      <position x="330" y="450"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="12" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="460" y="260"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="22" formalParameter="OUT">
+                      <position x="460" y="290"/>
+                      <position x="435" y="290"/>
+                      <position x="435" y="220"/>
+                      <position x="410" y="220"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="19" formalParameter="OUT">
+                      <position x="460" y="310"/>
+                      <position x="410" y="310"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="16" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="460" y="380"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="15" formalParameter="OUT">
+                      <position x="460" y="410"/>
+                      <position x="430" y="410"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="18">
+                      <position x="460" y="430"/>
+                      <position x="445" y="430"/>
+                      <position x="445" y="460"/>
+                      <position x="430" y="460"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="17" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="250" y="440"/>
+              <connectionPointOut>
+                <relPosition x="80" y="10"/>
+              </connectionPointOut>
+              <expression>R_0_Grad</expression>
+            </inVariable>
+            <inVariable localId="18" executionOrderId="0" height="30" width="40" negated="false">
+              <position x="390" y="440"/>
+              <connectionPointOut>
+                <relPosition x="40" y="10"/>
+              </connectionPointOut>
+              <expression>K_4</expression>
+            </inVariable>
+            <block localId="19" typeName="EXPT" executionOrderId="0" height="60" width="70">
+              <position x="340" y="280"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="21">
+                      <position x="340" y="310"/>
+                      <position x="310" y="310"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="20">
+                      <position x="340" y="330"/>
+                      <position x="325" y="330"/>
+                      <position x="325" y="350"/>
+                      <position x="310" y="350"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="20" executionOrderId="0" height="30" width="40" negated="false">
+              <position x="270" y="330"/>
+              <connectionPointOut>
+                <relPosition x="40" y="20"/>
+              </connectionPointOut>
+              <expression>K_2</expression>
+            </inVariable>
+            <inVariable localId="21" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="230" y="300"/>
+              <connectionPointOut>
+                <relPosition x="80" y="10"/>
+              </connectionPointOut>
+              <expression>R_0_Grad</expression>
+            </inVariable>
+            <block localId="22" typeName="EXPT" executionOrderId="0" height="60" width="70">
+              <position x="340" y="190"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="24">
+                      <position x="340" y="220"/>
+                      <position x="310" y="220"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="23">
+                      <position x="340" y="240"/>
+                      <position x="325" y="240"/>
+                      <position x="325" y="260"/>
+                      <position x="310" y="260"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="23" executionOrderId="0" height="30" width="40" negated="false">
+              <position x="270" y="240"/>
+              <connectionPointOut>
+                <relPosition x="40" y="20"/>
+              </connectionPointOut>
+              <expression>K_2</expression>
+            </inVariable>
+            <inVariable localId="24" executionOrderId="0" height="30" width="20" negated="false">
+              <position x="290" y="210"/>
+              <connectionPointOut>
+                <relPosition x="20" y="10"/>
+              </connectionPointOut>
+              <expression>a</expression>
+            </inVariable>
+            <block localId="25" typeName="SUB" executionOrderId="0" height="60" width="70">
+              <position x="570" y="360"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="12" formalParameter="OUT">
+                      <position x="570" y="390"/>
+                      <position x="550" y="390"/>
+                      <position x="550" y="290"/>
+                      <position x="530" y="290"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="16" formalParameter="OUT">
+                      <position x="570" y="410"/>
+                      <position x="530" y="410"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="26" typeName="SQRT" executionOrderId="0" height="40" width="60">
+              <position x="670" y="360"/>
+              <inputVariables>
+                <variable formalParameter="IN">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="25" formalParameter="OUT">
+                      <position x="670" y="390"/>
+                      <position x="640" y="390"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="60" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="27" executionOrderId="0" height="30" width="60" negated="false">
+              <position x="590" y="310"/>
+              <connectionPointOut>
+                <relPosition x="60" y="10"/>
+              </connectionPointOut>
+              <expression>K_min1</expression>
+            </inVariable>
+            <inVariable localId="28" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="570" y="280"/>
+              <connectionPointOut>
+                <relPosition x="80" y="20"/>
+              </connectionPointOut>
+              <expression>R_0_Grad</expression>
+            </inVariable>
+            <block localId="29" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="680" y="270"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="28">
+                      <position x="680" y="300"/>
+                      <position x="650" y="300"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="27">
+                      <position x="680" y="320"/>
+                      <position x="650" y="320"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="30" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="780" y="250"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="31">
+                      <position x="780" y="280"/>
+                      <position x="765" y="280"/>
+                      <position x="765" y="250"/>
+                      <position x="750" y="250"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="29" formalParameter="OUT">
+                      <position x="780" y="300"/>
+                      <position x="750" y="300"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="31" executionOrderId="0" height="30" width="20" negated="false">
+              <position x="730" y="240"/>
+              <connectionPointOut>
+                <relPosition x="20" y="10"/>
+              </connectionPointOut>
+              <expression>a</expression>
+            </inVariable>
+            <block localId="32" typeName="ADD" executionOrderId="0" height="60" width="70">
+              <position x="890" y="250"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="30" formalParameter="OUT">
+                      <position x="890" y="280"/>
+                      <position x="850" y="280"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="26" formalParameter="OUT">
+                      <position x="890" y="300"/>
+                      <position x="860" y="300"/>
+                      <position x="860" y="390"/>
+                      <position x="730" y="390"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="33" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="890" y="400"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="35">
+                      <position x="890" y="430"/>
+                      <position x="850" y="430"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="34" formalParameter="OUT">
+                      <position x="890" y="450"/>
+                      <position x="870" y="450"/>
+                      <position x="870" y="470"/>
+                      <position x="850" y="470"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="34" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="780" y="440"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="36">
+                      <position x="780" y="470"/>
+                      <position x="750" y="470"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="37">
+                      <position x="780" y="490"/>
+                      <position x="765" y="490"/>
+                      <position x="765" y="500"/>
+                      <position x="750" y="500"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="35" executionOrderId="0" height="30" width="20" negated="false">
+              <position x="830" y="410"/>
+              <connectionPointOut>
+                <relPosition x="20" y="20"/>
+              </connectionPointOut>
+              <expression>b</expression>
+            </inVariable>
+            <inVariable localId="36" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="670" y="450"/>
+              <connectionPointOut>
+                <relPosition x="80" y="20"/>
+              </connectionPointOut>
+              <expression>R_0_Grad</expression>
+            </inVariable>
+            <inVariable localId="37" executionOrderId="0" height="30" width="40" negated="false">
+              <position x="710" y="480"/>
+              <connectionPointOut>
+                <relPosition x="40" y="20"/>
+              </connectionPointOut>
+              <expression>K_2</expression>
+            </inVariable>
+            <block localId="38" typeName="DIV" executionOrderId="0" height="60" width="70">
+              <position x="990" y="250"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="32" formalParameter="OUT">
+                      <position x="990" y="280"/>
+                      <position x="960" y="280"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="33" formalParameter="OUT">
+                      <position x="990" y="300"/>
+                      <position x="975" y="300"/>
+                      <position x="975" y="430"/>
+                      <position x="960" y="430"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="39" executionOrderId="0" height="30" width="60" negated="false">
+              <position x="720" y="40"/>
+              <connectionPointOut>
+                <relPosition x="60" y="20"/>
+              </connectionPointOut>
+              <expression>R_Ist</expression>
+            </inVariable>
+            <inVariable localId="40" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="700" y="70"/>
+              <connectionPointOut>
+                <relPosition x="80" y="10"/>
+              </connectionPointOut>
+              <expression>R_0_Grad</expression>
+            </inVariable>
+            <block localId="41" typeName="DIV" executionOrderId="0" height="60" width="70">
+              <position x="810" y="30"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="39">
+                      <position x="810" y="60"/>
+                      <position x="780" y="60"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="40">
+                      <position x="810" y="80"/>
+                      <position x="780" y="80"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="42" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="910" y="30"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="41" formalParameter="OUT">
+                      <position x="910" y="60"/>
+                      <position x="880" y="60"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="43">
+                      <position x="910" y="80"/>
+                      <position x="895" y="80"/>
+                      <position x="895" y="100"/>
+                      <position x="880" y="100"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="43" executionOrderId="0" height="30" width="60" negated="false">
+              <position x="820" y="90"/>
+              <connectionPointOut>
+                <relPosition x="60" y="20"/>
+              </connectionPointOut>
+              <expression>K_100</expression>
+            </inVariable>
+            <outVariable localId="44" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="1010" y="50"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="42" formalParameter="OUT">
+                  <position x="1010" y="60"/>
+                  <position x="980" y="60"/>
+                </connection>
+              </connectionPointIn>
+              <expression>R_0_Norm</expression>
+            </outVariable>
+            <inVariable localId="45" executionOrderId="0" height="30" width="70" negated="false">
+              <position x="140" y="620"/>
+              <connectionPointOut>
+                <relPosition x="70" y="20"/>
+              </connectionPointOut>
+              <expression>K_e_kl0</expression>
+            </inVariable>
+            <block localId="46" typeName="EXPT" executionOrderId="0" height="60" width="70">
+              <position x="140" y="560"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="48">
+                      <position x="140" y="590"/>
+                      <position x="125" y="590"/>
+                      <position x="125" y="580"/>
+                      <position x="110" y="580"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="47">
+                      <position x="140" y="610"/>
+                      <position x="125" y="610"/>
+                      <position x="125" y="620"/>
+                      <position x="110" y="620"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="47" executionOrderId="0" height="30" width="40" negated="false">
+              <position x="70" y="600"/>
+              <connectionPointOut>
+                <relPosition x="40" y="20"/>
+              </connectionPointOut>
+              <expression>K_5</expression>
+            </inVariable>
+            <inVariable localId="48" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="30" y="570"/>
+              <connectionPointOut>
+                <relPosition x="80" y="20"/>
+              </connectionPointOut>
+              <expression>R_0_Norm</expression>
+            </inVariable>
+            <block localId="49" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="240" y="560"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="46" formalParameter="OUT">
+                      <position x="240" y="590"/>
+                      <position x="210" y="590"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="45">
+                      <position x="240" y="610"/>
+                      <position x="225" y="610"/>
+                      <position x="225" y="640"/>
+                      <position x="210" y="640"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="50" typeName="EXPT" executionOrderId="0" height="60" width="70">
+              <position x="140" y="680"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="52">
+                      <position x="140" y="710"/>
+                      <position x="125" y="710"/>
+                      <position x="125" y="700"/>
+                      <position x="110" y="700"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="51">
+                      <position x="140" y="730"/>
+                      <position x="125" y="730"/>
+                      <position x="125" y="740"/>
+                      <position x="110" y="740"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="51" executionOrderId="0" height="30" width="40" negated="false">
+              <position x="70" y="720"/>
+              <connectionPointOut>
+                <relPosition x="40" y="20"/>
+              </connectionPointOut>
+              <expression>K_4</expression>
+            </inVariable>
+            <inVariable localId="52" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="30" y="690"/>
+              <connectionPointOut>
+                <relPosition x="80" y="10"/>
+              </connectionPointOut>
+              <expression>R_0_Norm</expression>
+            </inVariable>
+            <inVariable localId="53" executionOrderId="0" height="30" width="70" negated="false">
+              <position x="140" y="740"/>
+              <connectionPointOut>
+                <relPosition x="70" y="20"/>
+              </connectionPointOut>
+              <expression>K_d_kl0</expression>
+            </inVariable>
+            <block localId="54" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="240" y="680"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="50" formalParameter="OUT">
+                      <position x="240" y="710"/>
+                      <position x="210" y="710"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="53">
+                      <position x="240" y="730"/>
+                      <position x="225" y="730"/>
+                      <position x="225" y="760"/>
+                      <position x="210" y="760"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="55" typeName="SUB" executionOrderId="0" height="60" width="70">
+              <position x="340" y="560"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="49" formalParameter="OUT">
+                      <position x="340" y="590"/>
+                      <position x="310" y="590"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="54" formalParameter="OUT">
+                      <position x="340" y="610"/>
+                      <position x="330" y="610"/>
+                      <position x="330" y="710"/>
+                      <position x="310" y="710"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="56" typeName="SUB" executionOrderId="0" height="60" width="70">
+              <position x="690" y="560"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="55" formalParameter="OUT">
+                      <position x="690" y="590"/>
+                      <position x="410" y="590"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="61" formalParameter="OUT">
+                      <position x="690" y="610"/>
+                      <position x="665" y="610"/>
+                      <position x="665" y="710"/>
+                      <position x="640" y="710"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="57" typeName="EXPT" executionOrderId="0" height="60" width="70">
+              <position x="470" y="680"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="59">
+                      <position x="470" y="710"/>
+                      <position x="455" y="710"/>
+                      <position x="455" y="700"/>
+                      <position x="440" y="700"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="58">
+                      <position x="470" y="730"/>
+                      <position x="455" y="730"/>
+                      <position x="455" y="740"/>
+                      <position x="440" y="740"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="58" executionOrderId="0" height="30" width="40" negated="false">
+              <position x="400" y="720"/>
+              <connectionPointOut>
+                <relPosition x="40" y="20"/>
+              </connectionPointOut>
+              <expression>K_3</expression>
+            </inVariable>
+            <inVariable localId="59" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="360" y="690"/>
+              <connectionPointOut>
+                <relPosition x="80" y="10"/>
+              </connectionPointOut>
+              <expression>R_0_Norm</expression>
+            </inVariable>
+            <inVariable localId="60" executionOrderId="0" height="30" width="70" negated="false">
+              <position x="470" y="740"/>
+              <connectionPointOut>
+                <relPosition x="70" y="20"/>
+              </connectionPointOut>
+              <expression>K_c_kl0</expression>
+            </inVariable>
+            <block localId="61" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="570" y="680"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="57" formalParameter="OUT">
+                      <position x="570" y="710"/>
+                      <position x="540" y="710"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="60">
+                      <position x="570" y="730"/>
+                      <position x="555" y="730"/>
+                      <position x="555" y="760"/>
+                      <position x="540" y="760"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="62" typeName="EXPT" executionOrderId="0" height="60" width="70">
+              <position x="810" y="670"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="64">
+                      <position x="810" y="700"/>
+                      <position x="795" y="700"/>
+                      <position x="795" y="690"/>
+                      <position x="780" y="690"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="63">
+                      <position x="810" y="720"/>
+                      <position x="795" y="720"/>
+                      <position x="795" y="730"/>
+                      <position x="780" y="730"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="63" executionOrderId="0" height="30" width="40" negated="false">
+              <position x="740" y="710"/>
+              <connectionPointOut>
+                <relPosition x="40" y="10"/>
+              </connectionPointOut>
+              <expression>K_2</expression>
+            </inVariable>
+            <inVariable localId="64" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="700" y="680"/>
+              <connectionPointOut>
+                <relPosition x="80" y="10"/>
+              </connectionPointOut>
+              <expression>R_0_Norm</expression>
+            </inVariable>
+            <inVariable localId="65" executionOrderId="0" height="30" width="70" negated="false">
+              <position x="810" y="730"/>
+              <connectionPointOut>
+                <relPosition x="70" y="10"/>
+              </connectionPointOut>
+              <expression>K_b_kl0</expression>
+            </inVariable>
+            <block localId="66" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="910" y="670"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="62" formalParameter="OUT">
+                      <position x="910" y="700"/>
+                      <position x="880" y="700"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="65">
+                      <position x="910" y="720"/>
+                      <position x="895" y="720"/>
+                      <position x="895" y="740"/>
+                      <position x="880" y="740"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="67" typeName="ADD" executionOrderId="0" height="60" width="70">
+              <position x="1020" y="560"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="56" formalParameter="OUT">
+                      <position x="1020" y="590"/>
+                      <position x="760" y="590"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="66" formalParameter="OUT">
+                      <position x="1020" y="610"/>
+                      <position x="1000" y="610"/>
+                      <position x="1000" y="700"/>
+                      <position x="980" y="700"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="70" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="1040" y="670"/>
+              <connectionPointOut>
+                <relPosition x="80" y="10"/>
+              </connectionPointOut>
+              <expression>R_0_Norm</expression>
+            </inVariable>
+            <inVariable localId="71" executionOrderId="0" height="30" width="70" negated="false">
+              <position x="1040" y="700"/>
+              <connectionPointOut>
+                <relPosition x="70" y="20"/>
+              </connectionPointOut>
+              <expression>K_a_kl0</expression>
+            </inVariable>
+            <block localId="72" typeName="MUL" executionOrderId="0" height="60" width="70">
+              <position x="1150" y="650"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="70">
+                      <position x="1150" y="680"/>
+                      <position x="1120" y="680"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="71">
+                      <position x="1150" y="700"/>
+                      <position x="1140" y="700"/>
+                      <position x="1140" y="720"/>
+                      <position x="1110" y="720"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="68" typeName="ADD" executionOrderId="0" height="60" width="70">
+              <position x="1260" y="560"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="67" formalParameter="OUT">
+                      <position x="1260" y="590"/>
+                      <position x="1090" y="590"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="72" formalParameter="OUT">
+                      <position x="1260" y="610"/>
+                      <position x="1240" y="610"/>
+                      <position x="1240" y="680"/>
+                      <position x="1220" y="680"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="69" typeName="SUB" executionOrderId="0" height="60" width="70">
+              <position x="1370" y="560"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="68" formalParameter="OUT">
+                      <position x="1370" y="590"/>
+                      <position x="1330" y="590"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="73">
+                      <position x="1370" y="610"/>
+                      <position x="1355" y="610"/>
+                      <position x="1355" y="680"/>
+                      <position x="1340" y="680"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="73" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="1260" y="660"/>
+              <connectionPointOut>
+                <relPosition x="80" y="20"/>
+              </connectionPointOut>
+              <expression>K_242_02</expression>
+            </inVariable>
+            <block localId="74" typeName="MOVE" executionOrderId="0" height="60" width="60">
+              <position x="1570" y="230"/>
+              <inputVariables>
+                <variable formalParameter="EN">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="78" formalParameter="OUT">
+                      <position x="1570" y="260"/>
+                      <position x="1460" y="260"/>
+                      <position x="1460" y="420"/>
+                      <position x="1280" y="420"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="38" formalParameter="OUT">
+                      <position x="1570" y="280"/>
+                      <position x="1060" y="280"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="ENO">
+                  <connectionPointOut>
+                    <relPosition x="60" y="30"/>
+                  </connectionPointOut>
+                </variable>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="60" y="50"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <outVariable localId="75" executionOrderId="0" height="30" width="50" negated="false">
+              <position x="1720" y="270"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="74" formalParameter="OUT">
+                  <position x="1720" y="280"/>
+                  <position x="1630" y="280"/>
+                </connection>
+              </connectionPointIn>
+              <expression>Temp</expression>
+            </outVariable>
+            <inVariable localId="76" executionOrderId="0" height="30" width="80" negated="false">
+              <position x="1080" y="400"/>
+              <connectionPointOut>
+                <relPosition x="80" y="20"/>
+              </connectionPointOut>
+              <expression>R_0_Norm</expression>
+            </inVariable>
+            <inVariable localId="77" executionOrderId="0" height="30" width="60" negated="false">
+              <position x="1100" y="430"/>
+              <connectionPointOut>
+                <relPosition x="60" y="10"/>
+              </connectionPointOut>
+              <expression>K_100</expression>
+            </inVariable>
+            <block localId="78" typeName="GE" executionOrderId="0" height="60" width="70">
+              <position x="1210" y="390"/>
+              <inputVariables>
+                <variable formalParameter="IN1">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="76">
+                      <position x="1210" y="420"/>
+                      <position x="1160" y="420"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN2">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="77">
+                      <position x="1210" y="440"/>
+                      <position x="1160" y="440"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="70" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <block localId="79" typeName="MOVE" executionOrderId="0" height="60" width="60">
+              <position x="1480" y="540"/>
+              <inputVariables>
+                <variable formalParameter="EN">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="81" formalParameter="OUT">
+                      <position x="1480" y="570"/>
+                      <position x="1460" y="570"/>
+                      <position x="1460" y="480"/>
+                      <position x="1440" y="480"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="IN">
+                  <connectionPointIn>
+                    <relPosition x="0" y="50"/>
+                    <connection refLocalId="69" formalParameter="OUT">
+                      <position x="1480" y="590"/>
+                      <position x="1440" y="590"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="ENO">
+                  <connectionPointOut>
+                    <relPosition x="60" y="30"/>
+                  </connectionPointOut>
+                </variable>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="60" y="50"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <outVariable localId="80" executionOrderId="0" height="30" width="50" negated="false">
+              <position x="1580" y="570"/>
+              <connectionPointIn>
+                <relPosition x="0" y="20"/>
+                <connection refLocalId="79" formalParameter="OUT">
+                  <position x="1580" y="590"/>
+                  <position x="1540" y="590"/>
+                </connection>
+              </connectionPointIn>
+              <expression>Temp</expression>
+            </outVariable>
+            <block localId="81" typeName="NOT" executionOrderId="0" height="40" width="60">
+              <position x="1380" y="450"/>
+              <inputVariables>
+                <variable formalParameter="IN">
+                  <connectionPointIn>
+                    <relPosition x="0" y="30"/>
+                    <connection refLocalId="78" formalParameter="OUT">
+                      <position x="1380" y="480"/>
+                      <position x="1330" y="480"/>
+                      <position x="1330" y="420"/>
+                      <position x="1280" y="420"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="OUT">
+                  <connectionPointOut>
+                    <relPosition x="60" y="30"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+          </FBD>
+        </body>
+      </pou>
+      <pou name="program0" pouType="program">
+        <interface>
+          <localVars>
+            <variable name="RUN_BUTTON" address="%IX0.1">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[GPIO18  运行按钮]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="STOP_BUTTON" address="%IX0.2">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[GPIO19  急停按钮]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="heat_BUTTON" address="%IX0.3">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[GPIO21  火排按钮]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="cooling_BUTTON" address="%IX0.4">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[GPIO22  冷却按钮]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="system_out" address="%QX0.3">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[GPIO4    系统控制]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="heat_out" address="%QX0.4">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[GPIO5    火排控制]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="cooling_out" address="%QX0.7">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[GPIO12  冷却控制]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="ET_IN" address="%IW0">
+              <type>
+                <INT/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[GPIO33   ET模拟输入 PT100]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="BT_IN" address="%IW1">
+              <type>
+                <INT/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[GPIO34   豆温BT模拟输入  K型]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="AT_IN" address="%IW2">
+              <type>
+                <INT/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[GPIO35   AT模拟输入   PT100]]></xhtml:p>
+              </documentation>
+            </variable>
+          </localVars>
+          <localVars>
+            <variable name="TON0">
+              <type>
+                <derived name="TON"/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[运行延迟启动计时器]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="artisan_bt">
+              <type>
+                <INT/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[modbus bt ]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="artisan_et">
+              <type>
+                <INT/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[modbus et]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="artisan_at">
+              <type>
+                <INT/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[modbus at]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="sys_run">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[过程变量]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="cool_run">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[过程变量]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="heat_run">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[过程变量]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="stop_status">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[停止状态-全局变量]]></xhtml:p>
+              </documentation>
+            </variable>
+            <variable name="RUN_STATUS">
+              <type>
+                <BOOL/>
+              </type>
+              <documentation>
+                <xhtml:p><![CDATA[运行状态-全局变量]]></xhtml:p>
+              </documentation>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <LD>
+            <contact localId="4" height="20" width="21" negated="false">
+              <position x="410" y="80"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="29">
+                  <position x="410" y="90"/>
+                  <position x="330" y="90"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>STOP_BUTTON</variable>
+            </contact>
+            <coil localId="8" height="20" width="21" negated="false">
+              <position x="880" y="80"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="4">
+                  <position x="880" y="90"/>
+                  <position x="431" y="90"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </coil>
+            <comment localId="13" height="40" width="130">
+              <position x="150" y="80"/>
+              <content>
+                <xhtml:p><![CDATA[一键启动/急停]]></xhtml:p>
+              </content>
+            </comment>
+            <contact localId="15" height="20" width="21" negated="false">
+              <position x="460" y="400"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="29">
+                  <position x="460" y="410"/>
+                  <position x="330" y="410"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </contact>
+            <block localId="16" typeName="TON" instanceName="TON0" height="100" width="60">
+              <position x="620" y="370"/>
+              <inputVariables>
+                <variable formalParameter="IN">
+                  <connectionPointIn>
+                    <relPosition x="0" y="40"/>
+                    <connection refLocalId="15">
+                      <position x="620" y="410"/>
+                      <position x="481" y="410"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+                <variable formalParameter="PT">
+                  <connectionPointIn>
+                    <relPosition x="0" y="80"/>
+                    <connection refLocalId="17">
+                      <position x="620" y="450"/>
+                      <position x="605" y="450"/>
+                      <position x="605" y="440"/>
+                      <position x="590" y="440"/>
+                    </connection>
+                  </connectionPointIn>
+                </variable>
+              </inputVariables>
+              <inOutVariables/>
+              <outputVariables>
+                <variable formalParameter="Q">
+                  <connectionPointOut>
+                    <relPosition x="60" y="40"/>
+                  </connectionPointOut>
+                </variable>
+                <variable formalParameter="ET">
+                  <connectionPointOut>
+                    <relPosition x="60" y="80"/>
+                  </connectionPointOut>
+                </variable>
+              </outputVariables>
+            </block>
+            <inVariable localId="17" height="30" width="80" negated="false">
+              <position x="510" y="430"/>
+              <connectionPointOut>
+                <relPosition x="80" y="20"/>
+              </connectionPointOut>
+              <expression>t#2000ms</expression>
+            </inVariable>
+            <coil localId="25" height="20" width="21" negated="false">
+              <position x="820" y="390"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="16" formalParameter="Q">
+                  <position x="820" y="400"/>
+                  <position x="750" y="400"/>
+                  <position x="750" y="410"/>
+                  <position x="680" y="410"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>system_out</variable>
+            </coil>
+            <rightPowerRail localId="26" height="40" width="10">
+              <position x="1140" y="380"/>
+              <connectionPointIn>
+                <relPosition x="0" y="20"/>
+                <connection refLocalId="25">
+                  <position x="1140" y="400"/>
+                  <position x="841" y="400"/>
+                </connection>
+              </connectionPointIn>
+            </rightPowerRail>
+            <comment localId="28" height="60" width="100">
+              <position x="220" y="550"/>
+              <content>
+                <xhtml:p><![CDATA[cooling
+控制按钮]]></xhtml:p>
+              </content>
+            </comment>
+            <leftPowerRail localId="29" height="360" width="10">
+              <position x="320" y="70"/>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="20"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="60"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="100"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="140"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="180"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="220"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="260"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="300"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="340"/>
+              </connectionPointOut>
+            </leftPowerRail>
+            <contact localId="35" height="20" width="21" negated="false" edge="rising">
+              <position x="410" y="120"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="29">
+                  <position x="410" y="130"/>
+                  <position x="330" y="130"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_BUTTON</variable>
+            </contact>
+            <contact localId="47" height="20" width="21" negated="false">
+              <position x="510" y="120"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="35">
+                  <position x="510" y="130"/>
+                  <position x="431" y="130"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </contact>
+            <coil localId="48" height="20" width="21" negated="false">
+              <position x="880" y="120"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="56">
+                  <position x="880" y="130"/>
+                  <position x="661" y="130"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>sys_run</variable>
+            </coil>
+            <contact localId="49" height="20" width="21" negated="false" edge="rising">
+              <position x="418" y="160"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="29">
+                  <position x="418" y="170"/>
+                  <position x="330" y="170"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_BUTTON</variable>
+            </contact>
+            <contact localId="51" height="20" width="21" negated="true">
+              <position x="730" y="160"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="55">
+                  <position x="730" y="170"/>
+                  <position x="581" y="170"/>
+                </connection>
+                <connection refLocalId="1">
+                  <position x="730" y="170"/>
+                  <position x="640" y="170"/>
+                  <position x="640" y="210"/>
+                  <position x="581" y="210"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>sys_run</variable>
+            </contact>
+            <coil localId="52" height="20" width="21" negated="false">
+              <position x="880" y="160"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="51">
+                  <position x="880" y="170"/>
+                  <position x="751" y="170"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </coil>
+            <contact localId="54" height="20" width="21" negated="false">
+              <position x="418" y="200"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="29">
+                  <position x="418" y="210"/>
+                  <position x="330" y="210"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </contact>
+            <contact localId="55" height="20" width="21" negated="true">
+              <position x="560" y="160"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="49">
+                  <position x="560" y="170"/>
+                  <position x="439" y="170"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="56" height="20" width="21" negated="true">
+              <position x="640" y="120"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="47">
+                  <position x="640" y="130"/>
+                  <position x="531" y="130"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="1" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="560" y="200"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="54">
+                  <position x="560" y="210"/>
+                  <position x="439" y="210"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <coil localId="57" height="20" width="21" negated="false" storage="reset">
+              <position x="880" y="240"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="60">
+                  <position x="880" y="250"/>
+                  <position x="441" y="250"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>sys_run</variable>
+            </coil>
+            <contact localId="60" height="20" width="21" negated="false" edge="falling">
+              <position x="420" y="240"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="29">
+                  <position x="420" y="250"/>
+                  <position x="330" y="250"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_BUTTON</variable>
+            </contact>
+            <rightPowerRail localId="61" height="320" width="10">
+              <position x="1140" y="70"/>
+              <connectionPointIn>
+                <relPosition x="0" y="20"/>
+                <connection refLocalId="8">
+                  <position x="1140" y="90"/>
+                  <position x="901" y="90"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="60"/>
+                <connection refLocalId="48">
+                  <position x="1140" y="130"/>
+                  <position x="901" y="130"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="100"/>
+                <connection refLocalId="52">
+                  <position x="1140" y="170"/>
+                  <position x="901" y="170"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="140"/>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="180"/>
+                <connection refLocalId="57">
+                  <position x="1140" y="250"/>
+                  <position x="901" y="250"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="220"/>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="260"/>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="300"/>
+              </connectionPointIn>
+            </rightPowerRail>
+            <contact localId="6" height="20" width="21" negated="false" edge="rising" executionOrderId="0">
+              <position x="618" y="590"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="7">
+                  <position x="618" y="600"/>
+                  <position x="541" y="600"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>cooling_BUTTON</variable>
+            </contact>
+            <coil localId="9" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="1000" y="550"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="68">
+                  <position x="1000" y="560"/>
+                  <position x="901" y="560"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>cool_run</variable>
+            </coil>
+            <contact localId="10" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="890" y="590"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="18">
+                  <position x="890" y="600"/>
+                  <position x="781" y="600"/>
+                </connection>
+                <connection refLocalId="12">
+                  <position x="890" y="600"/>
+                  <position x="871" y="600"/>
+                  <position x="871" y="640"/>
+                  <position x="791" y="640"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>cool_run</variable>
+            </contact>
+            <coil localId="11" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="1000" y="590"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="10">
+                  <position x="1000" y="600"/>
+                  <position x="911" y="600"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>cooling_out</variable>
+            </coil>
+            <contact localId="12" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="770" y="630"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="14">
+                  <position x="770" y="640"/>
+                  <position x="639" y="640"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="14" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="618" y="630"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="20">
+                  <position x="618" y="640"/>
+                  <position x="531" y="640"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>cooling_out</variable>
+            </contact>
+            <contact localId="18" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="760" y="590"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="6">
+                  <position x="760" y="600"/>
+                  <position x="639" y="600"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="21" height="20" width="21" negated="false" edge="rising" executionOrderId="0">
+              <position x="650" y="550"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="2">
+                  <position x="650" y="560"/>
+                  <position x="531" y="560"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>cooling_BUTTON</variable>
+            </contact>
+            <leftPowerRail localId="62" height="200" width="10">
+              <position x="320" y="500"/>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="20"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="60"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="100"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="140"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="180"/>
+              </connectionPointOut>
+            </leftPowerRail>
+            <rightPowerRail localId="63" height="200" width="10">
+              <position x="1150" y="500"/>
+              <connectionPointIn>
+                <relPosition x="0" y="20"/>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="60"/>
+                <connection refLocalId="9">
+                  <position x="1150" y="560"/>
+                  <position x="1021" y="560"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="100"/>
+                <connection refLocalId="11">
+                  <position x="1150" y="600"/>
+                  <position x="1021" y="600"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="140"/>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="180"/>
+                <connection refLocalId="67">
+                  <position x="1150" y="680"/>
+                  <position x="1029" y="680"/>
+                </connection>
+              </connectionPointIn>
+            </rightPowerRail>
+            <contact localId="65" height="20" width="21" negated="false" edge="falling">
+              <position x="618" y="670"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="23">
+                  <position x="618" y="680"/>
+                  <position x="541" y="680"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>cooling_BUTTON</variable>
+            </contact>
+            <coil localId="67" height="20" width="21" negated="false" storage="reset">
+              <position x="1008" y="670"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="65">
+                  <position x="1008" y="680"/>
+                  <position x="639" y="680"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>cool_run</variable>
+            </coil>
+            <contact localId="68" height="20" width="21" negated="false">
+              <position x="880" y="550"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="21">
+                  <position x="880" y="560"/>
+                  <position x="671" y="560"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>cooling_out</variable>
+            </contact>
+            <contact localId="2" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="510" y="550"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="5">
+                  <position x="510" y="560"/>
+                  <position x="421" y="560"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="5" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="400" y="550"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="62">
+                  <position x="400" y="560"/>
+                  <position x="330" y="560"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </contact>
+            <contact localId="7" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="520" y="590"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="19">
+                  <position x="520" y="600"/>
+                  <position x="431" y="600"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="19" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="410" y="590"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="62">
+                  <position x="410" y="600"/>
+                  <position x="330" y="600"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </contact>
+            <contact localId="20" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="510" y="630"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="22">
+                  <position x="510" y="640"/>
+                  <position x="421" y="640"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="22" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="400" y="630"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="62">
+                  <position x="400" y="640"/>
+                  <position x="330" y="640"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </contact>
+            <contact localId="23" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="520" y="670"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="24">
+                  <position x="520" y="680"/>
+                  <position x="431" y="680"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="24" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="410" y="670"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="62">
+                  <position x="410" y="680"/>
+                  <position x="330" y="680"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </contact>
+            <contact localId="27" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="510" y="820"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="30">
+                  <position x="510" y="830"/>
+                  <position x="421" y="830"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="30" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="400" y="820"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="46">
+                  <position x="400" y="830"/>
+                  <position x="330" y="830"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </contact>
+            <contact localId="31" height="20" width="21" negated="false" edge="rising" executionOrderId="0">
+              <position x="638" y="860"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="32">
+                  <position x="638" y="870"/>
+                  <position x="541" y="870"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>heat_BUTTON</variable>
+            </contact>
+            <contact localId="32" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="520" y="860"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="40">
+                  <position x="520" y="870"/>
+                  <position x="431" y="870"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <coil localId="33" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="1010" y="820"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="59">
+                  <position x="1010" y="830"/>
+                  <position x="901" y="830"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>heat_run</variable>
+            </coil>
+            <contact localId="34" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="890" y="860"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="39">
+                  <position x="890" y="870"/>
+                  <position x="781" y="870"/>
+                </connection>
+                <connection refLocalId="37">
+                  <position x="890" y="870"/>
+                  <position x="871" y="870"/>
+                  <position x="871" y="910"/>
+                  <position x="791" y="910"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>heat_run</variable>
+            </contact>
+            <coil localId="36" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="1000" y="860"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="34">
+                  <position x="1000" y="870"/>
+                  <position x="911" y="870"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>heat_out</variable>
+            </coil>
+            <contact localId="37" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="770" y="900"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="38">
+                  <position x="770" y="910"/>
+                  <position x="639" y="910"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="38" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="618" y="900"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="41">
+                  <position x="618" y="910"/>
+                  <position x="531" y="910"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>heat_out</variable>
+            </contact>
+            <contact localId="39" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="760" y="860"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="31">
+                  <position x="760" y="870"/>
+                  <position x="659" y="870"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="40" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="410" y="860"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="46">
+                  <position x="410" y="870"/>
+                  <position x="330" y="870"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </contact>
+            <contact localId="41" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="510" y="900"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="43">
+                  <position x="510" y="910"/>
+                  <position x="421" y="910"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="42" height="20" width="21" negated="false" edge="rising" executionOrderId="0">
+              <position x="650" y="820"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="27">
+                  <position x="650" y="830"/>
+                  <position x="531" y="830"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>heat_BUTTON</variable>
+            </contact>
+            <contact localId="43" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="400" y="900"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="46">
+                  <position x="400" y="910"/>
+                  <position x="330" y="910"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </contact>
+            <contact localId="44" height="20" width="21" negated="true" executionOrderId="0">
+              <position x="520" y="940"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="45">
+                  <position x="520" y="950"/>
+                  <position x="431" y="950"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>stop_status</variable>
+            </contact>
+            <contact localId="45" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="410" y="940"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="46">
+                  <position x="410" y="950"/>
+                  <position x="330" y="950"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>RUN_STATUS</variable>
+            </contact>
+            <leftPowerRail localId="46" height="200" width="10" executionOrderId="0">
+              <position x="320" y="770"/>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="20"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="60"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="100"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="140"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="180"/>
+              </connectionPointOut>
+            </leftPowerRail>
+            <rightPowerRail localId="50" height="200" width="10" executionOrderId="0">
+              <position x="1150" y="770"/>
+              <connectionPointIn>
+                <relPosition x="0" y="20"/>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="60"/>
+                <connection refLocalId="33">
+                  <position x="1150" y="830"/>
+                  <position x="1031" y="830"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="100"/>
+                <connection refLocalId="36">
+                  <position x="1150" y="870"/>
+                  <position x="1021" y="870"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="140"/>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="180"/>
+                <connection refLocalId="58">
+                  <position x="1150" y="950"/>
+                  <position x="1029" y="950"/>
+                </connection>
+              </connectionPointIn>
+            </rightPowerRail>
+            <contact localId="53" height="20" width="21" negated="false" edge="falling" executionOrderId="0">
+              <position x="678" y="940"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="44">
+                  <position x="678" y="950"/>
+                  <position x="541" y="950"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>heat_BUTTON</variable>
+            </contact>
+            <coil localId="58" height="20" width="21" negated="false" storage="reset" executionOrderId="0">
+              <position x="1008" y="940"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="53">
+                  <position x="1008" y="950"/>
+                  <position x="699" y="950"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>heat_run</variable>
+            </coil>
+            <contact localId="59" height="20" width="21" negated="false" executionOrderId="0">
+              <position x="880" y="820"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="42">
+                  <position x="880" y="830"/>
+                  <position x="671" y="830"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>heat_out</variable>
+            </contact>
+            <comment localId="64" height="60" width="100">
+              <position x="220" y="820"/>
+              <content>
+                <xhtml:p><![CDATA[HEAT
+控制按钮]]></xhtml:p>
+              </content>
+            </comment>
+            <comment localId="69" height="40" width="130">
+              <position x="680" y="320"/>
+              <content>
+                <xhtml:p><![CDATA[延时启动2S]]></xhtml:p>
+              </content>
+            </comment>
+          </LD>
+        </body>
+        <documentation>
+          <xhtml:p><![CDATA[]]></xhtml:p>
+        </documentation>
+      </pou>
+    </pous>
+  </types>
+  <instances>
+    <configurations>
+      <configuration name="Config0">
+        <resource name="Res0">
+          <task name="task0" priority="0" interval="T#20ms">
+            <pouInstance name="instance0" typeName="program0"/>
+          </task>
+        </resource>
+      </configuration>
+    </configurations>
+  </instances>
+</project>

@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project xmlns="http://www.plcopen.org/xml/tc6_0201" xmlns:ns1="http://www.plcopen.org/xml/tc6_0201" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<fileHeader companyName="Portfolio" productName="Station de pompage" productVersion="1" creationDateTime="2026-11-24T00:00:00"/>
+<contentHeader name="station_pompage" modificationDateTime="2026-11-24T00:00:00"><coordinateInfo><fbd><scaling x="10" y="10"/></fbd><ld><scaling x="10" y="10"/></ld><sfc><scaling x="10" y="10"/></sfc></coordinateInfo></contentHeader>
+<types><dataTypes/><pous>
+<pou name="SECURITES" pouType="program"><interface><externalVars><variable name="P1_FLT"><type><BOOL/></type></variable><variable name="LSL1"><type><BOOL/></type></variable><variable name="LSH2"><type><BOOL/></type></variable><variable name="HMI_ACK"><type><BOOL/></type></variable><variable name="HMI_ESTOP"><type><BOOL/></type></variable><variable name="PERMIS"><type><BOOL/></type></variable><variable name="PUMP_REQ"><type><BOOL/></type></variable><variable name="P1_CMD"><type><BOOL/></type></variable><variable name="AL_LOW1"><type><BOOL/></type></variable><variable name="AL_HIGH2"><type><BOOL/></type></variable><variable name="AL_PUMP"><type><BOOL/></type></variable><variable name="AL_ESTOP"><type><BOOL/></type></variable></externalVars></interface><body><LD>
+<comment localId="1" height="26" width="560"><position x="60" y="18"/><content><xhtml:p>1. Memorise le defaut pompe</xhtml:p></content></comment>
+<leftPowerRail localId="2" width="10" height="40"><position x="40" y="50"/><connectionPointOut formalParameter=""><relPosition x="10" y="20"/></connectionPointOut></leftPowerRail>
+<contact localId="3" width="21" height="15" negated="false"><position x="110" y="62"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="2"><position x="110" y="70"/><position x="50" y="70"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>P1_FLT</variable></contact>
+<coil localId="4" width="21" height="15" negated="false" storage="set"><position x="620" y="62"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="3"><position x="620" y="70"/><position x="131" y="70"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_PUMP</variable></coil>
+<rightPowerRail localId="5" width="10" height="40"><position x="720" y="50"/><connectionPointIn><relPosition x="0" y="20"/><connection refLocalId="4"><position x="720" y="70"/><position x="641" y="70"/></connection></connectionPointIn></rightPowerRail>
+<comment localId="6" height="26" width="560"><position x="60" y="108"/><content><xhtml:p>2. Acquit du defaut pompe si la cause a disparu</xhtml:p></content></comment>
+<leftPowerRail localId="7" width="10" height="40"><position x="40" y="140"/><connectionPointOut formalParameter=""><relPosition x="10" y="20"/></connectionPointOut></leftPowerRail>
+<contact localId="8" width="21" height="15" negated="false"><position x="110" y="152"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="7"><position x="110" y="160"/><position x="50" y="160"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>HMI_ACK</variable></contact>
+<contact localId="9" width="21" height="15" negated="true"><position x="240" y="152"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="8"><position x="240" y="160"/><position x="131" y="160"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>P1_FLT</variable></contact>
+<coil localId="10" width="21" height="15" negated="false" storage="reset"><position x="620" y="152"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="9"><position x="620" y="160"/><position x="261" y="160"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_PUMP</variable></coil>
+<rightPowerRail localId="11" width="10" height="40"><position x="720" y="140"/><connectionPointIn><relPosition x="0" y="20"/><connection refLocalId="10"><position x="720" y="160"/><position x="641" y="160"/></connection></connectionPointIn></rightPowerRail>
+<comment localId="12" height="26" width="560"><position x="60" y="198"/><content><xhtml:p>3. Memorise l'arret d'urgence</xhtml:p></content></comment>
+<leftPowerRail localId="13" width="10" height="40"><position x="40" y="230"/><connectionPointOut formalParameter=""><relPosition x="10" y="20"/></connectionPointOut></leftPowerRail>
+<contact localId="14" width="21" height="15" negated="false"><position x="110" y="242"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="13"><position x="110" y="250"/><position x="50" y="250"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>HMI_ESTOP</variable></contact>
+<coil localId="15" width="21" height="15" negated="false" storage="set"><position x="620" y="242"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="14"><position x="620" y="250"/><position x="131" y="250"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_ESTOP</variable></coil>
+<rightPowerRail localId="16" width="10" height="40"><position x="720" y="230"/><connectionPointIn><relPosition x="0" y="20"/><connection refLocalId="15"><position x="720" y="250"/><position x="641" y="250"/></connection></connectionPointIn></rightPowerRail>
+<comment localId="17" height="26" width="560"><position x="60" y="288"/><content><xhtml:p>4. Acquit de l'AU si le bouton est relache</xhtml:p></content></comment>
+<leftPowerRail localId="18" width="10" height="40"><position x="40" y="320"/><connectionPointOut formalParameter=""><relPosition x="10" y="20"/></connectionPointOut></leftPowerRail>
+<contact localId="19" width="21" height="15" negated="false"><position x="110" y="332"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="18"><position x="110" y="340"/><position x="50" y="340"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>HMI_ACK</variable></contact>
+<contact localId="20" width="21" height="15" negated="true"><position x="240" y="332"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="19"><position x="240" y="340"/><position x="131" y="340"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>HMI_ESTOP</variable></contact>
+<coil localId="21" width="21" height="15" negated="false" storage="reset"><position x="620" y="332"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="20"><position x="620" y="340"/><position x="261" y="340"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_ESTOP</variable></coil>
+<rightPowerRail localId="22" width="10" height="40"><position x="720" y="320"/><connectionPointIn><relPosition x="0" y="20"/><connection refLocalId="21"><position x="720" y="340"/><position x="641" y="340"/></connection></connectionPointIn></rightPowerRail>
+<comment localId="23" height="26" width="560"><position x="60" y="378"/><content><xhtml:p>5. Memorise le niveau tres bas cuve 1 (marche a sec)</xhtml:p></content></comment>
+<leftPowerRail localId="24" width="10" height="40"><position x="40" y="410"/><connectionPointOut formalParameter=""><relPosition x="10" y="20"/></connectionPointOut></leftPowerRail>
+<contact localId="25" width="21" height="15" negated="false"><position x="110" y="422"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="24"><position x="110" y="430"/><position x="50" y="430"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>LSL1</variable></contact>
+<coil localId="26" width="21" height="15" negated="false" storage="set"><position x="620" y="422"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="25"><position x="620" y="430"/><position x="131" y="430"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_LOW1</variable></coil>
+<rightPowerRail localId="27" width="10" height="40"><position x="720" y="410"/><connectionPointIn><relPosition x="0" y="20"/><connection refLocalId="26"><position x="720" y="430"/><position x="641" y="430"/></connection></connectionPointIn></rightPowerRail>
+<comment localId="28" height="26" width="560"><position x="60" y="468"/><content><xhtml:p>6. Acquit niveau bas cuve 1</xhtml:p></content></comment>
+<leftPowerRail localId="29" width="10" height="40"><position x="40" y="500"/><connectionPointOut formalParameter=""><relPosition x="10" y="20"/></connectionPointOut></leftPowerRail>
+<contact localId="30" width="21" height="15" negated="false"><position x="110" y="512"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="29"><position x="110" y="520"/><position x="50" y="520"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>HMI_ACK</variable></contact>
+<contact localId="31" width="21" height="15" negated="true"><position x="240" y="512"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="30"><position x="240" y="520"/><position x="131" y="520"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>LSL1</variable></contact>
+<coil localId="32" width="21" height="15" negated="false" storage="reset"><position x="620" y="512"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="31"><position x="620" y="520"/><position x="261" y="520"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_LOW1</variable></coil>
+<rightPowerRail localId="33" width="10" height="40"><position x="720" y="500"/><connectionPointIn><relPosition x="0" y="20"/><connection refLocalId="32"><position x="720" y="520"/><position x="641" y="520"/></connection></connectionPointIn></rightPowerRail>
+<comment localId="34" height="26" width="560"><position x="60" y="558"/><content><xhtml:p>7. Memorise le niveau tres haut cuve 2 (debordement)</xhtml:p></content></comment>
+<leftPowerRail localId="35" width="10" height="40"><position x="40" y="590"/><connectionPointOut formalParameter=""><relPosition x="10" y="20"/></connectionPointOut></leftPowerRail>
+<contact localId="36" width="21" height="15" negated="false"><position x="110" y="602"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="35"><position x="110" y="610"/><position x="50" y="610"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>LSH2</variable></contact>
+<coil localId="37" width="21" height="15" negated="false" storage="set"><position x="620" y="602"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="36"><position x="620" y="610"/><position x="131" y="610"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_HIGH2</variable></coil>
+<rightPowerRail localId="38" width="10" height="40"><position x="720" y="590"/><connectionPointIn><relPosition x="0" y="20"/><connection refLocalId="37"><position x="720" y="610"/><position x="641" y="610"/></connection></connectionPointIn></rightPowerRail>
+<comment localId="39" height="26" width="560"><position x="60" y="648"/><content><xhtml:p>8. Acquit niveau haut cuve 2</xhtml:p></content></comment>
+<leftPowerRail localId="40" width="10" height="40"><position x="40" y="680"/><connectionPointOut formalParameter=""><relPosition x="10" y="20"/></connectionPointOut></leftPowerRail>
+<contact localId="41" width="21" height="15" negated="false"><position x="110" y="692"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="40"><position x="110" y="700"/><position x="50" y="700"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>HMI_ACK</variable></contact>
+<contact localId="42" width="21" height="15" negated="true"><position x="240" y="692"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="41"><position x="240" y="700"/><position x="131" y="700"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>LSH2</variable></contact>
+<coil localId="43" width="21" height="15" negated="false" storage="reset"><position x="620" y="692"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="42"><position x="620" y="700"/><position x="261" y="700"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_HIGH2</variable></coil>
+<rightPowerRail localId="44" width="10" height="40"><position x="720" y="680"/><connectionPointIn><relPosition x="0" y="20"/><connection refLocalId="43"><position x="720" y="700"/><position x="641" y="700"/></connection></connectionPointIn></rightPowerRail>
+<comment localId="45" height="26" width="560"><position x="60" y="738"/><content><xhtml:p>9. Permis de marche : aucune securite active</xhtml:p></content></comment>
+<leftPowerRail localId="46" width="10" height="40"><position x="40" y="770"/><connectionPointOut formalParameter=""><relPosition x="10" y="20"/></connectionPointOut></leftPowerRail>
+<contact localId="47" width="21" height="15" negated="true"><position x="110" y="782"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="46"><position x="110" y="790"/><position x="50" y="790"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_ESTOP</variable></contact>
+<contact localId="48" width="21" height="15" negated="true"><position x="240" y="782"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="47"><position x="240" y="790"/><position x="131" y="790"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_PUMP</variable></contact>
+<contact localId="49" width="21" height="15" negated="true"><position x="370" y="782"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="48"><position x="370" y="790"/><position x="261" y="790"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_LOW1</variable></contact>
+<contact localId="50" width="21" height="15" negated="true"><position x="500" y="782"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="49"><position x="500" y="790"/><position x="391" y="790"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>AL_HIGH2</variable></contact>
+<coil localId="51" width="21" height="15" negated="false"><position x="620" y="782"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="50"><position x="620" y="790"/><position x="521" y="790"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>PERMIS</variable></coil>
+<rightPowerRail localId="52" width="10" height="40"><position x="720" y="770"/><connectionPointIn><relPosition x="0" y="20"/><connection refLocalId="51"><position x="720" y="790"/><position x="641" y="790"/></connection></connectionPointIn></rightPowerRail>
+<comment localId="53" height="26" width="560"><position x="60" y="828"/><content><xhtml:p>10. Le ladder a le dernier mot sur la pompe</xhtml:p></content></comment>
+<leftPowerRail localId="54" width="10" height="40"><position x="40" y="860"/><connectionPointOut formalParameter=""><relPosition x="10" y="20"/></connectionPointOut></leftPowerRail>
+<contact localId="55" width="21" height="15" negated="false"><position x="110" y="872"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="54"><position x="110" y="880"/><position x="50" y="880"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>PUMP_REQ</variable></contact>
+<contact localId="56" width="21" height="15" negated="false"><position x="240" y="872"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="55"><position x="240" y="880"/><position x="131" y="880"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>PERMIS</variable></contact>
+<coil localId="57" width="21" height="15" negated="false"><position x="620" y="872"/><connectionPointIn><relPosition x="0" y="8"/><connection refLocalId="56"><position x="620" y="880"/><position x="261" y="880"/></connection></connectionPointIn><connectionPointOut><relPosition x="21" y="8"/></connectionPointOut><variable>P1_CMD</variable></coil>
+<rightPowerRail localId="58" width="10" height="40"><position x="720" y="860"/><connectionPointIn><relPosition x="0" y="20"/><connection refLocalId="57"><position x="720" y="880"/><position x="641" y="880"/></connection></connectionPointIn></rightPowerRail>
+</LD></body></pou>
+<pou name="SEQUENCE_REGUL" pouType="program"><interface><externalVars><variable name="LT1"><type><INT/></type></variable><variable name="LT2"><type><INT/></type></variable><variable name="FT1"><type><INT/></type></variable><variable name="P1_RUN"><type><BOOL/></type></variable><variable name="P1_SPEED"><type><INT/></type></variable><variable name="V1_POS"><type><INT/></type></variable><variable name="HMI_START"><type><BOOL/></type></variable><variable name="HMI_STOP"><type><BOOL/></type></variable><variable name="HMI_AUTO"><type><BOOL/></type></variable><variable name="HMI_ACK"><type><BOOL/></type></variable><variable name="SP_LEVEL"><type><INT/></type></variable><variable name="MAN_SPEED"><type><INT/></type></variable><variable name="V1_SP"><type><INT/></type></variable><variable name="PERMIS"><type><BOOL/></type></variable><variable name="PUMP_REQ"><type><BOOL/></type></variable><variable name="PV_LT1"><type><INT/></type></variable><variable name="PV_LT2"><type><INT/></type></variable><variable name="PV_FT1"><type><INT/></type></variable><variable name="OUT_SPEED"><type><INT/></type></variable><variable name="STEP_NO"><type><INT/></type></variable></externalVars>
+<localVars><variable name="T_START"><type><derived name="TON"/></type></variable><variable name="Kp"><type><REAL/></type><initialValue><simpleValue value="5.0"/></initialValue></variable><variable name="Ti"><type><REAL/></type><initialValue><simpleValue value="40.0"/></initialValue></variable><variable name="Ts"><type><REAL/></type><initialValue><simpleValue value="0.1"/></initialValue></variable><variable name="SP_LIM"><type><INT/></type></variable><variable name="e"><type><REAL/></type></variable><variable name="u"><type><REAL/></type></variable><variable name="v"><type><REAL/></type></variable><variable name="integ"><type><REAL/></type></variable></localVars></interface><body><ST><xhtml:p><![CDATA[(* ---- Recopies pour la supervision ---- *)
+PV_LT1 := LT1;
+PV_LT2 := LT2;
+PV_FT1 := FT1;
+(* Bornage : une IHM peut ecrire n'importe quel mot 16 bits *)
+V1_POS := LIMIT(0, V1_SP, 1000);
+SP_LIM := LIMIT(0, SP_LEVEL, 1000);
+
+(* ---- Grafcet : evolution des etapes ----
+   0 Arret | 1 Demarrage | 2 Marche auto | 3 Marche manuelle | 4 Defaut *)
+T_START(IN := (STEP_NO = 1), PT := T#5s);
+
+CASE STEP_NO OF
+  0: IF HMI_START AND PERMIS AND NOT HMI_STOP THEN STEP_NO := 1; END_IF;
+  1: IF NOT PERMIS THEN STEP_NO := 4;
+     ELSIF HMI_STOP THEN STEP_NO := 0;
+     ELSIF T_START.Q AND P1_RUN AND HMI_AUTO THEN STEP_NO := 2;
+     ELSIF T_START.Q AND P1_RUN THEN STEP_NO := 3;
+     ELSIF T_START.Q THEN STEP_NO := 4;      (* pas de retour marche en 5 s *)
+     END_IF;
+  2: IF NOT PERMIS THEN STEP_NO := 4;
+     ELSIF HMI_STOP THEN STEP_NO := 0;
+     ELSIF NOT HMI_AUTO THEN STEP_NO := 3;
+     END_IF;
+  3: IF NOT PERMIS THEN STEP_NO := 4;
+     ELSIF HMI_STOP THEN STEP_NO := 0;
+     ELSIF HMI_AUTO THEN STEP_NO := 2;
+     END_IF;
+  4: IF HMI_ACK AND PERMIS THEN STEP_NO := 0; END_IF;
+END_CASE;
+
+(* ---- Actions associees aux etapes ---- *)
+PUMP_REQ := (STEP_NO = 1) OR (STEP_NO = 2) OR (STEP_NO = 3);
+
+e := INT_TO_REAL(SP_LIM - LT2) / 10.0;   (* erreur en % *)
+IF STEP_NO = 2 THEN
+  (* PI avec anti-emballement par integration conditionnelle : on gele l'integrale
+     seulement si elle pousse plus loin dans la saturation. *)
+  v := Kp * e + integ;
+  IF NOT (((v >= 100.0) AND (e > 0.0)) OR ((v <= 0.0) AND (e < 0.0))) THEN
+    integ := integ + Kp * Ts / Ti * e;
+  END_IF;
+  u := Kp * e + integ;
+ELSIF STEP_NO = 1 THEN
+  u := 30.0;                               (* amorcage a vitesse fixe *)
+  integ := u - Kp * e;                     (* passage en auto sans a-coup *)
+ELSIF STEP_NO = 3 THEN
+  u := INT_TO_REAL(LIMIT(0, MAN_SPEED, 1000)) / 10.0;
+  integ := u - Kp * e;
+ELSE
+  u := 0.0;
+  integ := 0.0;
+END_IF;
+
+u := LIMIT(0.0, u, 100.0);
+P1_SPEED := REAL_TO_INT(u * 10.0);
+OUT_SPEED := P1_SPEED;
+
+(* ---- Les boutons de l'IHM sont des impulsions : on les remet a zero ---- *)
+HMI_START := FALSE;
+HMI_STOP := FALSE;
+HMI_ACK := FALSE;
+]]></xhtml:p></ST></body></pou>
+</pous></types>
+<instances><configurations><configuration name="Config0"><resource name="Res0">
+<task name="tache_100ms" priority="0" interval="T#100ms"><pouInstance name="inst_securites" typeName="SECURITES"/><pouInstance name="inst_sequence" typeName="SEQUENCE_REGUL"/></task>
+</resource><globalVars><variable name="LSL1" address="%IX100.0"><type><BOOL/></type></variable><variable name="LSH2" address="%IX100.1"><type><BOOL/></type></variable><variable name="P1_RUN" address="%IX100.2"><type><BOOL/></type></variable><variable name="P1_FLT" address="%IX100.3"><type><BOOL/></type></variable><variable name="LT1" address="%IW100"><type><INT/></type></variable><variable name="LT2" address="%IW101"><type><INT/></type></variable><variable name="FT1" address="%IW102"><type><INT/></type></variable><variable name="P1_CMD" address="%QX100.0"><type><BOOL/></type></variable><variable name="P1_SPEED" address="%QW100"><type><INT/></type></variable><variable name="V1_POS" address="%QW101"><type><INT/></type></variable><variable name="HMI_START" address="%QX0.0"><type><BOOL/></type></variable><variable name="HMI_STOP" address="%QX0.1"><type><BOOL/></type></variable><variable name="HMI_AUTO" address="%QX0.2"><type><BOOL/></type><initialValue><simpleValue value="TRUE"/></initialValue></variable><variable name="HMI_ACK" address="%QX0.3"><type><BOOL/></type></variable><variable name="HMI_ESTOP" address="%QX0.4"><type><BOOL/></type></variable><variable name="AL_LOW1" address="%QX1.0"><type><BOOL/></type></variable><variable name="AL_HIGH2" address="%QX1.1"><type><BOOL/></type></variable><variable name="AL_PUMP" address="%QX1.2"><type><BOOL/></type></variable><variable name="AL_ESTOP" address="%QX1.3"><type><BOOL/></type></variable><variable name="PERMIS" address="%QX2.0"><type><BOOL/></type></variable><variable name="PUMP_REQ" address="%QX2.1"><type><BOOL/></type></variable><variable name="SP_LEVEL" address="%MW0"><type><INT/></type><initialValue><simpleValue value="600"/></initialValue></variable><variable name="MAN_SPEED" address="%MW1"><type><INT/></type><initialValue><simpleValue value="300"/></initialValue></variable><variable name="V1_SP" address="%MW2"><type><INT/></type><initialValue><simpleValue value="500"/></initialValue></variable><variable name="PV_LT1" address="%MW10"><type><INT/></type></variable><variable name="PV_LT2" address="%MW11"><type><INT/></type></variable><variable name="PV_FT1" address="%MW12"><type><INT/></type></variable><variable name="OUT_SPEED" address="%MW13"><type><INT/></type></variable><variable name="STEP_NO" address="%MW14"><type><INT/></type></variable></globalVars></configuration></configurations></instances>
+</project>
