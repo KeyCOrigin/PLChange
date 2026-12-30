@@ -1,0 +1,106 @@
+{
+  "conveyor": {
+    "commit": "00ea27c68a46ccd9f4e7c15505f276a6f9b8b330",
+    "files": {
+      "LICENSE": {
+        "blob": "e30a129ee5fc2430fd7dec573efd67bae9d823f9",
+        "sha256": "a14e3bc0efcadaf8896cffc50facd2a8f9cdf33da167f967274dd44f5e9d0687"
+      },
+      "project/datatypes/.gitkeep": {
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "project/devices/configuration.json": {
+        "blob": "8cfdd4cc0414b775f70167892a840c4f93b0bd8b",
+        "sha256": "87d77682f8ae7c05961908182d707208af7aca37095d043fdae7a7fbe3dccad9"
+      },
+      "project/devices/pin-mapping.json": {
+        "blob": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "project/devices/remote/.gitkeep": {
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "project/devices/servers/.gitkeep": {
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "project/pous/function-blocks/.gitkeep": {
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "project/pous/functions/.gitkeep": {
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "project/pous/programs/main.ld": {
+        "blob": "e75f2e05c02dabd3f35eac5bc255691b0008d8bc",
+        "sha256": "80c5107c5f7f6862042925dbd6d5a8afeb1d426258d7e76c51e81e09d78d0564"
+      },
+      "project/project.json": {
+        "blob": "9b47c4491595a685131d768a1c855fe40cd0379d",
+        "sha256": "57e9fdd28d4d1c54bfbe647e2ce5b2fd42c629fadf48a4469d33d1850097165f"
+      }
+    },
+    "license": "MIT",
+    "path": "src",
+    "repository": "YanSich/OpenPLC-Conveyor-Automation"
+  },
+  "latch": {
+    "commit": "e8527a2bdbf6eb8b9adfcf8ea5c76cf3000bdef5",
+    "files": {
+      "LICENSE": {
+        "blob": "5bcf72a793bfda9377dfb7dbbd3e38e9612f8d63",
+        "sha256": "ff0c242d30d8f6e9ebdb0261aa4aebff0a36bf685033b796a6f7d23c22389189"
+      },
+      "project/devices/configuration.json": {
+        "blob": "533834113ff98cdf6c8d832fde137164d5c24ad4",
+        "sha256": "303d528d15a93747e541aa8f14d551c62c602a20d02240df2cbbde328e9caf2c"
+      },
+      "project/devices/pin-mapping.json": {
+        "blob": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "project/pous/programs/main.ld": {
+        "blob": "22494e026e9b55b598a91cec3bda092ea600f18b",
+        "sha256": "02591d712654dca5aff1ff769cadfaf5d00e48e1a3a58ee8f557e9653d0be8b5"
+      },
+      "project/project.json": {
+        "blob": "ae968009610531308ed5f42387b93f15b5caa460",
+        "sha256": "375ee62481a85408c173e3a9e7d7e9981127950a830da2e8569d76c2c2358929"
+      }
+    },
+    "license": "MIT",
+    "path": "openplc/exercise-03-latching-circuit",
+    "repository": "Basil-Saad/openplc-ladder-logic-exercises"
+  },
+  "switches": {
+    "commit": "e8527a2bdbf6eb8b9adfcf8ea5c76cf3000bdef5",
+    "files": {
+      "LICENSE": {
+        "blob": "5bcf72a793bfda9377dfb7dbbd3e38e9612f8d63",
+        "sha256": "ff0c242d30d8f6e9ebdb0261aa4aebff0a36bf685033b796a6f7d23c22389189"
+      },
+      "project/devices/configuration.json": {
+        "blob": "533834113ff98cdf6c8d832fde137164d5c24ad4",
+        "sha256": "303d528d15a93747e541aa8f14d551c62c602a20d02240df2cbbde328e9caf2c"
+      },
+      "project/devices/pin-mapping.json": {
+        "blob": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "project/pous/programs/main.ld": {
+        "blob": "7e5fc77504009ebd52ce452caf33f1df2678da74",
+        "sha256": "951ec298c9155b17501ec3dbf144f232b2ad2809faac40f3111b525b292a6455"
+      },
+      "project/project.json": {
+        "blob": "bf9b7963f7e43166334eb24db953c1ace015e185",
+        "sha256": "39d10e4bf9fc067231c9acd7ef6ec4b22e0cb6da412c2c781f7a77028ab73859"
+      }
+    },
+    "license": "MIT",
+    "path": "openplc/exercise-07-master-control-switch",
+    "repository": "Basil-Saad/openplc-ladder-logic-exercises"
+  }
+}
