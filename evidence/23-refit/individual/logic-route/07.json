@@ -1,0 +1,324 @@
+{
+  "actions": [
+    {
+      "bind": "S4",
+      "site": "r2n2"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "bind": "S4",
+          "site": "r2n2"
+        }
+      ],
+      "digest": "b9909449a476ce072b604c0fa7e87f8911d550648caf624a4150befb9557f834",
+      "known": [
+        false,
+        false,
+        true
+      ],
+      "local": [
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S2",
+          "site": "r2n3"
+        }
+      ],
+      "digest": "9385658ccf2c90c09fc30bc34792cba1e89856f5082c1d4a23a98f9cf2fd0033",
+      "known": [
+        false,
+        true,
+        false
+      ],
+      "local": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0,
+    1
+  ],
+  "parent_sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+  "parents": [
+    {
+      "known": [
+        false,
+        true,
+        true
+      ],
+      "local": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "known": [
+        true,
+        false,
+        true
+      ],
+      "local": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "known": [
+        true,
+        true,
+        false
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "known": [
+        false,
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "known": [
+        false,
+        true,
+        false
+      ],
+      "local": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "known": [
+        false,
+        false,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "known": [
+        false,
+        false,
+        true
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 198,
+        "logits": {
+          "No": 22.698633193969727,
+          "Yes": 22.947280883789062
+        },
+        "pick": "Yes",
+        "prompt": "6cca0c1ded7d2e312143c6b7a49644b24b3e13d174616acb50d510137471a3c7"
+      },
+      "index": 0,
+      "margin": 0.24864768981933594,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":true}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S4\",\"site\":\"r2n2\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 198,
+        "logits": {
+          "No": 22.666975021362305,
+          "Yes": 22.885265350341797
+        },
+        "pick": "Yes",
+        "prompt": "61fad8c702df8ca00f525b5e29d2a2ff49cb38736eb9c87a13013439762ed498"
+      },
+      "index": 1,
+      "margin": 0.2182903289794922,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":true}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S2\",\"site\":\"r2n3\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false,
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Oder": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 120,
+    "passed": false,
+    "states": 15,
+    "transitions": 240
+  },
+  "round": 7,
+  "sha256": "b9909449a476ce072b604c0fa7e87f8911d550648caf624a4150befb9557f834"
+}

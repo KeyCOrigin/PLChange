@@ -1,0 +1,183 @@
+{
+  "actions": [
+    {
+      "site": "r5n1",
+      "variant": "default"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r5n1",
+          "variant": "default"
+        }
+      ],
+      "digest": "f33019a5fe9b313356f14df93aff37f7aea22191841cc92bccd9e3a092964380",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r5n2",
+          "variant": "default"
+        }
+      ],
+      "digest": "595c819292898c5f630b03ad096ceb102562565dd479f960c548179e7bae581e",
+      "known": [
+        true
+      ],
+      "local": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0,
+    1
+  ],
+  "parent_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "bottom_limit": true,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": true,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": true,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": true,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": true,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "ajar_lamp": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 384,
+    "passed": false,
+    "states": 12,
+    "transitions": 768
+  },
+  "round": 1,
+  "sha256": "f33019a5fe9b313356f14df93aff37f7aea22191841cc92bccd9e3a092964380"
+}

@@ -1,0 +1,158 @@
+{
+  "actions": [
+    {
+      "site": "r4n4",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r4n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "e3e5d6a025499095a4359a57f683d95d20b70b31db6ee970b75336275276f511",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r4n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "223fdb5f9ddab2b6cd60f5ef64263d881a31ef93e950c9dbca988c10a1c3454f",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r4n4",
+          "variant": "negated"
+        }
+      ],
+      "digest": "48d84481435ba69e12848486e0ef9de8d0d6b5a08f5f11905bdfcec3f8fe0499",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  ],
+  "choice": 2,
+  "eligible": [
+    2
+  ],
+  "parent_sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        true,
+        false
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H4_Kombi": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 44,
+    "passed": false,
+    "states": 11,
+    "transitions": 176
+  },
+  "round": 1,
+  "sha256": "48d84481435ba69e12848486e0ef9de8d0d6b5a08f5f11905bdfcec3f8fe0499"
+}

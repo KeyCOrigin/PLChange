@@ -1,0 +1,322 @@
+{
+  "actions": [
+    {
+      "site": "r3n1",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "afc680f5fd28c8d8f351cf99c631ca5745a7b17b44cc3569b665676d4c933828",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "bottom_limit",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "7d06ea9bed3b073c93449f1ea2dedc3a8790d0ee8d63a70dd55408faa3e44d60",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "close_pb",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "1668d8e53ada3fa3392a7d1140aa4708ff72dc1abc49738ed9a2ecf3a5233a04",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "motor_down",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "a91f0593c29e2d11d37e6b0d467e9ae0d85c19c9342fc403cc832090ef39ae2b",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "motor_up",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "bd2540affc36206681c57dd0e16d164cafa35ca6f2ccb3d7783bcbde07e1c4a6",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "open_pb",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "5f7706c71bb0a422198f9d7f4772fee534f14a8312e31b93bcbd08c739ed5036",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "ready",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "53d53742f948da2121f3df665f94751a1dc20eaf299de5defdd83ac99ed771a0",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "remote_open",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "b9a55d75ba8daa11a28d1438d3aae81199ed440b41c064eaf065fa673dfdfb85",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "stob_pb",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "033a268a1ec64a6735765de5a3429eab64a74e99988e25080390cfd62c814349",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0
+  ],
+  "parent_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "bottom_limit": true,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": true,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": true,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": true,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": true,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "open_lamp": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": true,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 768,
+    "passed": false,
+    "states": 24,
+    "transitions": 1536
+  },
+  "round": 1,
+  "sha256": "afc680f5fd28c8d8f351cf99c631ca5745a7b17b44cc3569b665676d4c933828"
+}

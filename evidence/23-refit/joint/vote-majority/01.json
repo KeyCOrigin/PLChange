@@ -1,0 +1,291 @@
+{
+  "actions": [
+    {
+      "site": "r2n2",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "4646544ea9d06681b51337ef9f7b699d6aca4d403617b95e77e3801fab21b761",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "dbedfe60ff220302d85001e4f583b4118b3ec57e910ccf54b4c95b575916a8ec",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n5",
+          "variant": "negated"
+        }
+      ],
+      "digest": "b239b13ed705db24dc4456056649752b861c07b12ca59138dc889bfd420020fd",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n6",
+          "variant": "negated"
+        }
+      ],
+      "digest": "2d4783d6ea037d8bed0ab1fe011cf33c44f597c79502acbc20a99062ff0f666d",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n7",
+          "variant": "negated"
+        }
+      ],
+      "digest": "d717efd6b4376024235cb439a22913af4698f36c6ac3f896bdb85b5846e9314a",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n8",
+          "variant": "negated"
+        }
+      ],
+      "digest": "03457bb632dc87ee6764f334310a0ab2b515ce78293ce61d70caaa1ac0d02d87",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        },
+        {
+          "site": "r2n5",
+          "variant": "negated"
+        }
+      ],
+      "digest": "9a22be6ecd27df747800257177c7b2ceaaa098512e32d523046f284c9fa76154",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        },
+        {
+          "site": "r2n7",
+          "variant": "negated"
+        }
+      ],
+      "digest": "b95e0f63c9f42f7d54c24f8076682b1cdc11f3e59bc480efcb736c08f93cb592",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n6",
+          "variant": "negated"
+        },
+        {
+          "site": "r2n8",
+          "variant": "negated"
+        }
+      ],
+      "digest": "def2f3d78c7e3439ec380a67ac78563ec06e4b6d7a27edd16a90e0a47fcaad3d",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        true
+      ]
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0,
+    5
+  ],
+  "parent_sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        true
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 236,
+        "logits": {
+          "No": 23.058666229248047,
+          "Yes": 23.215377807617188
+        },
+        "pick": "Yes",
+        "prompt": "4260f929ab71995ce957cc33d8886ec37617c7511407044c87ee4e13e079963a"
+      },
+      "index": 0,
+      "margin": 0.15671157836914062,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nContacts at version 0: {\"r2n2\":[\"S1\",\"default\"],\"r2n3\":[\"S2\",\"default\"],\"r2n5\":[\"S1\",\"default\"],\"r2n6\":[\"S3\",\"default\"],\"r2n7\":[\"S2\",\"default\"],\"r2n8\":[\"S3\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r2n2\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 236,
+        "logits": {
+          "No": 23.088167190551758,
+          "Yes": 23.13684844970703
+        },
+        "pick": "Yes",
+        "prompt": "a9883287c3df2385576231eca6a521779cef555bb5b7434c33cabdb29e529d8d"
+      },
+      "index": 5,
+      "margin": 0.04868125915527344,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Keep two-of-three voting for H2_Mehrheit. S1 and S3 now use active-low signals. S2 stays active-high.\nContacts at version 0: {\"r2n2\":[\"S1\",\"default\"],\"r2n3\":[\"S2\",\"default\"],\"r2n5\":[\"S1\",\"default\"],\"r2n6\":[\"S3\",\"default\"],\"r2n7\":[\"S2\",\"default\"],\"r2n8\":[\"S3\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Mehrheit\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r2n8\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Mehrheit": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 24,
+    "passed": false,
+    "states": 6,
+    "transitions": 48
+  },
+  "round": 1,
+  "sha256": "4646544ea9d06681b51337ef9f7b699d6aca4d403617b95e77e3801fab21b761"
+}

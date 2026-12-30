@@ -1,0 +1,263 @@
+{
+  "actions": [
+    {
+      "bind": "fail_flag",
+      "site": "r1n2"
+    },
+    {
+      "site": "r1n2",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r1n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "6285f7c5d4c598387be41e1e725aeb7b132e7c68c395d0cc68304a4403b3c5fc",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "fail_flag",
+          "site": "r1n1"
+        }
+      ],
+      "digest": "fd53b532121c98289c47ac951c9920e9bd3f7f45476dc833eb1bdfa404c2014b",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "pass_flag",
+          "site": "r1n1"
+        }
+      ],
+      "digest": "16ea37eab78f515b05de396fea55e1649d98d46a40c8b7ee9ff03e8057e7610d",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "cd339b45fb42ea150df5b3637ee207f03e33d2007d5a0d7ffe3da7a454f6e420",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "beam_clear",
+          "site": "r1n2"
+        }
+      ],
+      "digest": "dd1557e1de14a1d356e8eff217fe1786cf52908dabf5e65a792cf4c1c44112a9",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "fail_flag",
+          "site": "r1n2"
+        }
+      ],
+      "digest": "e85e85c8b12c4524e64c66340e3c1717acd55e0ee89a691d01fa067ffbf194e8",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "fail_flag",
+          "site": "r1n1"
+        },
+        {
+          "site": "r1n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "0c6c3087242776de3579f28bc7607f73ec3eee1c5729a4af4e41d5b2b6c1ac4f",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "pass_flag",
+          "site": "r1n1"
+        },
+        {
+          "site": "r1n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "1cc41655fecda2f6276db4c3ed91784bbac052a700e6f0645b02d83d2e029f06",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "beam_clear",
+          "site": "r1n2"
+        },
+        {
+          "site": "r1n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "18a707f6d60289b79e59a492b67e7a0471cc3f927eddd045ed11d846573229ea",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "fail_flag",
+          "site": "r1n2"
+        },
+        {
+          "site": "r1n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "5ddd9ac4d29ef581605bba588170d59e3bdd81532127026a382bb62ea6048db2",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "choice": 9,
+  "eligible": [
+    9
+  ],
+  "parent_sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": true,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": false,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 3,
+    "transitions": 24
+  },
+  "round": 1,
+  "sha256": "5ddd9ac4d29ef581605bba588170d59e3bdd81532127026a382bb62ea6048db2"
+}

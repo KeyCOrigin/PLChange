@@ -1,0 +1,265 @@
+{
+  "actions": [
+    {
+      "site": "r1n1",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r1n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "6285f7c5d4c598387be41e1e725aeb7b132e7c68c395d0cc68304a4403b3c5fc",
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "fail_flag",
+          "site": "r1n1"
+        }
+      ],
+      "digest": "fd53b532121c98289c47ac951c9920e9bd3f7f45476dc833eb1bdfa404c2014b",
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "pass_flag",
+          "site": "r1n1"
+        }
+      ],
+      "digest": "16ea37eab78f515b05de396fea55e1649d98d46a40c8b7ee9ff03e8057e7610d",
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "cd339b45fb42ea150df5b3637ee207f03e33d2007d5a0d7ffe3da7a454f6e420",
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "fail_flag",
+          "site": "r1n2"
+        }
+      ],
+      "digest": "e85e85c8b12c4524e64c66340e3c1717acd55e0ee89a691d01fa067ffbf194e8",
+      "known": [
+        false,
+        false
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        false
+      ]
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0,
+    2,
+    3
+  ],
+  "parent_sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+  "parents": [
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": false,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": true,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": true,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 192,
+        "logits": {
+          "No": 23.013893127441406,
+          "Yes": 23.192262649536133
+        },
+        "pick": "Yes",
+        "prompt": "674a4de148ecb051f693310f24c397111a0955f384ea9721b8cea3752c561eaf"
+      },
+      "index": 0,
+      "margin": 0.17836952209472656,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nContacts at version 0: {\"r1n1\":[\"beam_clear\",\"default\"],\"r1n2\":[\"pass_flag\",\"default\"]}\nLast counterexample: {\"delta\":{\"green_out\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":true,\"pass_flag\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r1n1\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 192,
+        "logits": {
+          "No": 22.993515014648438,
+          "Yes": 23.15918731689453
+        },
+        "pick": "Yes",
+        "prompt": "f627ca6858341d7219ac477acf7656b5f0b60d7157808baa4fa3fa70ca4f8885"
+      },
+      "index": 2,
+      "margin": 0.16567230224609375,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nContacts at version 0: {\"r1n1\":[\"beam_clear\",\"default\"],\"r1n2\":[\"pass_flag\",\"default\"]}\nLast counterexample: {\"delta\":{\"green_out\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":true,\"pass_flag\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"pass_flag\",\"site\":\"r1n1\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 192,
+        "logits": {
+          "No": 23.005168914794922,
+          "Yes": 23.119258880615234
+        },
+        "pick": "Yes",
+        "prompt": "08b7af035f42fb7cd676c68a85fb01c82b8d72022c37e3c3f25f437107e23158"
+      },
+      "index": 3,
+      "margin": 0.1140899658203125,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Use the fail_flag line instead of pass_flag for the virtual green indicator. Light it when beam_clear is high and fail_flag is low.\nContacts at version 0: {\"r1n1\":[\"beam_clear\",\"default\"],\"r1n2\":[\"pass_flag\",\"default\"]}\nLast counterexample: {\"delta\":{\"green_out\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"beam_clear\":true,\"fail_flag\":true,\"pass_flag\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r1n2\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "green_out": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 16,
+    "passed": false,
+    "states": 4,
+    "transitions": 32
+  },
+  "round": 2,
+  "sha256": "6285f7c5d4c598387be41e1e725aeb7b132e7c68c395d0cc68304a4403b3c5fc"
+}

@@ -1,0 +1,123 @@
+{
+  "actions": [
+    {
+      "site": "r2n1",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r2n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "78128f53a1817be0083be84a384c3d8fb7158beb1e2b8c2f3a4c1e00f6c0f796",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "8ab2964403dbd381fa827c28c65f54cabfced463c6625bd9db45f3b999d2c68c",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        false
+      ]
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0,
+    1
+  ],
+  "parent_sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": true,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "red_out": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 16,
+    "passed": false,
+    "states": 4,
+    "transitions": 32
+  },
+  "round": 1,
+  "sha256": "78128f53a1817be0083be84a384c3d8fb7158beb1e2b8c2f3a4c1e00f6c0f796"
+}

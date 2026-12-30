@@ -1,0 +1,140 @@
+{
+  "actions": [
+    {
+      "site": "r2n4",
+      "variant": "negated"
+    }
+  ],
+  "base": 1,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "2ff4c3da27066cfb6195492b5cd91aff64e3d4821b72886db2187d83e3e62e5a",
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n4",
+          "variant": "negated"
+        }
+      ],
+      "digest": "0153d16c6c743508a7d8fd44d5480a19aa4c2547dfafd237d6d64d92d7f1dbdc",
+      "known": [
+        true,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "choice": 1,
+  "eligible": [
+    1
+  ],
+  "parent_sha256": "5eebe3bae82a30bd8feab47577e7d138f390f95f8b5c7411f95cc3f188eec53a",
+  "parents": [
+    {
+      "known": [
+        false,
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        },
+        {
+          "S0_Aus": true,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        },
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 4,
+    "transitions": 16
+  },
+  "round": 2,
+  "sha256": "0153d16c6c743508a7d8fd44d5480a19aa4c2547dfafd237d6d64d92d7f1dbdc"
+}

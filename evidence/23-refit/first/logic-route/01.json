@@ -1,0 +1,385 @@
+{
+  "actions": [
+    {
+      "bind": "S2",
+      "site": "r2n2"
+    },
+    {
+      "site": "r2n2",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "df041f2ee5d5b101f3202ac1088de9c0d518942bf3218b56737f8ca02f5e366d",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S1",
+          "site": "r2n2"
+        }
+      ],
+      "digest": "cded59b806a5d1ecec68129812f89b721a037b250b305b057149b96089fc4836",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S2",
+          "site": "r2n2"
+        }
+      ],
+      "digest": "0f0f45ce8f426d9daa65b4288dbd51aa98a5ec4cdf5a7ffa3141fe8d29e06f17",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S4",
+          "site": "r2n2"
+        }
+      ],
+      "digest": "b9909449a476ce072b604c0fa7e87f8911d550648caf624a4150befb9557f834",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "f067b7a86fdcbe866374c8ed43460795c570da26dae254fb2e84816d72afe461",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S1",
+          "site": "r2n3"
+        }
+      ],
+      "digest": "84621231a5d8f24d52c4eb8419886587d2014d2899d650afab1db37fc1d77973",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S2",
+          "site": "r2n3"
+        }
+      ],
+      "digest": "9385658ccf2c90c09fc30bc34792cba1e89856f5082c1d4a23a98f9cf2fd0033",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S3",
+          "site": "r2n3"
+        }
+      ],
+      "digest": "e2c18ba5c4d6b0b1438452890d9ddc5bbbc55905d572ea5221de02c2f1af8c52",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S1",
+          "site": "r2n2"
+        },
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "89ae0c79982e3ecd074528b60d8545916013135692da7bc543e6ccd9637cad1a",
+      "known": [
+        true
+      ],
+      "local": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S2",
+          "site": "r2n2"
+        },
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "6a73999ad0cbb1a76cdd40105a73c1cfd184420f9175682ced5270046df1afb2",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S4",
+          "site": "r2n2"
+        },
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "722769c0ae9b4c1c0bc4a95fef3a88c6a12a61cf021795edf5bdb75519fb36d0",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S1",
+          "site": "r2n3"
+        },
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "b6dc495661f1137be7e67551cb79389135ebb7a1dd0ac8bece54409a27d0c819",
+      "known": [
+        true
+      ],
+      "local": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S2",
+          "site": "r2n3"
+        },
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "0a7b94cb4706c7dd579778daa91a3e6a7ad6f3de286f97241f5bdff104fc8aaf",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "S3",
+          "site": "r2n3"
+        },
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "b502cf9bc91ab3e6adc2e369cdb2dd405ee0188d78bb9d6f375a88288522b446",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        true
+      ]
+    }
+  ],
+  "choice": 9,
+  "eligible": [
+    9,
+    12
+  ],
+  "parent_sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Oder": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 48,
+    "passed": false,
+    "states": 12,
+    "transitions": 192
+  },
+  "round": 1,
+  "sha256": "6a73999ad0cbb1a76cdd40105a73c1cfd184420f9175682ced5270046df1afb2"
+}

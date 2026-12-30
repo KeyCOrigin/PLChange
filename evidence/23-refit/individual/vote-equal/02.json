@@ -1,0 +1,155 @@
+{
+  "actions": [
+    {
+      "site": "r1n4",
+      "variant": "default"
+    }
+  ],
+  "base": 1,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r1n3",
+          "variant": "default"
+        }
+      ],
+      "digest": "fa0afdc2eb81945d38df20265592be04a24e7669572f47ee855663df992e6334",
+      "known": [
+        false,
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n4",
+          "variant": "default"
+        }
+      ],
+      "digest": "8957f20e9dc9749cda55a907d8ab0878b1a206fa0a8107c6f17d678e467f44c7",
+      "known": [
+        true,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n5",
+          "variant": "negated"
+        }
+      ],
+      "digest": "8f4f7a0c9fd91f26f99c703df194216472941bed4acef1efb4e8a05201171516",
+      "known": [
+        true,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  ],
+  "choice": 1,
+  "eligible": [
+    1
+  ],
+  "parent_sha256": "514c330f2450f6716601d904e9de4476c8726c1cf2c205992e160c66d13361b7",
+  "parents": [
+    {
+      "known": [
+        false,
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false,
+        false
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": true,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 4,
+    "transitions": 32
+  },
+  "round": 2,
+  "sha256": "8957f20e9dc9749cda55a907d8ab0878b1a206fa0a8107c6f17d678e467f44c7"
+}

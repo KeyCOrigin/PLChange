@@ -1,0 +1,172 @@
+{
+  "actions": [
+    {
+      "site": "r2n3",
+      "variant": "negated"
+    }
+  ],
+  "base": 1,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "2ff4c3da27066cfb6195492b5cd91aff64e3d4821b72886db2187d83e3e62e5a"
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n4",
+          "variant": "negated"
+        }
+      ],
+      "digest": "0153d16c6c743508a7d8fd44d5480a19aa4c2547dfafd237d6d64d92d7f1dbdc"
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0,
+    1
+  ],
+  "parent_sha256": "5eebe3bae82a30bd8feab47577e7d138f390f95f8b5c7411f95cc3f188eec53a",
+  "parents": [
+    {
+      "known": [
+        false,
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        },
+        {
+          "S0_Aus": true,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        },
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 226,
+        "logits": {
+          "No": 23.15677261352539,
+          "Yes": 22.94913673400879
+        },
+        "pick": "No",
+        "prompt": "d054a26ff1c34d13fa50f9abf2bd7cf978a8dbcb971b2bdd38970118aba2af26"
+      },
+      "index": 0,
+      "margin": -0.20763587951660156,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold.\nContacts at version 1: {\"r2n2\":[\"S1_Ein\",\"negated\"],\"r2n3\":[\"K2_Motor\",\"default\"],\"r2n4\":[\"S0_Aus\",\"default\"]}\nLast counterexample: {\"delta\":{\"K2_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false},{\"S0_Aus\":false,\"S1_Ein\":true}],\"retain\":{}}\nProposed edits: [{\"site\":\"r2n3\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 226,
+        "logits": {
+          "No": 23.17943572998047,
+          "Yes": 22.94544792175293
+        },
+        "pick": "No",
+        "prompt": "f6b96236405e1646d99ec5f2b901f3b44d1fdfa7eb90c5e9487758d1ee7601a6"
+      },
+      "index": 1,
+      "margin": -0.23398780822753906,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold.\nContacts at version 1: {\"r2n2\":[\"S1_Ein\",\"negated\"],\"r2n3\":[\"K2_Motor\",\"default\"],\"r2n4\":[\"S0_Aus\",\"default\"]}\nLast counterexample: {\"delta\":{\"K2_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false},{\"S0_Aus\":false,\"S1_Ein\":true}],\"retain\":{}}\nProposed edits: [{\"site\":\"r2n4\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K2_Motor": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 6,
+    "passed": false,
+    "states": 6,
+    "transitions": 24
+  },
+  "round": 2,
+  "sha256": "2ff4c3da27066cfb6195492b5cd91aff64e3d4821b72886db2187d83e3e62e5a"
+}

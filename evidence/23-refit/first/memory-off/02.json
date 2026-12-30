@@ -1,0 +1,116 @@
+{
+  "actions": [
+    {
+      "site": "r1n3",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r1n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "1dfeec535d1f7dd2bf19367729d288162264c8243097eb702aca08a0eb44370b",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n5",
+          "variant": "negated"
+        }
+      ],
+      "digest": "ddffa88a45435e1c1b987d15d4418b49395e8a8724443e2029013a57101859f8",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false
+      ]
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0,
+    1
+  ],
+  "parent_sha256": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true
+      ]
+    },
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K1_Motor": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 18,
+    "passed": false,
+    "states": 6,
+    "transitions": 24
+  },
+  "round": 2,
+  "sha256": "1dfeec535d1f7dd2bf19367729d288162264c8243097eb702aca08a0eb44370b"
+}
