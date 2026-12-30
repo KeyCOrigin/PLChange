@@ -1,0 +1,432 @@
+{
+  "events": [
+    {
+      "action": {
+        "probe": [
+          "0001"
+        ]
+      },
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ],
+          [
+            3,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "0000",
+            0
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 4,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "0001",
+          0
+        ]
+      ],
+      "status": "tested",
+      "turn": 1
+    },
+    {
+      "action": {
+        "probe": [
+          "0010"
+        ]
+      },
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "probes_left": 5,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ],
+          [
+            3,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "0000",
+            0
+          ],
+          [
+            "0001",
+            0
+          ]
+        ],
+        "turns_left": 5,
+        "versions": [
+          []
+        ],
+        "width": 4,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "0010",
+          0
+        ]
+      ],
+      "status": "tested",
+      "turn": 2
+    },
+    {
+      "action": {
+        "probe": [
+          "0011"
+        ]
+      },
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "probes_left": 4,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ],
+          [
+            3,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "0000",
+            0
+          ],
+          [
+            "0001",
+            0
+          ],
+          [
+            "0010",
+            0
+          ]
+        ],
+        "turns_left": 4,
+        "versions": [
+          []
+        ],
+        "width": 4,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "0011",
+          0
+        ]
+      ],
+      "status": "tested",
+      "turn": 3
+    },
+    {
+      "action": {
+        "probe": [
+          "0100"
+        ]
+      },
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "probes_left": 3,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ],
+          [
+            3,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "0000",
+            0
+          ],
+          [
+            "0001",
+            0
+          ],
+          [
+            "0010",
+            0
+          ],
+          [
+            "0011",
+            0
+          ]
+        ],
+        "turns_left": 3,
+        "versions": [
+          []
+        ],
+        "width": 4,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "0100",
+          0
+        ]
+      ],
+      "status": "tested",
+      "turn": 4
+    },
+    {
+      "action": {
+        "probe": [
+          "0101"
+        ]
+      },
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "probes_left": 2,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ],
+          [
+            3,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "0000",
+            0
+          ],
+          [
+            "0001",
+            0
+          ],
+          [
+            "0010",
+            0
+          ],
+          [
+            "0011",
+            0
+          ],
+          [
+            "0100",
+            0
+          ]
+        ],
+        "turns_left": 2,
+        "versions": [
+          []
+        ],
+        "width": 4,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "0101",
+          0
+        ]
+      ],
+      "status": "tested",
+      "turn": 5
+    },
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          0
+        ]
+      },
+      "mismatches": 2,
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "probes_left": 1,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ],
+          [
+            3,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "0000",
+            0
+          ],
+          [
+            "0001",
+            0
+          ],
+          [
+            "0010",
+            0
+          ],
+          [
+            "0011",
+            0
+          ],
+          [
+            "0100",
+            0
+          ],
+          [
+            "0101",
+            0
+          ]
+        ],
+        "turns_left": 1,
+        "versions": [
+          []
+        ],
+        "width": 4,
+        "writes_left": 4
+      },
+      "outputs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "1b235568f7ebd3bdd24104b53f3a10d8476bca6f09d24cd4125280e973323b22",
+      "sites": [
+        0
+      ],
+      "status": "failed",
+      "turn": 6,
+      "version": 1
+    }
+  ],
+  "feedback": false,
+  "id": "158fe77f2bfb4e17",
+  "policy": "active",
+  "probes": 5,
+  "seed": 0,
+  "status": "budget",
+  "writes": 1
+}

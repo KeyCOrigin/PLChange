@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          2
+        ]
+      },
+      "mismatches": 0,
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "000",
+            1
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 3,
+        "writes_left": 4
+      },
+      "outputs": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "418a95002fd3d3b665b8208fb81b3f832fff4225f4c4b6611554e6dbcd5be7cc",
+      "sites": [
+        2
+      ],
+      "status": "verified",
+      "turn": 1,
+      "version": 1
+    }
+  ],
+  "feedback": true,
+  "id": "0037c4092e3dea9b",
+  "policy": "rule",
+  "probes": 0,
+  "seed": 0,
+  "status": "verified",
+  "writes": 1
+}

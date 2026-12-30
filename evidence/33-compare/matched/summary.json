@@ -1,0 +1,211 @@
+{
+  "active-binary": {
+    "attempts": {
+      "failed": 2,
+      "tested": 17,
+      "verified": 4
+    },
+    "backtracks": 0,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 4,
+    "probes": 17,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 6
+  },
+  "active-feedback": {
+    "attempts": {
+      "failed": 2,
+      "tested": 17,
+      "verified": 4
+    },
+    "backtracks": 0,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 4,
+    "probes": 17,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 6
+  },
+  "deepseek-tools-binary": {
+    "attempts": {
+      "invalid_action": 23,
+      "invalid_probe": 6,
+      "tested": 7
+    },
+    "backtracks": 0,
+    "calls": 36,
+    "cost": "0.002157927",
+    "input": 13298,
+    "ms": 42334,
+    "output": 874,
+    "passed": 0,
+    "probes": 21,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 0
+  },
+  "deepseek-tools-feedback": {
+    "attempts": {
+      "invalid_action": 22,
+      "invalid_probe": 7,
+      "tested": 6,
+      "verified": 1
+    },
+    "backtracks": 0,
+    "calls": 36,
+    "cost": "0.0019916285",
+    "input": 13345,
+    "ms": 45514,
+    "output": 898,
+    "passed": 1,
+    "probes": 18,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 1
+  },
+  "first-binary": {
+    "attempts": {
+      "failed": 18,
+      "verified": 2
+    },
+    "backtracks": 14,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 2,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 20
+  },
+  "first-feedback": {
+    "attempts": {
+      "failed": 18,
+      "verified": 2
+    },
+    "backtracks": 14,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 2,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 20
+  },
+  "qwen-tools-binary": {
+    "attempts": {
+      "invalid_action": 32,
+      "verified": 2
+    },
+    "backtracks": 0,
+    "calls": 34,
+    "cost": "0.00270270",
+    "input": 13130,
+    "ms": 56926,
+    "output": 1560,
+    "passed": 2,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 2
+  },
+  "qwen-tools-feedback": {
+    "attempts": {
+      "invalid_action": 31,
+      "verified": 2
+    },
+    "backtracks": 0,
+    "calls": 33,
+    "cost": "0.00262110",
+    "input": 12868,
+    "ms": 64297,
+    "output": 1470,
+    "passed": 2,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 2
+  },
+  "random-binary": {
+    "attempts": {
+      "failed": 17,
+      "verified": 3
+    },
+    "backtracks": 14,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 3,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 20
+  },
+  "random-feedback": {
+    "attempts": {
+      "failed": 17,
+      "verified": 3
+    },
+    "backtracks": 14,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 3,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 20
+  },
+  "rule-binary": {
+    "attempts": {
+      "failed": 12,
+      "verified": 3
+    },
+    "backtracks": 9,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 3,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 15
+  },
+  "rule-feedback": {
+    "attempts": {
+      "failed": 7,
+      "verified": 5
+    },
+    "backtracks": 6,
+    "calls": 0,
+    "cost": "0",
+    "input": 0,
+    "ms": 0,
+    "output": 0,
+    "passed": 5,
+    "probes": 0,
+    "tasks": 6,
+    "unknown_cost": 0,
+    "writes": 12
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "events": [
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          1,
+          2,
+          3
+        ]
+      },
+      "mismatches": 2,
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ],
+          [
+            3,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "0000",
+            0
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 4,
+        "writes_left": 4
+      },
+      "outputs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "ca80b3e72fb97a4244e1a4b7ff04c1c25849a861f3b61f4522cdab92e346fd3a",
+      "sites": [
+        1,
+        2,
+        3
+      ],
+      "status": "failed",
+      "turn": 1,
+      "version": 1
+    },
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          0,
+          3
+        ]
+      },
+      "mismatches": 0,
+      "observation": {
+        "last": "failed",
+        "paths": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ],
+          [
+            3,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "0000",
+            0
+          ]
+        ],
+        "turns_left": 5,
+        "versions": [
+          [],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "width": 4,
+        "writes_left": 3
+      },
+      "outputs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "130e831ea7736ff38c9b9926432cda7b04bd051dfb5c43effb83c9f2d53c06be",
+      "sites": [
+        0,
+        3
+      ],
+      "status": "verified",
+      "turn": 2,
+      "version": 2
+    }
+  ],
+  "feedback": false,
+  "id": "158fe77f2bfb4e17",
+  "policy": "random",
+  "probes": 0,
+  "seed": 0,
+  "status": "verified",
+  "writes": 2
+}

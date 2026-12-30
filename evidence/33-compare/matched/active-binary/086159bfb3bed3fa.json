@@ -1,0 +1,526 @@
+{
+  "events": [
+    {
+      "action": {
+        "probe": [
+          "00001"
+        ]
+      },
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ],
+          [
+            4
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ],
+          [
+            4,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "00000",
+            1
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 5,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "00001",
+          1
+        ]
+      ],
+      "status": "tested",
+      "turn": 1
+    },
+    {
+      "action": {
+        "probe": [
+          "00010"
+        ]
+      },
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ],
+          [
+            4
+          ]
+        ],
+        "probes_left": 5,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ],
+          [
+            4,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "00000",
+            1
+          ],
+          [
+            "00001",
+            1
+          ]
+        ],
+        "turns_left": 5,
+        "versions": [
+          []
+        ],
+        "width": 5,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "00010",
+          1
+        ]
+      ],
+      "status": "tested",
+      "turn": 2
+    },
+    {
+      "action": {
+        "probe": [
+          "00011"
+        ]
+      },
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ],
+          [
+            4
+          ]
+        ],
+        "probes_left": 4,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ],
+          [
+            4,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "00000",
+            1
+          ],
+          [
+            "00001",
+            1
+          ],
+          [
+            "00010",
+            1
+          ]
+        ],
+        "turns_left": 4,
+        "versions": [
+          []
+        ],
+        "width": 5,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "00011",
+          1
+        ]
+      ],
+      "status": "tested",
+      "turn": 3
+    },
+    {
+      "action": {
+        "probe": [
+          "00100"
+        ]
+      },
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ],
+          [
+            4
+          ]
+        ],
+        "probes_left": 3,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ],
+          [
+            4,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "00000",
+            1
+          ],
+          [
+            "00001",
+            1
+          ],
+          [
+            "00010",
+            1
+          ],
+          [
+            "00011",
+            1
+          ]
+        ],
+        "turns_left": 3,
+        "versions": [
+          []
+        ],
+        "width": 5,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "00100",
+          1
+        ]
+      ],
+      "status": "tested",
+      "turn": 4
+    },
+    {
+      "action": {
+        "probe": [
+          "00101"
+        ]
+      },
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ],
+          [
+            4
+          ]
+        ],
+        "probes_left": 2,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ],
+          [
+            4,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "00000",
+            1
+          ],
+          [
+            "00001",
+            1
+          ],
+          [
+            "00010",
+            1
+          ],
+          [
+            "00011",
+            1
+          ],
+          [
+            "00100",
+            1
+          ]
+        ],
+        "turns_left": 2,
+        "versions": [
+          []
+        ],
+        "width": 5,
+        "writes_left": 4
+      },
+      "response": [
+        [
+          "00101",
+          1
+        ]
+      ],
+      "status": "tested",
+      "turn": 5
+    },
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          0
+        ]
+      },
+      "mismatches": 2,
+      "observation": {
+        "last": "tested",
+        "paths": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ],
+          [
+            4
+          ]
+        ],
+        "probes_left": 1,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ],
+          [
+            4,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "00000",
+            1
+          ],
+          [
+            "00001",
+            1
+          ],
+          [
+            "00010",
+            1
+          ],
+          [
+            "00011",
+            1
+          ],
+          [
+            "00100",
+            1
+          ],
+          [
+            "00101",
+            1
+          ]
+        ],
+        "turns_left": 1,
+        "versions": [
+          []
+        ],
+        "width": 5,
+        "writes_left": 4
+      },
+      "outputs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sha256": "adf709f596df1c8fbeab01751f3d7b302ca8c6d03b829f8adbba4cde16851207",
+      "sites": [
+        0
+      ],
+      "status": "failed",
+      "turn": 6,
+      "version": 1
+    }
+  ],
+  "feedback": false,
+  "id": "086159bfb3bed3fa",
+  "policy": "active",
+  "probes": 5,
+  "seed": 0,
+  "status": "budget",
+  "writes": 1
+}

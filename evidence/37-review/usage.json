@@ -1,0 +1,207 @@
+{
+  "experiment_calls": 418,
+  "experiment_usd": "0.02510879896",
+  "groups": {
+    "32-agent/qwen-feedback": {
+      "outcomes": {
+        "duplicate_version": 17,
+        "failed": 11,
+        "tested": 8
+      },
+      "providers": {
+        "Alibaba": 36
+      }
+    },
+    "33-compare/matched/deepseek-tools-binary": {
+      "outcomes": {
+        "invalid_action": 23,
+        "invalid_probe": 6,
+        "mixed": 15,
+        "tested": 7
+      },
+      "providers": {
+        "Alibaba": 2,
+        "Cohere": 1,
+        "CoreWeave": 4,
+        "DeepInfra": 2,
+        "DigitalOcean": 1,
+        "Fireworks": 1,
+        "InferenceNet": 4,
+        "PrimeIntellect": 1,
+        "Reka": 1,
+        "Relace": 13,
+        "River": 1,
+        "Together": 1,
+        "Wafer": 4
+      }
+    },
+    "33-compare/matched/deepseek-tools-feedback": {
+      "outcomes": {
+        "invalid_action": 22,
+        "invalid_probe": 7,
+        "mixed": 12,
+        "tested": 6,
+        "verified": 1
+      },
+      "providers": {
+        "Alibaba": 4,
+        "CoreWeave": 2,
+        "Crusoe": 1,
+        "DeepInfra": 2,
+        "Fireworks": 1,
+        "InferenceNet": 1,
+        "Reka": 1,
+        "Relace": 13,
+        "River": 2,
+        "Wafer": 9
+      }
+    },
+    "33-compare/matched/qwen-tools-binary": {
+      "outcomes": {
+        "invalid_action": 32,
+        "mixed": 32,
+        "verified": 2
+      },
+      "providers": {
+        "Alibaba": 34
+      }
+    },
+    "33-compare/matched/qwen-tools-feedback": {
+      "outcomes": {
+        "invalid_action": 31,
+        "mixed": 31,
+        "verified": 2
+      },
+      "providers": {
+        "Alibaba": 33
+      }
+    },
+    "33-compare/pilot/deepseek-plain-feedback": {
+      "outcomes": {
+        "failed": 4,
+        "invalid_action": 31,
+        "mixed": 28,
+        "tested": 1
+      },
+      "providers": {
+        "Alibaba": 3,
+        "CoreWeave": 2,
+        "Crusoe": 1,
+        "DeepInfra": 2,
+        "Fireworks": 1,
+        "InferenceNet": 5,
+        "PrimeIntellect": 1,
+        "Reka": 3,
+        "Relace": 16,
+        "Wafer": 2
+      }
+    },
+    "33-compare/pilot/deepseek-tools-feedback": {
+      "outcomes": {
+        "failed": 1,
+        "invalid_action": 19,
+        "invalid_probe": 6,
+        "mixed": 16,
+        "tested": 4,
+        "verified": 2
+      },
+      "providers": {
+        "Cohere": 3,
+        "CoreWeave": 3,
+        "Crusoe": 3,
+        "DeepInfra": 3,
+        "InferenceNet": 3,
+        "Reka": 3,
+        "Relace": 7,
+        "River": 3,
+        "Wafer": 4
+      }
+    },
+    "33-compare/pilot/qwen-plain-feedback": {
+      "outcomes": {
+        "failed": 1,
+        "invalid_action": 35,
+        "mixed": 35
+      },
+      "providers": {
+        "Alibaba": 36
+      }
+    },
+    "33-compare/pilot/qwen-tools-feedback": {
+      "outcomes": {
+        "failed": 2,
+        "invalid_action": 30,
+        "mixed": 30,
+        "verified": 2
+      },
+      "providers": {
+        "Alibaba": 34
+      }
+    },
+    "33-compare/single/deepseek-one-feedback": {
+      "outcomes": {
+        "duplicate_version": 1,
+        "failed": 2,
+        "invalid_probe": 17,
+        "tested": 11,
+        "verified": 4
+      },
+      "providers": {
+        "Alibaba": 2,
+        "Cohere": 1,
+        "CoreWeave": 8,
+        "DeepInfra": 2,
+        "InferenceNet": 2,
+        "Reka": 3,
+        "Relace": 12,
+        "River": 3,
+        "Wafer": 2
+      }
+    },
+    "33-compare/single/qwen-one-feedback": {
+      "outcomes": {
+        "failed": 1,
+        "invalid_probe": 5,
+        "tested": 4,
+        "verified": 5
+      },
+      "providers": {
+        "Alibaba": 15
+      }
+    },
+    "36-blind/runs/deepseek-one-feedback": {
+      "outcomes": {
+        "invalid_probe": 18,
+        "tested": 9,
+        "verified": 4
+      },
+      "providers": {
+        "Alibaba": 2,
+        "CoreWeave": 4,
+        "DeepInfra": 2,
+        "Fireworks": 1,
+        "InferenceNet": 1,
+        "PrimeIntellect": 1,
+        "Reka": 1,
+        "Relace": 13,
+        "River": 1,
+        "Wafer": 5
+      }
+    },
+    "36-blind/runs/qwen-one-feedback": {
+      "outcomes": {
+        "duplicate_version": 8,
+        "failed": 5,
+        "tested": 7,
+        "verified": 4
+      },
+      "providers": {
+        "Alibaba": 24
+      }
+    }
+  },
+  "known_usd": "0.02511581896",
+  "smoke_ok": 2,
+  "smoke_requests": 4,
+  "smoke_usd": "0.00000702"
+}
