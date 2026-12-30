@@ -1,0 +1,54 @@
+{
+  "cohort": "36-first",
+  "feedback": [
+    true
+  ],
+  "overlap": {
+    "0218cf37229af1ac": {
+      "known_pair": false,
+      "known_template": false,
+      "repo": "DericAugusto"
+    },
+    "0561a1cd95c530f1": {
+      "known_pair": true,
+      "known_template": true,
+      "repo": "SDC-UIUC"
+    },
+    "08ccf240a64959a0": {
+      "known_pair": true,
+      "known_template": true,
+      "repo": "roniksa"
+    },
+    "0f3b07e8651513bf": {
+      "known_pair": true,
+      "known_template": true,
+      "repo": "SDC-UIUC"
+    },
+    "1dcb743a99686502": {
+      "known_pair": false,
+      "known_template": false,
+      "repo": "roniksa"
+    },
+    "24a2cf33f5184a89": {
+      "known_pair": false,
+      "known_template": false,
+      "repo": "DericAugusto"
+    }
+  },
+  "policies": [
+    "first",
+    "rule",
+    "limit2",
+    "qwen-one",
+    "deepseek-one"
+  ],
+  "seed": 0,
+  "tasks": [
+    "0218cf37229af1ac",
+    "24a2cf33f5184a89",
+    "0561a1cd95c530f1",
+    "0f3b07e8651513bf",
+    "1dcb743a99686502",
+    "08ccf240a64959a0"
+  ]
+}

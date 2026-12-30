@@ -1,0 +1,25 @@
+{
+  "by_repository": {
+    "DericAugusto/ISN2023_SystSecurity": {
+      "distinct": 22,
+      "generated": 37,
+      "kept": 22
+    },
+    "SDC-UIUC/FactoryIO-PLC": {
+      "distinct": 11,
+      "generated": 39,
+      "kept": 11
+    },
+    "roniksa/ladder-plc": {
+      "distinct": 24,
+      "generated": 24,
+      "kept": 24
+    }
+  },
+  "distinct_template_targets": 53,
+  "excluded": 31,
+  "files": 8,
+  "kept": 57,
+  "repositories": 3,
+  "templates": 10
+}

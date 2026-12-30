@@ -1,0 +1,170 @@
+{
+  "DericAugusto/1.xml": [
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "13"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "15"
+    }
+  ],
+  "DericAugusto/2.xml": [],
+  "DericAugusto/3.xml": [
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "13"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "15"
+    }
+  ],
+  "Gearpro17/1.xml": [],
+  "SDC-UIUC/1.xml": [],
+  "SDC-UIUC/2.xml": [
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "51.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "53"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "54"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "27.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "27.IN"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "37.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "37.IN"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "61.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "61.IN"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "67.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "67.IN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "2"
+    }
+  ],
+  "SDC-UIUC/3.xml": [
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "5.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "8"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "33.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "34"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "35"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "41.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "41.IN"
+    },
+    {
+      "error": "Empty path",
+      "ld": 0,
+      "terminal": "51.EN"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "51.IN"
+    }
+  ],
+  "roniksa/1.xml": [
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "13.PT"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "15"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "20.CU"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "20.R"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "20.PV"
+    },
+    {
+      "error": "Non-Boolean or opaque input",
+      "ld": 0,
+      "terminal": "24"
+    }
+  ]
+}
