@@ -7,6 +7,7 @@ import random
 from tempfile import TemporaryDirectory
 
 from .router import MODELS, request
+from .feedback import active, variant
 from .slices import reload_feed
 from .workspace import dump, sha
 
@@ -42,6 +43,8 @@ def options(obs):
 
 
 def control(obs, policy, rng):
+    if policy == "active":
+        return active(obs)
     actions = options(obs)
     if not actions:
         return {"stop": True}
@@ -113,21 +116,28 @@ def execute(raw, task, policy, *, feedback=True, seed=0, router=None, recorded=N
             obs = dict(**observe(feed), tests=deepcopy(tests), versions=deepcopy(versions),
                        turns_left=TURNS+1-turn, writes_left=WRITES+1-len(versions),
                        probes_left=PROBES-used, last=events[-1]["status"] if events else "start")
-            message = prompt(obs)
+            message = variant(obs, policy, prompt(obs))
+            model = policy.split("-")[0]
             row = dict(turn=turn, observation=obs)
             if recorded is not None:
                 prior = recorded["events"][turn-1]
                 action = prior["action"]
-                if policy in MODELS:
+                if model in MODELS:
                     row["api"] = prior["api"]
-                    if row["api"]["request"] != sha(dump(request(policy, message)).encode()):
+                    if row["api"]["request"] != sha(dump(request(model, message)).encode()):
                         raise ValueError("Model prompt drift")
+                elif policy.startswith("local"):
+                    row["local"] = prior["local"]
+                    if row["local"]["prompt"] != sha(message.encode()):
+                        raise ValueError("Local prompt drift")
                 elif chooser is None and action != control(obs, policy, rng):
                     raise ValueError("Control action drift")
+            elif policy.startswith("local"):
+                action, row["local"] = chooser(message)
             elif chooser is not None:
                 action = chooser(deepcopy(obs))
-            elif policy in MODELS:
-                action, row["api"] = public_answer(router.call(policy, message,
+            elif model in MODELS:
+                action, row["api"] = public_answer(router.call(model, message,
                                                    [trial, task["id"], policy, feedback, seed, turn]))
             else:
                 action = control(obs, policy, rng)

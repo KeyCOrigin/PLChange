@@ -31,7 +31,7 @@ def run(folder, live=False, cap=None, data=DATA, catalog=OUT, chooser=None):
     reports = {}
     if len(set(cfg["tasks"])) != len(cfg["tasks"]):
         raise ValueError("Duplicate tasks")
-    router = Router(LEDGER, cap) if live and set(cfg["policies"]) & set(MODELS) else None
+    router = Router(LEDGER, cap) if live and any(p.split("-")[0] in MODELS for p in cfg["policies"]) else None
     for fb in cfg["feedback"]:
         for policy in cfg["policies"]:
             key = policy + ("-feedback" if fb else "-binary")
@@ -50,7 +50,7 @@ def run(folder, live=False, cap=None, data=DATA, catalog=OUT, chooser=None):
                     write(path, row)
                 row = execute(raw, task, policy, **kwargs, recorded=read(path))
                 rows.append(row)
-                if live and policy in MODELS:
+                if live and policy.split("-")[0] in MODELS:
                     print(key, code, row["status"], row["writes"], row["probes"], flush=True)
             reports[key] = summarize(rows)
             print(key, reports[key], flush=True)

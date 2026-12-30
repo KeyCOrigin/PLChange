@@ -1,0 +1,24 @@
+{
+  "cohort": "33-matched",
+  "feedback": [
+    true,
+    false
+  ],
+  "policies": [
+    "qwen-tools",
+    "deepseek-tools",
+    "rule",
+    "active",
+    "first",
+    "random"
+  ],
+  "seed": 0,
+  "tasks": [
+    "00a62992608d5c2d",
+    "0037c4092e3dea9b",
+    "134449348924975f",
+    "158fe77f2bfb4e17",
+    "086159bfb3bed3fa",
+    "0b950af3c7c5863e"
+  ]
+}
