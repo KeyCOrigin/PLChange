@@ -1,0 +1,204 @@
+{
+  "events": [
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          0
+        ]
+      },
+      "counterexample": [
+        "10",
+        1
+      ],
+      "mismatches": 2,
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            0,
+            1
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "01",
+            0
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 2,
+        "writes_left": 4
+      },
+      "outputs": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "sha256": "1cd12f40465feb5c12ca622e82cfea259fb1e348936e3b85866a4a73f97166ec",
+      "sites": [
+        0
+      ],
+      "status": "failed",
+      "turn": 1,
+      "version": 1
+    },
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          1
+        ]
+      },
+      "counterexample": [
+        "00",
+        0
+      ],
+      "mismatches": 2,
+      "observation": {
+        "last": "failed",
+        "paths": [
+          [
+            0,
+            1
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "01",
+            0
+          ],
+          [
+            "10",
+            1
+          ]
+        ],
+        "turns_left": 5,
+        "versions": [
+          [],
+          [
+            0
+          ]
+        ],
+        "width": 2,
+        "writes_left": 3
+      },
+      "outputs": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "sha256": "c61bcf70d101e392ae2aa5381212c50a97de633d6ebf8057021deceb607ec0ad",
+      "sites": [
+        1
+      ],
+      "status": "failed",
+      "turn": 2,
+      "version": 2
+    },
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          0,
+          1
+        ]
+      },
+      "mismatches": 0,
+      "observation": {
+        "last": "failed",
+        "paths": [
+          [
+            0,
+            1
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            true
+          ],
+          [
+            1,
+            false
+          ]
+        ],
+        "tests": [
+          [
+            "01",
+            0
+          ],
+          [
+            "10",
+            1
+          ],
+          [
+            "00",
+            0
+          ]
+        ],
+        "turns_left": 4,
+        "versions": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "width": 2,
+        "writes_left": 2
+      },
+      "outputs": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "sha256": "71bb1c6c29a30fa95b556d686806f943f4d49352cad2741f42e501f00d5dc9cb",
+      "sites": [
+        0,
+        1
+      ],
+      "status": "verified",
+      "turn": 3,
+      "version": 3
+    }
+  ],
+  "feedback": true,
+  "id": "0f3b07e8651513bf",
+  "policy": "first",
+  "probes": 0,
+  "seed": 0,
+  "status": "verified",
+  "writes": 3
+}
