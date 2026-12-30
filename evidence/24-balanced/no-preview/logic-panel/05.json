@@ -1,0 +1,247 @@
+{
+  "actions": [
+    {
+      "site": "r4n4",
+      "variant": "default"
+    }
+  ],
+  "base": 4,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r4n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "a4ca028e73323e0e1338123e921a96413af7f759bbca310a4bbbd4738529371f"
+    },
+    {
+      "actions": [
+        {
+          "site": "r4n4",
+          "variant": "default"
+        }
+      ],
+      "digest": "223fdb5f9ddab2b6cd60f5ef64263d881a31ef93e950c9dbca988c10a1c3454f"
+    }
+  ],
+  "choice": 1,
+  "eligible": [
+    0,
+    1
+  ],
+  "parent_sha256": "97a51293d774c8da8892d0f21ca670191f3626928f5f8b1941b06559e6e6b1d8",
+  "parents": [
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 224,
+        "logits": {
+          "No": 23.057125091552734,
+          "Yes": 23.14735984802246
+        },
+        "pick": "Yes",
+        "prompt": "818beb691ee15b6a441194b0988853bf7a29896883b1c8beb9b8899f4a8927dc"
+      },
+      "index": 0,
+      "margin": 0.09023475646972656,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: For H4_Kombi invert the polarities of S1, S2 and S3. Low on both S1 and S2, or low on S3, must turn it on.\nContacts at version 4: {\"r4n2\":[\"S1\",\"default\"],\"r4n3\":[\"S2\",\"negated\"],\"r4n4\":[\"S3\",\"negated\"]}\nLast counterexample: {\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":true,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r4n2\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 223,
+        "logits": {
+          "No": 23.033039093017578,
+          "Yes": 23.201374053955078
+        },
+        "pick": "Yes",
+        "prompt": "ec68c3ef3579f64bd0f1afbebd3e6efd7a860cc21788f3a4724d59e0b10a7b9f"
+      },
+      "index": 1,
+      "margin": 0.1683349609375,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: For H4_Kombi invert the polarities of S1, S2 and S3. Low on both S1 and S2, or low on S3, must turn it on.\nContacts at version 4: {\"r4n2\":[\"S1\",\"default\"],\"r4n3\":[\"S2\",\"negated\"],\"r4n4\":[\"S3\",\"negated\"]}\nLast counterexample: {\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":true,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r4n4\",\"variant\":\"default\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H4_Kombi": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 132,
+    "passed": false,
+    "states": 11,
+    "transitions": 176
+  },
+  "round": 5,
+  "sha256": "223fdb5f9ddab2b6cd60f5ef64263d881a31ef93e950c9dbca988c10a1c3454f"
+}

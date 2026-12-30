@@ -1,0 +1,173 @@
+{
+  "actions": [
+    {
+      "site": "r4n4",
+      "variant": "negated"
+    }
+  ],
+  "base": 1,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r4n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "ecb2379df567a915ccf8747f81c6d80c78506bcdb3bb6e105289066357c93a4e"
+    },
+    {
+      "actions": [
+        {
+          "site": "r4n4",
+          "variant": "negated"
+        }
+      ],
+      "digest": "bb5963ebdf12b86804874758ac2aa118cc98dbdf08fc5f5605126400314797fd"
+    }
+  ],
+  "choice": 1,
+  "eligible": [
+    0,
+    1
+  ],
+  "parent_sha256": "e3e5d6a025499095a4359a57f683d95d20b70b31db6ee970b75336275276f511",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 223,
+        "logits": {
+          "No": 23.03001594543457,
+          "Yes": 23.071426391601562
+        },
+        "pick": "Yes",
+        "prompt": "b0a93ed5205293f9bc612894517852bf96669340b796e1bc6052f2627b45435d"
+      },
+      "index": 0,
+      "margin": 0.04141044616699219,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: For H4_Kombi invert the polarities of S1, S2 and S3. Low on both S1 and S2, or low on S3, must turn it on.\nContacts at version 1: {\"r4n2\":[\"S1\",\"negated\"],\"r4n3\":[\"S2\",\"default\"],\"r4n4\":[\"S3\",\"default\"]}\nLast counterexample: {\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r4n3\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 223,
+        "logits": {
+          "No": 23.024776458740234,
+          "Yes": 23.066787719726562
+        },
+        "pick": "Yes",
+        "prompt": "a34c3db6c1823e1f44168a82ae980be1cd0e02e4483aa20cc361e6ab7ed693c9"
+      },
+      "index": 1,
+      "margin": 0.042011260986328125,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: For H4_Kombi invert the polarities of S1, S2 and S3. Low on both S1 and S2, or low on S3, must turn it on.\nContacts at version 1: {\"r4n2\":[\"S1\",\"negated\"],\"r4n3\":[\"S2\",\"default\"],\"r4n4\":[\"S3\",\"default\"]}\nLast counterexample: {\"delta\":{\"H4_Kombi\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r4n4\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H4_Kombi": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 44,
+    "passed": false,
+    "states": 11,
+    "transitions": 176
+  },
+  "round": 2,
+  "sha256": "bb5963ebdf12b86804874758ac2aa118cc98dbdf08fc5f5605126400314797fd"
+}

@@ -1,0 +1,163 @@
+{
+  "actions": [
+    {
+      "site": "r2n2",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "5eebe3bae82a30bd8feab47577e7d138f390f95f8b5c7411f95cc3f188eec53a"
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "e5c4c797f053d67ecb041e334a64fcee31d12cec065e75131dc72c620c472b6b"
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n4",
+          "variant": "negated"
+        }
+      ],
+      "digest": "b3812b3b950b93025c14cf6a17fe7539a9034e8ff9a0027086efa1bec957a440"
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0,
+    1,
+    2
+  ],
+  "parent_sha256": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 211,
+        "logits": {
+          "No": 23.153600692749023,
+          "Yes": 23.13779640197754
+        },
+        "pick": "No",
+        "prompt": "243cf7fcc31efb488fe1c51309d674869c434b7e86a6545fcdac8fded69c9c95"
+      },
+      "index": 0,
+      "margin": -0.015804290771484375,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold.\nContacts at version 0: {\"r2n2\":[\"S1_Ein\",\"default\"],\"r2n3\":[\"K2_Motor\",\"default\"],\"r2n4\":[\"S0_Aus\",\"default\"]}\nLast counterexample: {\"delta\":{\"K2_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r2n2\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 211,
+        "logits": {
+          "No": 23.17173194885254,
+          "Yes": 23.09164047241211
+        },
+        "pick": "No",
+        "prompt": "a5a259cbf639ced0ace5d4e6fdc41fd1808c9ce4203b4c376a5b4f9409125c96"
+      },
+      "index": 1,
+      "margin": -0.08009147644042969,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold.\nContacts at version 0: {\"r2n2\":[\"S1_Ein\",\"default\"],\"r2n3\":[\"K2_Motor\",\"default\"],\"r2n4\":[\"S0_Aus\",\"default\"]}\nLast counterexample: {\"delta\":{\"K2_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r2n3\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 211,
+        "logits": {
+          "No": 23.19851303100586,
+          "Yes": 23.082660675048828
+        },
+        "pick": "No",
+        "prompt": "73feb9d4006d3460aeace25513242823f4b05beafaf0b9dbfc8b04731b074f2e"
+      },
+      "index": 2,
+      "margin": -0.11585235595703125,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Offline latch 2 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Start wins, otherwise hold.\nContacts at version 0: {\"r2n2\":[\"S1_Ein\",\"default\"],\"r2n3\":[\"K2_Motor\",\"default\"],\"r2n4\":[\"S0_Aus\",\"default\"]}\nLast counterexample: {\"delta\":{\"K2_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r2n4\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K2_Motor": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        },
+        {
+          "S0_Aus": false,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 6,
+    "passed": false,
+    "states": 6,
+    "transitions": 24
+  },
+  "round": 1,
+  "sha256": "5eebe3bae82a30bd8feab47577e7d138f390f95f8b5c7411f95cc3f188eec53a"
+}

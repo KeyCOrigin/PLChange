@@ -19,10 +19,12 @@ VARIANTS = {
 }
 
 
-def condition(root, label, cfg, model=None, replay=True, collector=None):
+def condition(root, label, cfg, model=None, replay=True, collector=None, balance=False):
     folder = root / label
     kind, grouped, preview = VARIANTS[label]
     options = dict(settings(cfg, kind), mode="refit", grouped=grouped, preview=preview)
+    if balance:
+        options["balance"] = True
     if not replay:
         folder.mkdir(parents=True, exist_ok=False)
     elif not equal(read(folder/"hashes.json"), checksums(folder)):
@@ -47,14 +49,15 @@ def condition(root, label, cfg, model=None, replay=True, collector=None):
             raise ValueError("Regression diverged")
         if collector is not None:
             for i, graph in enumerate(graphs):
-                collector[f"refit/{label}/{task}/{i:02d}"] = (project.group, graph)
+                prefix = "balanced" if balance else "refit"
+                collector[f"{prefix}/{label}/{task}/{i:02d}"] = (project.group, graph)
     validate_file(folder / "summary.json", summary, replay)
     if not replay:
         write(folder / "hashes.json", checksums(folder))
     return summary
 
 
-def check(root=RESULTS, model_path=None, collector=None):
+def check(root=RESULTS, model_path=None, collector=None, balance=False):
     cfg = intake()
     result = {}
     if model_path:
@@ -63,15 +66,17 @@ def check(root=RESULTS, model_path=None, collector=None):
             raise ValueError("Model mismatch")
     for label in VARIANTS:
         if model_path:
-            condition(root, label, cfg, model, False)
-        result[label] = condition(root, label, cfg, collector=collector)
+            condition(root, label, cfg, model, False, balance=balance)
+        result[label] = condition(root, label, cfg, collector=collector, balance=balance)
     return result
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", type=Path)
-    parser.add_argument("--root", type=Path, default=RESULTS)
+    parser.add_argument("--root", type=Path)
+    parser.add_argument("--balance", action="store_true")
     args = parser.parse_args()
-    for name, data in check(args.root, args.model).items():
+    default = ROOT / "evidence/24-balanced" if args.balance else RESULTS
+    for name, data in check(args.root or default, args.model, balance=args.balance).items():
         print(name, {k: (v["status"], v["edits"]) for k, v in data.items()})

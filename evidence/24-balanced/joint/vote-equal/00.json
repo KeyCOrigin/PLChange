@@ -1,0 +1,27 @@
+{
+  "regressions": [],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H1_Licht": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 40,
+    "passed": false,
+    "states": 5,
+    "transitions": 40
+  },
+  "round": 0,
+  "sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c"
+}

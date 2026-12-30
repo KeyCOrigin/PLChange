@@ -1,5 +1,5 @@
 """After the blind run: group related edits, preview known inputs, rank surviving proposals."""
-from collections import defaultdict
+from collections import Counter, defaultdict
 from copy import deepcopy
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -59,7 +59,7 @@ def score(project, graph, tests):
     return [passes_example(project.name, graph, x) for x in tests]
 
 
-def prepare(project, graphs, seen, examples, grouped, lookahead):
+def prepare(project, graphs, seen, examples, grouped, lookahead, uses=None):
     """Only local simulations on displayed examples. No exhaustive acceptance labels here."""
     extra = neighbors(examples)
     past = [dict(known=score(project, g, examples), local=score(project, g, extra)) for g in graphs]
@@ -67,7 +67,11 @@ def prepare(project, graphs, seen, examples, grouped, lookahead):
     def order(row):
         return (sum(row["known"]), sum(row["local"]))
 
-    for index in sorted(range(len(graphs)), key=lambda i: order(past[i]), reverse=True):
+    if uses is not None:
+        for i, scores in enumerate(past):
+            scores["prior_children"] = uses[i]
+    for index in sorted(range(len(graphs)),
+                        key=lambda i: (order(past[i]), -past[i].get("prior_children", 0)), reverse=True):
         parent = graphs[index]
         candidates, bodies = [], []
         for edits in edit_sets(project, parent, grouped):
@@ -141,7 +145,8 @@ def refit(project, options, model, recorded, checkpoint):
             if i == options["budget"]:
                 status = "budget"
                 break
-            plan, bodies = prepare(project, graphs, seen, examples, options["grouped"], options["preview"])
+            uses = Counter(r["base"] for r in rows[1:]) if options.get("balance") else None
+            plan, bodies = prepare(project, graphs, seen, examples, options["grouped"], options["preview"], uses)
             if not plan:
                 status = "exhausted"
                 break

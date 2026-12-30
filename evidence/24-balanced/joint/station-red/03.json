@@ -1,0 +1,113 @@
+{
+  "actions": [
+    {
+      "site": "r2n2",
+      "variant": "negated"
+    }
+  ],
+  "base": 1,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "9e99ca01f74daf3a070644c146fbdbbfbb6b081f3469a83feb92c1fb75ab6ea6",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0
+  ],
+  "parent_sha256": "78128f53a1817be0083be84a384c3d8fb7158beb1e2b8c2f3a4c1e00f6c0f796",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false
+      ],
+      "prior_children": 2
+    },
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false
+      ],
+      "prior_children": 0
+    },
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        false
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": true,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 3,
+    "transitions": 24
+  },
+  "round": 3,
+  "sha256": "9e99ca01f74daf3a070644c146fbdbbfbb6b081f3469a83feb92c1fb75ab6ea6"
+}

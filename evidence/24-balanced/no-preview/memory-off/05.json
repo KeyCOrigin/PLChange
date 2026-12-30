@@ -1,0 +1,124 @@
+{
+  "actions": [
+    {
+      "site": "r1n5",
+      "variant": "negated"
+    }
+  ],
+  "base": 2,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r1n5",
+          "variant": "negated"
+        }
+      ],
+      "digest": "45a05acbacd86bd7e4366cbdd0b4020c603b1ecdc828e65802f635b9b5820859"
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0
+  ],
+  "parent_sha256": "1dfeec535d1f7dd2bf19367729d288162264c8243097eb702aca08a0eb44370b",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true
+      ],
+      "prior_children": 3
+    },
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true
+      ],
+      "prior_children": 0
+    },
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false
+      ],
+      "prior_children": 0
+    },
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K1_Motor": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 6,
+    "passed": false,
+    "states": 6,
+    "transitions": 24
+  },
+  "round": 5,
+  "sha256": "45a05acbacd86bd7e4366cbdd0b4020c603b1ecdc828e65802f635b9b5820859"
+}

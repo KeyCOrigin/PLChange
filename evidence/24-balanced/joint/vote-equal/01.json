@@ -1,0 +1,226 @@
+{
+  "actions": [
+    {
+      "site": "r1n3",
+      "variant": "default"
+    },
+    {
+      "site": "r1n5",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r1n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "514c330f2450f6716601d904e9de4476c8726c1cf2c205992e160c66d13361b7",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n3",
+          "variant": "default"
+        }
+      ],
+      "digest": "41da378ed36216aa3a9b9a29bd48e65ecef51bbd4d5973a2c382ed2403285c2e",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n4",
+          "variant": "default"
+        }
+      ],
+      "digest": "bac8c9064cf4823854777e7cbe58671c0f17a142fe09491ad9be63184c019f75",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n5",
+          "variant": "negated"
+        }
+      ],
+      "digest": "19d05132033d19f996c38f8b5fbfed71c9a2d6b77acca7945e45b74db67c2506",
+      "known": [
+        true
+      ],
+      "local": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n2",
+          "variant": "negated"
+        },
+        {
+          "site": "r1n4",
+          "variant": "default"
+        }
+      ],
+      "digest": "8957f20e9dc9749cda55a907d8ab0878b1a206fa0a8107c6f17d678e467f44c7",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n3",
+          "variant": "default"
+        },
+        {
+          "site": "r1n5",
+          "variant": "negated"
+        }
+      ],
+      "digest": "1333a52b6a65eb2ac416677108462bd16247722a33e7ed6f4e8e6758b75b667f",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "choice": 5,
+  "eligible": [
+    4,
+    5
+  ],
+  "parent_sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 222,
+        "logits": {
+          "No": 22.877790451049805,
+          "Yes": 23.11436653137207
+        },
+        "pick": "Yes",
+        "prompt": "f378dc318690404afd00a7444b0ec3776f4bd85b5f5c1c0911f3a3f6377f0b2d"
+      },
+      "index": 4,
+      "margin": 0.23657608032226562,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the two-way lamp H1_Licht to agreement, on when S1 and S2 have equal values.\nContacts at version 0: {\"r1n2\":[\"S1\",\"default\"],\"r1n3\":[\"S2\",\"negated\"],\"r1n4\":[\"S1\",\"negated\"],\"r1n5\":[\"S2\",\"default\"]}\nLast counterexample: {\"delta\":{\"H1_Licht\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r1n2\",\"variant\":\"negated\"},{\"site\":\"r1n4\",\"variant\":\"default\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 222,
+        "logits": {
+          "No": 22.87295150756836,
+          "Yes": 23.14997673034668
+        },
+        "pick": "Yes",
+        "prompt": "2a594c4a57bbbe8fc2febbbacea38015db32d4e17ef70133c9d9613cf5c3faf0"
+      },
+      "index": 5,
+      "margin": 0.2770252227783203,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the two-way lamp H1_Licht to agreement, on when S1 and S2 have equal values.\nContacts at version 0: {\"r1n2\":[\"S1\",\"default\"],\"r1n3\":[\"S2\",\"negated\"],\"r1n4\":[\"S1\",\"negated\"],\"r1n5\":[\"S2\",\"default\"]}\nLast counterexample: {\"delta\":{\"H1_Licht\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r1n3\",\"variant\":\"default\"},{\"site\":\"r1n5\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 4,
+    "transitions": 32
+  },
+  "round": 1,
+  "sha256": "1333a52b6a65eb2ac416677108462bd16247722a33e7ed6f4e8e6758b75b667f"
+}

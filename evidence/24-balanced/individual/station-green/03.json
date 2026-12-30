@@ -1,0 +1,208 @@
+{
+  "actions": [
+    {
+      "bind": "fail_flag",
+      "site": "r1n1"
+    }
+  ],
+  "base": 2,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "bind": "fail_flag",
+          "site": "r1n1"
+        }
+      ],
+      "digest": "03eb120e4be0c7f20eca2586306eb50bd934c27a4e8b57d72cd2855890bb3ca4",
+      "known": [
+        true,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "pass_flag",
+          "site": "r1n1"
+        }
+      ],
+      "digest": "1bb067ae52b127fdea14d95a52b18387365b74c73b7a5ed8c17065f07199cbc5",
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "fd122adb0541a521911db9c060cb97859a0b6c358fad9c9b9e492b72d6b2a503",
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "fail_flag",
+          "site": "r1n2"
+        }
+      ],
+      "digest": "f2c3056af40670e80b665b45a69745c94e86d679895c073d73fa85323e44f126",
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "pass_flag",
+          "site": "r1n2"
+        }
+      ],
+      "digest": "6285f7c5d4c598387be41e1e725aeb7b132e7c68c395d0cc68304a4403b3c5fc",
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        true
+      ]
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0
+  ],
+  "parent_sha256": "47b0c8768df1abc3bfdff1acd8d5e8d1457cd8db2d3db3b80ad595099aa2c3c6",
+  "parents": [
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": false,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": true,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": true,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 3,
+    "transitions": 24
+  },
+  "round": 3,
+  "sha256": "03eb120e4be0c7f20eca2586306eb50bd934c27a4e8b57d72cd2855890bb3ca4"
+}

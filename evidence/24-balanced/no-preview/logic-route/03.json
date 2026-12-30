@@ -1,0 +1,489 @@
+{
+  "actions": [
+    {
+      "site": "r2n2",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "df041f2ee5d5b101f3202ac1088de9c0d518942bf3218b56737f8ca02f5e366d"
+    },
+    {
+      "actions": [
+        {
+          "bind": "S1",
+          "site": "r2n2"
+        }
+      ],
+      "digest": "cded59b806a5d1ecec68129812f89b721a037b250b305b057149b96089fc4836"
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "f067b7a86fdcbe866374c8ed43460795c570da26dae254fb2e84816d72afe461"
+    },
+    {
+      "actions": [
+        {
+          "bind": "S1",
+          "site": "r2n3"
+        }
+      ],
+      "digest": "84621231a5d8f24d52c4eb8419886587d2014d2899d650afab1db37fc1d77973"
+    },
+    {
+      "actions": [
+        {
+          "bind": "S2",
+          "site": "r2n3"
+        }
+      ],
+      "digest": "9385658ccf2c90c09fc30bc34792cba1e89856f5082c1d4a23a98f9cf2fd0033"
+    },
+    {
+      "actions": [
+        {
+          "bind": "S3",
+          "site": "r2n3"
+        }
+      ],
+      "digest": "e2c18ba5c4d6b0b1438452890d9ddc5bbbc55905d572ea5221de02c2f1af8c52"
+    },
+    {
+      "actions": [
+        {
+          "bind": "S1",
+          "site": "r2n2"
+        },
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "89ae0c79982e3ecd074528b60d8545916013135692da7bc543e6ccd9637cad1a"
+    },
+    {
+      "actions": [
+        {
+          "bind": "S2",
+          "site": "r2n2"
+        },
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "6a73999ad0cbb1a76cdd40105a73c1cfd184420f9175682ced5270046df1afb2"
+    },
+    {
+      "actions": [
+        {
+          "bind": "S4",
+          "site": "r2n2"
+        },
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "722769c0ae9b4c1c0bc4a95fef3a88c6a12a61cf021795edf5bdb75519fb36d0"
+    },
+    {
+      "actions": [
+        {
+          "bind": "S1",
+          "site": "r2n3"
+        },
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "b6dc495661f1137be7e67551cb79389135ebb7a1dd0ac8bece54409a27d0c819"
+    },
+    {
+      "actions": [
+        {
+          "bind": "S2",
+          "site": "r2n3"
+        },
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "0a7b94cb4706c7dd579778daa91a3e6a7ad6f3de286f97241f5bdff104fc8aaf"
+    },
+    {
+      "actions": [
+        {
+          "bind": "S3",
+          "site": "r2n3"
+        },
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "b502cf9bc91ab3e6adc2e369cdb2dd405ee0188d78bb9d6f375a88288522b446"
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "parent_sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "prior_children": 2
+    },
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "prior_children": 0
+    },
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 198,
+        "logits": {
+          "No": 22.78573226928711,
+          "Yes": 23.01250457763672
+        },
+        "pick": "Yes",
+        "prompt": "bbb5c9924358921ea535ce389fb015f7bd6c1c8302a831446a51c4a1fde04a83"
+      },
+      "index": 0,
+      "margin": 0.22677230834960938,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r2n2\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 198,
+        "logits": {
+          "No": 22.715042114257812,
+          "Yes": 22.81915855407715
+        },
+        "pick": "Yes",
+        "prompt": "715c3f6b3b86c774741f23bc5de6ef60618e7601f6120141b3e1239740999167"
+      },
+      "index": 1,
+      "margin": 0.10411643981933594,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S1\",\"site\":\"r2n2\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 198,
+        "logits": {
+          "No": 22.807886123657227,
+          "Yes": 22.962650299072266
+        },
+        "pick": "Yes",
+        "prompt": "fdfd660bda349326749feb9cd168bce1d19509c108bac9f87ad500169fa0722d"
+      },
+      "index": 2,
+      "margin": 0.15476417541503906,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r2n3\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 198,
+        "logits": {
+          "No": 22.713781356811523,
+          "Yes": 22.773923873901367
+        },
+        "pick": "Yes",
+        "prompt": "41e70abe5cfa0ac36424311dc59edb29b0f6a6e18757d187618b33de807365f0"
+      },
+      "index": 3,
+      "margin": 0.06014251708984375,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S1\",\"site\":\"r2n3\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 198,
+        "logits": {
+          "No": 22.67023277282715,
+          "Yes": 22.893600463867188
+        },
+        "pick": "Yes",
+        "prompt": "76821e93dce31273900377718e94b96e154edaca74eb70be6049f91b1ec8304d"
+      },
+      "index": 4,
+      "margin": 0.22336769104003906,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S2\",\"site\":\"r2n3\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 198,
+        "logits": {
+          "No": 22.703834533691406,
+          "Yes": 22.844268798828125
+        },
+        "pick": "Yes",
+        "prompt": "46e92ed94d0339c47074a6a9a85e462bb279133f1ccbb321c59cb079651749cb"
+      },
+      "index": 5,
+      "margin": 0.14043426513671875,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S3\",\"site\":\"r2n3\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 210,
+        "logits": {
+          "No": 22.81412124633789,
+          "Yes": 22.950239181518555
+        },
+        "pick": "Yes",
+        "prompt": "4dbde24f2ceb3ab8f4fcf22acef4c25a634b22efaa9b6288d072967f27dcfd05"
+      },
+      "index": 6,
+      "margin": 0.13611793518066406,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S1\",\"site\":\"r2n2\"},{\"site\":\"r2n2\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 210,
+        "logits": {
+          "No": 22.792404174804688,
+          "Yes": 23.01812171936035
+        },
+        "pick": "Yes",
+        "prompt": "14aed3ef7acdebce71bf46e8d0dcbccf5f2dc64dfcfc3c641487a6354c715cb6"
+      },
+      "index": 7,
+      "margin": 0.22571754455566406,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S2\",\"site\":\"r2n2\"},{\"site\":\"r2n2\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 210,
+        "logits": {
+          "No": 22.81570053100586,
+          "Yes": 23.025352478027344
+        },
+        "pick": "Yes",
+        "prompt": "1497c05b997bfe6a6d6f5dd085bf5ca715eece3a90b3d2494eeba195eba40b75"
+      },
+      "index": 8,
+      "margin": 0.20965194702148438,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S4\",\"site\":\"r2n2\"},{\"site\":\"r2n2\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 210,
+        "logits": {
+          "No": 22.81414794921875,
+          "Yes": 22.917722702026367
+        },
+        "pick": "Yes",
+        "prompt": "fb9fb880ae454c49645682043acd59a4d9db7298b9728337b9a75ba1c8bae132"
+      },
+      "index": 9,
+      "margin": 0.10357475280761719,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S1\",\"site\":\"r2n3\"},{\"site\":\"r2n3\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 210,
+        "logits": {
+          "No": 22.793943405151367,
+          "Yes": 22.986478805541992
+        },
+        "pick": "Yes",
+        "prompt": "1d7d79b332608e07aa5453342a8cf359711b8207bc4a6d6b537cc12795e8f4dc"
+      },
+      "index": 10,
+      "margin": 0.192535400390625,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S2\",\"site\":\"r2n3\"},{\"site\":\"r2n3\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 210,
+        "logits": {
+          "No": 22.80691146850586,
+          "Yes": 22.956796646118164
+        },
+        "pick": "Yes",
+        "prompt": "5c229211f9d3f13f93919b375812582ac55e0c5e0507d171032a2c2a2bed5dd1"
+      },
+      "index": 11,
+      "margin": 0.1498851776123047,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Change the second branch of H2_Oder from S4 to active-low S2. Keep the parallel S3 branch active-high.\nContacts at version 0: {\"r2n2\":[\"S3\",\"default\"],\"r2n3\":[\"S4\",\"default\"]}\nLast counterexample: {\"delta\":{\"H2_Oder\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S1\":false,\"S2\":false,\"S3\":false,\"S4\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"S3\",\"site\":\"r2n3\"},{\"site\":\"r2n3\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Oder": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 88,
+    "passed": false,
+    "states": 11,
+    "transitions": 176
+  },
+  "round": 3,
+  "sha256": "df041f2ee5d5b101f3202ac1088de9c0d518942bf3218b56737f8ca02f5e366d"
+}

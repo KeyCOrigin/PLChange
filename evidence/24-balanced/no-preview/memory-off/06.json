@@ -1,0 +1,141 @@
+{
+  "actions": [
+    {
+      "site": "r1n2",
+      "variant": "negated"
+    }
+  ],
+  "base": 5,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r1n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "75775e3cced6bff12939721cda43134005a7e4a3df7a258d76b96f480cad5cfe"
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0
+  ],
+  "parent_sha256": "45a05acbacd86bd7e4366cbdd0b4020c603b1ecdc828e65802f635b9b5820859",
+  "parents": [
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        true,
+        false
+      ],
+      "prior_children": 3
+    },
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        false,
+        true
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        false,
+        false
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        false,
+        false
+      ],
+      "local": [
+        true,
+        true
+      ],
+      "prior_children": 0
+    },
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        false,
+        false
+      ],
+      "prior_children": 0
+    },
+    {
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K1_Motor": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 4,
+    "passed": false,
+    "states": 6,
+    "transitions": 24
+  },
+  "round": 6,
+  "sha256": "75775e3cced6bff12939721cda43134005a7e4a3df7a258d76b96f480cad5cfe"
+}

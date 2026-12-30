@@ -1,0 +1,637 @@
+{
+  "actions": [
+    {
+      "bind": "remote_open",
+      "site": "r3n1"
+    },
+    {
+      "site": "r3n1",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "afc680f5fd28c8d8f351cf99c631ca5745a7b17b44cc3569b665676d4c933828"
+    },
+    {
+      "actions": [
+        {
+          "bind": "bottom_limit",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "7d06ea9bed3b073c93449f1ea2dedc3a8790d0ee8d63a70dd55408faa3e44d60"
+    },
+    {
+      "actions": [
+        {
+          "bind": "close_pb",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "1668d8e53ada3fa3392a7d1140aa4708ff72dc1abc49738ed9a2ecf3a5233a04"
+    },
+    {
+      "actions": [
+        {
+          "bind": "motor_down",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "a91f0593c29e2d11d37e6b0d467e9ae0d85c19c9342fc403cc832090ef39ae2b"
+    },
+    {
+      "actions": [
+        {
+          "bind": "motor_up",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "bd2540affc36206681c57dd0e16d164cafa35ca6f2ccb3d7783bcbde07e1c4a6"
+    },
+    {
+      "actions": [
+        {
+          "bind": "open_pb",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "5f7706c71bb0a422198f9d7f4772fee534f14a8312e31b93bcbd08c739ed5036"
+    },
+    {
+      "actions": [
+        {
+          "bind": "ready",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "53d53742f948da2121f3df665f94751a1dc20eaf299de5defdd83ac99ed771a0"
+    },
+    {
+      "actions": [
+        {
+          "bind": "remote_open",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "b9a55d75ba8daa11a28d1438d3aae81199ed440b41c064eaf065fa673dfdfb85"
+    },
+    {
+      "actions": [
+        {
+          "bind": "stob_pb",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "033a268a1ec64a6735765de5a3429eab64a74e99988e25080390cfd62c814349"
+    },
+    {
+      "actions": [
+        {
+          "bind": "bottom_limit",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "2c7709ea3645f284ddb5f4605765669ff886173f89ad7e44a3189fb31b5a2a88"
+    },
+    {
+      "actions": [
+        {
+          "bind": "close_pb",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "b2ee20150b9b5d6fe63feb82f8e1b0a87718bbe8b030dc705c770e1acd8cf6f4"
+    },
+    {
+      "actions": [
+        {
+          "bind": "motor_down",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "11aa337f540763b4bc616319dfe0220edd71ebbe9b0d3bcc19e62b6784048f7b"
+    },
+    {
+      "actions": [
+        {
+          "bind": "motor_up",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "19e06c8afdb0447ab1f52d7c2f8da088dcd1c0101a669354502b9a5751a814c3"
+    },
+    {
+      "actions": [
+        {
+          "bind": "open_pb",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "30368e162dcf9470eeaa3e1d24879aec928e76417a408458365ecf0841c2755d"
+    },
+    {
+      "actions": [
+        {
+          "bind": "ready",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "537ea4d3c3989bbbc395ac83d8f1cf0f01055028a816b0fef61700bc14e7ab1d"
+    },
+    {
+      "actions": [
+        {
+          "bind": "remote_open",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "8c2a88fa9b7fa9700b88238729ed092acc8e3cf8ef996d2dc4e42e1d9ccb3965"
+    },
+    {
+      "actions": [
+        {
+          "bind": "stob_pb",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "93f97e85d7937d4045b5fa36b0a32e13599ca243e64eae48ced316c52f81d655"
+    }
+  ],
+  "choice": 15,
+  "eligible": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "parent_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "bottom_limit": true,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": true,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": true,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": true,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": true,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 193,
+        "logits": {
+          "No": 23.166902542114258,
+          "Yes": 23.014081954956055
+        },
+        "pick": "No",
+        "prompt": "4439bb34be9fa092a6e0a99756524726ec525ed815312e3218ccf67262d5ace7"
+      },
+      "index": 0,
+      "margin": -0.15282058715820312,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r3n1\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 193,
+        "logits": {
+          "No": 23.053674697875977,
+          "Yes": 22.813560485839844
+        },
+        "pick": "No",
+        "prompt": "99fa84bef07a07d4701622699e4b91063c8320ca5fa946f74d04d5e197bff50c"
+      },
+      "index": 1,
+      "margin": -0.2401142120361328,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"bottom_limit\",\"site\":\"r3n1\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 193,
+        "logits": {
+          "No": 22.99410629272461,
+          "Yes": 22.810619354248047
+        },
+        "pick": "No",
+        "prompt": "80b1bb94017abef5931004d7390e138be4e61f471dafa841a492d23b94e7a303"
+      },
+      "index": 2,
+      "margin": -0.1834869384765625,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"close_pb\",\"site\":\"r3n1\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 193,
+        "logits": {
+          "No": 23.025609970092773,
+          "Yes": 22.71390724182129
+        },
+        "pick": "No",
+        "prompt": "e9e8c8bd8094fd339699d9b0667163edcd764a1808ed9bc5ab0850b0cfb31cb3"
+      },
+      "index": 3,
+      "margin": -0.3117027282714844,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"motor_down\",\"site\":\"r3n1\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 193,
+        "logits": {
+          "No": 23.001750946044922,
+          "Yes": 22.72076416015625
+        },
+        "pick": "No",
+        "prompt": "3adee736910f1a4a4bf36cdb7bd0424b218863f087f0445636811fd845f4cd91"
+      },
+      "index": 4,
+      "margin": -0.2809867858886719,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"motor_up\",\"site\":\"r3n1\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 193,
+        "logits": {
+          "No": 23.05111312866211,
+          "Yes": 22.87173080444336
+        },
+        "pick": "No",
+        "prompt": "dbaf53aa9f32ec032cb62b95258e9ed3b403ed66527eef7a3df60041685bbc47"
+      },
+      "index": 5,
+      "margin": -0.17938232421875,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"open_pb\",\"site\":\"r3n1\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 192,
+        "logits": {
+          "No": 22.995805740356445,
+          "Yes": 22.78976058959961
+        },
+        "pick": "No",
+        "prompt": "77a9bc74bc1a58ef884be950084a7393188f380b5334158283e9cb3520e845d4"
+      },
+      "index": 6,
+      "margin": -0.20604515075683594,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"ready\",\"site\":\"r3n1\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 193,
+        "logits": {
+          "No": 22.974172592163086,
+          "Yes": 23.052066802978516
+        },
+        "pick": "Yes",
+        "prompt": "1be3556b1dc392e0e44025e666f0d8134ac83cd28c7660a9e6db8900d1be7c3d"
+      },
+      "index": 7,
+      "margin": 0.07789421081542969,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"remote_open\",\"site\":\"r3n1\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 194,
+        "logits": {
+          "No": 23.119247436523438,
+          "Yes": 22.862531661987305
+        },
+        "pick": "No",
+        "prompt": "913b94008b23558f0c25b7471f5cfd6c18d624d67d09efe2fea4705bbc4d8849"
+      },
+      "index": 8,
+      "margin": -0.2567157745361328,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"stob_pb\",\"site\":\"r3n1\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 205,
+        "logits": {
+          "No": 22.998193740844727,
+          "Yes": 23.01187515258789
+        },
+        "pick": "Yes",
+        "prompt": "670fe9cbe40ee8ea9840ab0d0ceb92bf4392c18b1b17fb01bf23eb3979adbcb7"
+      },
+      "index": 9,
+      "margin": 0.013681411743164062,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"bottom_limit\",\"site\":\"r3n1\"},{\"site\":\"r3n1\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 205,
+        "logits": {
+          "No": 22.959545135498047,
+          "Yes": 23.00605010986328
+        },
+        "pick": "Yes",
+        "prompt": "de4f282abf8df19c0437242101f80722722a744b727a42ff25dfd358549b234d"
+      },
+      "index": 10,
+      "margin": 0.046504974365234375,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"close_pb\",\"site\":\"r3n1\"},{\"site\":\"r3n1\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 205,
+        "logits": {
+          "No": 23.017330169677734,
+          "Yes": 22.93763542175293
+        },
+        "pick": "No",
+        "prompt": "6cb2cbc14e3242db6d1f212a1adf0626acf03ec33a279c72b02ecc92fe3195a5"
+      },
+      "index": 11,
+      "margin": -0.07969474792480469,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"motor_down\",\"site\":\"r3n1\"},{\"site\":\"r3n1\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 205,
+        "logits": {
+          "No": 23.003501892089844,
+          "Yes": 22.941259384155273
+        },
+        "pick": "No",
+        "prompt": "a244815f6f9b2f675e7eb248f68e184259f01bf2a85a81d2d7480eebd9499e12"
+      },
+      "index": 12,
+      "margin": -0.06224250793457031,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"motor_up\",\"site\":\"r3n1\"},{\"site\":\"r3n1\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 205,
+        "logits": {
+          "No": 23.018573760986328,
+          "Yes": 23.044443130493164
+        },
+        "pick": "Yes",
+        "prompt": "35624b6f512fc5f1ffe18e4b4f69f1aab681a83beb6d322e35989c827a9d4972"
+      },
+      "index": 13,
+      "margin": 0.025869369506835938,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"open_pb\",\"site\":\"r3n1\"},{\"site\":\"r3n1\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 204,
+        "logits": {
+          "No": 23.004840850830078,
+          "Yes": 22.985374450683594
+        },
+        "pick": "No",
+        "prompt": "bf957d8eed549d3223a5a8b21f8c49a5808206152b5b5c92b808d579e45994f8"
+      },
+      "index": 14,
+      "margin": -0.019466400146484375,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"ready\",\"site\":\"r3n1\"},{\"site\":\"r3n1\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 205,
+        "logits": {
+          "No": 22.985849380493164,
+          "Yes": 23.13507080078125
+        },
+        "pick": "Yes",
+        "prompt": "2b61f4dba01b3da88ed63c87b45038fc2ad5f383dae98b43d62136344cd6270a"
+      },
+      "index": 15,
+      "margin": 0.14922142028808594,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"remote_open\",\"site\":\"r3n1\"},{\"site\":\"r3n1\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 206,
+        "logits": {
+          "No": 23.068260192871094,
+          "Yes": 23.01968002319336
+        },
+        "pick": "No",
+        "prompt": "37d0b9bb92c86f75747e5233864f987a9dcb358db11102d04f604157ee03b6b7"
+      },
+      "index": 16,
+      "margin": -0.048580169677734375,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Display the active-low remote_open signal on open_lamp instead of top_limit. Leave every other coil unchanged.\nContacts at version 0: {\"r3n1\":[\"top_limit\",\"default\"]}\nLast counterexample: {\"delta\":{\"open_lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"bottom_limit\":false,\"close_pb\":false,\"open_pb\":false,\"remote_open\":false,\"stob_pb\":false,\"top_limit\":false}],\"retain\":{}}\nProposed edits: [{\"bind\":\"stob_pb\",\"site\":\"r3n1\"},{\"site\":\"r3n1\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 20,
+    "transitions": 1280
+  },
+  "round": 1,
+  "sha256": "8c2a88fa9b7fa9700b88238729ed092acc8e3cf8ef996d2dc4e42e1d9ccb3965"
+}

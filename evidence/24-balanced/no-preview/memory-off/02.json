@@ -1,0 +1,141 @@
+{
+  "actions": [
+    {
+      "site": "r1n3",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r1n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "1dfeec535d1f7dd2bf19367729d288162264c8243097eb702aca08a0eb44370b"
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n5",
+          "variant": "negated"
+        }
+      ],
+      "digest": "ddffa88a45435e1c1b987d15d4418b49395e8a8724443e2029013a57101859f8"
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0,
+    1
+  ],
+  "parent_sha256": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 211,
+        "logits": {
+          "No": 23.148347854614258,
+          "Yes": 23.112825393676758
+        },
+        "pick": "No",
+        "prompt": "7020f548698322c4bb2b026da1ae164776effa5a56291d33b3f6c1c48f8c3905"
+      },
+      "index": 0,
+      "margin": -0.0355224609375,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Offline latch 1 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Clear wins, otherwise hold.\nContacts at version 0: {\"r1n2\":[\"S1_Ein\",\"default\"],\"r1n3\":[\"K1_Motor\",\"default\"],\"r1n5\":[\"S0_Aus\",\"default\"]}\nLast counterexample: {\"delta\":{\"K1_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r1n3\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 211,
+        "logits": {
+          "No": 23.164306640625,
+          "Yes": 23.113893508911133
+        },
+        "pick": "No",
+        "prompt": "b7cd6947cd70f23f900964257f4fa77ad14414412845816fb2b74c78ea0a009c"
+      },
+      "index": 1,
+      "margin": -0.05041313171386719,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: Offline latch 1 only. Start S1_Ein is active-low. Clear when S0_Aus is high. Clear wins, otherwise hold.\nContacts at version 0: {\"r1n2\":[\"S1_Ein\",\"default\"],\"r1n3\":[\"K1_Motor\",\"default\"],\"r1n5\":[\"S0_Aus\",\"default\"]}\nLast counterexample: {\"delta\":{\"K1_Motor\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"S0_Aus\":false,\"S1_Ein\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r1n5\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K1_Motor": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 18,
+    "passed": false,
+    "states": 6,
+    "transitions": 24
+  },
+  "round": 2,
+  "sha256": "1dfeec535d1f7dd2bf19367729d288162264c8243097eb702aca08a0eb44370b"
+}

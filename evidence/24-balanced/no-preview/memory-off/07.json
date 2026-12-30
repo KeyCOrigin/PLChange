@@ -1,0 +1,138 @@
+{
+  "actions": [
+    {
+      "site": "r1n3",
+      "variant": "default"
+    }
+  ],
+  "base": 6,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r1n3",
+          "variant": "default"
+        }
+      ],
+      "digest": "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57"
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0
+  ],
+  "parent_sha256": "75775e3cced6bff12939721cda43134005a7e4a3df7a258d76b96f480cad5cfe",
+  "parents": [
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        true,
+        false
+      ],
+      "prior_children": 3
+    },
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        false,
+        true
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        false,
+        false
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        false,
+        false
+      ],
+      "local": [
+        true,
+        true
+      ],
+      "prior_children": 0
+    },
+    {
+      "known": [
+        false,
+        true
+      ],
+      "local": [
+        false,
+        false
+      ],
+      "prior_children": 0
+    },
+    {
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        true,
+        false
+      ],
+      "local": [
+        true,
+        true
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true,
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 4,
+    "transitions": 16
+  },
+  "round": 7,
+  "sha256": "2872ec6a11b347b457647139049f20d3a790f0039ffeab90f946a474549f5c57"
+}

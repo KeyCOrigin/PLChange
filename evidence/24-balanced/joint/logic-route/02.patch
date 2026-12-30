@@ -1,0 +1,349 @@
+--- a/pous/programs/main.ld
++++ b/pous/programs/main.ld
+@@ -1056,12 +1056,157 @@
+                 }
+               }
+             ],
++            "variant": "negated",
++            "inputHandles": [
++              {
++                "glbPosition": {
++                  "x": 27,
++                  "y": 47
++                },
++                "relPosition": {
++                  "x": 0,
++                  "y": 7
++                },
++                "id": "input",
++                "position": "left",
++                "isConnectable": false,
++                "type": "target",
++                "style": {
++                  "left": -3
++                }
++              }
++            ],
++            "outputHandles": [
++              {
++                "glbPosition": {
++                  "x": 49,
++                  "y": 47
++                },
++                "relPosition": {
++                  "x": 22,
++                  "y": 7
++                },
++                "id": "output",
++                "position": "right",
++                "isConnectable": false,
++                "type": "source",
++                "style": {
++                  "right": -3
++                }
++              }
++            ],
++            "inputConnector": {
++              "glbPosition": {
++                "x": 27,
++                "y": 47
++              },
++              "relPosition": {
++                "x": 0,
++                "y": 7
++              },
++              "id": "input",
++              "position": "left",
++              "isConnectable": false,
++              "type": "target",
++              "style": {
++                "left": -3
++              }
++            },
++            "outputConnector": {
++              "glbPosition": {
++                "x": 49,
++                "y": 47
++              },
++              "relPosition": {
++                "x": 22,
++                "y": 7
++              },
++              "id": "output",
++              "position": "right",
++              "isConnectable": false,
++              "type": "source",
++              "style": {
++                "right": -3
++              }
++            },
++            "numericId": "8878914",
++            "variable": {
++              "id": "27245546-3346-4ff6-a42f-f23acbce1e3a",
++              "name": "S2",
++              "class": "local",
++              "type": {
++                "definition": "base-type",
++                "value": "BOOL"
++              },
++              "location": "%IX0.1",
++              "documentation": "",
++              "debug": false
++            },
++            "executionOrder": 0,
++            "draggable": true,
++            "selectable": true,
++            "deletable": true
++          },
++          "width": 22,
++          "height": 14,
++          "measured": {
++            "width": 22,
++            "height": 14
++          },
++          "draggable": true,
++          "selectable": true,
++          "selected": false
++        },
++        {
++          "id": "CONTACT_c65fa558-7a67-42cf-8ac9-4bb609564766",
++          "type": "contact",
++          "position": {
++            "x": 27,
++            "y": 101
++          },
++          "data": {
++            "handles": [
++              {
++                "glbPosition": {
++                  "x": 27,
++                  "y": 108
++                },
++                "relPosition": {
++                  "x": 0,
++                  "y": 7
++                },
++                "id": "input",
++                "position": "left",
++                "isConnectable": false,
++                "type": "target",
++                "style": {
++                  "left": -3
++                }
++              },
++              {
++                "glbPosition": {
++                  "x": 49,
++                  "y": 108
++                },
++                "relPosition": {
++                  "x": 22,
++                  "y": 7
++                },
++                "id": "output",
++                "position": "right",
++                "isConnectable": false,
++                "type": "source",
++                "style": {
++                  "right": -3
++                }
++              }
++            ],
+             "variant": "default",
+             "inputHandles": [
+               {
+                 "glbPosition": {
+                   "x": 27,
+-                  "y": 47
++                  "y": 108
+                 },
+                 "relPosition": {
+                   "x": 0,
+@@ -1080,7 +1225,7 @@
+               {
+                 "glbPosition": {
+                   "x": 49,
+-                  "y": 47
++                  "y": 108
+                 },
+                 "relPosition": {
+                   "x": 22,
+@@ -1098,7 +1243,7 @@
+             "inputConnector": {
+               "glbPosition": {
+                 "x": 27,
+-                "y": 47
++                "y": 108
+               },
+               "relPosition": {
+                 "x": 0,
+@@ -1115,7 +1260,7 @@
+             "outputConnector": {
+               "glbPosition": {
+                 "x": 49,
+-                "y": 47
++                "y": 108
+               },
+               "relPosition": {
+                 "x": 22,
+@@ -1129,7 +1274,7 @@
+                 "right": -3
+               }
+             },
+-            "numericId": "8878914",
++            "numericId": "8223200",
+             "variable": {
+               "id": "3ccb3657-e1e8-4830-99f0-c604f2ed11b7",
+               "name": "S3",
+@@ -1139,151 +1284,6 @@
+                 "value": "BOOL"
+               },
+               "location": "%IX0.2",
+-              "documentation": "",
+-              "debug": false
+-            },
+-            "executionOrder": 0,
+-            "draggable": true,
+-            "selectable": true,
+-            "deletable": true
+-          },
+-          "width": 22,
+-          "height": 14,
+-          "measured": {
+-            "width": 22,
+-            "height": 14
+-          },
+-          "draggable": true,
+-          "selectable": true,
+-          "selected": false
+-        },
+-        {
+-          "id": "CONTACT_c65fa558-7a67-42cf-8ac9-4bb609564766",
+-          "type": "contact",
+-          "position": {
+-            "x": 27,
+-            "y": 101
+-          },
+-          "data": {
+-            "handles": [
+-              {
+-                "glbPosition": {
+-                  "x": 27,
+-                  "y": 108
+-                },
+-                "relPosition": {
+-                  "x": 0,
+-                  "y": 7
+-                },
+-                "id": "input",
+-                "position": "left",
+-                "isConnectable": false,
+-                "type": "target",
+-                "style": {
+-                  "left": -3
+-                }
+-              },
+-              {
+-                "glbPosition": {
+-                  "x": 49,
+-                  "y": 108
+-                },
+-                "relPosition": {
+-                  "x": 22,
+-                  "y": 7
+-                },
+-                "id": "output",
+-                "position": "right",
+-                "isConnectable": false,
+-                "type": "source",
+-                "style": {
+-                  "right": -3
+-                }
+-              }
+-            ],
+-            "variant": "default",
+-            "inputHandles": [
+-              {
+-                "glbPosition": {
+-                  "x": 27,
+-                  "y": 108
+-                },
+-                "relPosition": {
+-                  "x": 0,
+-                  "y": 7
+-                },
+-                "id": "input",
+-                "position": "left",
+-                "isConnectable": false,
+-                "type": "target",
+-                "style": {
+-                  "left": -3
+-                }
+-              }
+-            ],
+-            "outputHandles": [
+-              {
+-                "glbPosition": {
+-                  "x": 49,
+-                  "y": 108
+-                },
+-                "relPosition": {
+-                  "x": 22,
+-                  "y": 7
+-                },
+-                "id": "output",
+-                "position": "right",
+-                "isConnectable": false,
+-                "type": "source",
+-                "style": {
+-                  "right": -3
+-                }
+-              }
+-            ],
+-            "inputConnector": {
+-              "glbPosition": {
+-                "x": 27,
+-                "y": 108
+-              },
+-              "relPosition": {
+-                "x": 0,
+-                "y": 7
+-              },
+-              "id": "input",
+-              "position": "left",
+-              "isConnectable": false,
+-              "type": "target",
+-              "style": {
+-                "left": -3
+-              }
+-            },
+-            "outputConnector": {
+-              "glbPosition": {
+-                "x": 49,
+-                "y": 108
+-              },
+-              "relPosition": {
+-                "x": 22,
+-                "y": 7
+-              },
+-              "id": "output",
+-              "position": "right",
+-              "isConnectable": false,
+-              "type": "source",
+-              "style": {
+-                "right": -3
+-              }
+-            },
+-            "numericId": "8223200",
+-            "variable": {
+-              "id": "784a4d63-fca6-4c1e-849b-9acba921fe9b",
+-              "name": "S4",
+-              "class": "local",
+-              "type": {
+-                "definition": "base-type",
+-                "value": "BOOL"
+-              },
+-              "location": "%IX0.3",
+               "documentation": "",
+               "debug": false
+             },
