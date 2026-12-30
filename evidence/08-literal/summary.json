@@ -1,0 +1,24 @@
+{
+  "after_revision": 4,
+  "checks": {
+    "new_failure": 19,
+    "verified": 4
+  },
+  "failed": [
+    "2b1b9a723b0d35a5",
+    "477f11210770faac",
+    "6b0763db6df85c41",
+    "a69538bff6ba13a2",
+    "bf6a1dec5bb73565",
+    "two-buffers",
+    "parity-cache"
+  ],
+  "first_try": 0,
+  "model_calls": 14,
+  "rounds": 23,
+  "status": {
+    "no-fitting-rule": 7,
+    "verified": 4
+  },
+  "tasks": 11
+}

@@ -83,3 +83,88 @@ def validate_trace(row, job):
         if not equal(actual, call["observation"]):
             raise ValueError(f"Secondary simulator mismatch on {row['id']}")
     return len(row["trace"])
+
+
+def apply_bits(snapshot, rules):
+    """Independent patch evaluator, using an explicit Boolean truth table."""
+    state = set(snapshot)
+    for name, expr in rules.items():
+        if len(expr) == 3:
+            pos = 2 * int(expr[0] in snapshot) + int(expr[2] in snapshot)
+            value = {"&": "0001", "|": "0111", "^": "0110"}[expr[1]][pos] == "1"
+        elif len(expr) == 2:
+            value = expr[1] not in snapshot
+        else:
+            value = expr == "1" or expr in snapshot
+        if value:
+            state.add(name)
+        else:
+            state.discard(name)
+    return frozenset(state)
+
+
+def secondary_closure(scan, job, rules):
+    """Explore two phases by depth first search, independent of the main BFS and interpreter."""
+    inputs = range(1 << len(job["I"]))
+    outputs = set(job["O"])
+    states = {(0, frozenset(), frozenset())}
+    frontier = list(states)
+    starts = set()
+    edges = 0
+    while frontier:
+        phase, left, right = frontier.pop()
+        for u in inputs:
+            a, b = scan(phase, left, u), scan(1, right, u)
+            if phase:
+                edges += 1
+                if (a ^ b) & outputs:
+                    return None
+            elif (a ^ b) & outputs:
+                raise ValueError("Not cold-equivalent")
+            successors = [(phase, a, b)]
+            if not phase:
+                starts.add((a, b))
+                successors.append((1, apply_bits(a, rules), b))
+            for nxt in successors:
+                if nxt not in states:
+                    states.add(nxt)
+                    frontier.append(nxt)
+    return {"histories": len(starts), "pairs": sum(item[0] for item in states), "checked": edges}
+
+
+def validate_failure(scan, job, rules, failure):
+    x = y = frozenset()
+    for v in failure["prefix"]:
+        x, y = scan(0, x, v), scan(1, y, v)
+    old = x
+    x = apply_bits(x, rules)
+    switch = dict(old=sorted(old), migrated=sorted(x), reference=sorted(y))
+    if not equal(switch, failure["at_switch"]):
+        raise ValueError("Inconsistent snapshot")
+    for i, v in enumerate(failure["suffix"], 1):
+        x, y = scan(1, x, v), scan(1, y, v)
+        out = {k: [int(k in x), int(k in y)] for k in job["O"] if k in x ^ y}
+        if out:
+            if not equal(failure["first"], {"scan": i, "outputs": out}):
+                raise ValueError("First difference does not match")
+            return
+    raise ValueError("Spurious reported counterexample")
+
+
+def validate_repairs(row, job):
+    scan = backend(row["id"], job, row["split"])
+    if scan is None:
+        raise ValueError("This material has no independent simulator")
+    validate_failure(scan, job, {}, row["initial"])
+    proof = None
+    for attempt in row["attempts"]:
+        patch = attempt["mapping"]
+        expected = attempt["validation"]
+        proof = secondary_closure(scan, job, patch)
+        if proof is None:
+            validate_failure(scan, job, patch, expected["counterexample"])
+        elif expected["status"] != "verified" or any(expected[k] != v for k, v in proof.items()):
+            raise ValueError("Closure counts do not match")
+    if bool(row["artifact"]) != bool(proof):
+        raise ValueError("Wrong artifact acceptance")
+    return proof

@@ -1,0 +1,140 @@
+{
+  "independent": [
+    {
+      "id": "08aba552f69e9ec9",
+      "mapping": {
+        "M": "X"
+      },
+      "proof": {
+        "checked": 8,
+        "histories": 4,
+        "pairs": 2
+      },
+      "rounds": 2,
+      "split": "dev",
+      "status": "verified"
+    },
+    {
+      "id": "2b1b9a723b0d35a5",
+      "mapping": null,
+      "proof": null,
+      "rounds": 2,
+      "split": "regression",
+      "status": "no-fitting-rule"
+    },
+    {
+      "id": "477f11210770faac",
+      "mapping": null,
+      "proof": null,
+      "rounds": 2,
+      "split": "regression",
+      "status": "no-fitting-rule"
+    },
+    {
+      "id": "6b0763db6df85c41",
+      "mapping": null,
+      "proof": null,
+      "rounds": 2,
+      "split": "regression",
+      "status": "no-fitting-rule"
+    },
+    {
+      "id": "86cb529e1da39f3d",
+      "mapping": {
+        "M": "X"
+      },
+      "proof": {
+        "checked": 8,
+        "histories": 4,
+        "pairs": 2
+      },
+      "rounds": 2,
+      "split": "dev",
+      "status": "verified"
+    },
+    {
+      "id": "a69538bff6ba13a2",
+      "mapping": null,
+      "proof": null,
+      "rounds": 2,
+      "split": "regression",
+      "status": "no-fitting-rule"
+    },
+    {
+      "id": "bf6a1dec5bb73565",
+      "mapping": null,
+      "proof": null,
+      "rounds": 2,
+      "split": "regression",
+      "status": "no-fitting-rule"
+    },
+    {
+      "id": "eafb01bbdb2c3bcc",
+      "mapping": {
+        "M": "X"
+      },
+      "proof": {
+        "checked": 8,
+        "histories": 2,
+        "pairs": 2
+      },
+      "rounds": 2,
+      "split": "dev",
+      "status": "verified"
+    },
+    {
+      "id": "two-tick-history",
+      "mapping": {
+        "M": "Y"
+      },
+      "proof": {
+        "checked": 12,
+        "histories": 5,
+        "pairs": 6
+      },
+      "rounds": 2,
+      "split": "fixture",
+      "status": "verified"
+    },
+    {
+      "id": "two-buffers",
+      "mapping": null,
+      "proof": null,
+      "rounds": 3,
+      "split": "fixture",
+      "status": "no-fitting-rule"
+    },
+    {
+      "id": "parity-cache",
+      "mapping": null,
+      "proof": null,
+      "rounds": 2,
+      "split": "fixture",
+      "status": "no-fitting-rule"
+    }
+  ],
+  "summary": {
+    "after_revision": 4,
+    "checks": {
+      "new_failure": 19,
+      "verified": 4
+    },
+    "failed": [
+      "2b1b9a723b0d35a5",
+      "477f11210770faac",
+      "6b0763db6df85c41",
+      "a69538bff6ba13a2",
+      "bf6a1dec5bb73565",
+      "two-buffers",
+      "parity-cache"
+    ],
+    "first_try": 0,
+    "model_calls": 14,
+    "rounds": 23,
+    "status": {
+      "no-fitting-rule": 7,
+      "verified": 4
+    },
+    "tasks": 11
+  }
+}
