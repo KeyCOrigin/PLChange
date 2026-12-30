@@ -1,0 +1,240 @@
+{
+  "actions": [
+    {
+      "site": "r1n2",
+      "variant": "negated"
+    },
+    {
+      "site": "r1n4",
+      "variant": "default"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r1n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "514c330f2450f6716601d904e9de4476c8726c1cf2c205992e160c66d13361b7",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n3",
+          "variant": "default"
+        }
+      ],
+      "digest": "41da378ed36216aa3a9b9a29bd48e65ecef51bbd4d5973a2c382ed2403285c2e",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n4",
+          "variant": "default"
+        }
+      ],
+      "digest": "bac8c9064cf4823854777e7cbe58671c0f17a142fe09491ad9be63184c019f75",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n5",
+          "variant": "negated"
+        }
+      ],
+      "digest": "19d05132033d19f996c38f8b5fbfed71c9a2d6b77acca7945e45b74db67c2506",
+      "known": [
+        true
+      ],
+      "local": [
+        false,
+        true,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n2",
+          "variant": "negated"
+        },
+        {
+          "site": "r1n4",
+          "variant": "default"
+        }
+      ],
+      "digest": "8957f20e9dc9749cda55a907d8ab0878b1a206fa0a8107c6f17d678e467f44c7",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r1n3",
+          "variant": "default"
+        },
+        {
+          "site": "r1n5",
+          "variant": "negated"
+        }
+      ],
+      "digest": "1333a52b6a65eb2ac416677108462bd16247722a33e7ed6f4e8e6758b75b667f",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "choice": 4,
+  "eligible": [
+    4,
+    5
+  ],
+  "parent_sha256": "e6f163253c7717a6823891285c7070fb88ccbbc857adbac51067d21ca6f75a1c",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": true,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 4,
+    "transitions": 32
+  },
+  "round": 1,
+  "sha256": "8957f20e9dc9749cda55a907d8ab0878b1a206fa0a8107c6f17d678e467f44c7"
+}

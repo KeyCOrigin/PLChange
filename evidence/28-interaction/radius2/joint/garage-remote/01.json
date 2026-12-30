@@ -1,0 +1,966 @@
+{
+  "actions": [
+    {
+      "bind": "remote_open",
+      "site": "r3n1"
+    },
+    {
+      "site": "r3n1",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "afc680f5fd28c8d8f351cf99c631ca5745a7b17b44cc3569b665676d4c933828",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "bottom_limit",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "7d06ea9bed3b073c93449f1ea2dedc3a8790d0ee8d63a70dd55408faa3e44d60",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "close_pb",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "1668d8e53ada3fa3392a7d1140aa4708ff72dc1abc49738ed9a2ecf3a5233a04",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "motor_down",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "a91f0593c29e2d11d37e6b0d467e9ae0d85c19c9342fc403cc832090ef39ae2b",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "motor_up",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "bd2540affc36206681c57dd0e16d164cafa35ca6f2ccb3d7783bcbde07e1c4a6",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "open_pb",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "5f7706c71bb0a422198f9d7f4772fee534f14a8312e31b93bcbd08c739ed5036",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "ready",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "53d53742f948da2121f3df665f94751a1dc20eaf299de5defdd83ac99ed771a0",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "remote_open",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "b9a55d75ba8daa11a28d1438d3aae81199ed440b41c064eaf065fa673dfdfb85",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "stob_pb",
+          "site": "r3n1"
+        }
+      ],
+      "digest": "033a268a1ec64a6735765de5a3429eab64a74e99988e25080390cfd62c814349",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "bottom_limit",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "2c7709ea3645f284ddb5f4605765669ff886173f89ad7e44a3189fb31b5a2a88",
+      "known": [
+        true
+      ],
+      "local": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "close_pb",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "b2ee20150b9b5d6fe63feb82f8e1b0a87718bbe8b030dc705c770e1acd8cf6f4",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "motor_down",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "11aa337f540763b4bc616319dfe0220edd71ebbe9b0d3bcc19e62b6784048f7b",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "motor_up",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "19e06c8afdb0447ab1f52d7c2f8da088dcd1c0101a669354502b9a5751a814c3",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "open_pb",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "30368e162dcf9470eeaa3e1d24879aec928e76417a408458365ecf0841c2755d",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "ready",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "537ea4d3c3989bbbc395ac83d8f1cf0f01055028a816b0fef61700bc14e7ab1d",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "remote_open",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "8c2a88fa9b7fa9700b88238729ed092acc8e3cf8ef996d2dc4e42e1d9ccb3965",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "bind": "stob_pb",
+          "site": "r3n1"
+        },
+        {
+          "site": "r3n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "93f97e85d7937d4045b5fa36b0a32e13599ca243e64eae48ced316c52f81d655",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ]
+    }
+  ],
+  "choice": 15,
+  "eligible": [
+    15
+  ],
+  "parent_sha256": "1e1e4b908a06ef5c6fd11feb5171db8379c3fe80ace8e7c24e8cf1f2399863c7",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "bottom_limit": true,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": true,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": true,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": true,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": true,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": true,
+          "close_pb": true,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": true,
+          "close_pb": false,
+          "open_pb": true,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": true,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": true,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": true,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": true,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": true,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": true,
+          "open_pb": true,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": true,
+          "open_pb": false,
+          "remote_open": true,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": true,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": true,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": true,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": true,
+          "remote_open": true,
+          "stob_pb": false,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": true,
+          "remote_open": false,
+          "stob_pb": true,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": true,
+          "remote_open": false,
+          "stob_pb": false,
+          "top_limit": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": true,
+          "stob_pb": true,
+          "top_limit": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": true,
+          "stob_pb": false,
+          "top_limit": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "bottom_limit": false,
+          "close_pb": false,
+          "open_pb": false,
+          "remote_open": false,
+          "stob_pb": true,
+          "top_limit": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": null,
+    "mismatches": 0,
+    "passed": true,
+    "states": 20,
+    "transitions": 1280
+  },
+  "round": 1,
+  "sha256": "8c2a88fa9b7fa9700b88238729ed092acc8e3cf8ef996d2dc4e42e1d9ccb3965"
+}

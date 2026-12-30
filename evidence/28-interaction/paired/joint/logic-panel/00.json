@@ -1,0 +1,28 @@
+{
+  "regressions": [],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H4_Kombi": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": false,
+          "S3": false,
+          "S4": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 132,
+    "passed": false,
+    "states": 11,
+    "transitions": 176
+  },
+  "round": 0,
+  "sha256": "ab1fc11e730603b48bf10766db9b50e8709f625bdeecc11e9adf98565837657b"
+}

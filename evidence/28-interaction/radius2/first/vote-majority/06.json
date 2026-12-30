@@ -1,0 +1,340 @@
+{
+  "actions": [
+    {
+      "site": "r2n8",
+      "variant": "negated"
+    }
+  ],
+  "base": 4,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "8a35a0d2fcff32cb68dc44a25aba792ed0afbc27f5e7766c727189190c4b2d79",
+      "known": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "local": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n6",
+          "variant": "default"
+        }
+      ],
+      "digest": "b239b13ed705db24dc4456056649752b861c07b12ca59138dc889bfd420020fd",
+      "known": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "local": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n7",
+          "variant": "negated"
+        }
+      ],
+      "digest": "39d9ef8631eb7046e015d4d6e64cbe95b6552205b7e93f9285a59ea68b59823e",
+      "known": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n8",
+          "variant": "negated"
+        }
+      ],
+      "digest": "6d5c8062eaf48e503aa27f29e05f6469dcb455dad082a62b0cbd780fceae1a12",
+      "known": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        },
+        {
+          "site": "r2n5",
+          "variant": "default"
+        }
+      ],
+      "digest": "b731b7db86de67c4a17965572e8a37eb901a28e781e7186826e2eafaebf731e8",
+      "known": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "local": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        },
+        {
+          "site": "r2n7",
+          "variant": "negated"
+        }
+      ],
+      "digest": "979a0ff46a51539c42ee962db1b7458605880de83b13cf8269d1e56033519794",
+      "known": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "local": [
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n6",
+          "variant": "default"
+        },
+        {
+          "site": "r2n8",
+          "variant": "negated"
+        }
+      ],
+      "digest": "9f48f816ed8db04baa561bda30d6e44c17811db4409047837f09813cc765d34b",
+      "known": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "choice": 3,
+  "eligible": [
+    3
+  ],
+  "parent_sha256": "19208b8d8084f87064cdc00d85b90aaf22c0ce5257da05100ef4e335062230c0",
+  "parents": [
+    {
+      "known": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "local": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "prior_children": 2
+    },
+    {
+      "known": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "prior_children": 0
+    },
+    {
+      "known": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "local": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "prior_children": 1
+    },
+    {
+      "known": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "local": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": true,
+          "S2": false,
+          "S3": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "H2_Mehrheit": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S1": false,
+          "S2": true,
+          "S3": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 12,
+    "passed": false,
+    "states": 6,
+    "transitions": 48
+  },
+  "round": 6,
+  "sha256": "6d5c8062eaf48e503aa27f29e05f6469dcb455dad082a62b0cbd780fceae1a12"
+}

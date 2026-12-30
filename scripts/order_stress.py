@@ -17,9 +17,9 @@ from scripts.pressure import SEEDS
 DEST = ROOT / "evidence/27-results/order.json"
 
 
-def paths(task, native):
+def paths(task, native, treatment=None, folder=None):
     p = Trial(task)
-    control = ROOT/"evidence/24-balanced/first"/task
+    control = (folder or ROOT/"evidence/24-balanced")/"first"/task
     nodes, trials, edges, menus = [], [], {}, {}
     with TemporaryDirectory() as tmp:
         work = Path(tmp)/"project"
@@ -35,7 +35,7 @@ def paths(task, native):
                 # Same full prefix implies identical parents and observed examples.
                 tag = tuple(prefix)
                 if tag not in menus:
-                    plan, bodies = prepare(p, graphs, seen, examples, True, True, used)
+                    plan, bodies = prepare(p, graphs, seen, examples, True, True, used, treatment)
                     if plan is None:
                         menus[tag] = []
                     else:

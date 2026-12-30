@@ -1,0 +1,13 @@
+{
+  "balance": true,
+  "budget": 8,
+  "grouped": true,
+  "mode": "refit",
+  "policy": {
+    "kind": "first"
+  },
+  "preview": true,
+  "sources": "50d9c386d518ae5091b0017fded3ecaac7e5840da722a0d4c01348eaa2ebcd04",
+  "tickets": "8e20202070fcc79cf7fdeffa3a497409be67323cfbec6477266f6cc882b628b0",
+  "treatment": "paired"
+}

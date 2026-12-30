@@ -1,6 +1,7 @@
 """After the blind run: group related edits, preview known inputs, rank surviving proposals."""
 from collections import Counter, defaultdict
 from copy import deepcopy
+from itertools import combinations
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import shutil
@@ -59,9 +60,22 @@ def score(project, graph, tests):
     return [passes_example(project.name, graph, x) for x in tests]
 
 
-def prepare(project, graphs, seen, examples, grouped, lookahead, uses=None):
-    """Only local simulations on displayed examples. No exhaustive acceptance labels here."""
+def extended_neighbors(examples):
     extra = neighbors(examples)
+    known = [dict(inputs=x["inputs"], retain=x["retain"]) for x in examples]
+    for trace in known:
+        for a, b in combinations(sorted(trace["inputs"][-1]), 2):
+            probe = deepcopy(trace)
+            vector = probe["inputs"][-1]
+            vector[a], vector[b] = not vector[a], not vector[b]
+            if probe not in known and probe not in extra:
+                extra.append(probe)
+    return extra
+
+
+def prepare(project, graphs, seen, examples, grouped, lookahead, uses=None, treatment=None):
+    """Only local simulations on displayed examples. No exhaustive acceptance labels here."""
+    extra = extended_neighbors(examples) if treatment == "radius2" else neighbors(examples)
     past = [dict(known=score(project, g, examples), local=score(project, g, extra)) for g in graphs]
 
     def order(row):
@@ -74,17 +88,28 @@ def prepare(project, graphs, seen, examples, grouped, lookahead, uses=None):
                         key=lambda i: (order(past[i]), -past[i].get("prior_children", 0)), reverse=True):
         parent = graphs[index]
         candidates, bodies = [], []
-        for edits in edit_sets(project, parent, grouped):
+        def add(edits):
             raw = apply(project, parent, edits)
             digest = sha(raw)
             if digest in seen:
-                continue
+                return
             record = dict(actions=edits, digest=digest)
             if lookahead:
                 preview = FieldDiagram(raw, project.group)
                 record.update(known=score(project, preview, examples), local=score(project, preview, extra))
             candidates.append(record)
             bodies.append(raw)
+
+        moves = list(edit_sets(project, parent, grouped))
+        for edits in moves:
+            add(edits)
+        if (treatment == "paired" and lookahead and
+                not any(all(c["known"]) for c in candidates)):
+            # Escalate only when ordinary edits cannot satisfy all observed witnesses.
+            # Each repeated signal may occur at several distinct contact sites.
+            groups = [move for move in moves if len(move) == 2 and all("variant" in a for a in move)]
+            for left, right in combinations(groups, 2):
+                add(left + right)
         if candidates:
             if lookahead:
                 top = max(map(order, candidates))
@@ -146,7 +171,8 @@ def refit(project, options, model, recorded, checkpoint):
                 status = "budget"
                 break
             uses = Counter(r["base"] for r in rows[1:]) if options.get("balance") else None
-            plan, bodies = prepare(project, graphs, seen, examples, options["grouped"], options["preview"], uses)
+            plan, bodies = prepare(project, graphs, seen, examples, options["grouped"], options["preview"],
+                                   uses, options.get("treatment"))
             if not plan:
                 status = "exhausted"
                 break

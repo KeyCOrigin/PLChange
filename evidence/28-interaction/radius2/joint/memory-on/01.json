@@ -1,0 +1,140 @@
+{
+  "actions": [
+    {
+      "site": "r2n2",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "5eebe3bae82a30bd8feab47577e7d138f390f95f8b5c7411f95cc3f188eec53a",
+      "known": [
+        true
+      ],
+      "local": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n3",
+          "variant": "negated"
+        }
+      ],
+      "digest": "e5c4c797f053d67ecb041e334a64fcee31d12cec065e75131dc72c620c472b6b",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n4",
+          "variant": "negated"
+        }
+      ],
+      "digest": "b3812b3b950b93025c14cf6a17fe7539a9034e8ff9a0027086efa1bec957a440",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0
+  ],
+  "parent_sha256": "f7e490e57331ef1ac438b2f66b987ee4904fd9a4ee43abe7a9b9c9062d8fff4f",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        false,
+        false
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "S0_Aus": true,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "K2_Motor": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "S0_Aus": false,
+          "S1_Ein": false
+        },
+        {
+          "S0_Aus": false,
+          "S1_Ein": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 6,
+    "passed": false,
+    "states": 6,
+    "transitions": 24
+  },
+  "round": 1,
+  "sha256": "5eebe3bae82a30bd8feab47577e7d138f390f95f8b5c7411f95cc3f188eec53a"
+}

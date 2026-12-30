@@ -19,12 +19,14 @@ VARIANTS = {
 }
 
 
-def condition(root, label, cfg, model=None, replay=True, collector=None, balance=False):
+def condition(root, label, cfg, model=None, replay=True, collector=None, balance=False, treatment=None):
     folder = root / label
     kind, grouped, preview = VARIANTS[label]
     options = dict(settings(cfg, kind), mode="refit", grouped=grouped, preview=preview)
     if balance:
         options["balance"] = True
+    if treatment is not None:
+        options["treatment"] = treatment
     if not replay:
         folder.mkdir(parents=True, exist_ok=False)
     elif not equal(read(folder/"hashes.json"), checksums(folder)):

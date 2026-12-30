@@ -1,0 +1,200 @@
+{
+  "actions": [
+    {
+      "site": "r2n1",
+      "variant": "negated"
+    }
+  ],
+  "base": 0,
+  "candidates": [
+    {
+      "actions": [
+        {
+          "site": "r2n1",
+          "variant": "negated"
+        }
+      ],
+      "digest": "78128f53a1817be0083be84a384c3d8fb7158beb1e2b8c2f3a4c1e00f6c0f796",
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "actions": [
+        {
+          "site": "r2n2",
+          "variant": "negated"
+        }
+      ],
+      "digest": "8ab2964403dbd381fa827c28c65f54cabfced463c6625bd9db45f3b999d2c68c",
+      "known": [
+        false
+      ],
+      "local": [
+        false,
+        true,
+        false,
+        true,
+        false,
+        true
+      ]
+    }
+  ],
+  "choice": 0,
+  "eligible": [
+    0,
+    1
+  ],
+  "parent_sha256": "8a100fa7c756cdff91bf6d52452b6c8caa7fc6d35d39fd41f0df1c4db650ba75",
+  "parents": [
+    {
+      "known": [
+        false
+      ],
+      "local": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prior_children": 0
+    }
+  ],
+  "probes": [
+    {
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": true,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": true,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": true,
+          "fail_flag": false,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    },
+    {
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": true,
+          "pass_flag": true
+        }
+      ],
+      "retain": {}
+    }
+  ],
+  "ranking": [
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 187,
+        "logits": {
+          "No": 22.99285888671875,
+          "Yes": 22.882558822631836
+        },
+        "pick": "No",
+        "prompt": "4064b6b9685c04106110123145cb2d38a2acf282b648db25c8e982b9587240c8"
+      },
+      "index": 0,
+      "margin": -0.11030006408691406,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: On the red test indicator only, both beam_clear and fail_flag should be active-low. Both must be asserted.\nContacts at version 0: {\"r2n1\":[\"beam_clear\",\"default\"],\"r2n2\":[\"fail_flag\",\"default\"]}\nLast counterexample: {\"delta\":{\"red_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r2n1\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    },
+    {
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 187,
+        "logits": {
+          "No": 22.982072830200195,
+          "Yes": 22.805784225463867
+        },
+        "pick": "No",
+        "prompt": "a64f85b3f765c212c0bfdf565c10f589d5fcf5b6b74c25f24e856c949b0aead7"
+      },
+      "index": 1,
+      "margin": -0.17628860473632812,
+      "prompt": "Review this proposed offline PLC edit. A default contact passes high, negated passes low. An action changes a specific contact, and grouped changes are simultaneous.\nTicket: On the red test indicator only, both beam_clear and fail_flag should be active-low. Both must be asserted.\nContacts at version 0: {\"r2n1\":[\"beam_clear\",\"default\"],\"r2n2\":[\"fail_flag\",\"default\"]}\nLast counterexample: {\"delta\":{\"red_out\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"beam_clear\":false,\"fail_flag\":false,\"pass_flag\":false}],\"retain\":{}}\nProposed edits: [{\"site\":\"r2n2\",\"variant\":\"negated\"}]\nDoes this move the file closer to the requested behavior? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "red_out": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "beam_clear": false,
+          "fail_flag": false,
+          "pass_flag": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 16,
+    "passed": false,
+    "states": 4,
+    "transitions": 32
+  },
+  "round": 1,
+  "sha256": "78128f53a1817be0083be84a384c3d8fb7158beb1e2b8c2f3a4c1e00f6c0f796"
+}
