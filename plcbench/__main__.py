@@ -80,7 +80,7 @@ def main():
         if name != "replay":
             p.add_argument("--budget", type=int, default=12)
             p.add_argument("--model", type=Path, help="local Qwen2.5-0.5B-Instruct snapshot")
-            p.add_argument("--protocol", choices=["open", "guarded"], default="open")
+            p.add_argument("--protocol", choices=["open", "guarded", "rotated"], default="open")
     args = parser.parse_args()
     if args.command == "example":
         files = archived()[args.id]

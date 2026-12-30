@@ -13,15 +13,18 @@ WEIGHTS = "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
 
 
 def menu(job, log, remaining, protocol):
-    if protocol not in ("open", "guarded"):
+    if protocol not in ("open", "guarded", "rotated"):
         raise ValueError("Unknown policy protocol")
     actions = options(log)
-    if protocol == "guarded":
+    if protocol in ("guarded", "rotated"):
         # Only defer submission. When it is available, never suppress a verdict.
         ready = (log.get("diff", {}).get("removed") or log.get("search", {}).get("closed")
                  or log.get("simulate", {}).get("first"))
         if not ready:
             actions = {k: v for k, v in actions.items() if v[0] != "submit"}
+        elif protocol == "rotated":
+            # Counterfactual: rotate just the three terminal options, keeping tools unchanged.
+            actions["Submit risk"] = actions.pop("Submit risk")
         if not actions:
             raise ValueError("No supported action within the scan limit")
     choices = dict(zip(string.ascii_uppercase, actions.values()))
