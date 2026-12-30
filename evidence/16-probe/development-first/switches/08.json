@@ -1,0 +1,294 @@
+{
+  "action": {
+    "site": "r1n6",
+    "variant": "negated"
+  },
+  "base": 6,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "005c4adbb37d6f5e3011750d235f01032e9259e533c09c88f9e7601a3fe22c27"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "Master_Stop": true,
+            "SW1": false,
+            "SW2": false,
+            "SW3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": true,
+            "SW1": true,
+            "SW2": false,
+            "SW3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": false,
+            "SW1": true,
+            "SW2": true,
+            "SW3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": true,
+            "SW1": false,
+            "SW2": true,
+            "SW3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": false,
+            "SW1": false,
+            "SW2": true,
+            "SW3": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": true,
+            "SW1": false,
+            "SW2": false,
+            "SW3": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": true,
+            "SW1": true,
+            "SW2": false,
+            "SW3": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": false,
+            "SW1": true,
+            "SW2": true,
+            "SW3": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "667a57356365b77482e5a9dfd9700bb346627a490b61d68af319b54decece4c2",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nFile: pous/programs/main.ld version 6. Contacts: {\"r1n1\":[\"Master_Stop\",\"negated\"],\"r1n3\":[\"SW1\",\"negated\"],\"r1n5\":[\"SW2\",\"negated\"],\"r1n6\":[\"SW3\",\"default\"]}\nLast edit: {\"site\":\"r1n1\",\"variant\":\"default\"}. Last failure: {\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"Lamp\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":true,\"SW2\":false,\"SW3\":true}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n6\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    true,
+    true,
+    true,
+    true,
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "Lamp": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "Master_Stop": false,
+          "SW1": true,
+          "SW2": false,
+          "SW3": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 8,
+    "passed": false,
+    "states": 4,
+    "transitions": 64
+  },
+  "round": 8,
+  "sha256": "c3b082e60749555a9067164f979deeab41ccb29bb0d4ca4c76175d438821c19a"
+}

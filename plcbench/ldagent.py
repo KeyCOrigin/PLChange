@@ -1,5 +1,6 @@
 """Offline model-selected edits to isolated OpenPLC projects, with deterministic replay."""
 import argparse
+from copy import deepcopy
 from difflib import unified_diff
 import json
 from pathlib import Path
@@ -13,7 +14,8 @@ from .logic import equal
 from .openplc import FIXTURES, LD, Project
 from .workspace import dump, read, sha, write
 
-MODES = ("serial", "history", "ranked", "retain")
+RANK_MODES = ("ranked", "retain", "probe")
+MODES = ("serial", "history", *RANK_MODES)
 RANKING = "rank edits by Yes minus No logits, one forward pass per alternative unless forced"
 
 
@@ -30,22 +32,44 @@ def proposals(project, graph, visited):
             yield action, candidate
 
 
+def neighbors(examples):
+    """Vary one final-scan input or one initial retained bit of a known trace."""
+    result = []
+    known = [dict(inputs=x["inputs"], retain=x["retain"]) for x in examples]
+    for trace in known:
+        for section in ("inputs", "retain"):
+            for key in sorted(trace["inputs"][-1] if section == "inputs" else trace["retain"]):
+                probe = deepcopy(trace)
+                bits = probe["inputs"][-1] if section == "inputs" else probe["retain"]
+                bits[key] = not bits[key]
+                if probe not in known and probe not in result:
+                    result.append(probe)
+    return result
+
+
 def select_base(project, versions, visited, examples, mode):
     if mode == "serial":
         index = len(versions) - 1
-        return index, list(proposals(project, versions[index], visited))
+        return index, list(proposals(project, versions[index], visited)), {}
     # Only score versions that have already been written. No hidden states or
     # total mismatches are available to the search policy. In retain mode a tie
     # first rewards keeping earlier counterexamples fixed, then the older file.
     scores = []
+    probes = neighbors(examples) if mode == "probe" else []
+    details = dict(probes=probes, results=[]) if mode == "probe" else {}
     for graph in versions:
         passed = tuple(passes_example(project.name, graph, x) for x in examples)
-        scores.append((sum(passed), passed if mode == "retain" else ()))
+        if mode == "probe":
+            extra = [passes_example(project.name, graph, x) for x in probes]
+            details["results"].append(dict(witnesses=list(passed), neighbors=extra))
+            scores.append((sum(passed), sum(extra)))
+        else:
+            scores.append((sum(passed), passed if mode == "retain" else ()))
     for index in sorted(range(len(versions)), key=scores.__getitem__, reverse=True):
         available = list(proposals(project, versions[index], visited))
         if available:
-            return index, available
-    return 0, []
+            return index, available, details
+    return 0, [], details
 
 
 def prompt_for(project, graph, actions, history, base):
@@ -70,7 +94,7 @@ def prompt_for(project, graph, actions, history, base):
 
 def choose(project, parent, choices, examples, history, base, decisions, mode):
     actions = [a for a, _ in choices]
-    if mode not in ("ranked", "retain") or decisions.kind == "first" or len(choices) == 1:
+    if mode not in RANK_MODES or decisions.kind == "first" or len(choices) == 1:
         prompt, labels = prompt_for(project, parent, actions, history, base)
         pick = decisions.choose(prompt, labels)
         return choices[labels.index(pick)], dict(prompt=prompt, decision=decisions.items[-1])
@@ -129,7 +153,7 @@ def episode(project, work, options, model, recorded=None):
     for i in range(1, options["budget"] + 1):
         if result["passed"]:
             raise ValueError("Ticket already satisfied")
-        base, choices = select_base(project, versions, visited, examples, options["mode"])
+        base, choices, diagnostics = select_base(project, versions, visited, examples, options["mode"])
         if not choices:
             reason = "no_untried_edit"
             break
@@ -138,6 +162,8 @@ def episode(project, work, options, model, recorded=None):
         parent = project.reopen(work)
         (action, candidate), detail = choose(project, parent, choices, examples, history,
                                              base, decisions, options["mode"])
+        if diagnostics:
+            detail["diagnostics"] = diagnostics
         path.write_bytes(candidate)
         graph = project.reopen(work)
         raw = graph.render()
@@ -164,7 +190,7 @@ def configuration(mode, split, budget, info):
         raise ValueError("Unknown edit experiment")
     if info.get("kind") == "model" and info.get("protocol") != "interactive":
         raise ValueError("Unexpected model protocol")
-    if mode == "ranked" or (mode == "retain" and info.get("kind") == "model"):
+    if mode == "ranked" or (mode in RANK_MODES and info.get("kind") == "model"):
         if info.get("kind") != "model":
             raise ValueError("Ranking requires a local model")
         info = dict(info, decoding=RANKING)

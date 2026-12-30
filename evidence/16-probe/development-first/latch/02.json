@@ -1,0 +1,85 @@
+{
+  "action": {
+    "site": "r1n3",
+    "variant": "negated"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A",
+      "B"
+    ],
+    "pick": "A",
+    "prompt": "8f7f2e4ab6835bfd6ab3bf8e4af543c64ac2d00d184208b8b2d8209ccac4a6e6"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "Start_Btn": true,
+            "Stop_Btn": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Start_Btn": false,
+            "Stop_Btn": false
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          false,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "02591d712654dca5aff1ff769cadfaf5d00e48e1a3a58ee8f557e9653d0be8b5",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Offline panel with active-low Start_Btn and Stop_Btn. A pressed stop always clears System_Active. A pressed start sets it, otherwise hold the previous state.\nFile: pous/programs/main.ld version 0. Contacts: {\"r1n1\":[\"Stop_Btn\",\"negated\"],\"r1n3\":[\"Start_Btn\",\"default\"],\"r1n4\":[\"System_Active\",\"default\"]}\nLast edit: {\"site\":\"r1n1\",\"variant\":\"default\"}. Last failure: {\"delta\":{\"System_Active\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":true}],\"retain\":{}}\nBase failure: {\"delta\":{\"System_Active\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":true}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n3\",\"variant\":\"negated\"},\"B\":{\"site\":\"r1n4\",\"variant\":\"negated\"}}\nReply with the letter.",
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "System_Active": {
+          "actual": true,
+          "expected": false
+        }
+      },
+      "inputs": [
+        {
+          "Start_Btn": false,
+          "Stop_Btn": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 8,
+    "passed": false,
+    "states": 3,
+    "transitions": 12
+  },
+  "round": 2,
+  "sha256": "2dd518a8ad4a2dfa1d95a763ae284e144cb87a0c1c131c1c7e535e36d21f4156"
+}

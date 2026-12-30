@@ -1,0 +1,97 @@
+{
+  "action": {
+    "site": "r1n1",
+    "variant": "default"
+  },
+  "base": 0,
+  "decision": {
+    "choices": [
+      "A"
+    ],
+    "pick": "A",
+    "prompt": "f8f824b5fc0de9b8bd984bb986e2a4dc9a62d468203ca2d9b926219b6de9166b"
+  },
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "Start_Btn": true,
+            "Stop_Btn": true
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Start_Btn": true,
+            "Stop_Btn": false
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          true
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          true
+        ],
+        "witnesses": [
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "02591d712654dca5aff1ff769cadfaf5d00e48e1a3a58ee8f557e9653d0be8b5",
+  "prompt": "Edit one contact in an offline OpenPLC LD file to meet the ticket. default passes true, negated passes false, bind changes the source. Choose only one listed letter. Stored versions are numbered from zero.\nTicket: Offline panel with active-low Start_Btn and Stop_Btn. A pressed stop always clears System_Active. A pressed start sets it, otherwise hold the previous state.\nFile: pous/programs/main.ld version 0. Contacts: {\"r1n1\":[\"Stop_Btn\",\"negated\"],\"r1n3\":[\"Start_Btn\",\"default\"],\"r1n4\":[\"System_Active\",\"default\"]}\nLast edit: {\"site\":\"r1n3\",\"variant\":\"negated\"}. Last failure: {\"delta\":{\"System_Active\":{\"actual\":true,\"expected\":false}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":false}],\"retain\":{}}\nBase failure: {\"delta\":{\"System_Active\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Start_Btn\":false,\"Stop_Btn\":true}],\"retain\":{}}\nAvailable edits: {\"A\":{\"site\":\"r1n1\",\"variant\":\"default\"}}\nReply with the letter.",
+  "regressions": [
+    false,
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "System_Active": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "Start_Btn": false,
+          "Stop_Btn": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 4,
+    "passed": false,
+    "states": 4,
+    "transitions": 16
+  },
+  "round": 3,
+  "sha256": "a546d4b387967e085c2fdcf6692c15d79d842ea2c1205d886765e9e3fe37187b"
+}

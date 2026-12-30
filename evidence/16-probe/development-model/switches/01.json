@@ -1,0 +1,183 @@
+{
+  "action": {
+    "site": "r1n1",
+    "variant": "default"
+  },
+  "base": 0,
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "Master_Stop": true,
+            "SW1": false,
+            "SW2": false,
+            "SW3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": false,
+            "SW1": true,
+            "SW2": false,
+            "SW3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": false,
+            "SW1": false,
+            "SW2": true,
+            "SW3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": false,
+            "SW1": false,
+            "SW2": false,
+            "SW3": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "951ec298c9155b17501ec3dbf144f232b2ad2809faac40f3111b525b292a6455",
+  "ranking": [
+    {
+      "action": {
+        "site": "r1n1",
+        "variant": "default"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 190,
+        "logits": {
+          "No": 22.80359649658203,
+          "Yes": 23.0893611907959
+        },
+        "pick": "Yes",
+        "prompt": "df5ec907484dff70cad101238a24d75b20f0cf4c25d72814392c5d3850676efa"
+      },
+      "margin": 0.2857646942138672,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for Lamp: change Master_Stop (negated) to Master_Stop (default).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n3",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 190,
+        "logits": {
+          "No": 22.86794662475586,
+          "Yes": 22.86111068725586
+        },
+        "pick": "No",
+        "prompt": "eb84a45d658f8dd5009fc530caf864b51c658060b4a401f7ddd98161e7900f52"
+      },
+      "margin": -0.0068359375,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for Lamp: change SW1 (default) to SW1 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n5",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 190,
+        "logits": {
+          "No": 22.83050537109375,
+          "Yes": 22.886123657226562
+        },
+        "pick": "Yes",
+        "prompt": "15c1fa1ea604c51917a9ae76b289e8237a998ef636f2d161d97eff4ac336b68f"
+      },
+      "margin": 0.0556182861328125,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for Lamp: change SW2 (default) to SW2 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n6",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 190,
+        "logits": {
+          "No": 22.829511642456055,
+          "Yes": 22.891677856445312
+        },
+        "pick": "Yes",
+        "prompt": "edebdc12fe1056eed0748a6c199e0cf20d15777f346e8ae86cc6239f8b8add8d"
+      },
+      "margin": 0.06216621398925781,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nLast attempted change: null\nObserved examples and current results: [{\"example\":{\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for Lamp: change SW3 (default) to SW3 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    false
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "Lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "Master_Stop": false,
+          "SW1": false,
+          "SW2": false,
+          "SW3": false
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 42,
+    "passed": false,
+    "states": 3,
+    "transitions": 48
+  },
+  "round": 1,
+  "sha256": "3e4bc4fe52f8d113d1ef588f86c53fcfe785a762cd60b520751600d0cb9ec34c"
+}

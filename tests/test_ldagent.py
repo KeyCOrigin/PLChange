@@ -70,3 +70,17 @@ class FileAgent(unittest.TestCase):
         write(self.run / "hashes.json", checksums(self.run))
         with self.assertRaises(ValueError):
             verify(self.run)
+
+    def test_probe_retains_fix_for_both_retained_seeds(self):
+        from plcbench.ldagent import neighbors
+
+        result = execute(self.run, configuration("probe", "transfer", 2, {"kind": "first"}))
+        self.assertEqual(verify(self.run), result)
+        self.assertEqual(result["conveyor"]["status"], "verified")
+        rows = [read(self.run / "conveyor" / f"{i:02d}.json") for i in range(3)]
+        self.assertEqual(rows[2]["base"], 1)
+        tests = rows[2]["diagnostics"]
+        self.assertEqual(tests["probes"], neighbors([r["result"]["counterexample"] for r in rows[:2]]))
+        self.assertEqual([sum(t["witnesses"]) for t in tests["results"]], [1, 1])
+        self.assertEqual([sum(t["neighbors"]) for t in tests["results"]], [3, 5])
+        self.assertEqual(rows[2]["result"]["transitions"], 1376)

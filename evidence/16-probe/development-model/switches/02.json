@@ -1,0 +1,173 @@
+{
+  "action": {
+    "site": "r1n6",
+    "variant": "negated"
+  },
+  "base": 0,
+  "diagnostics": {
+    "probes": [
+      {
+        "inputs": [
+          {
+            "Master_Stop": true,
+            "SW1": false,
+            "SW2": false,
+            "SW3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": false,
+            "SW1": true,
+            "SW2": false,
+            "SW3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": false,
+            "SW1": false,
+            "SW2": true,
+            "SW3": false
+          }
+        ],
+        "retain": {}
+      },
+      {
+        "inputs": [
+          {
+            "Master_Stop": false,
+            "SW1": false,
+            "SW2": false,
+            "SW3": true
+          }
+        ],
+        "retain": {}
+      }
+    ],
+    "results": [
+      {
+        "neighbors": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "witnesses": [
+          false
+        ]
+      },
+      {
+        "neighbors": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "witnesses": [
+          false
+        ]
+      }
+    ]
+  },
+  "parent_sha256": "951ec298c9155b17501ec3dbf144f232b2ad2809faac40f3111b525b292a6455",
+  "ranking": [
+    {
+      "action": {
+        "site": "r1n3",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 200,
+        "logits": {
+          "No": 22.946815490722656,
+          "Yes": 23.15875816345215
+        },
+        "pick": "Yes",
+        "prompt": "c4bc853ba22daa312fff5f0d68a274c2611ef45d1ae140f7fd94aaf02e7a6d00"
+      },
+      "margin": 0.2119426727294922,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nLast attempted change: {\"site\":\"r1n1\",\"variant\":\"default\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for Lamp: change SW1 (default) to SW1 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n5",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 200,
+        "logits": {
+          "No": 22.91684341430664,
+          "Yes": 23.169092178344727
+        },
+        "pick": "Yes",
+        "prompt": "9c6e25077af0075ff25dcce692bd9d5a7258bb2edc763e80f4dd1aa1b0fef54b"
+      },
+      "margin": 0.25224876403808594,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nLast attempted change: {\"site\":\"r1n1\",\"variant\":\"default\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for Lamp: change SW2 (default) to SW2 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    },
+    {
+      "action": {
+        "site": "r1n6",
+        "variant": "negated"
+      },
+      "decision": {
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "input_tokens": 200,
+        "logits": {
+          "No": 22.915555953979492,
+          "Yes": 23.17740249633789
+        },
+        "pick": "Yes",
+        "prompt": "4078e57030409270385ec3f75211df9f779f22abd44963ee6aca2eb56c2696b1"
+      },
+      "margin": 0.26184654235839844,
+      "prompt": "Review one proposed change to a simulated PLC ladder. A default contact passes high. A negated contact passes low. The change may be one part of a larger fix.\nRequest: On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.\nLast attempted change: {\"site\":\"r1n1\",\"variant\":\"default\"}\nObserved examples and current results: [{\"example\":{\"delta\":{\"Lamp\":{\"actual\":false,\"expected\":true}},\"inputs\":[{\"Master_Stop\":false,\"SW1\":false,\"SW2\":false,\"SW3\":false}],\"retain\":{}},\"passes\":false}]\nProposal for Lamp: change SW3 (default) to SW3 (negated).\nDoes this edit help implement the request? Answer Yes or No."
+    }
+  ],
+  "regressions": [
+    true
+  ],
+  "result": {
+    "counterexample": {
+      "delta": {
+        "Lamp": {
+          "actual": false,
+          "expected": true
+        }
+      },
+      "inputs": [
+        {
+          "Master_Stop": false,
+          "SW1": false,
+          "SW2": false,
+          "SW3": true
+        }
+      ],
+      "retain": {}
+    },
+    "mismatches": 8,
+    "passed": false,
+    "states": 4,
+    "transitions": 64
+  },
+  "round": 2,
+  "sha256": "75ca5555a974e9d4891cfac1ddafcc4b57e70fb2af9492150968ddf937fc4e39"
+}
