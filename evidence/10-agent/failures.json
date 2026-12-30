@@ -1,0 +1,720 @@
+[
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "M"
+        ],
+        "old": [
+          "M"
+        ],
+        "reference": []
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            1,
+            0
+          ]
+        },
+        "scan": 1
+      },
+      "prefix": [
+        0
+      ],
+      "suffix": [
+        0
+      ]
+    },
+    "id": "08aba552f69e9ec9",
+    "patch": {
+      "M": "1"
+    },
+    "round": 1
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "N"
+        ],
+        "old": [
+          "M",
+          "N"
+        ],
+        "reference": [
+          "M",
+          "N"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            0,
+            1
+          ]
+        },
+        "scan": 6
+      },
+      "prefix": [
+        3
+      ],
+      "suffix": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "id": "2b1b9a723b0d35a5",
+    "patch": {
+      "M": "0"
+    },
+    "round": 1
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "M",
+          "N"
+        ],
+        "old": [
+          "N"
+        ],
+        "reference": [
+          "N"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            1,
+            0
+          ]
+        },
+        "scan": 6
+      },
+      "prefix": [
+        2
+      ],
+      "suffix": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "id": "2b1b9a723b0d35a5",
+    "patch": {
+      "M": "N"
+    },
+    "round": 2
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "N"
+        ],
+        "old": [
+          "M",
+          "N"
+        ],
+        "reference": [
+          "M",
+          "N"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            0,
+            1
+          ]
+        },
+        "scan": 5
+      },
+      "prefix": [
+        3
+      ],
+      "suffix": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "id": "477f11210770faac",
+    "patch": {
+      "M": "0"
+    },
+    "round": 1
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "M",
+          "N"
+        ],
+        "old": [
+          "N"
+        ],
+        "reference": [
+          "N"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            1,
+            0
+          ]
+        },
+        "scan": 5
+      },
+      "prefix": [
+        2
+      ],
+      "suffix": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "id": "477f11210770faac",
+    "patch": {
+      "M": "N"
+    },
+    "round": 2
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "N"
+        ],
+        "old": [
+          "M",
+          "N"
+        ],
+        "reference": [
+          "M",
+          "N"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            0,
+            1
+          ]
+        },
+        "scan": 4
+      },
+      "prefix": [
+        3
+      ],
+      "suffix": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "id": "6b0763db6df85c41",
+    "patch": {
+      "M": "0"
+    },
+    "round": 1
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "M"
+        ],
+        "old": [],
+        "reference": []
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            1,
+            0
+          ]
+        },
+        "scan": 1
+      },
+      "prefix": [
+        0
+      ],
+      "suffix": [
+        0
+      ]
+    },
+    "id": "86cb529e1da39f3d",
+    "patch": {
+      "M": "1"
+    },
+    "round": 1
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "N"
+        ],
+        "old": [
+          "M",
+          "N"
+        ],
+        "reference": [
+          "M",
+          "N"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            0,
+            1
+          ]
+        },
+        "scan": 2
+      },
+      "prefix": [
+        3
+      ],
+      "suffix": [
+        0,
+        0
+      ]
+    },
+    "id": "a69538bff6ba13a2",
+    "patch": {
+      "M": "0"
+    },
+    "round": 1
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "M",
+          "N"
+        ],
+        "old": [
+          "N"
+        ],
+        "reference": [
+          "N"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            1,
+            0
+          ]
+        },
+        "scan": 2
+      },
+      "prefix": [
+        2
+      ],
+      "suffix": [
+        0,
+        0
+      ]
+    },
+    "id": "a69538bff6ba13a2",
+    "patch": {
+      "M": "N"
+    },
+    "round": 2
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "N"
+        ],
+        "old": [
+          "M",
+          "N"
+        ],
+        "reference": [
+          "M",
+          "N"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            0,
+            1
+          ]
+        },
+        "scan": 3
+      },
+      "prefix": [
+        3
+      ],
+      "suffix": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id": "bf6a1dec5bb73565",
+    "patch": {
+      "M": "0"
+    },
+    "round": 1
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "M",
+          "N"
+        ],
+        "old": [
+          "N"
+        ],
+        "reference": [
+          "N"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            1,
+            0
+          ]
+        },
+        "scan": 3
+      },
+      "prefix": [
+        2
+      ],
+      "suffix": [
+        0,
+        0,
+        0
+      ]
+    },
+    "id": "bf6a1dec5bb73565",
+    "patch": {
+      "M": "N"
+    },
+    "round": 2
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "M"
+        ],
+        "old": [],
+        "reference": []
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            1,
+            0
+          ]
+        },
+        "scan": 1
+      },
+      "prefix": [
+        0
+      ],
+      "suffix": [
+        0
+      ]
+    },
+    "id": "eafb01bbdb2c3bcc",
+    "patch": {
+      "M": "1"
+    },
+    "round": 1
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "M"
+        ],
+        "old": [],
+        "reference": []
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            1,
+            0
+          ]
+        },
+        "scan": 1
+      },
+      "prefix": [
+        0
+      ],
+      "suffix": [
+        0
+      ]
+    },
+    "id": "two-tick-history",
+    "patch": {
+      "M": "1"
+    },
+    "round": 1
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "N"
+        ],
+        "old": [
+          "N"
+        ],
+        "reference": []
+      },
+      "first": {
+        "outputs": {
+          "Y": [
+            1,
+            0
+          ]
+        },
+        "scan": 2
+      },
+      "prefix": [
+        2
+      ],
+      "suffix": [
+        0,
+        0
+      ]
+    },
+    "id": "two-buffers",
+    "patch": {
+      "M": "0"
+    },
+    "round": 1
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "R"
+        ],
+        "old": [
+          "M",
+          "R"
+        ],
+        "reference": [
+          "M",
+          "R"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            0,
+            1
+          ]
+        },
+        "scan": 2
+      },
+      "prefix": [
+        5
+      ],
+      "suffix": [
+        0,
+        0
+      ]
+    },
+    "id": "two-buffers",
+    "patch": {
+      "M": "0",
+      "N": "0"
+    },
+    "round": 2
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "M",
+          "R"
+        ],
+        "old": [
+          "R"
+        ],
+        "reference": [
+          "R"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            1,
+            0
+          ]
+        },
+        "scan": 2
+      },
+      "prefix": [
+        4
+      ],
+      "suffix": [
+        0,
+        0
+      ]
+    },
+    "id": "two-buffers",
+    "patch": {
+      "M": "R",
+      "N": "0"
+    },
+    "round": 3
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "R"
+        ],
+        "old": [
+          "N",
+          "R"
+        ],
+        "reference": [
+          "N",
+          "R"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "Y": [
+            0,
+            1
+          ]
+        },
+        "scan": 2
+      },
+      "prefix": [
+        6
+      ],
+      "suffix": [
+        0,
+        0
+      ]
+    },
+    "id": "two-buffers",
+    "patch": {
+      "M": "M&R",
+      "N": "0"
+    },
+    "round": 4
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "P"
+        ],
+        "old": [],
+        "reference": []
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            1,
+            0
+          ]
+        },
+        "scan": 1
+      },
+      "prefix": [
+        0
+      ],
+      "suffix": [
+        0
+      ]
+    },
+    "id": "parity-cache",
+    "patch": {
+      "P": "1"
+    },
+    "round": 1
+  },
+  {
+    "end": "verified",
+    "failure": {
+      "at_switch": {
+        "migrated": [
+          "N"
+        ],
+        "old": [
+          "N"
+        ],
+        "reference": [
+          "N",
+          "P"
+        ]
+      },
+      "first": {
+        "outputs": {
+          "X": [
+            0,
+            1
+          ]
+        },
+        "scan": 1
+      },
+      "prefix": [
+        2
+      ],
+      "suffix": [
+        0
+      ]
+    },
+    "id": "parity-cache",
+    "patch": {
+      "P": "M"
+    },
+    "round": 2
+  }
+]

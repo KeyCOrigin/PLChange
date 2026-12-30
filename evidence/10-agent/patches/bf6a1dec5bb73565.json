@@ -1,0 +1,8 @@
+{
+  "format": "simultaneous-switch-v1",
+  "mapping": {
+    "M": "M&N"
+  },
+  "original_witness": "df6c85fd4b921cb7b6cd5663cff73e56db41737d5b7f4b083ced3567499757f2",
+  "task": "5ba8e2ecd9880807d594d9c7977bf591d744f661dc8d2c429ff604f64a6c67f4"
+}
