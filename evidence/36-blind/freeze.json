@@ -8,5 +8,5 @@
   "plcbench/workspace.py": "2743c433b945eed64c9ddb1c5841c6fea74ad8832081ee1f4f820f4c79ec02c4",
   "scripts/agent_xml.py": "0dec5fda9008a7a6ab6a34d8bac1d70adec441ffca956c71fd51e59e981593fd",
   "scripts/build_feeds.py": "c91f42193378eca77c7c42b0f23f5bcf20df13acafdd9736347309ebeb9b69f7",
-  "scripts/sealed_xml.py": "002380c306b20e9b1ae232ecc051a717be3163cad0cca479b9babf1ed2fcd010"
+  "scripts/sealed_xml.py": "29c354ad359d451bf2396ee340641fc998be90b80ffe0cccb1400cb635995a1c"
 }

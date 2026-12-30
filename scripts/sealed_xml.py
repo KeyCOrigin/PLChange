@@ -132,7 +132,9 @@ if __name__ == "__main__":
         validate()
     else:
         validate()
-        run(BLIND, data=FILES, catalog=BLIND)
+        if read(BLIND/"runs/design.json") != select():
+            raise ValueError("Run roster mismatch")
+        run(BLIND/"runs", data=FILES, catalog=BLIND)
         if a.seal and not (BLIND/"seal.json").exists():
             write(BLIND/"seal.json", hashes())
         if read(BLIND/"seal.json") != hashes():
