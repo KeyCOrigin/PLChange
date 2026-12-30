@@ -1,5 +1,7 @@
 # PLChange 本地验证报告
 
+[冻结首测与后续回归](29-review/README.md)分别统计三仓五工程的十项变更，并记录针对性压力测试。
+
 新一轮[工程文件编辑](18-delivery/README.md)保留了跨仓首测失败、每次补丁和独立编译结果。
 
 后续实验已加入[逐拍反例构造](07-discovery/README.md)、[初次修复](08-literal/README.md)、[布尔表达式与对照](09-boolean/README.md)和[由模型选择分支的完整流程](10-agent/README.md)。本页下文记录早期菜单实验。
