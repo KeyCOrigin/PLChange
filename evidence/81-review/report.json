@@ -1,0 +1,199 @@
+{
+  "all": {
+    "n": 14,
+    "passed": {
+      "baseline": 6,
+      "file": 7,
+      "site": 7
+    },
+    "possible": 7,
+    "reasons": {
+      "incomplete_grammar": 3,
+      "no_proposal_at_site": 4,
+      "site_rank": 1,
+      "within_budget": 6
+    }
+  },
+  "cases": [
+    {
+      "first_legal_solution": 1,
+      "first_site_rank": 1,
+      "id": "BASG-Support--TwinCAT_3_Lib-20",
+      "kind": "shared",
+      "num_candidates": 690,
+      "reason": "within_budget",
+      "sites": 1
+    },
+    {
+      "first_legal_solution": null,
+      "first_site_rank": 1,
+      "id": "Beckhoff-JP--PLC_JobManagementFramework-19",
+      "kind": "disjoint",
+      "num_candidates": 128,
+      "reason": "no_proposal_at_site",
+      "sites": 1
+    },
+    {
+      "first_legal_solution": null,
+      "first_site_rank": 1,
+      "id": "Beckhoff-JP--PLC_JobManagementFramework-27",
+      "kind": "disjoint",
+      "num_candidates": 48,
+      "reason": "no_proposal_at_site",
+      "sites": 2
+    },
+    {
+      "first_legal_solution": 1,
+      "first_site_rank": 1,
+      "id": "RWTH-EBC--AixOCAT-98",
+      "kind": "shared",
+      "num_candidates": 369,
+      "reason": "within_budget",
+      "sites": 2
+    },
+    {
+      "first_legal_solution": null,
+      "first_site_rank": 184,
+      "id": "TcOpenGroup--TcOpen-699",
+      "kind": "constant",
+      "num_candidates": 65,
+      "reason": "no_proposal_at_site",
+      "sites": 1
+    },
+    {
+      "first_legal_solution": null,
+      "first_site_rank": 14,
+      "id": "TcOpenGroup--TcOpen-712",
+      "kind": "disjoint",
+      "num_candidates": 98,
+      "reason": "no_proposal_at_site",
+      "sites": 3
+    },
+    {
+      "first_legal_solution": null,
+      "first_site_rank": 1,
+      "id": "TcOpenGroup--TcOpen-730",
+      "kind": "disjoint",
+      "num_candidates": 350,
+      "reason": "incomplete_grammar",
+      "sites": 2
+    },
+    {
+      "first_legal_solution": 2,
+      "first_site_rank": 1,
+      "id": "bengeisler--TcLog-4",
+      "kind": "shared",
+      "num_candidates": 70,
+      "reason": "within_budget",
+      "sites": 1
+    },
+    {
+      "first_legal_solution": null,
+      "first_site_rank": 7,
+      "id": "fisothemes--TwinCat-Dynamic-Collections-3",
+      "kind": "disjoint",
+      "num_candidates": 167,
+      "reason": "incomplete_grammar",
+      "sites": 2
+    },
+    {
+      "first_legal_solution": 1,
+      "first_site_rank": 1,
+      "id": "fisothemes--TwinCat-Dynamic-Collections-21",
+      "kind": "constant",
+      "num_candidates": 1,
+      "reason": "within_budget",
+      "sites": 1
+    },
+    {
+      "first_legal_solution": 1,
+      "first_site_rank": 1,
+      "id": "pcdshub--lcls-twincat-common-components-32",
+      "kind": "constant",
+      "num_candidates": 8,
+      "reason": "within_budget",
+      "sites": 1
+    },
+    {
+      "first_legal_solution": null,
+      "first_site_rank": 1,
+      "id": "pcdshub--lcls-twincat-motion-78",
+      "kind": "shared",
+      "num_candidates": 267,
+      "reason": "incomplete_grammar",
+      "sites": 2
+    },
+    {
+      "first_legal_solution": 1,
+      "first_site_rank": 1,
+      "id": "pcdshub--lcls-twincat-motion-197",
+      "kind": "shared",
+      "num_candidates": 186,
+      "reason": "within_budget",
+      "sites": 1
+    },
+    {
+      "first_legal_solution": 3,
+      "first_site_rank": 3,
+      "id": "pcdshub--lcls-twincat-vacuum-22",
+      "kind": "constant",
+      "num_candidates": 9,
+      "reason": "site_rank",
+      "sites": 1
+    }
+  ],
+  "constant": {
+    "n": 4,
+    "passed": {
+      "baseline": 2,
+      "file": 3,
+      "site": 3
+    },
+    "possible": 3,
+    "reasons": {
+      "no_proposal_at_site": 1,
+      "site_rank": 1,
+      "within_budget": 2
+    }
+  },
+  "disjoint": {
+    "n": 5,
+    "passed": {
+      "baseline": 0,
+      "file": 0,
+      "site": 0
+    },
+    "possible": 0,
+    "reasons": {
+      "incomplete_grammar": 2,
+      "no_proposal_at_site": 3
+    }
+  },
+  "shared": {
+    "n": 5,
+    "passed": {
+      "baseline": 4,
+      "file": 4,
+      "site": 4
+    },
+    "possible": 4,
+    "reasons": {
+      "incomplete_grammar": 1,
+      "within_budget": 4
+    }
+  },
+  "single_unflagged": {
+    "n": 7,
+    "passed": {
+      "baseline": 4,
+      "file": 5,
+      "site": 5
+    },
+    "possible": 5,
+    "reasons": {
+      "no_proposal_at_site": 2,
+      "site_rank": 1,
+      "within_budget": 4
+    }
+  }
+}
