@@ -1,0 +1,1144 @@
+{
+  "edits": {
+    "file": {
+      "attempts": 10,
+      "by_two": 2,
+      "calls": 10,
+      "checked": 74,
+      "failed": [
+        "BROTLib--HalfBROT-16",
+        "BROTLib--HalfBROT-114",
+        "BROTLib--IAG50cm-15",
+        "BROTLib--IAG50cm-109",
+        "BROTLib--MONETRoof-8",
+        "BROTLib--MONETRoof-9",
+        "BROTLib--MONETS-58",
+        "BROTLib--MONETcommon-21"
+      ],
+      "first": [
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-246"
+      ],
+      "n": 10,
+      "passed": [
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-246"
+      ],
+      "results": {
+        "failed": 2,
+        "invalid_edit": 6,
+        "passed": 2
+      },
+      "writes": 4
+    },
+    "line": {
+      "attempts": 10,
+      "by_two": 3,
+      "calls": 10,
+      "checked": 604,
+      "failed": [
+        "BROTLib--HalfBROT-16",
+        "BROTLib--HalfBROT-114",
+        "BROTLib--IAG50cm-15",
+        "BROTLib--IAG50cm-109",
+        "BROTLib--MONETRoof-9",
+        "BROTLib--MONETS-58",
+        "BROTLib--MONETcommon-21"
+      ],
+      "first": [
+        "BROTLib--MONETRoof-8",
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-246"
+      ],
+      "n": 10,
+      "passed": [
+        "BROTLib--MONETRoof-8",
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-246"
+      ],
+      "results": {
+        "failed": 4,
+        "invalid_edit": 3,
+        "passed": 3
+      },
+      "writes": 8
+    }
+  },
+  "location": {
+    "BROTLib--HalfBROT": {
+      "masked_local": {
+        "gain": [
+          "BROTLib--HalfBROT-114",
+          "BROTLib--HalfBROT-8"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7"
+        ],
+        "n": 16
+      },
+      "masked_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--HalfBROT-18"
+        ],
+        "n": 15
+      },
+      "n": 19,
+      "norank_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7"
+        ],
+        "n": 15
+      },
+      "norank_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--HalfBROT-19"
+        ],
+        "n": 15
+      },
+      "original": 16,
+      "repeat_changed": 1,
+      "repeat_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7"
+        ],
+        "n": 15
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 16
+      },
+      "title_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-16",
+          "BROTLib--HalfBROT-20"
+        ],
+        "n": 15
+      },
+      "title_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--HalfBROT-16"
+        ],
+        "n": 15
+      }
+    },
+    "BROTLib--IAG50cm": {
+      "masked_local": {
+        "gain": [],
+        "loss": [
+          "BROTLib--IAG50cm-96"
+        ],
+        "n": 7
+      },
+      "masked_model": {
+        "gain": [],
+        "loss": [],
+        "n": 8
+      },
+      "n": 9,
+      "norank_local": {
+        "gain": [],
+        "loss": [
+          "BROTLib--IAG50cm-96"
+        ],
+        "n": 7
+      },
+      "norank_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--IAG50cm-109",
+          "BROTLib--IAG50cm-39",
+          "BROTLib--IAG50cm-92"
+        ],
+        "n": 5
+      },
+      "original": 8,
+      "repeat_changed": 0,
+      "repeat_local": {
+        "gain": [],
+        "loss": [
+          "BROTLib--IAG50cm-96"
+        ],
+        "n": 7
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 8
+      },
+      "title_local": {
+        "gain": [],
+        "loss": [
+          "BROTLib--IAG50cm-26",
+          "BROTLib--IAG50cm-39"
+        ],
+        "n": 6
+      },
+      "title_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--IAG50cm-26",
+          "BROTLib--IAG50cm-39",
+          "BROTLib--IAG50cm-92"
+        ],
+        "n": 5
+      }
+    },
+    "BROTLib--MONETN": {
+      "masked_local": {
+        "gain": [],
+        "loss": [],
+        "n": 1
+      },
+      "masked_model": {
+        "gain": [],
+        "loss": [],
+        "n": 1
+      },
+      "n": 1,
+      "norank_local": {
+        "gain": [],
+        "loss": [],
+        "n": 1
+      },
+      "norank_model": {
+        "gain": [],
+        "loss": [],
+        "n": 1
+      },
+      "original": 1,
+      "repeat_changed": 0,
+      "repeat_local": {
+        "gain": [],
+        "loss": [],
+        "n": 1
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 1
+      },
+      "title_local": {
+        "gain": [],
+        "loss": [],
+        "n": 1
+      },
+      "title_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--MONETN-81"
+        ],
+        "n": 0
+      }
+    },
+    "BROTLib--MONETRoof": {
+      "masked_local": {
+        "gain": [
+          "BROTLib--MONETRoof-20",
+          "BROTLib--MONETRoof-9"
+        ],
+        "loss": [
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24"
+        ],
+        "n": 8
+      },
+      "masked_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--MONETRoof-15",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-18",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-6",
+          "BROTLib--MONETRoof-8"
+        ],
+        "n": 3
+      },
+      "n": 13,
+      "norank_local": {
+        "gain": [
+          "BROTLib--MONETRoof-9"
+        ],
+        "loss": [
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6"
+        ],
+        "n": 6
+      },
+      "norank_model": {
+        "gain": [
+          "BROTLib--MONETRoof-20"
+        ],
+        "loss": [
+          "BROTLib--MONETRoof-19"
+        ],
+        "n": 9
+      },
+      "original": 8,
+      "repeat_changed": 1,
+      "repeat_local": {
+        "gain": [
+          "BROTLib--MONETRoof-9"
+        ],
+        "loss": [
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6"
+        ],
+        "n": 6
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 9
+      },
+      "title_local": {
+        "gain": [
+          "BROTLib--MONETRoof-12",
+          "BROTLib--MONETRoof-9"
+        ],
+        "loss": [
+          "BROTLib--MONETRoof-21"
+        ],
+        "n": 10
+      },
+      "title_model": {
+        "gain": [
+          "BROTLib--MONETRoof-16",
+          "BROTLib--MONETRoof-9"
+        ],
+        "loss": [
+          "BROTLib--MONETRoof-15",
+          "BROTLib--MONETRoof-18",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6",
+          "BROTLib--MONETRoof-8"
+        ],
+        "n": 5
+      }
+    },
+    "BROTLib--MONETS": {
+      "masked_local": {
+        "gain": [],
+        "loss": [],
+        "n": 2
+      },
+      "masked_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--MONETS-58"
+        ],
+        "n": 1
+      },
+      "n": 2,
+      "norank_local": {
+        "gain": [],
+        "loss": [],
+        "n": 2
+      },
+      "norank_model": {
+        "gain": [],
+        "loss": [],
+        "n": 2
+      },
+      "original": 2,
+      "repeat_changed": 0,
+      "repeat_local": {
+        "gain": [],
+        "loss": [],
+        "n": 2
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 2
+      },
+      "title_local": {
+        "gain": [],
+        "loss": [],
+        "n": 2
+      },
+      "title_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--MONETS-58"
+        ],
+        "n": 1
+      }
+    },
+    "BROTLib--MONETcommon": {
+      "masked_local": {
+        "gain": [
+          "BROTLib--MONETcommon-11",
+          "BROTLib--MONETcommon-14",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [],
+        "n": 28
+      },
+      "masked_model": {
+        "gain": [],
+        "loss": [],
+        "n": 24
+      },
+      "n": 31,
+      "norank_local": {
+        "gain": [
+          "BROTLib--MONETcommon-11",
+          "BROTLib--MONETcommon-14",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--MONETcommon-236"
+        ],
+        "n": 27
+      },
+      "norank_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--MONETcommon-18",
+          "BROTLib--MONETcommon-19"
+        ],
+        "n": 22
+      },
+      "original": 25,
+      "repeat_changed": 2,
+      "repeat_local": {
+        "gain": [
+          "BROTLib--MONETcommon-11",
+          "BROTLib--MONETcommon-14",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--MONETcommon-236"
+        ],
+        "n": 27
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 24
+      },
+      "title_local": {
+        "gain": [
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--MONETcommon-17",
+          "BROTLib--MONETcommon-236"
+        ],
+        "n": 24
+      },
+      "title_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--MONETcommon-17",
+          "BROTLib--MONETcommon-232",
+          "BROTLib--MONETcommon-234",
+          "BROTLib--MONETcommon-236",
+          "BROTLib--MONETcommon-26",
+          "BROTLib--MONETcommon-272",
+          "BROTLib--MONETcommon-8"
+        ],
+        "n": 17
+      }
+    },
+    "all": {
+      "masked_local": {
+        "gain": [
+          "BROTLib--HalfBROT-114",
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETRoof-20",
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-11",
+          "BROTLib--MONETcommon-14",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72",
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7",
+          "BROTLib--IAG50cm-96",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24"
+        ],
+        "n": 65
+      },
+      "masked_model": {
+        "gain": [
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-18",
+          "BROTLib--MONETRoof-15",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-18",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-6",
+          "BROTLib--MONETRoof-8",
+          "BROTLib--MONETS-58",
+          "stefanbesler--struckig-30"
+        ],
+        "n": 54
+      },
+      "n": 80,
+      "norank_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-11",
+          "BROTLib--MONETcommon-14",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7",
+          "BROTLib--IAG50cm-96",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6",
+          "BROTLib--MONETcommon-236"
+        ],
+        "n": 60
+      },
+      "norank_model": {
+        "gain": [
+          "BROTLib--MONETRoof-20",
+          "stefanbesler--struckig-13"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-19",
+          "BROTLib--IAG50cm-109",
+          "BROTLib--IAG50cm-39",
+          "BROTLib--IAG50cm-92",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETcommon-18",
+          "BROTLib--MONETcommon-19"
+        ],
+        "n": 57
+      },
+      "original": 62,
+      "repeat_changed": 4,
+      "repeat_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-11",
+          "BROTLib--MONETcommon-14",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7",
+          "BROTLib--IAG50cm-96",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6",
+          "BROTLib--MONETcommon-236"
+        ],
+        "n": 60
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 62
+      },
+      "title_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETRoof-12",
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-16",
+          "BROTLib--HalfBROT-20",
+          "BROTLib--IAG50cm-26",
+          "BROTLib--IAG50cm-39",
+          "BROTLib--MONETRoof-21",
+          "BROTLib--MONETcommon-17",
+          "BROTLib--MONETcommon-236",
+          "stefanbesler--struckig-25",
+          "stefanbesler--struckig-30"
+        ],
+        "n": 58
+      },
+      "title_model": {
+        "gain": [
+          "BROTLib--MONETRoof-16",
+          "BROTLib--MONETRoof-9",
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-16",
+          "BROTLib--IAG50cm-26",
+          "BROTLib--IAG50cm-39",
+          "BROTLib--IAG50cm-92",
+          "BROTLib--MONETN-81",
+          "BROTLib--MONETRoof-15",
+          "BROTLib--MONETRoof-18",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6",
+          "BROTLib--MONETRoof-8",
+          "BROTLib--MONETS-58",
+          "BROTLib--MONETcommon-17",
+          "BROTLib--MONETcommon-232",
+          "BROTLib--MONETcommon-234",
+          "BROTLib--MONETcommon-236",
+          "BROTLib--MONETcommon-26",
+          "BROTLib--MONETcommon-272",
+          "BROTLib--MONETcommon-8",
+          "stefanbesler--struckig-30"
+        ],
+        "n": 45
+      }
+    },
+    "long": {
+      "masked_local": {
+        "gain": [
+          "BROTLib--HalfBROT-114",
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [],
+        "n": 26
+      },
+      "masked_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--MONETS-58"
+        ],
+        "n": 21
+      },
+      "n": 29,
+      "norank_local": {
+        "gain": [
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--MONETcommon-236"
+        ],
+        "n": 24
+      },
+      "norank_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--IAG50cm-109",
+          "BROTLib--IAG50cm-39",
+          "BROTLib--IAG50cm-92"
+        ],
+        "n": 19
+      },
+      "original": 23,
+      "repeat_changed": 2,
+      "repeat_local": {
+        "gain": [
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--MONETcommon-236"
+        ],
+        "n": 24
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 22
+      },
+      "title_local": {
+        "gain": [
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--IAG50cm-26",
+          "BROTLib--IAG50cm-39",
+          "BROTLib--MONETcommon-236",
+          "stefanbesler--struckig-25"
+        ],
+        "n": 21
+      },
+      "title_model": {
+        "gain": [
+          "BROTLib--MONETRoof-9"
+        ],
+        "loss": [
+          "BROTLib--IAG50cm-26",
+          "BROTLib--IAG50cm-39",
+          "BROTLib--IAG50cm-92",
+          "BROTLib--MONETS-58",
+          "BROTLib--MONETcommon-232",
+          "BROTLib--MONETcommon-236",
+          "BROTLib--MONETcommon-26",
+          "BROTLib--MONETcommon-272"
+        ],
+        "n": 15
+      }
+    },
+    "named": {
+      "masked_local": {
+        "gain": [
+          "BROTLib--MONETcommon-11"
+        ],
+        "loss": [
+          "BROTLib--IAG50cm-96",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24"
+        ],
+        "n": 38
+      },
+      "masked_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--HalfBROT-18",
+          "BROTLib--MONETRoof-15",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-18",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-6",
+          "BROTLib--MONETRoof-8",
+          "BROTLib--MONETS-58",
+          "stefanbesler--struckig-30"
+        ],
+        "n": 32
+      },
+      "n": 44,
+      "norank_local": {
+        "gain": [
+          "BROTLib--MONETcommon-11"
+        ],
+        "loss": [
+          "BROTLib--IAG50cm-96",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6"
+        ],
+        "n": 37
+      },
+      "norank_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--HalfBROT-19",
+          "BROTLib--MONETRoof-19"
+        ],
+        "n": 39
+      },
+      "original": 40,
+      "repeat_changed": 2,
+      "repeat_local": {
+        "gain": [
+          "BROTLib--MONETcommon-11"
+        ],
+        "loss": [
+          "BROTLib--IAG50cm-96",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6"
+        ],
+        "n": 37
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 41
+      },
+      "title_local": {
+        "gain": [
+          "BROTLib--MONETRoof-12"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-16",
+          "BROTLib--IAG50cm-26",
+          "stefanbesler--struckig-25",
+          "stefanbesler--struckig-30"
+        ],
+        "n": 38
+      },
+      "title_model": {
+        "gain": [],
+        "loss": [
+          "BROTLib--HalfBROT-16",
+          "BROTLib--IAG50cm-26",
+          "BROTLib--MONETN-81",
+          "BROTLib--MONETRoof-15",
+          "BROTLib--MONETRoof-18",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6",
+          "BROTLib--MONETRoof-8",
+          "BROTLib--MONETS-58",
+          "BROTLib--MONETcommon-232",
+          "BROTLib--MONETcommon-234",
+          "BROTLib--MONETcommon-26",
+          "BROTLib--MONETcommon-272",
+          "stefanbesler--struckig-30"
+        ],
+        "n": 26
+      }
+    },
+    "not_named": {
+      "masked_local": {
+        "gain": [
+          "BROTLib--HalfBROT-114",
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETRoof-20",
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-14",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72",
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7"
+        ],
+        "n": 27
+      },
+      "masked_model": {
+        "gain": [
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [],
+        "n": 22
+      },
+      "n": 36,
+      "norank_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-14",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7",
+          "BROTLib--MONETcommon-236"
+        ],
+        "n": 23
+      },
+      "norank_model": {
+        "gain": [
+          "BROTLib--MONETRoof-20",
+          "stefanbesler--struckig-13"
+        ],
+        "loss": [
+          "BROTLib--IAG50cm-109",
+          "BROTLib--IAG50cm-39",
+          "BROTLib--IAG50cm-92",
+          "BROTLib--MONETcommon-18",
+          "BROTLib--MONETcommon-19"
+        ],
+        "n": 18
+      },
+      "original": 22,
+      "repeat_changed": 2,
+      "repeat_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-14",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7",
+          "BROTLib--MONETcommon-236"
+        ],
+        "n": 23
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 21
+      },
+      "title_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETRoof-9",
+          "BROTLib--MONETcommon-213",
+          "BROTLib--MONETcommon-72"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--IAG50cm-39",
+          "BROTLib--MONETRoof-21",
+          "BROTLib--MONETcommon-17",
+          "BROTLib--MONETcommon-236"
+        ],
+        "n": 20
+      },
+      "title_model": {
+        "gain": [
+          "BROTLib--MONETRoof-16",
+          "BROTLib--MONETRoof-9",
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [
+          "BROTLib--IAG50cm-39",
+          "BROTLib--IAG50cm-92",
+          "BROTLib--MONETcommon-17",
+          "BROTLib--MONETcommon-236",
+          "BROTLib--MONETcommon-8"
+        ],
+        "n": 19
+      }
+    },
+    "short": {
+      "masked_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETRoof-20",
+          "BROTLib--MONETcommon-11",
+          "BROTLib--MONETcommon-14",
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7",
+          "BROTLib--IAG50cm-96",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24"
+        ],
+        "n": 39
+      },
+      "masked_model": {
+        "gain": [
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-18",
+          "BROTLib--MONETRoof-15",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-18",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-6",
+          "BROTLib--MONETRoof-8",
+          "stefanbesler--struckig-30"
+        ],
+        "n": 33
+      },
+      "n": 51,
+      "norank_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETcommon-11",
+          "BROTLib--MONETcommon-14"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7",
+          "BROTLib--IAG50cm-96",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6"
+        ],
+        "n": 36
+      },
+      "norank_model": {
+        "gain": [
+          "BROTLib--MONETRoof-20",
+          "stefanbesler--struckig-13"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-19",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETcommon-18",
+          "BROTLib--MONETcommon-19"
+        ],
+        "n": 38
+      },
+      "original": 39,
+      "repeat_changed": 2,
+      "repeat_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETcommon-11",
+          "BROTLib--MONETcommon-14"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-20",
+          "BROTLib--HalfBROT-7",
+          "BROTLib--IAG50cm-96",
+          "BROTLib--MONETRoof-17",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6"
+        ],
+        "n": 36
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 40
+      },
+      "title_local": {
+        "gain": [
+          "BROTLib--HalfBROT-8",
+          "BROTLib--MONETRoof-12"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-16",
+          "BROTLib--HalfBROT-20",
+          "BROTLib--MONETRoof-21",
+          "BROTLib--MONETcommon-17",
+          "stefanbesler--struckig-30"
+        ],
+        "n": 37
+      },
+      "title_model": {
+        "gain": [
+          "BROTLib--MONETRoof-16",
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [
+          "BROTLib--HalfBROT-16",
+          "BROTLib--MONETN-81",
+          "BROTLib--MONETRoof-15",
+          "BROTLib--MONETRoof-18",
+          "BROTLib--MONETRoof-19",
+          "BROTLib--MONETRoof-24",
+          "BROTLib--MONETRoof-6",
+          "BROTLib--MONETRoof-8",
+          "BROTLib--MONETcommon-17",
+          "BROTLib--MONETcommon-234",
+          "BROTLib--MONETcommon-8",
+          "stefanbesler--struckig-30"
+        ],
+        "n": 30
+      }
+    },
+    "stefanbesler--struckig": {
+      "masked_local": {
+        "gain": [
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [],
+        "n": 3
+      },
+      "masked_model": {
+        "gain": [
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [
+          "stefanbesler--struckig-30"
+        ],
+        "n": 2
+      },
+      "n": 5,
+      "norank_local": {
+        "gain": [],
+        "loss": [],
+        "n": 2
+      },
+      "norank_model": {
+        "gain": [
+          "stefanbesler--struckig-13"
+        ],
+        "loss": [],
+        "n": 3
+      },
+      "original": 2,
+      "repeat_changed": 0,
+      "repeat_local": {
+        "gain": [],
+        "loss": [],
+        "n": 2
+      },
+      "repeat_model": {
+        "gain": [],
+        "loss": [],
+        "n": 2
+      },
+      "title_local": {
+        "gain": [],
+        "loss": [
+          "stefanbesler--struckig-25",
+          "stefanbesler--struckig-30"
+        ],
+        "n": 0
+      },
+      "title_model": {
+        "gain": [
+          "stefanbesler--struckig-10"
+        ],
+        "loss": [
+          "stefanbesler--struckig-30"
+        ],
+        "n": 2
+      }
+    }
+  },
+  "usage": {
+    "errors": {
+      "SSLEOFError": 1
+    },
+    "output_tokens": 2186,
+    "prompt_tokens": 207460,
+    "providers": {
+      "Alibaba": 5,
+      "Cohere": 17,
+      "CoreWeave": 40,
+      "Crusoe": 9,
+      "DeepInfra": 36,
+      "DigitalOcean": 16,
+      "Fireworks": 18,
+      "InferenceNet": 37,
+      "Parasail": 1,
+      "PrimeIntellect": 14,
+      "Reka": 29,
+      "Relace": 1,
+      "River": 24,
+      "Together": 22,
+      "Wafer": 41
+    },
+    "requests": 311,
+    "reserved_usd": "0.005274",
+    "usd": "0.0304666867"
+  }
+}
