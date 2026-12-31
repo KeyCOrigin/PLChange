@@ -1,0 +1,377 @@
+[
+  {
+    "ambiguous": false,
+    "id": "BROTLib--HalfBROT-16",
+    "sites": [
+      {
+        "after_line": 232,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 232,
+        "shared": 2
+      }
+    ],
+    "split": "original"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--HalfBROT-114",
+    "sites": [
+      {
+        "after_line": 193,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 196,
+        "shared": 2
+      }
+    ],
+    "split": "original"
+  },
+  {
+    "ambiguous": true,
+    "id": "BROTLib--IAG50cm-15",
+    "sites": [
+      {
+        "after_line": 49,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 46,
+        "shared": 1
+      },
+      {
+        "after_line": 64,
+        "depth": [
+          0,
+          1
+        ],
+        "flags": [
+          "branch_depth"
+        ],
+        "line": 51,
+        "shared": 1
+      },
+      {
+        "after_line": 69,
+        "depth": [
+          0,
+          1
+        ],
+        "flags": [
+          "branch_depth"
+        ],
+        "line": 56,
+        "shared": 1
+      }
+    ],
+    "split": "original"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--IAG50cm-109",
+    "sites": [
+      {
+        "after_line": 467,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 466,
+        "shared": 3
+      }
+    ],
+    "split": "original"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--MONETRoof-8",
+    "sites": [
+      {
+        "after_line": 232,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 233,
+        "shared": 6
+      }
+    ],
+    "split": "original"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--MONETRoof-9",
+    "sites": [
+      {
+        "after_line": 15,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 15,
+        "shared": 0
+      }
+    ],
+    "split": "original"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--MONETS-58",
+    "sites": [
+      {
+        "after_line": 39,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 39,
+        "shared": 0
+      }
+    ],
+    "split": "original"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--MONETcommon-8",
+    "sites": [
+      {
+        "after_line": 684,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 678,
+        "shared": 3
+      }
+    ],
+    "split": "original"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--MONETcommon-21",
+    "sites": [
+      {
+        "after_line": 52,
+        "depth": [
+          1,
+          1
+        ],
+        "flags": [],
+        "line": 51,
+        "shared": 1
+      }
+    ],
+    "split": "original"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--MONETcommon-246",
+    "sites": [
+      {
+        "after_line": 2365,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 2363,
+        "shared": 2
+      }
+    ],
+    "split": "original"
+  },
+  {
+    "ambiguous": true,
+    "id": "BROTLib--HalfBROT-136",
+    "sites": [
+      {
+        "after_line": 64,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [
+          "disjoint_conditions"
+        ],
+        "line": 60,
+        "shared": 0
+      }
+    ],
+    "split": "later"
+  },
+  {
+    "ambiguous": true,
+    "id": "BROTLib--HalfBROT-152",
+    "sites": [
+      {
+        "after_line": 90,
+        "depth": [
+          1,
+          2
+        ],
+        "flags": [
+          "branch_depth"
+        ],
+        "line": 81,
+        "shared": 0
+      }
+    ],
+    "split": "later"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--IAG50cm-69",
+    "sites": [
+      {
+        "after_line": 1320,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 1317,
+        "shared": 4
+      }
+    ],
+    "split": "later"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--IAG50cm-57",
+    "sites": [
+      {
+        "after_line": 522,
+        "depth": [
+          1,
+          1
+        ],
+        "flags": [],
+        "line": 520,
+        "shared": 5
+      }
+    ],
+    "split": "later"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--IAG50cm-187",
+    "sites": [
+      {
+        "after_line": 957,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 935,
+        "shared": 1
+      },
+      {
+        "after_line": 958,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 936,
+        "shared": 2
+      }
+    ],
+    "split": "later"
+  },
+  {
+    "ambiguous": true,
+    "id": "BROTLib--MONETcommon-96",
+    "sites": [
+      {
+        "after_line": 13,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [
+          "metadata"
+        ],
+        "line": 13,
+        "shared": 0
+      }
+    ],
+    "split": "later"
+  },
+  {
+    "ambiguous": true,
+    "id": "BROTLib--MONETcommon-156",
+    "sites": [
+      {
+        "after_line": 1363,
+        "depth": [
+          2,
+          2
+        ],
+        "flags": [
+          "disjoint_conditions"
+        ],
+        "line": 1342,
+        "shared": 0
+      }
+    ],
+    "split": "later"
+  },
+  {
+    "ambiguous": false,
+    "id": "BROTLib--MONETcommon-10",
+    "sites": [
+      {
+        "after_line": 193,
+        "depth": [
+          1,
+          1
+        ],
+        "flags": [],
+        "line": 193,
+        "shared": 1
+      },
+      {
+        "after_line": 194,
+        "depth": [
+          1,
+          1
+        ],
+        "flags": [],
+        "line": 194,
+        "shared": 1
+      }
+    ],
+    "split": "later"
+  },
+  {
+    "ambiguous": false,
+    "id": "stefanbesler--struckig-9",
+    "sites": [
+      {
+        "after_line": 6,
+        "depth": [
+          0,
+          0
+        ],
+        "flags": [],
+        "line": 6,
+        "shared": 0
+      }
+    ],
+    "split": "later"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "disagreements": 1258,
+  "flagged": [
+    "BROTLib--IAG50cm-15",
+    "BROTLib--HalfBROT-136",
+    "BROTLib--HalfBROT-152",
+    "BROTLib--MONETcommon-96",
+    "BROTLib--MONETcommon-156"
+  ],
+  "harness": "7502d3387f67ea08f04fedf492b3813294beb3e98ef1223d8c4701243674a0d2",
+  "implementations": {
+    "flag_only": {
+      "first_failure": [
+        1,
+        0
+      ],
+      "n": 340,
+      "passed": 128,
+      "passes_retry": false
+    },
+    "hold_both": {
+      "first_failure": null,
+      "n": 340,
+      "passed": 340,
+      "passes_retry": true
+    },
+    "old": {
+      "first_failure": [
+        1,
+        0
+      ],
+      "n": 340,
+      "passed": 128,
+      "passes_retry": false
+    },
+    "true_only": {
+      "first_failure": [
+        0
+      ],
+      "n": 340,
+      "passed": 30,
+      "passes_retry": false
+    }
+  },
+  "multi": [
+    "BROTLib--IAG50cm-15",
+    "BROTLib--IAG50cm-187",
+    "BROTLib--MONETcommon-10"
+  ],
+  "outputs": "965004da682c1354dd66141766cf631f0b241e1c53e039adb17f66f378d100c6",
+  "st": "a6ffab16999111a0934a5966630b613a78e0faa4a8d5fbc865de345a5656c8fa",
+  "steps": 5008
+}
