@@ -1,0 +1,120 @@
+{
+  "after": {
+    "gained": [],
+    "lost": [
+      "563614d6f5db8daa"
+    ],
+    "outcomes": {
+      "failed": 12,
+      "verified": 4
+    },
+    "passed": 4,
+    "probes": 0,
+    "usage": {
+      "calls": 9,
+      "input": 4926,
+      "invalid": 0,
+      "ms": 6624,
+      "output": 54,
+      "providers": {
+        "CoreWeave": 1,
+        "DeepInfra": 3,
+        "Together": 1,
+        "Wafer": 4
+      },
+      "unknown": 0,
+      "usd": "0.000648706"
+    },
+    "writes": 16
+  },
+  "combined_usage": {
+    "calls": 23,
+    "input": 13726,
+    "invalid": 0,
+    "ms": 21441,
+    "output": 140,
+    "providers": {
+      "CoreWeave": 3,
+      "Crusoe": 1,
+      "DeepInfra": 4,
+      "Fireworks": 4,
+      "Reka": 1,
+      "River": 1,
+      "Together": 2,
+      "Wafer": 7
+    },
+    "unknown": 0,
+    "usd": "0.0019465522"
+  },
+  "extra_usage": {
+    "calls": 6,
+    "input": 3367,
+    "invalid": 0,
+    "ms": 4460,
+    "output": 36,
+    "providers": {
+      "CoreWeave": 1,
+      "DeepInfra": 2,
+      "Together": 1,
+      "Wafer": 2
+    },
+    "unknown": 0,
+    "usd": "0.000503706"
+  },
+  "hard": {
+    "gained": [],
+    "lost": [
+      "66e8174dfb9a4a6b"
+    ],
+    "outcomes": {
+      "failed": 12,
+      "tested": 4,
+      "verified": 4
+    },
+    "passed": 4,
+    "probes": 4,
+    "usage": {
+      "calls": 5,
+      "input": 2841,
+      "invalid": 0,
+      "ms": 3943,
+      "output": 30,
+      "providers": {
+        "CoreWeave": 1,
+        "DeepInfra": 2,
+        "Wafer": 2
+      },
+      "unknown": 0,
+      "usd": "0.000329108"
+    },
+    "writes": 16
+  },
+  "once": {
+    "gained": [],
+    "lost": [
+      "66e8174dfb9a4a6b"
+    ],
+    "outcomes": {
+      "failed": 12,
+      "tested": 4,
+      "verified": 4
+    },
+    "passed": 4,
+    "probes": 4,
+    "usage": {
+      "calls": 5,
+      "input": 2841,
+      "invalid": 0,
+      "ms": 3943,
+      "output": 30,
+      "providers": {
+        "CoreWeave": 1,
+        "DeepInfra": 2,
+        "Wafer": 2
+      },
+      "unknown": 0,
+      "usd": "0.000329108"
+    },
+    "writes": 16
+  }
+}
