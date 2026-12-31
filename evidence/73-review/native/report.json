@@ -1,0 +1,83 @@
+{
+  "by_phase": {
+    "65": {
+      "failed": 142,
+      "other_site": 91,
+      "passed": 10
+    },
+    "68": {
+      "failed": 6,
+      "passed": 5
+    },
+    "69": {
+      "failed": 18,
+      "other_site": 11,
+      "passed": 15
+    },
+    "70": {
+      "failed": 59,
+      "other_site": 30,
+      "passed": 59
+    },
+    "71": {
+      "failed": 155,
+      "other_site": 123,
+      "passed": 14
+    },
+    "72": {
+      "failed": 107,
+      "other_site": 85,
+      "passed": 46
+    }
+  },
+  "c": "3c09071ccffcd04bd8e08ad183fa593e387a4e4b2b199e016566a6d5a3524a00",
+  "decision_differences": [],
+  "differences": 0,
+  "groups": {
+    "first_before": {
+      "blocks": 12,
+      "differences": 0,
+      "scans": 2044
+    },
+    "first_failed": {
+      "blocks": 43,
+      "differences": 0,
+      "scans": 6954
+    },
+    "first_passed": {
+      "blocks": 15,
+      "differences": 0,
+      "scans": 3237
+    },
+    "first_target": {
+      "blocks": 12,
+      "differences": 0,
+      "scans": 2044
+    },
+    "transfer_before": {
+      "blocks": 11,
+      "differences": 0,
+      "scans": 1884
+    },
+    "transfer_failed": {
+      "blocks": 15,
+      "differences": 0,
+      "scans": 3964
+    },
+    "transfer_passed": {
+      "blocks": 8,
+      "differences": 0,
+      "scans": 1871
+    },
+    "transfer_target": {
+      "blocks": 11,
+      "differences": 0,
+      "scans": 1884
+    }
+  },
+  "n": 23882,
+  "native": "2069a034b35372221a07a7292120c5fdacb39fd3d30ffbcbf468fb435e3b31f3",
+  "source": "8af2dbd6a63dccc05440280bb34af9b0a8cc645c530e4c9946caabd62ba85507",
+  "st": "9092204f3aee34d84ce3c027c980f43d1ccd60fb8907eee69768198939c3d2b5",
+  "trials": 636
+}
