@@ -1,0 +1,154 @@
+{
+  "events": [
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          0
+        ]
+      },
+      "counterexample": [
+        "010",
+        0
+      ],
+      "mismatches": 2,
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "000",
+            1
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 3,
+        "writes_left": 4
+      },
+      "outputs": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "sha256": "6e098abbcc121ae512813b0766203a03b3e9906e0fa744ce5985c1487722e499",
+      "sites": [
+        0
+      ],
+      "status": "failed",
+      "turn": 1,
+      "version": 1
+    },
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          1
+        ]
+      },
+      "mismatches": 0,
+      "observation": {
+        "last": "failed",
+        "paths": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "000",
+            1
+          ],
+          [
+            "010",
+            0
+          ]
+        ],
+        "turns_left": 5,
+        "versions": [
+          [],
+          [
+            0
+          ]
+        ],
+        "width": 3,
+        "writes_left": 3
+      },
+      "outputs": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "sha256": "eaace15ccbf8f7d2f06405122cfa1c0ea66f5b12ea183f5a8e88c3f64845d0bf",
+      "sites": [
+        1
+      ],
+      "status": "verified",
+      "turn": 2,
+      "version": 2
+    }
+  ],
+  "feedback": true,
+  "id": "0989ca81c31c6b7d",
+  "policy": "first",
+  "probes": 0,
+  "seed": 0,
+  "status": "verified",
+  "writes": 2
+}

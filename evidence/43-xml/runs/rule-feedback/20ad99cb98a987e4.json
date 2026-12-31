@@ -1,0 +1,130 @@
+{
+  "events": [
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          0
+        ]
+      },
+      "counterexample": [
+        "00",
+        0
+      ],
+      "mismatches": 2,
+      "observation": {
+        "last": "start",
+        "paths": [
+          [
+            0,
+            1
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "10",
+            0
+          ]
+        ],
+        "turns_left": 6,
+        "versions": [
+          []
+        ],
+        "width": 2,
+        "writes_left": 4
+      },
+      "outputs": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "sha256": "4f35202ea3875d999e3ae291ea0fd6d0508f5176cbef309815df7d7df4e3e825",
+      "sites": [
+        0
+      ],
+      "status": "failed",
+      "turn": 1,
+      "version": 1
+    },
+    {
+      "action": {
+        "base": 0,
+        "flip": [
+          1
+        ]
+      },
+      "mismatches": 0,
+      "observation": {
+        "last": "failed",
+        "paths": [
+          [
+            0,
+            1
+          ]
+        ],
+        "probes_left": 6,
+        "sites": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ]
+        ],
+        "tests": [
+          [
+            "10",
+            0
+          ],
+          [
+            "00",
+            0
+          ]
+        ],
+        "turns_left": 5,
+        "versions": [
+          [],
+          [
+            0
+          ]
+        ],
+        "width": 2,
+        "writes_left": 3
+      },
+      "outputs": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "sha256": "f6f1ffe698f9474c2c9fde58ccd0d7959eb20f919a30d20454e8afc1f08e43e5",
+      "sites": [
+        1
+      ],
+      "status": "verified",
+      "turn": 2,
+      "version": 2
+    }
+  ],
+  "feedback": true,
+  "id": "20ad99cb98a987e4",
+  "policy": "rule",
+  "probes": 0,
+  "seed": 0,
+  "status": "verified",
+  "writes": 2
+}

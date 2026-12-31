@@ -1,0 +1,18 @@
+{
+  "attempts": {
+    "failed": 3,
+    "tested": 2,
+    "verified": 9
+  },
+  "backtracks": 3,
+  "calls": 0,
+  "cost": "0",
+  "input": 0,
+  "ms": 0,
+  "output": 0,
+  "passed": 9,
+  "probes": 2,
+  "tasks": 9,
+  "unknown_cost": 0,
+  "writes": 12
+}
