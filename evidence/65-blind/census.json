@@ -1,0 +1,3779 @@
+{
+  "BROTLib/HalfBROT": [
+    {
+      "author_s": 1792428694,
+      "closed": "2026-10-27T05:43:13Z",
+      "commit": "2e2a07586328db43c3e6f75644eeb9afb248cd3d",
+      "commit_s": 1792428694,
+      "created": "2026-09-20T11:32:42Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:32:42Z",
+      "note_sha": "849c98b0f1c5f018107b86bb258d1a385e4322292e3f8fc916dda9274cf9a92b",
+      "number": 2,
+      "parent": "00a608995faf48d0f418536bf21f93e41ae180ca",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_AxisControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_AzimuthControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_DerotatorControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_ElevationControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1789972953,
+      "closed": "2026-09-21T06:42:55Z",
+      "commit": "91a0694aacbf7b6a2480ea67ab48efc81e402790",
+      "commit_s": 1789972953,
+      "created": "2026-09-20T11:33:08Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-09-20T11:33:08Z",
+      "note_sha": "57c0c689463cd1573e67516d6be2d5a5336dd725e4ce64d0b53e7d8887f5b096",
+      "number": 3,
+      "parent": "d29b2b69143aab77af017877f38beac2faeeace0",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_CoverControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1792412959,
+      "closed": "2026-10-27T05:55:38Z",
+      "commit": "a5445249dd2ad63c52f3634df5b83d80b2929d5e",
+      "commit_s": 1792412959,
+      "created": "2026-09-20T11:33:10Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-09-20T11:33:10Z",
+      "note_sha": "66bef4c83b7b405f093f0afa93a53d52f8220645674b11050a0cf49348a6b3d7",
+      "number": 4,
+      "parent": "0eddaec6179c4b56d43d64410054108f6b9e83cb",
+      "paths": [
+        "HalfBROT/HalfBROT/GVLs/Global_Version.TcGVL",
+        "HalfBROT/HalfBROT/POUs/FB_AxisControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_AzimuthControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_CoverControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_DerotatorControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_ElevationControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_HydraulicsControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_PendantControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-30T13:49:10Z",
+      "created": "2026-09-20T11:33:12Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:12Z",
+      "note_sha": "cafe812714b8c04eceb8e58b1a9c238bc201ed97d0a25ec65baa2b0c6d4169c8",
+      "number": 5,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1790014091,
+      "closed": "2026-11-18T09:36:45Z",
+      "commit": "8fa51b81a06e6e8652db2e7a08711f95432c6b64",
+      "commit_s": 1790014091,
+      "created": "2026-09-20T11:33:13Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-09-20T11:33:13Z",
+      "note_sha": "a74083e3127943f0af8763c371e8862709e05330339ec8f5dadabf88cde22941",
+      "number": 6,
+      "parent": "326f6c8bbca96796c8d54dfa7f9367203a9edd59",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_AzimuthControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791808317,
+      "closed": "2026-10-12T12:32:03Z",
+      "commit": "68faea36ad6964d5da71f6f40410efa91fcbfd53",
+      "commit_s": 1791808317,
+      "created": "2026-09-20T11:33:15Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:15Z",
+      "note_sha": "06bf12465efd3a46bde15af6917dedea4178c66be5a280859f4027a153fdda1a",
+      "number": 7,
+      "parent": "bb4e2d818160a2d85a120fe209a64307d5265804",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_AxisControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_AzimuthControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_ElevationControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791809161,
+      "closed": "2026-10-12T12:46:10Z",
+      "commit": "20031d1b9d180fe4269b98d0a0c0f77189393d31",
+      "commit_s": 1791809161,
+      "created": "2026-09-20T11:33:17Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:17Z",
+      "note_sha": "5056dea5c03504ce744037eebfdf4036d8c12d848e1992562e550596355c4b94",
+      "number": 8,
+      "parent": "bace6a1f3295ee11ebecf31101cec99bc4b2e85f",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790014951,
+      "closed": "2026-11-06T09:13:40Z",
+      "commit": "a4e7441e4c09725c383c6fb360b590a6ab054148",
+      "commit_s": 1790014951,
+      "created": "2026-09-20T11:33:19Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-09-21T18:21:31Z",
+      "note_sha": "a7fecd89abca1e7f3d13ade259244b48a0fcc4230fb2338a25fe96b7f1812eb4",
+      "number": 9,
+      "parent": "8fa51b81a06e6e8652db2e7a08711f95432c6b64",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_HydraulicsControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791809579,
+      "closed": "2026-11-06T10:23:34Z",
+      "commit": "6a065e01e73c8e9687f33541590c049f2efcd909",
+      "commit_s": 1791809579,
+      "created": "2026-09-20T11:33:21Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:21Z",
+      "note_sha": "2d373d944088717937a94aa7958e1b81e9ba9ddc2125942abd4b006b2b24d244",
+      "number": 10,
+      "parent": "20031d1b9d180fe4269b98d0a0c0f77189393d31",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_HydraulicsControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-06T12:42:48Z",
+      "created": "2026-09-20T11:33:23Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:23Z",
+      "note_sha": "e35340f7151d6a9710ae88b93b3f8387e48b993608c6730412a5a9c69c5197e1",
+      "number": 11,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1791810736,
+      "closed": "2026-10-30T13:30:29Z",
+      "commit": "f853ed1e13da6102bae33ef78711352dee6d844d",
+      "commit_s": 1791810736,
+      "created": "2026-09-20T11:33:24Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:24Z",
+      "note_sha": "3e0797251c287a0616f608d47854602048e9faed777e5de335864d6cb5024f10",
+      "number": 12,
+      "parent": "be74affb987b3cd2ca9e58ee3f2ee7bce7fc1db8",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_PendantControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-09-20T11:35:32Z",
+      "created": "2026-09-20T11:33:26Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:26Z",
+      "note_sha": "73714af27fd937b9d523db30b9106f2f9c46ddc974aaf14a3c8ad529c5adb9e9",
+      "number": 13,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1791789575,
+      "closed": "2026-10-12T07:19:58Z",
+      "commit": "060b433dfab0733d71eb75d4881407121f2dd52a",
+      "commit_s": 1791789575,
+      "created": "2026-09-20T11:33:28Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:28Z",
+      "note_sha": "03c9da475a519770a32f3276e0c93c745166d1b55975fe59e182e4027e2742e2",
+      "number": 14,
+      "parent": "2fc0c7c8a2a6211dcddfe6aad2bd28f379315e41",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_AxisControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_AzimuthControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_DerotatorControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_ElevationControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791790936,
+      "closed": "2026-10-12T07:42:23Z",
+      "commit": "c33c1ce95b8ad86e2cca4aac9f34619a217f61a9",
+      "commit_s": 1791790936,
+      "created": "2026-09-20T11:33:30Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:30Z",
+      "note_sha": "05a06464e58594e7c3af3c829653e188c51255bf44fa29aad8f893a52277cf65",
+      "number": 15,
+      "parent": "060b433dfab0733d71eb75d4881407121f2dd52a",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_AxisControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_AzimuthControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_CoverControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_HydraulicsControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_PendantControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_TelescopeAuxiliary.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791801663,
+      "closed": "2026-10-12T10:41:09Z",
+      "commit": "edde0cbd935dffb2de831c6cf9f04d7e0fdd68ea",
+      "commit_s": 1791801663,
+      "created": "2026-09-20T11:33:31Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:31Z",
+      "note_sha": "4daa38ccf6122822c2611022373bb7b18d8bd98bbbe160de8cdaf3ab7532ea74",
+      "number": 16,
+      "parent": "c33c1ce95b8ad86e2cca4aac9f34619a217f61a9",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_CoverControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_ElevationControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_HydraulicsControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_PendantControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_TelescopeAuxiliary.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791802275,
+      "closed": "2026-10-12T10:51:21Z",
+      "commit": "5a777d3c2b65c491c71ed3a64096a4f4cd743800",
+      "commit_s": 1791802275,
+      "created": "2026-09-20T11:33:33Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:33Z",
+      "note_sha": "1eb7b56bd670c2ff9d24fe6084a9a778256748ce73dbf5828ae7e9ba6cc38d14",
+      "number": 17,
+      "parent": "edde0cbd935dffb2de831c6cf9f04d7e0fdd68ea",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_AxisControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_DerotatorControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_ElevationControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791802686,
+      "closed": "2026-10-12T10:58:11Z",
+      "commit": "01789ad620ef961fa9a77b76fcdb4c1ae5d8993d",
+      "commit_s": 1791802686,
+      "created": "2026-09-20T11:33:35Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:35Z",
+      "note_sha": "9ab11ba4963ed3546c17109e17da525dc39bd97f9564db0c0c203c8516cdb52d",
+      "number": 18,
+      "parent": "5a777d3c2b65c491c71ed3a64096a4f4cd743800",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791803063,
+      "closed": "2026-10-12T11:04:29Z",
+      "commit": "80b640aff639ce21b86d470b022714d45e94fb8a",
+      "commit_s": 1791803063,
+      "created": "2026-09-20T11:33:36Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:36Z",
+      "note_sha": "0ebc63e1bfc1449753cc27fe13a9419ca3ec2e956cc24016a1cbc1ec38285531",
+      "number": 19,
+      "parent": "01789ad620ef961fa9a77b76fcdb4c1ae5d8993d",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_CoverControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_HydraulicsControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791806728,
+      "closed": "2026-10-12T12:05:35Z",
+      "commit": "758ba7be6c41955de9ac306e8a4afde0302b1e3e",
+      "commit_s": 1791806728,
+      "created": "2026-09-20T11:33:38Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:38Z",
+      "note_sha": "6a090795e5059d4d19993d0d6cc099c594aca4d9cbe90e52b33aa991952dfac1",
+      "number": 20,
+      "parent": "80b640aff639ce21b86d470b022714d45e94fb8a",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_DerotatorControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-12T12:21:24Z",
+      "created": "2026-09-20T11:33:40Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:40Z",
+      "note_sha": "b52b5d0f52b38455acb9774bcd49292cf1c406d6a7b60143a4f5883db5a349d2",
+      "number": 21,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1791807899,
+      "closed": "2026-10-12T12:25:05Z",
+      "commit": "018ddaef2b2dd335b6f07d5b38d92c2681b08cfc",
+      "commit_s": 1791807899,
+      "created": "2026-09-20T11:33:41Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:33:41Z",
+      "note_sha": "292f9d937923b4d082dcea8ec8dab0010983d0e4718577d64f21b797e024156f",
+      "number": 22,
+      "parent": "ea7d92c0fb98779a8c9bf22820fe4b1ed75a0386",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_AxisControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_ElevationControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_HydraulicsControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-07T12:24:09Z",
+      "created": "2026-09-20T11:33:43Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:43Z",
+      "note_sha": "9df42ac8abcfaf94b1d568ac8eb4e2197463766efd26877ee667f68f0f8164fb",
+      "number": 23,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-11T19:16:50Z",
+      "created": "2026-09-20T11:33:44Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:44Z",
+      "note_sha": "cf40fb65c54d0cf59c0d9867249af633d59e93430c887e562300e4eda181d7f5",
+      "number": 24,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-11T19:16:52Z",
+      "created": "2026-09-20T11:33:46Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:46Z",
+      "note_sha": "c9c2e021cd0f848db75bddd42c25863f2b99541ac778536629e6bd63b9f3c366",
+      "number": 25,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-11T19:16:48Z",
+      "created": "2026-09-20T11:33:48Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:48Z",
+      "note_sha": "5ebd05ba3d87b8840237db8e7bb922cc0eaf9edb83f60bebdda46a5668955931",
+      "number": 26,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-11T19:00:12Z",
+      "created": "2026-09-20T11:33:50Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:50Z",
+      "note_sha": "5553d9e95925c547d6dc9f8588f622419ce0717105f59040da66f8f622348cd6",
+      "number": 27,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-11-19T11:22:21Z",
+      "created": "2026-09-20T11:33:51Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:51Z",
+      "note_sha": "2e1a40ed7bc8b6976ed2b8603e27c25834f63ebab4bf9173f18a95c5018bfc4d",
+      "number": 28,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-11T19:12:24Z",
+      "created": "2026-09-20T11:33:53Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:53Z",
+      "note_sha": "097cb3097e5d8010ddc593d502373b7d3cbdf861af6d14c373c36a189469e734",
+      "number": 29,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-11T19:16:55Z",
+      "created": "2026-09-20T11:33:55Z",
+      "edited": null,
+      "last": "2026-09-20T11:33:55Z",
+      "note_sha": "70138dc1a1bb4e3b6becd94fd568df8ae4d3f30854356b60c750c1cf99d0f44d",
+      "number": 30,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-11T19:43:59Z",
+      "created": "2026-09-20T11:34:00Z",
+      "edited": null,
+      "last": "2026-09-20T11:34:00Z",
+      "note_sha": "8a19c9d8b6071884b03217b4be66a1d8b3a0027769472482dc717fe3bda4d4f5",
+      "number": 33,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1790014091,
+      "closed": "2026-11-06T09:13:29Z",
+      "commit": "8fa51b81a06e6e8652db2e7a08711f95432c6b64",
+      "commit_s": 1790014091,
+      "created": "2026-09-21T18:07:30Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-09-21T18:07:30Z",
+      "note_sha": "91609f9c77d3227821cfefcc15bd7a43b6542e75ec8d5a1d72b5a0fb8fd88675",
+      "number": 35,
+      "parent": "326f6c8bbca96796c8d54dfa7f9367203a9edd59",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_AzimuthControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "same_commit"
+    },
+    {
+      "author_s": 1792412959,
+      "closed": "2026-11-06T09:34:25Z",
+      "commit": "a5445249dd2ad63c52f3634df5b83d80b2929d5e",
+      "commit_s": 1792412959,
+      "created": "2026-09-21T18:29:10Z",
+      "direct": false,
+      "edited": "2026-10-12T12:53:09Z",
+      "last": "2026-10-12T12:53:09Z",
+      "note_sha": "4d58d1b78906eba2f3be1780a5654094f4d9935a0aa64eb0e64921126a345d68",
+      "number": 36,
+      "parent": "0eddaec6179c4b56d43d64410054108f6b9e83cb",
+      "paths": [
+        "HalfBROT/HalfBROT/GVLs/Global_Version.TcGVL",
+        "HalfBROT/HalfBROT/POUs/FB_AxisControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_AzimuthControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_CoverControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_DerotatorControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_ElevationControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_HydraulicsControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_PendantControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "same_commit"
+    },
+    {
+      "closed": "2026-10-05T14:01:43Z",
+      "created": "2026-09-22T09:21:19Z",
+      "edited": null,
+      "last": "2026-09-22T09:21:19Z",
+      "note_sha": "8835c0447bdd5f7c1c36790bbb810b20bc422303d8b93ece70bbdf2880c62032",
+      "number": 37,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1791719093,
+      "closed": "2026-10-11T11:47:21Z",
+      "commit": "5d836233b49341e896515d0ecd33f17981a026f4",
+      "commit_s": 1791719093,
+      "created": "2026-10-08T19:04:31Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-08T19:04:31Z",
+      "note_sha": "fdbfbce542bf3af49d76bb287c09225ea7516950f3ad3e99c38e673cedbe9422",
+      "number": 46,
+      "parent": "dec4008fc97588fdeac8ad9a8313aa4b2f275a34",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_AxisControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_AzimuthControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_DerotatorControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_ElevationControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791732950,
+      "closed": "2026-11-06T09:13:53Z",
+      "commit": "fd61ac1d41fead2059574e3714d13cdb1f533d14",
+      "commit_s": 1791732950,
+      "created": "2026-09-22T09:39:57Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-22T09:39:57Z",
+      "note_sha": "6c01b008575a8393334b5677f01930fb76d4523ecb9e5390caf9d4976d68117e",
+      "number": 49,
+      "parent": "cc88769bfe21642b219cd5b3c109c502332ccd0f",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-06T09:13:32Z",
+      "created": "2026-10-11T19:21:29Z",
+      "edited": null,
+      "last": "2026-10-11T19:21:29Z",
+      "note_sha": "c826b4104f272eab23f0d45daa009b91455de1ba5334a3c6eb0a326167940562",
+      "number": 52,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-06T09:13:36Z",
+      "created": "2026-10-12T07:19:55Z",
+      "edited": "2026-10-12T17:12:37Z",
+      "last": "2026-10-12T17:12:37Z",
+      "note_sha": "40b2c40c7d1e2e667d66495092ba0eff63d3a360d922587c25124cbf6421591f",
+      "number": 55,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-18T10:37:15Z",
+      "created": "2026-10-12T10:54:39Z",
+      "edited": "2026-10-12T17:54:17Z",
+      "last": "2026-10-12T17:54:17Z",
+      "note_sha": "518283e47028c69610bbef9dc8171c0d41995f0f0bfa3b988f937850fe11d89f",
+      "number": 59,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-27T19:38:54Z",
+      "created": "2026-10-12T12:42:49Z",
+      "edited": null,
+      "last": "2026-10-12T12:42:49Z",
+      "note_sha": "b5b794aad03a6426b87489123013dc9232836808c7e8988fe78b63f01ff560d5",
+      "number": 66,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-21T13:50:56Z",
+      "created": "2026-10-19T13:06:40Z",
+      "edited": null,
+      "last": "2026-10-19T13:06:40Z",
+      "note_sha": "d899841d622e3e8bdcd16a9d978e05b9b3ca7a25630b121e7ec19d664b8c768f",
+      "number": 77,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-21T14:00:38Z",
+      "created": "2026-10-19T17:29:08Z",
+      "edited": null,
+      "last": "2026-10-19T17:29:08Z",
+      "note_sha": "3ccf1d3f1eeca271b18835f0d2d159150982139fd86c7f16fa5fcd0e8046e24b",
+      "number": 80,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-21T14:00:42Z",
+      "created": "2026-10-19T18:28:48Z",
+      "edited": null,
+      "last": "2026-10-19T18:28:48Z",
+      "note_sha": "d2dd48f8b42283d14d8c61125ebaac61e31a698f9fc6c543fb854d2b31662c21",
+      "number": 84,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1793023431,
+      "closed": "2026-10-26T20:49:35Z",
+      "commit": "5913e411b1542604bceab7eeec007ecbd6df75ad",
+      "commit_s": 1793023431,
+      "created": "2026-10-20T07:48:52Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-20T07:48:52Z",
+      "note_sha": "0983f89dd551685f87d19ec30902ccab2fcce7d4188b2f6c153d8a31ccd567d2",
+      "number": 85,
+      "parent": "e54925e245f9a5f1a6f96813ce026a587401f355",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-26T20:51:20Z",
+      "created": "2026-10-22T07:02:31Z",
+      "edited": null,
+      "last": "2026-10-22T07:02:31Z",
+      "note_sha": "d1a8246ac95644741a4e7e162f3c29aa3535a5001cf59745a6d04fae6bbc0441",
+      "number": 102,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-28T13:29:11Z",
+      "created": "2026-10-22T07:13:20Z",
+      "edited": null,
+      "last": "2026-10-22T07:13:20Z",
+      "note_sha": "1edee1b433ded2e2d3c39adf4341fd9cc756a27d312e074e740ef086bb137986",
+      "number": 103,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1792934298,
+      "closed": "2026-10-26T20:58:54Z",
+      "commit": "66ef0e3769cdc1bf35caf9c0eef4c71e4584782e",
+      "commit_s": 1792938174,
+      "created": "2026-10-22T07:53:16Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-22T07:53:16Z",
+      "note_sha": "f8b130c2dde5113df9ba42cc03bcb7badc8cb78b9c9081c0b4389373820a6db9",
+      "number": 108,
+      "parent": "cebf0b94a2ae158c12d1038ab70a9667390e5a2e",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1792934298,
+      "closed": "2026-10-26T20:58:57Z",
+      "commit": "66ef0e3769cdc1bf35caf9c0eef4c71e4584782e",
+      "commit_s": 1792938174,
+      "created": "2026-10-22T08:02:59Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-22T08:02:59Z",
+      "note_sha": "57fcb9e91159a6555e25c7c03990a71d8545cefc598686336a5d012154fde92f",
+      "number": 110,
+      "parent": "cebf0b94a2ae158c12d1038ab70a9667390e5a2e",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "same_commit"
+    },
+    {
+      "author_s": 1792934298,
+      "closed": "2026-10-26T20:59:00Z",
+      "commit": "66ef0e3769cdc1bf35caf9c0eef4c71e4584782e",
+      "commit_s": 1792938174,
+      "created": "2026-10-22T08:58:25Z",
+      "direct": true,
+      "edited": "2026-10-22T08:58:37Z",
+      "last": "2026-10-22T08:58:37Z",
+      "note_sha": "addfbc8ab1290dbf1344fefb98a4e1fb5b9dc3ab02f493bb750e9fbf25d84313",
+      "number": 111,
+      "parent": "cebf0b94a2ae158c12d1038ab70a9667390e5a2e",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "same_commit"
+    },
+    {
+      "author_s": 1793730717,
+      "closed": "2026-11-06T13:08:00Z",
+      "commit": "fa950dcf02fd245a3e94b420498b37349c17f2a1",
+      "commit_s": 1793730717,
+      "created": "2026-10-25T12:26:14Z",
+      "direct": true,
+      "edited": "2026-10-25T13:25:36Z",
+      "last": "2026-10-25T13:25:36Z",
+      "note_sha": "a610ee7c446f7b6da6d094445fa310c7811530fd806182b5edfff107cc4361f0",
+      "number": 114,
+      "parent": "7fae287b2ff104691dfa8ae82c85c7f12995f058",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_FocusControl.TcPOU",
+        "HalfBROT/HalfBROT/POUs/FB_FocusDriveEnable.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-27T05:15:12Z",
+      "created": "2026-10-25T12:45:09Z",
+      "edited": null,
+      "last": "2026-10-25T12:45:09Z",
+      "note_sha": "0b015bdfbb789889c9cc7cbd30c6f4dbaad1f39adb7c8f4d5006767051457db4",
+      "number": 115,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-27T05:33:09Z",
+      "created": "2026-10-26T14:13:46Z",
+      "edited": null,
+      "last": "2026-10-26T14:13:46Z",
+      "note_sha": "b5c70ea3e046d5c1a918b74cedd9868ed72587915a3176261e669d522c57626a",
+      "number": 120,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1793122082,
+      "closed": "2026-10-27T17:29:00Z",
+      "commit": "2bf4d2b5f829f2f4d2878aa38b3094a0d3a01ecd",
+      "commit_s": 1793122082,
+      "created": "2026-10-27T05:28:06Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-27T05:28:06Z",
+      "note_sha": "b9f00a9c19f3e445f6a8a86be47d0705378a7af24e94884320f71ee54869a4ec",
+      "number": 123,
+      "parent": "f80097a058ba06ccf178421a446554c14ad3ec79",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_HydraulicsControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "author_s": 1793185263,
+      "closed": "2026-10-28T11:01:09Z",
+      "commit": "275e9ce90b284f83c32d19e694db6686760fa668",
+      "commit_s": 1793185263,
+      "created": "2026-10-28T10:48:40Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-28T10:48:40Z",
+      "note_sha": "e17089321dbc6b941a7eba1d9cd84fef52b3bbbf885c669134428b82471f0412",
+      "number": 130,
+      "parent": "681f6c7dcbb1906921710ea8db94d353397e4088",
+      "paths": [
+        "HalfBROT/HalfBROT/POUs/FB_ElevationControl.TcPOU"
+      ],
+      "repo": "BROTLib/HalfBROT",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-05T12:47:24Z",
+      "created": "2026-11-03T07:49:54Z",
+      "edited": null,
+      "last": "2026-11-03T07:49:54Z",
+      "note_sha": "077829e7d0ff7819135afc610db1bdc511d765d6c539bc0038d59a30550e3bfb",
+      "number": 136,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-05T12:47:20Z",
+      "created": "2026-11-03T08:12:44Z",
+      "edited": null,
+      "last": "2026-11-03T08:12:44Z",
+      "note_sha": "afbab3c63e1cc6aeaf6487326f7239e7ce05a73ecef2552620790c45d9b9e077",
+      "number": 138,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-18T16:04:43Z",
+      "created": "2026-11-05T12:48:05Z",
+      "edited": null,
+      "last": "2026-11-05T12:48:05Z",
+      "note_sha": "8304476678062201f0ee98b251dce21c7326d7262af313694e48ce92dfc0ba50",
+      "number": 147,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-13T17:19:16Z",
+      "created": "2026-11-05T12:48:07Z",
+      "edited": null,
+      "last": "2026-11-05T12:48:07Z",
+      "note_sha": "3a9a065e4f9e9f7eac47677a87828a4f497aa340af3bbbbc380aad0832334480",
+      "number": 148,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-06T13:00:31Z",
+      "created": "2026-11-06T12:07:36Z",
+      "edited": null,
+      "last": "2026-11-06T12:07:36Z",
+      "note_sha": "f8d030c98ee77cae81269631a63fa39d43cafcddefabb099bc4741cae6e2004a",
+      "number": 152,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-19T10:45:59Z",
+      "created": "2026-11-09T14:52:35Z",
+      "edited": null,
+      "last": "2026-11-09T14:52:35Z",
+      "note_sha": "c99a375125191ef1ca777dadd571188b40bb42ef96071ba720103e828f5c2323",
+      "number": 167,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-12-14T12:24:48Z",
+      "created": "2026-12-14T11:41:12Z",
+      "edited": null,
+      "last": "2026-12-14T11:41:12Z",
+      "note_sha": "a7ebbf68a2ee95e8574e1b5c44f765f5a60ff6514d6680d7e52f0c03d246e431",
+      "number": 181,
+      "status": "no_direct_revision"
+    }
+  ],
+  "BROTLib/IAG50cm": [
+    {
+      "closed": "2026-10-07T12:24:14Z",
+      "created": "2026-09-20T12:12:11Z",
+      "edited": null,
+      "last": "2026-09-20T12:12:11Z",
+      "note_sha": "e8e8cd668dc1d92508adf7d9ce54e8fb67c0aeb152b2c7e2fc3d053029364fa7",
+      "number": 2,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T10:41:30Z",
+      "created": "2026-09-21T12:34:28Z",
+      "edited": null,
+      "last": "2026-09-21T12:34:28Z",
+      "note_sha": "3db38fe9794c50e83d64c943d00306ada1eb97081eebc66293626a0710322ef1",
+      "number": 4,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-07T12:24:12Z",
+      "created": "2026-09-22T09:21:24Z",
+      "edited": null,
+      "last": "2026-09-22T09:21:24Z",
+      "note_sha": "8835c0447bdd5f7c1c36790bbb810b20bc422303d8b93ece70bbdf2880c62032",
+      "number": 5,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1791479207,
+      "closed": "2026-10-19T08:01:50Z",
+      "commit": "0ce27b110bf9f3968c3bc9cbd8e6952fff52ab4b",
+      "commit_s": 1791479207,
+      "created": "2026-10-06T09:31:53Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-10-06T09:31:53Z",
+      "note_sha": "70cfb653da56cdff6d98e84f34c006eea2b4fe4f183b9df1a5ea0e7fcf7e021b",
+      "number": 10,
+      "parent": "33ef33c69d42de0c9f8a6c01a2fa1b9e3fc39d7e",
+      "paths": [
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU",
+        "IAG50cm/POUs/MAIN.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791809112,
+      "closed": "2026-10-13T08:56:30Z",
+      "commit": "bba58db37d8492456620dfdb4074a91a2868604b",
+      "commit_s": 1791809112,
+      "created": "2026-10-07T09:11:44Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-07T09:11:44Z",
+      "note_sha": "c42f9c980e4027b8cb1d4457d7123c7564fa898c812b1e00f8a47a6333fae8ca",
+      "number": 11,
+      "parent": "5f2aec00556fad294bf22c493a0899d835daacf1",
+      "paths": [
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791480166,
+      "closed": "2026-10-08T18:37:41Z",
+      "commit": "ff70328a9c753632e5ce5ca0dda54524a0ae77d5",
+      "commit_s": 1791480166,
+      "created": "2026-10-08T17:05:05Z",
+      "direct": true,
+      "edited": "2026-10-08T17:05:13Z",
+      "last": "2026-10-08T17:05:13Z",
+      "note_sha": "f1ccf34d993ac13d609ff02122811740c18cb57a96a73218caab9ba361099e7e",
+      "number": 15,
+      "parent": "0ce27b110bf9f3968c3bc9cbd8e6952fff52ab4b",
+      "paths": [
+        "IAG50cm/POUs/CoverControl/FB_CoverControl.TcPOU",
+        "IAG50cm/POUs/MAIN.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791719103,
+      "closed": "2026-10-11T11:47:26Z",
+      "commit": "16211aba8ad26c637ac707eeca87c3b90cfb8806",
+      "commit_s": 1791719103,
+      "created": "2026-10-08T19:04:28Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-08T19:04:28Z",
+      "note_sha": "ec758e69c27be856117c04af077fcf7bac781a56dd70b69dac42cade4ec0066f",
+      "number": 20,
+      "parent": "dc20e3cac0e8323ed2c0adefd6e42434650e6145",
+      "paths": [
+        "IAG50cm/POUs/FB_AxisControl.TcPOU",
+        "IAG50cm/POUs/FB_DeclinationControl.TcPOU",
+        "IAG50cm/POUs/FB_FocusControl.TcPOU",
+        "IAG50cm/POUs/FB_HourAngleControl.TcPOU",
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791719103,
+      "closed": "2026-10-11T11:47:23Z",
+      "commit": "16211aba8ad26c637ac707eeca87c3b90cfb8806",
+      "commit_s": 1791719103,
+      "created": "2026-10-08T19:04:29Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-08T19:04:29Z",
+      "note_sha": "72565b01800a425fedb52cfccbb9d1445d3eff1dc6fb9f9aa7974bdf95b80b49",
+      "number": 21,
+      "parent": "dc20e3cac0e8323ed2c0adefd6e42434650e6145",
+      "paths": [
+        "IAG50cm/POUs/FB_AxisControl.TcPOU",
+        "IAG50cm/POUs/FB_DeclinationControl.TcPOU",
+        "IAG50cm/POUs/FB_FocusControl.TcPOU",
+        "IAG50cm/POUs/FB_HourAngleControl.TcPOU",
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "same_commit"
+    },
+    {
+      "author_s": 1791719103,
+      "closed": "2026-11-18T11:04:45Z",
+      "commit": "16211aba8ad26c637ac707eeca87c3b90cfb8806",
+      "commit_s": 1791719103,
+      "created": "2026-10-08T19:08:43Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-10-08T19:08:43Z",
+      "note_sha": "2b95ddb37e9846b48b10e58101ea2387718cb52519c3e4ecb2527f07dfd8cd9e",
+      "number": 22,
+      "parent": "dc20e3cac0e8323ed2c0adefd6e42434650e6145",
+      "paths": [
+        "IAG50cm/POUs/FB_AxisControl.TcPOU",
+        "IAG50cm/POUs/FB_DeclinationControl.TcPOU",
+        "IAG50cm/POUs/FB_FocusControl.TcPOU",
+        "IAG50cm/POUs/FB_HourAngleControl.TcPOU",
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "same_commit"
+    },
+    {
+      "author_s": 1791738378,
+      "closed": "2026-10-13T17:26:36Z",
+      "commit": "21104d98b9d49e9e962bcb039d56d2d5f8ecc962",
+      "commit_s": 1791738378,
+      "created": "2026-10-11T16:54:43Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-11T16:54:43Z",
+      "note_sha": "a18e2dd33e479fcaddc352fde52d96e571a7b1bc835a30959fa5867ee8c6b681",
+      "number": 26,
+      "parent": "2e4767fb00cf7283e5bd04de393f6a486a7dbccb",
+      "paths": [
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-12T12:03:59Z",
+      "created": "2026-10-11T16:54:44Z",
+      "edited": null,
+      "last": "2026-10-11T16:54:44Z",
+      "note_sha": "5c0fb939ca8a8e209c81718b34f8978408610cb84dffd86cdafd3cd505145d98",
+      "number": 27,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1791743242,
+      "closed": "2026-10-12T12:04:16Z",
+      "commit": "37109d45bebd502a31d0144ba20ede6e097d08ac",
+      "commit_s": 1791743242,
+      "created": "2026-10-11T18:20:41Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-10-11T18:20:41Z",
+      "note_sha": "55943f31878d8bcf0e1b321eee0712855e62472ab92222fdde9fdaede8a9d2fe",
+      "number": 30,
+      "parent": "dea21d21f6714590c558c1e06187bd96b822cd47",
+      "paths": [
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-18T10:36:09Z",
+      "created": "2026-10-11T19:19:28Z",
+      "edited": null,
+      "last": "2026-10-11T19:19:28Z",
+      "note_sha": "a13d9de86a898d6732e2e85cda855741434cf2204a150b46131e7cbd7ce80637",
+      "number": 32,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1791796679,
+      "closed": "2026-10-12T17:32:34Z",
+      "commit": "e2821abd8f32a0d2a68a857e6924dae02b08eca3",
+      "commit_s": 1791796679,
+      "created": "2026-10-12T08:42:38Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-12T08:42:38Z",
+      "note_sha": "42a942f25192b54f57346d95f8f0f9481984e46a808d59402635d40d60796f79",
+      "number": 34,
+      "parent": "16613389d138f806e448934e182af5be2d3573ed",
+      "paths": [
+        "IAG50cm/POUs/FB_SafetyHandling.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-13T08:56:25Z",
+      "created": "2026-10-12T08:42:40Z",
+      "edited": null,
+      "last": "2026-10-12T08:42:40Z",
+      "note_sha": "81765f3aa78315ce4b13fcc931d8118602e88b39e5b6bb501c8e5bff1a27f96b",
+      "number": 35,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-12T12:04:14Z",
+      "created": "2026-10-12T09:13:42Z",
+      "edited": null,
+      "last": "2026-10-12T09:13:42Z",
+      "note_sha": "0313df5dbc924894529aefbcd3f79b75f06013604c52600e90750d3c58c56ada",
+      "number": 36,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1791808556,
+      "closed": "2026-10-13T08:56:27Z",
+      "commit": "db9c3233f780eea7d4758a0ebe63d2c418414e18",
+      "commit_s": 1791808556,
+      "created": "2026-10-12T09:24:21Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-12T09:24:21Z",
+      "note_sha": "aa0c14d871abd6bd513597a368ec479f69fe34bf8f418dc22c5731bc676841a1",
+      "number": 39,
+      "parent": "03027493646964cec9ca73f9941b1f617e1ad160",
+      "paths": [
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-12T12:04:05Z",
+      "created": "2026-10-12T09:32:15Z",
+      "edited": null,
+      "last": "2026-10-12T09:32:15Z",
+      "note_sha": "4180fdf360d573ef1e10c42d3211cf381de03f8013616e28d846d367e7a06f43",
+      "number": 40,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-12T12:03:48Z",
+      "created": "2026-10-12T09:33:40Z",
+      "edited": null,
+      "last": "2026-10-12T09:33:57Z",
+      "note_sha": "151c58810ee439f738a6d6c001d73ff2affcdd042908d0e65799c1ad8fbd0afd",
+      "number": 41,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-12T12:03:21Z",
+      "created": "2026-10-12T09:45:05Z",
+      "edited": null,
+      "last": "2026-10-12T09:45:05Z",
+      "note_sha": "760abd8aadca9c6a019d56e20dd76a2ebf8a69c9291c81e7fdf1baadf5fce408",
+      "number": 42,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-12T12:03:12Z",
+      "created": "2026-10-12T10:17:47Z",
+      "edited": null,
+      "last": "2026-10-12T10:17:47Z",
+      "note_sha": "74cc3aed889992b93ab037e3f1dbf9ad6412732daf1a35aceef171047b009a9b",
+      "number": 43,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T17:26:33Z",
+      "created": "2026-10-12T10:50:25Z",
+      "edited": null,
+      "last": "2026-10-12T10:50:25Z",
+      "note_sha": "db2ae2a46508028c836084e0768b3564a5b469e49481e200986afe3776e385af",
+      "number": 44,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T08:56:33Z",
+      "created": "2026-10-12T17:23:23Z",
+      "edited": null,
+      "last": "2026-10-12T17:23:23Z",
+      "note_sha": "3b7204a0cd8c912909a66aa6565b65af3ccb989714d584d5347b17a76131233e",
+      "number": 52,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T17:26:23Z",
+      "created": "2026-10-13T08:26:57Z",
+      "edited": null,
+      "last": "2026-10-13T08:26:57Z",
+      "note_sha": "9e99d8f40867ce0ee2996c5aef4de9f0b699af1daaf2cc3c53e1e440cbae4406",
+      "number": 54,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T17:26:29Z",
+      "created": "2026-10-13T08:47:56Z",
+      "edited": null,
+      "last": "2026-10-13T08:47:56Z",
+      "note_sha": "536396a15b83eabdeace2918b941fccdffd195fd39490c8b8f64522556329b95",
+      "number": 55,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T17:26:27Z",
+      "created": "2026-10-13T08:47:58Z",
+      "edited": null,
+      "last": "2026-10-13T08:47:58Z",
+      "note_sha": "7160e4bc8d5d44717573e4e48de3eaf30be6d77e37e6a6b72143a75263d4f31c",
+      "number": 56,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-06T08:16:15Z",
+      "created": "2026-10-13T08:47:59Z",
+      "edited": null,
+      "last": "2026-10-13T08:47:59Z",
+      "note_sha": "1b50088ab219f5f2b844d929f4a796d3278f5150b3687238a14d4eefd00a8b42",
+      "number": 57,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-11-18T10:39:41Z",
+      "created": "2026-10-13T09:07:56Z",
+      "edited": null,
+      "last": "2026-10-13T09:07:56Z",
+      "note_sha": "c208e90f5367354ad993ae6c09820515f018a1f995ac9b53d38a825ec0840c38",
+      "number": 59,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T14:17:21Z",
+      "created": "2026-10-13T13:37:09Z",
+      "edited": null,
+      "last": "2026-10-13T13:37:09Z",
+      "note_sha": "c53c0432287e6f735ba3f7afc62e8037abfbc6a95e966e912aba2ec6a23d0c95",
+      "number": 66,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T14:17:23Z",
+      "created": "2026-10-13T13:52:36Z",
+      "edited": null,
+      "last": "2026-10-13T13:52:36Z",
+      "note_sha": "0f07061d8a201e15f27ae7be6059a3760e27ef2766d4620a98249a1d05452f32",
+      "number": 69,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T14:32:33Z",
+      "created": "2026-10-13T14:18:30Z",
+      "edited": null,
+      "last": "2026-10-13T14:18:30Z",
+      "note_sha": "e308e5a5df15786f7ccd654e1e57f2d560d116f176400408d907749aa1bbf4a7",
+      "number": 71,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T14:32:34Z",
+      "created": "2026-10-13T14:18:32Z",
+      "edited": null,
+      "last": "2026-10-13T14:18:32Z",
+      "note_sha": "c2488959c1566719d816c5a5bc660278360219b6963a76c0bb2cd818b9bb321e",
+      "number": 72,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T14:44:54Z",
+      "created": "2026-10-13T14:32:38Z",
+      "edited": null,
+      "last": "2026-10-13T14:32:38Z",
+      "note_sha": "a65666a332d0213af3f36f7a7820b73ffd52e058603c2adbe86d09fb4aa031ed",
+      "number": 75,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T14:44:56Z",
+      "created": "2026-10-13T14:32:39Z",
+      "edited": null,
+      "last": "2026-10-13T14:32:39Z",
+      "note_sha": "7d7429e681772b14f41271fedf79568fa24af6765e9b424c3307dfc54ef11339",
+      "number": 76,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T14:57:06Z",
+      "created": "2026-10-13T14:49:01Z",
+      "edited": null,
+      "last": "2026-10-13T14:49:01Z",
+      "note_sha": "a32741bfa942854c197bed21923acb5dcd41c67f3825203f37fe1d9e9e8c777f",
+      "number": 82,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-13T15:05:40Z",
+      "created": "2026-10-13T14:53:26Z",
+      "edited": null,
+      "last": "2026-10-13T14:53:26Z",
+      "note_sha": "eab5aa5d2901cdd3c84484cbddf0e5568b6f72cb08b69d171431b64273b67417",
+      "number": 83,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1793030071,
+      "closed": "2026-10-26T16:41:35Z",
+      "commit": "73d336baa82fbf650f16ac8229e50f98ebfd8b01",
+      "commit_s": 1793030071,
+      "created": "2026-10-13T14:53:28Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-13T14:53:28Z",
+      "note_sha": "0e634f3c2d7461218ecf425ace0b2883c49384a9861278be670f5b505155fe63",
+      "number": 84,
+      "parent": "a1f976dd9dfb83e3519b892e4d11fbb49c9b5724",
+      "paths": [
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "author_s": 1793043891,
+      "closed": "2026-10-26T19:58:23Z",
+      "commit": "7fbf97c49e7a4ac6c33be85e7f54842c863bf9b6",
+      "commit_s": 1793043891,
+      "created": "2026-10-14T07:54:24Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-14T07:54:24Z",
+      "note_sha": "b7c41db0980c768e201369586f95628859d8ec291cb6a90f2353d087039d7346",
+      "number": 92,
+      "parent": "1cfde8f7dc66b3456bc831b0fe9bf357b6cd0599",
+      "paths": [
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-18T11:54:46Z",
+      "created": "2026-10-14T08:04:16Z",
+      "edited": null,
+      "last": "2026-10-14T08:04:16Z",
+      "note_sha": "8dc88cb315a1096e42881f3f1fb001c709c6a80003e2ae2d176a1f46eb83c492",
+      "number": 93,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-18T10:39:44Z",
+      "created": "2026-10-14T08:17:31Z",
+      "edited": null,
+      "last": "2026-10-14T08:17:31Z",
+      "note_sha": "58f04dbefb92fa4b6d486595b1bfba6f3457d6f7ac30a59c58f8a42110c3fd82",
+      "number": 95,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1793034104,
+      "closed": "2026-10-26T17:09:02Z",
+      "commit": "e1dbb07802e30cd3e92bc508e137185ae8a38d62",
+      "commit_s": 1793034104,
+      "created": "2026-10-14T08:25:57Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-14T08:25:57Z",
+      "note_sha": "c873704e722588b3c5b9160f6821188ceced1324d99dc2ea90c8497888396a5e",
+      "number": 96,
+      "parent": "e74667101997f5571d55a105bb8674b6c3f30bf5",
+      "paths": [
+        "IAG50cm/POUs/DomeControl/FB_DomeControl.TcPOU",
+        "IAG50cm/POUs/DomeControl/States/FB_DomeStoppingState.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-19T12:39:53Z",
+      "created": "2026-10-14T09:09:19Z",
+      "edited": null,
+      "last": "2026-10-14T09:09:19Z",
+      "note_sha": "0811306a14eb7e1c1a5bcd9196c668ca9d39db559641cef368c2d40ed3c55cd9",
+      "number": 98,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T16:58:24Z",
+      "created": "2026-10-14T09:30:58Z",
+      "edited": null,
+      "last": "2026-10-14T09:30:58Z",
+      "note_sha": "92846ab00f2d341baa64780a708a2cadc6d39095d34533bde59fe31c649c5f0a",
+      "number": 99,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T20:06:18Z",
+      "created": "2026-10-14T09:30:59Z",
+      "edited": null,
+      "last": "2026-10-14T09:30:59Z",
+      "note_sha": "3fb5934ad8daf8bd2db738af8b2b3b0c05c49f7667a11c4d20d0a049f47153e6",
+      "number": 100,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T17:13:03Z",
+      "created": "2026-10-14T09:32:30Z",
+      "edited": null,
+      "last": "2026-10-14T09:32:30Z",
+      "note_sha": "0e057ca9876b7849436ef5c86adfd17f353a1f8ce92d243053c9825a19f73fa1",
+      "number": 101,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T16:58:39Z",
+      "created": "2026-10-14T09:46:04Z",
+      "edited": null,
+      "last": "2026-10-14T09:46:04Z",
+      "note_sha": "c96f9b291fd59d86a0f541817d12d1509de94f754e0adc54d0885ac9bf1f0e64",
+      "number": 102,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T20:06:22Z",
+      "created": "2026-10-14T09:57:32Z",
+      "edited": null,
+      "last": "2026-10-14T09:57:32Z",
+      "note_sha": "8796e3e65521c8138601cd158dd5e6754c1e795ad2ecd51e1b002379cbaa38c2",
+      "number": 103,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-06T12:27:10Z",
+      "created": "2026-10-16T08:28:42Z",
+      "edited": "2026-10-16T11:00:46Z",
+      "last": "2026-10-16T11:00:46Z",
+      "note_sha": "16b34c4439597d6422e76ac9d5a05492dcb0e086caa606263c13913b070d2f07",
+      "number": 104,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-18T19:15:52Z",
+      "created": "2026-10-17T15:08:36Z",
+      "edited": null,
+      "last": "2026-10-17T15:08:36Z",
+      "note_sha": "9873cd493b58236ec26e2b68454f8b7d0d07895c33e26456a05777ed54a339aa",
+      "number": 108,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1793028185,
+      "closed": "2026-10-30T14:08:58Z",
+      "commit": "b6652aab40189a1912953bc3ccafa0c4a67f04e7",
+      "commit_s": 1793028185,
+      "created": "2026-10-17T16:54:42Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-17T16:54:42Z",
+      "note_sha": "14060eff568fde816e7ac72a1b00f4f65b8bc2cb58d479ff31f102fa4ac5e5bc",
+      "number": 109,
+      "parent": "e51cc61f5b47ebbff0b030a0852625fdd0b325c1",
+      "paths": [
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-26T16:06:43Z",
+      "created": "2026-10-17T16:54:43Z",
+      "edited": null,
+      "last": "2026-10-17T16:54:43Z",
+      "note_sha": "af686b4e6a72d557686d4b8804fe184466583f60c415298def361d07509551d9",
+      "number": 110,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-26T15:49:25Z",
+      "created": "2026-10-17T16:54:45Z",
+      "edited": null,
+      "last": "2026-10-17T16:54:45Z",
+      "note_sha": "045bbd09868ab0311030faa585f4f92ad6dc7952610b54cb52c97a9b4c5b2027",
+      "number": 111,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T17:18:12Z",
+      "created": "2026-10-17T16:54:47Z",
+      "edited": null,
+      "last": "2026-10-17T16:54:47Z",
+      "note_sha": "3a977215cae1c4b6e04d24929c59c0a37038a96439bcc87e8f80aa07300e9fce",
+      "number": 112,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-18T11:54:52Z",
+      "created": "2026-10-17T16:54:48Z",
+      "edited": null,
+      "last": "2026-10-17T16:54:48Z",
+      "note_sha": "c6ea33cbcbcec6500c68e6e1b624dc8365db60fec2293f5dca080e7d95143ef5",
+      "number": 113,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-26T15:38:24Z",
+      "created": "2026-10-17T16:54:50Z",
+      "edited": null,
+      "last": "2026-10-17T16:54:50Z",
+      "note_sha": "8d0d21a0ef33c1db4bd06557c105f7cda6f753e9c782cc829698bcfa7c019b05",
+      "number": 114,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-19T07:57:02Z",
+      "created": "2026-10-17T16:54:51Z",
+      "edited": null,
+      "last": "2026-10-17T16:54:51Z",
+      "note_sha": "883f59fbd1ece90814f3f2794f24c1e27d2fc68f2afc170d004672af3532bba1",
+      "number": 115,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-27T20:05:19Z",
+      "created": "2026-10-18T19:18:57Z",
+      "edited": null,
+      "last": "2026-10-18T19:18:57Z",
+      "note_sha": "f8f3e21bda9a03530a1b222f3723d80cd55cf09a6f406e662bea39142fd4dad1",
+      "number": 120,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-26T19:47:12Z",
+      "created": "2026-10-18T19:18:59Z",
+      "edited": null,
+      "last": "2026-10-18T19:18:59Z",
+      "note_sha": "8f0fd985ce52030eb47b4599372be24e8ac88381f7390fc55e7c1e6ea9620261",
+      "number": 121,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T20:06:25Z",
+      "created": "2026-10-19T06:59:58Z",
+      "edited": null,
+      "last": "2026-10-19T06:59:58Z",
+      "note_sha": "0cd8318f83595a625eb9b10fbefb2e362f245db4d831bb680211a9cfe71ccaec",
+      "number": 123,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-27T19:56:06Z",
+      "created": "2026-10-20T09:10:27Z",
+      "edited": null,
+      "last": "2026-10-20T09:10:27Z",
+      "note_sha": "72ad2b381087722acc300a1d09689c560c185dd62a7c6bd30ea55e64d4a41ec0",
+      "number": 127,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-18T10:57:29Z",
+      "created": "2026-10-20T12:05:42Z",
+      "edited": null,
+      "last": "2026-10-20T12:05:42Z",
+      "note_sha": "da2c2dabbe5286bcd682b86bc2a3fdc46891d61c133c9efbe1c6347cff5280f6",
+      "number": 134,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T19:48:16Z",
+      "created": "2026-10-26T08:27:57Z",
+      "edited": null,
+      "last": "2026-10-26T08:27:57Z",
+      "note_sha": "0fb7d1dbb87306433f1e66a5b13cb90e5b9a1ee1d880c8dc783e90d83caa76ec",
+      "number": 155,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T19:49:58Z",
+      "created": "2026-10-26T10:19:21Z",
+      "edited": null,
+      "last": "2026-10-26T10:19:21Z",
+      "note_sha": "6d7b561caada3c59a6abd54b319d2c6852e5336e14d043d5564979939f54a1a3",
+      "number": 159,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T13:48:06Z",
+      "created": "2026-10-26T12:50:17Z",
+      "edited": null,
+      "last": "2026-10-26T12:52:23Z",
+      "note_sha": "f9673dd2b411098d72c46a41255dd7a4591d3e5a0daa5c51a2aafef0daddf144",
+      "number": 161,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T19:57:57Z",
+      "created": "2026-10-26T13:26:33Z",
+      "edited": null,
+      "last": "2026-10-26T13:26:33Z",
+      "note_sha": "d24f2b8724f18b2f57e30710c99d12e173598b0e26181882dd20a13ff566451c",
+      "number": 164,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T13:56:54Z",
+      "created": "2026-10-26T13:30:10Z",
+      "edited": null,
+      "last": "2026-10-26T13:30:10Z",
+      "note_sha": "665f42d7eb7eea5eebd97b614cf1e3b9adf175b62c8ba257f6fd6c0881d540ca",
+      "number": 165,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T19:56:36Z",
+      "created": "2026-10-26T13:45:19Z",
+      "edited": null,
+      "last": "2026-10-26T13:45:19Z",
+      "note_sha": "4242b92abd30aee4ae2bce5451693f60d3cf5f3f8eec58be2b62f4825743ffff",
+      "number": 166,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-18T11:18:59Z",
+      "created": "2026-10-26T15:33:45Z",
+      "edited": null,
+      "last": "2026-10-26T15:33:45Z",
+      "note_sha": "cf99f73aacfa7d03a7fadbb4420c9efacc7218803664307b114e27bc1b462ddb",
+      "number": 172,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-27T19:24:07Z",
+      "created": "2026-10-27T10:23:24Z",
+      "edited": null,
+      "last": "2026-10-27T10:23:24Z",
+      "note_sha": "85e4b1a1cd1d0e23fd57eb399028de92e2f604060b96390a986584e2a9182770",
+      "number": 187,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-27T17:28:50Z",
+      "created": "2026-10-27T12:42:54Z",
+      "edited": null,
+      "last": "2026-10-27T12:42:54Z",
+      "note_sha": "f395014fe2f2d7ec0678cd0a377bc6a7bdd00b3a2d892883131770af658252ae",
+      "number": 188,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1793369051,
+      "closed": "2026-10-30T14:06:41Z",
+      "commit": "6da0539eeb4539ef059f493da3be25228ce18b26",
+      "commit_s": 1793369051,
+      "created": "2026-10-28T08:36:01Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-28T08:36:01Z",
+      "note_sha": "96e51931658d40566b8b70ec3d9fe93096dae0873f1f3eaff52bdccce5808613",
+      "number": 195,
+      "parent": "80ede86d654103db67a136e0311d17ad7c15882b",
+      "paths": [
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "linked"
+    },
+    {
+      "author_s": 1793369051,
+      "closed": "2026-10-30T14:06:42Z",
+      "commit": "6da0539eeb4539ef059f493da3be25228ce18b26",
+      "commit_s": 1793369051,
+      "created": "2026-10-28T08:36:02Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-28T08:36:02Z",
+      "note_sha": "bc0f4adb4b7017483d8be99ee3e4534cf216f5024062dd9000c481ca3b071036",
+      "number": 196,
+      "parent": "80ede86d654103db67a136e0311d17ad7c15882b",
+      "paths": [
+        "IAG50cm/POUs/FB_TelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/IAG50cm",
+      "status": "same_commit"
+    },
+    {
+      "closed": "2026-10-28T15:24:28Z",
+      "created": "2026-10-28T09:51:06Z",
+      "edited": "2026-10-28T09:51:18Z",
+      "last": "2026-10-28T09:51:18Z",
+      "note_sha": "07f03cc2069a679fabcf97c5ea3804da0c54020e22e6eac4500b5029e0ebdfd7",
+      "number": 197,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-18T11:54:50Z",
+      "created": "2026-10-28T10:19:46Z",
+      "edited": null,
+      "last": "2026-10-28T10:19:46Z",
+      "note_sha": "c3c311e6a9e3a448cdeb9e529b91cf1a2cff300a9f52c4cb7dc010414890b51a",
+      "number": 198,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-24T10:03:39Z",
+      "created": "2026-10-28T13:02:47Z",
+      "edited": null,
+      "last": "2026-10-28T13:02:47Z",
+      "note_sha": "9235fc098dfe7e4f8e15d373020e192ac412862fafc6c3fed21eb97ad9037dab",
+      "number": 199,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-28T15:24:32Z",
+      "created": "2026-10-28T13:02:48Z",
+      "edited": null,
+      "last": "2026-10-28T13:02:48Z",
+      "note_sha": "b0d133b21987944868f818304c8d7a7b73ed1470dc2bef1a84d87fc00de61187",
+      "number": 200,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-28T15:25:40Z",
+      "created": "2026-10-28T13:46:32Z",
+      "edited": null,
+      "last": "2026-10-28T13:46:32Z",
+      "note_sha": "25bb00a29de6af551ae0e2f03dbad02aef472b95a3eaf0cab5d8d74e65896d7d",
+      "number": 202,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-11-24T09:29:55Z",
+      "created": "2026-11-18T11:04:42Z",
+      "edited": null,
+      "last": "2026-11-18T11:04:42Z",
+      "note_sha": "bed724604c02ff80cd199b302f8394b64920abf88d70ee105a0051a166c38322",
+      "number": 235,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-20T11:51:26Z",
+      "created": "2026-11-18T11:38:22Z",
+      "edited": null,
+      "last": "2026-11-18T11:38:22Z",
+      "note_sha": "dde2214a9fd3f3a832944057d585e8d46b7e4ec2b0ea005ade22cec1765c7bad",
+      "number": 236,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-24T20:48:45Z",
+      "created": "2026-11-18T11:38:24Z",
+      "edited": null,
+      "last": "2026-11-18T11:38:24Z",
+      "note_sha": "ef64e08cabfcb5fdc7445c2d0b3fc9a2ca997e98173c6dc272a6a435a5935cd6",
+      "number": 237,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-20T11:06:34Z",
+      "created": "2026-11-20T08:54:44Z",
+      "edited": null,
+      "last": "2026-11-20T08:54:44Z",
+      "note_sha": "fd87754c6426f176060301f96203e4782839ec75575ec629c49aed96eaa7e343",
+      "number": 238,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-20T12:26:35Z",
+      "created": "2026-11-20T12:04:34Z",
+      "edited": null,
+      "last": "2026-11-20T12:04:34Z",
+      "note_sha": "fd618dce891c12a619e0b2f101171c45bd0bcf08b8199f27ed76b1853f20d010",
+      "number": 239,
+      "status": "no_direct_revision"
+    }
+  ],
+  "BROTLib/MONETN": [
+    {
+      "closed": "2026-10-20T11:01:37Z",
+      "created": "2026-09-20T17:33:18Z",
+      "edited": null,
+      "last": "2026-09-20T17:33:18Z",
+      "note_sha": "810c572bffa775d2b310e0bc12328f69e973e247fe1ce8aa1a280ce3a9855ff8",
+      "number": 4,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-05T14:02:01Z",
+      "created": "2026-09-22T09:21:21Z",
+      "edited": null,
+      "last": "2026-09-22T09:21:21Z",
+      "note_sha": "8835c0447bdd5f7c1c36790bbb810b20bc422303d8b93ece70bbdf2880c62032",
+      "number": 5,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-11-18T11:31:28Z",
+      "created": "2026-10-11T19:21:27Z",
+      "edited": null,
+      "last": "2026-10-11T19:21:27Z",
+      "note_sha": "0c7d36c1192f20359f970d028e580d86e5f383ff852f9bcf01bab70264ef141a",
+      "number": 15,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-20T11:01:34Z",
+      "created": "2026-10-12T17:15:53Z",
+      "edited": null,
+      "last": "2026-10-12T17:15:53Z",
+      "note_sha": "c3a67932f7e44ef37dd68655cd8527838c237444faf8cc3b3377a1f2b77b7ad7",
+      "number": 17,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1796757112,
+      "closed": "2026-12-14T10:11:20Z",
+      "commit": "624b0fb487e91db8dcd389788ffc29263922a441",
+      "commit_s": 1796757112,
+      "created": "2026-11-18T11:31:26Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-11-18T11:31:26Z",
+      "note_sha": "cef80b992c6531be5d07a511c2937bc82c772fc7d52a0da43b7f382247998029",
+      "number": 81,
+      "parent": "564522f967723bc2906cebc6cb85f134c46142a7",
+      "paths": [
+        "MONETN/MONETNRuntime/POUs/MAIN.TcPOU"
+      ],
+      "repo": "BROTLib/MONETN",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-19T11:12:44Z",
+      "created": "2026-11-19T10:45:41Z",
+      "edited": null,
+      "last": "2026-11-19T10:45:41Z",
+      "note_sha": "3484f7ea27b1cdfb8a7b29f3749c21e1d5797247e277206188c38852a38ebe7f",
+      "number": 83,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-12-14T10:05:08Z",
+      "created": "2026-12-13T14:58:30Z",
+      "edited": "2026-12-13T14:58:48Z",
+      "last": "2026-12-13T14:58:48Z",
+      "note_sha": "88fe6a312c41e4c28fe12f26b9c3b8523357606b4a5bab83b7b72c805c4a50da",
+      "number": 84,
+      "status": "no_direct_revision"
+    }
+  ],
+  "BROTLib/MONETRoof": [
+    {
+      "author_s": 1789981919,
+      "closed": "2026-10-05T14:01:52Z",
+      "commit": "4fd843d9ec34fa2e4cf355fe25a15dc21f547bf9",
+      "commit_s": 1789981919,
+      "created": "2026-09-20T11:23:38Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-09-20T11:23:38Z",
+      "note_sha": "34140762568d5b6afa772e46f964a33ae6413c6ec5a255a29bff7cf8f9c387cd",
+      "number": 4,
+      "parent": "752320376c727b5b74cc300ae42c5f0b40e8c0ac",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_Ramp.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "author_s": 1789982684,
+      "closed": "2026-10-05T14:01:53Z",
+      "commit": "db13a47f77ec8f9c724e3e526d2d2933b9b700ae",
+      "commit_s": 1789982684,
+      "created": "2026-09-20T11:23:40Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-09-20T11:23:40Z",
+      "note_sha": "80ed185779cc62a85307a0128e96929d4fa10ea8799aada44f6ac7063ab39cc4",
+      "number": 5,
+      "parent": "4fd843d9ec34fa2e4cf355fe25a15dc21f547bf9",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_Roof.TcPOU",
+        "MonetRoof/MONETroof/POUs/FB_RoofMotor.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790063094,
+      "closed": "2026-09-22T08:38:09Z",
+      "commit": "f29016c19584ef3bdc1518972fb08b13ddc18d17",
+      "commit_s": 1790063094,
+      "created": "2026-09-20T11:23:42Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:23:42Z",
+      "note_sha": "372b076ea42f6d6285e2265e797c9781848ef9a4f49a73564878884e68f0c859",
+      "number": 6,
+      "parent": "04c1650200dbd95bdd8d5286311a414d010832aa",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_Roof.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-09-22T08:38:07Z",
+      "created": "2026-09-20T11:23:44Z",
+      "edited": null,
+      "last": "2026-09-20T11:23:44Z",
+      "note_sha": "d4ea7fc92ae9ca762011ade32c031bcd43f75d24e363de3421d9169dddc32304",
+      "number": 7,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1790063623,
+      "closed": "2026-09-22T08:38:05Z",
+      "commit": "b572c3cf89860808996a02ed2ead783d0d2ca732",
+      "commit_s": 1790063623,
+      "created": "2026-09-20T11:23:46Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:23:46Z",
+      "note_sha": "daca49672bb97377cf9979f1c7f4202b3a036126253dc60c36aa9f6e59411466",
+      "number": 8,
+      "parent": "756e48e2feefba89d37e571a63334bba4e47e535",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_Roof.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790064405,
+      "closed": "2026-09-22T08:38:01Z",
+      "commit": "e776e8a0f1e7f8b33195d330436c76ec1de147f4",
+      "commit_s": 1790064405,
+      "created": "2026-09-20T11:23:48Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:23:48Z",
+      "note_sha": "be355f16fa29f88cb49e25165b0df5efd326667f4e1e2f735edc0ff64f68f3aa",
+      "number": 9,
+      "parent": "b572c3cf89860808996a02ed2ead783d0d2ca732",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_RoofMotor.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-09-22T08:07:24Z",
+      "created": "2026-09-20T11:23:50Z",
+      "edited": null,
+      "last": "2026-09-20T11:23:50Z",
+      "note_sha": "3c6e15826beebb13bf6febe1b95452895133b17b702949bc2d107d2c5fe50245",
+      "number": 10,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-09-22T08:09:33Z",
+      "created": "2026-09-20T11:23:52Z",
+      "edited": null,
+      "last": "2026-09-20T11:23:52Z",
+      "note_sha": "bda766cab79a5dce5bfa73fe6ef735b4edb38ec64b5c9a7a7ad68316c41c48e7",
+      "number": 11,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1790064816,
+      "closed": "2026-09-22T08:38:32Z",
+      "commit": "a046e0b4e3f2c70ba2f3461ae75796448d4ba6cb",
+      "commit_s": 1790064816,
+      "created": "2026-09-20T11:23:54Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:23:54Z",
+      "note_sha": "2570ef721b758197c8653ce5b3b8869a98b26297e29fa34dd4dfd57c9588427e",
+      "number": 12,
+      "parent": "e776e8a0f1e7f8b33195d330436c76ec1de147f4",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_Roof.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-27T07:33:25Z",
+      "created": "2026-09-20T11:23:56Z",
+      "edited": null,
+      "last": "2026-09-20T11:23:56Z",
+      "note_sha": "d78a3e8fcdecd755e5ff6fc28520d536c1d6fd4d95e2bcc0b93169df512e0b6e",
+      "number": 13,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-27T07:37:31Z",
+      "created": "2026-09-20T11:23:59Z",
+      "edited": null,
+      "last": "2026-09-20T11:23:59Z",
+      "note_sha": "70f00ef223f039a721a4e13897cb82f34c2ece7c6e8a20df1e0151fd560891c3",
+      "number": 14,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1790020116,
+      "closed": "2026-09-22T08:38:40Z",
+      "commit": "e0db21fa01a0678f908fb550f552ccdb2f0334eb",
+      "commit_s": 1790020116,
+      "created": "2026-09-20T11:24:01Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:24:01Z",
+      "note_sha": "711d1c1c8c43c62dcbbcfdb79abe959f45fc1ce3082f64b793d06a606be28a4b",
+      "number": 15,
+      "parent": "bd26ecbb1a773aada8ed4d0e7927974c208ca184",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_Roof.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790020646,
+      "closed": "2026-09-22T08:38:35Z",
+      "commit": "d9728266f599a3a1cae39f17349896ca4e6a80bd",
+      "commit_s": 1790020646,
+      "created": "2026-09-20T11:24:03Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:24:03Z",
+      "note_sha": "dd419afd034207c93aa8e27db05eb9469c673a2f1e0d5ec2482bc2b11ea85552",
+      "number": 16,
+      "parent": "e0db21fa01a0678f908fb550f552ccdb2f0334eb",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_RoofMotor.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790020691,
+      "closed": "2026-09-22T08:38:38Z",
+      "commit": "0e7237aaf9bb695220237d4aeb8bbc7e4239fcd1",
+      "commit_s": 1790020691,
+      "created": "2026-09-20T11:24:05Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:24:05Z",
+      "note_sha": "b51c60ead1243b86ee54a4049d0c73ca8631808021eade24654a45e915002fae",
+      "number": 17,
+      "parent": "d9728266f599a3a1cae39f17349896ca4e6a80bd",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_Roof.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790020772,
+      "closed": "2026-09-22T08:38:27Z",
+      "commit": "b572a5d69a5d35c3894d0bb121a7832450fd0746",
+      "commit_s": 1790020772,
+      "created": "2026-09-20T11:24:07Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:24:07Z",
+      "note_sha": "4213ff62c3ea1f22d7f1a767325c1f096a542aaca11d308677e72b2c2d669458",
+      "number": 18,
+      "parent": "0e7237aaf9bb695220237d4aeb8bbc7e4239fcd1",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_RoofControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790020945,
+      "closed": "2026-09-22T08:38:30Z",
+      "commit": "ed59e44c20cf72814caaf92c0bddfb53c9d5ef77",
+      "commit_s": 1790020945,
+      "created": "2026-09-20T11:24:09Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:24:09Z",
+      "note_sha": "621e910b8536ec1765ec53fbaff7fa83d4af4f9d4e38c09f4cfaa0b7c4d7f0ac",
+      "number": 19,
+      "parent": "b572a5d69a5d35c3894d0bb121a7832450fd0746",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_Roof.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790021133,
+      "closed": "2026-09-22T08:38:22Z",
+      "commit": "142c707a6fa9ed9d6fd21b8bff32270abf69aef0",
+      "commit_s": 1790021133,
+      "created": "2026-09-20T11:24:13Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:24:13Z",
+      "note_sha": "c11328e9c6114adf413b4302f0cc7400d117d2a6a22b639f8f1330c9692fc645",
+      "number": 20,
+      "parent": "ed59e44c20cf72814caaf92c0bddfb53c9d5ef77",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_Roof.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790021241,
+      "closed": "2026-09-22T08:38:20Z",
+      "commit": "6a264854096a9767bf2ccff3bc9140a56b1b09f5",
+      "commit_s": 1790021241,
+      "created": "2026-09-20T11:24:17Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:24:17Z",
+      "note_sha": "3105a1e58afe21d4dc18c2af38b76d8b76c82eefa117f240b13acad35f9b2f38",
+      "number": 21,
+      "parent": "142c707a6fa9ed9d6fd21b8bff32270abf69aef0",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_RoofControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790021394,
+      "closed": "2026-09-22T08:38:17Z",
+      "commit": "fcbaa8c63cc45c9461f03e782a00a2d87ae6f98c",
+      "commit_s": 1790021394,
+      "created": "2026-09-20T11:24:18Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:24:18Z",
+      "note_sha": "11a20ad20bf08dc19c9a8b13e4bd6e353011895938bfe287b9aa96e2c94f73f0",
+      "number": 22,
+      "parent": "6a264854096a9767bf2ccff3bc9140a56b1b09f5",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_Roof.TcPOU",
+        "MonetRoof/MONETroof/POUs/FB_RoofControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-09-21T20:12:08Z",
+      "created": "2026-09-20T11:24:20Z",
+      "edited": null,
+      "last": "2026-09-20T11:24:20Z",
+      "note_sha": "7b5fbe850f3d441f743c775ee6076f493306ad49e735467812854b55581f5a02",
+      "number": 23,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1790021580,
+      "closed": "2026-09-22T08:38:15Z",
+      "commit": "109101970b270905731f8e725d71aeeda052ca46",
+      "commit_s": 1790021580,
+      "created": "2026-09-20T11:24:22Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:24:22Z",
+      "note_sha": "de629104fe8dfa32d9c6b99d916dba2764b43162b9b8a2c6b763189335c66cc2",
+      "number": 24,
+      "parent": "fcbaa8c63cc45c9461f03e782a00a2d87ae6f98c",
+      "paths": [
+        "MonetRoof/MONETroof/POUs/FB_Roof.TcPOU",
+        "MonetRoof/MONETroof/POUs/FB_RoofControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETRoof",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-09-22T08:38:12Z",
+      "created": "2026-09-20T11:24:24Z",
+      "edited": null,
+      "last": "2026-09-20T11:24:24Z",
+      "note_sha": "020d8719598b8c2c33252fc966966c91370202a465f009f514b26e435046cc3c",
+      "number": 25,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-09-22T08:44:44Z",
+      "created": "2026-09-20T11:24:26Z",
+      "edited": null,
+      "last": "2026-09-20T11:24:26Z",
+      "note_sha": "d4595cd37d9cc1161d82168ca8b7c4292a2d13c53313fe6fb1598f6315bedc77",
+      "number": 26,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-30T13:29:19Z",
+      "created": "2026-09-20T11:24:28Z",
+      "edited": null,
+      "last": "2026-09-20T11:24:28Z",
+      "note_sha": "ceea7e7721e53794a1f6848fe2b7a164dacfdf1a2a13626a510e3568a9b4b29c",
+      "number": 27,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-09-22T08:38:25Z",
+      "created": "2026-09-20T11:24:30Z",
+      "edited": null,
+      "last": "2026-09-20T11:24:30Z",
+      "note_sha": "3c5ee38116e50a72499b7ee15616cfda18e271e17aff5a46ab9da887811edbd0",
+      "number": 28,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-09-22T08:46:24Z",
+      "created": "2026-09-20T11:24:31Z",
+      "edited": null,
+      "last": "2026-09-20T11:24:31Z",
+      "note_sha": "0be4f37e5cd2195e92bff8d3c3e42bb874d6c2cd5c084562c31f81832d00b3ba",
+      "number": 29,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-30T13:27:04Z",
+      "created": "2026-09-21T09:24:53Z",
+      "edited": null,
+      "last": "2026-09-21T09:24:53Z",
+      "note_sha": "e8cac92991c8852bbb1c1bd569bd6383a33450ccaa93c19c400897ba2154e86a",
+      "number": 32,
+      "status": "no_direct_revision"
+    }
+  ],
+  "BROTLib/MONETS": [
+    {
+      "closed": "2026-10-30T13:21:58Z",
+      "created": "2026-09-09T06:56:02Z",
+      "edited": null,
+      "last": "2026-09-09T06:56:02Z",
+      "note_sha": "c07a6081ebf891ea1d30409af95393cc2cb4d011368e8ae39315d49cb8c6597b",
+      "number": 3,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-27T07:41:15Z",
+      "created": "2026-09-20T12:12:12Z",
+      "edited": null,
+      "last": "2026-09-20T12:12:12Z",
+      "note_sha": "6cbc2b779a523d4567bba542babe583ed315020d667ed3efe44fb1050c39d4be",
+      "number": 5,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-05T14:01:56Z",
+      "created": "2026-09-22T09:21:22Z",
+      "edited": null,
+      "last": "2026-09-22T09:21:22Z",
+      "note_sha": "8835c0447bdd5f7c1c36790bbb810b20bc422303d8b93ece70bbdf2880c62032",
+      "number": 6,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1793364834,
+      "closed": "2026-10-30T12:54:09Z",
+      "commit": "cfd37ecd4f5c501ad690033ddf5034eb4811a16a",
+      "commit_s": 1793364834,
+      "created": "2026-10-12T17:15:50Z",
+      "direct": true,
+      "edited": "2026-10-12T17:16:11Z",
+      "last": "2026-10-12T17:16:11Z",
+      "note_sha": "491084f5c4617ad4cac37ea0dbe26074a8883bd6372b62af1d5eb25de6fb60df",
+      "number": 16,
+      "parent": "c3380671280bc7999201b818ea7261a23df1ecae",
+      "paths": [
+        "MONETS/MONETSRuntime/POUs/FB_MonetsTelescopeAuxiliary.TcPOU"
+      ],
+      "repo": "BROTLib/MONETS",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-20T11:43:36Z",
+      "created": "2026-10-12T17:15:52Z",
+      "edited": null,
+      "last": "2026-10-12T17:15:52Z",
+      "note_sha": "1908c72db738244002174abc875742125d1bffc5d477f5f8fecbd7cfa4fa9eb5",
+      "number": 17,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-21T13:50:46Z",
+      "created": "2026-10-12T17:34:27Z",
+      "edited": null,
+      "last": "2026-10-12T17:34:27Z",
+      "note_sha": "8f8bda65c6ce7c6e032c14dd95740241570bff69d0782822c139e22b0bf5335e",
+      "number": 19,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-21T13:50:50Z",
+      "created": "2026-10-12T18:00:32Z",
+      "edited": null,
+      "last": "2026-10-12T18:00:32Z",
+      "note_sha": "34c11434cbff1954a08c4795f8bf0ae9d441b3f3c169e5e7a2e127b20b163684",
+      "number": 21,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-20T17:03:00Z",
+      "created": "2026-10-20T08:30:56Z",
+      "edited": null,
+      "last": "2026-10-20T08:30:56Z",
+      "note_sha": "a83359b7d09246d604bb1207793569ea422173d046c5ec3755120b17e43ffa87",
+      "number": 27,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-21T13:50:53Z",
+      "created": "2026-10-20T11:07:24Z",
+      "edited": null,
+      "last": "2026-10-20T11:07:24Z",
+      "note_sha": "6d450af420cf15d00fe362c9e2d8c1cae06ccda2df3b2d97945b1c34bef87b11",
+      "number": 29,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-21T13:50:43Z",
+      "created": "2026-10-20T12:52:51Z",
+      "edited": "2026-10-20T12:52:58Z",
+      "last": "2026-10-20T12:52:58Z",
+      "note_sha": "68f1d8da55ca8670fdc15d4e24cdd90f890d42dd1187b26166348b501bd240f3",
+      "number": 32,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-30T13:48:35Z",
+      "created": "2026-10-21T13:02:28Z",
+      "edited": null,
+      "last": "2026-10-21T13:02:28Z",
+      "note_sha": "6e9f69bb5416362242ba4a24e08be41d5a144c16070e31e02ca71868997b8f92",
+      "number": 40,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-30T13:03:12Z",
+      "created": "2026-10-22T08:16:33Z",
+      "edited": null,
+      "last": "2026-10-22T08:16:33Z",
+      "note_sha": "06b29201809a53587027e3943e32214b6c6bb28e3056c353f8baeb0f1e0bc0c5",
+      "number": 53,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1793078416,
+      "closed": "2026-10-27T05:28:42Z",
+      "commit": "fdf81b64ab551be82d0fa9cf576937c73af86aee",
+      "commit_s": 1793078421,
+      "created": "2026-10-26T12:13:05Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-26T12:13:05Z",
+      "note_sha": "ea055a2fda6f13c5d570e1b3009c77c4af521cef4dade3dd97ea7ad2b3775cde",
+      "number": 58,
+      "parent": "3fbc91edc7b7583decc46015a31dedb82b6a217a",
+      "paths": [
+        "MONETS/MONETSRuntime/POUs/MAIN.TcPOU"
+      ],
+      "repo": "BROTLib/MONETS",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-30T13:20:19Z",
+      "created": "2026-10-28T14:11:33Z",
+      "edited": null,
+      "last": "2026-10-28T14:11:33Z",
+      "note_sha": "598ae73ad3f9a21c5ca0d7583ef045a0bd77aa2f28e4f1218c556f360c9e9a24",
+      "number": 72,
+      "status": "no_direct_revision"
+    }
+  ],
+  "BROTLib/MONETcommon": [
+    {
+      "closed": "2026-10-30T12:56:50Z",
+      "created": "2026-09-20T11:35:56Z",
+      "edited": null,
+      "last": "2026-09-20T11:35:56Z",
+      "note_sha": "30e70d4bc218388c6fd905de8aca2e3b4756b76e032e64aca4183a1e39544818",
+      "number": 2,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-30T13:51:59Z",
+      "created": "2026-09-20T11:35:58Z",
+      "edited": null,
+      "last": "2026-09-20T11:35:58Z",
+      "note_sha": "3c42d98ed063e604e83b1b29c22d031cd31e35e81695315a127b870b4aed5987",
+      "number": 3,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1789970077,
+      "closed": "2026-09-21T18:27:35Z",
+      "commit": "4e9f876dde22ce3b0079ea8dad09a49159072f2d",
+      "commit_s": 1789970077,
+      "created": "2026-09-20T11:36:00Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-09-20T11:36:00Z",
+      "note_sha": "dde998a0db6ffb60ffb2ba84b1d2b69e14aa57a8f16791eae9c7672e7ea7c82d",
+      "number": 4,
+      "parent": "a623090b6fd3c832fe80c4f487910ee526430a85",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1789981501,
+      "closed": "2026-09-21T18:27:36Z",
+      "commit": "7b627cc794efd3e9b9a08b9607580d92d974a102",
+      "commit_s": 1789981501,
+      "created": "2026-09-20T11:36:02Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-09-20T11:36:02Z",
+      "note_sha": "874b176197d644a01fe2c2527622ee45c23d8df420715b84240d3b48ec36819c",
+      "number": 5,
+      "parent": "f8d1edb79110881fb703e5e3382ca29efdd6e04b",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790070252,
+      "closed": "2026-10-11T18:31:19Z",
+      "commit": "d8294033673e955bf82beab7e66f3cbd2d3d3be5",
+      "commit_s": 1790070252,
+      "created": "2026-09-20T11:36:05Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:05Z",
+      "note_sha": "0d494de4ed0228de3d9c6ba1451ce0db1fd6f24fe136192327ebfbda3ea26841",
+      "number": 7,
+      "parent": "cde38bb6449fc681883b5bc0e1d33c84caf9c25b",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790070415,
+      "closed": "2026-09-22T09:47:27Z",
+      "commit": "6f092168aa3c3ad18b222c07ea6cb4df7cefd411",
+      "commit_s": 1790070415,
+      "created": "2026-09-20T11:36:07Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:07Z",
+      "note_sha": "bad46fc06819cbd01e37058901b1f5ee894b25e5cdfec5134f3d120ce5907675",
+      "number": 8,
+      "parent": "d8294033673e955bf82beab7e66f3cbd2d3d3be5",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790070639,
+      "closed": "2026-09-22T09:50:53Z",
+      "commit": "5b782b09ee49cd49b26565e88aaa1ee0dd71766a",
+      "commit_s": 1790070639,
+      "created": "2026-09-20T11:36:09Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:09Z",
+      "note_sha": "2eb8b27e3fcb45d5ffff838af8b4468ac244769616948bac3f676fd8cc2b8fd9",
+      "number": 9,
+      "parent": "6f092168aa3c3ad18b222c07ea6cb4df7cefd411",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetCoverControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-06T12:55:00Z",
+      "created": "2026-09-20T11:36:10Z",
+      "edited": null,
+      "last": "2026-09-20T11:36:10Z",
+      "note_sha": "2acaf5c9f2ed93cef3ed99e9634fed56e13f2088493cb1f6f2e03bbc8af02444",
+      "number": 10,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1790071513,
+      "closed": "2026-09-22T10:05:51Z",
+      "commit": "86b1bc5d6445a8551da4ec2c1f31ac915459d053",
+      "commit_s": 1790071513,
+      "created": "2026-09-20T11:36:12Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:12Z",
+      "note_sha": "d912f2cbe571f89cbca23d43c4ebee4cc1bd8702a25d2f121ad717e573473d3b",
+      "number": 11,
+      "parent": "5b782b09ee49cd49b26565e88aaa1ee0dd71766a",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetPowerMonitoring.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790071954,
+      "closed": "2026-09-22T10:12:48Z",
+      "commit": "420111dc0b07d4fa753361016c675ee91f672225",
+      "commit_s": 1790071954,
+      "created": "2026-09-20T11:36:15Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:15Z",
+      "note_sha": "a783dd657bdeb50e76d1e875ede3d5f7bfb34fb62d3fd44e1fbca94bdbbe7f7d",
+      "number": 12,
+      "parent": "86b1bc5d6445a8551da4ec2c1f31ac915459d053",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790096321,
+      "closed": "2026-09-22T16:58:53Z",
+      "commit": "b1a339b035985efb4269d02d18e4de522b252d41",
+      "commit_s": 1790096321,
+      "created": "2026-09-20T11:36:16Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:16Z",
+      "note_sha": "6f914fa62492dc5d59a6cb26d441d501a612681dcface9455c5c1c38f614f8da",
+      "number": 13,
+      "parent": "67d474268b6dc88ef16380dead2701b3fda84dec",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790096604,
+      "closed": "2026-09-22T17:03:35Z",
+      "commit": "3cab087970143277eaad82ac279bcddd903ea41b",
+      "commit_s": 1790096604,
+      "created": "2026-09-20T11:36:18Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:18Z",
+      "note_sha": "03e28e5d1400bf674ec593c37ecde057587f76e423007410d68ed54f7e628ac5",
+      "number": 14,
+      "parent": "b1a339b035985efb4269d02d18e4de522b252d41",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-09-22T17:09:32Z",
+      "created": "2026-09-20T11:36:20Z",
+      "edited": null,
+      "last": "2026-09-20T11:36:20Z",
+      "note_sha": "0b44e1f5c953e69c4e94576563df1c63134fa029b60328a6a286c0d9acd3eab6",
+      "number": 15,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1790072020,
+      "closed": "2026-09-22T17:11:31Z",
+      "commit": "67d474268b6dc88ef16380dead2701b3fda84dec",
+      "commit_s": 1790072020,
+      "created": "2026-09-20T11:36:22Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:22Z",
+      "note_sha": "f8403298998327af41e95a3bac13512f907bf784d3e8fcb122ef737d5e7d24fb",
+      "number": 16,
+      "parent": "420111dc0b07d4fa753361016c675ee91f672225",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791743238,
+      "closed": "2026-11-06T12:27:21Z",
+      "commit": "2fff3e143514d39d11c1b2a5643f5dfa210e20ff",
+      "commit_s": 1791743238,
+      "created": "2026-09-20T11:36:23Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:23Z",
+      "note_sha": "5c02615ec93e278985b3aa6598f960f15e7217ed92398d2f6d13586a029fac52",
+      "number": 17,
+      "parent": "abc3672de5925bca698e6017edf65da131ed0130",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790100232,
+      "closed": "2026-09-22T18:04:41Z",
+      "commit": "dcb59edd3b7ba32655152bf5e48885156cfd7b65",
+      "commit_s": 1790100232,
+      "created": "2026-09-20T11:36:25Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:25Z",
+      "note_sha": "225f4a7bc7692d04fb57351c5a7e1470c85f16dc8910650a94c965f3307fd12d",
+      "number": 18,
+      "parent": "dfae745789dcad1e086f771009e6d8470ebcff36",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790102689,
+      "closed": "2026-09-22T18:45:02Z",
+      "commit": "50d4f1da3366ed7d8f22476ce57e2c38d9a56129",
+      "commit_s": 1790102689,
+      "created": "2026-09-20T11:36:27Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:27Z",
+      "note_sha": "600f7d31aa175b38ff792bc182d9d945a7f53795b8aa32e6069837d15ed9f471",
+      "number": 19,
+      "parent": "0868377c478097e66e4d8e7b24e7bfb062845526",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-09-22T18:51:51Z",
+      "created": "2026-09-20T11:36:28Z",
+      "edited": null,
+      "last": "2026-09-20T11:36:28Z",
+      "note_sha": "b6df4f8d0f48289bd7a495baffbeb878577c0c0f173c84ad16d21852460392f4",
+      "number": 20,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1790069988,
+      "closed": "2026-09-22T09:40:14Z",
+      "commit": "cde38bb6449fc681883b5bc0e1d33c84caf9c25b",
+      "commit_s": 1790069988,
+      "created": "2026-09-20T11:36:30Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:30Z",
+      "note_sha": "5ee6a6377fed0a513e243d6034f1e5690e83870cfae4d5181a24c4438eb95197",
+      "number": 21,
+      "parent": "85918a0c7745b43881fcd10a836d4515d424a0b8",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetCabinetControl.TcPOU",
+        "MONETcommon/MONETcommon/FB_MonetCoverControl.TcPOU",
+        "MONETcommon/MONETcommon/FB_MonetFocusControl.TcPOU",
+        "MONETcommon/MONETcommon/FB_MonetHydraulicsControl.TcPOU",
+        "MONETcommon/MONETcommon/FB_MonetPendantControl.TcPOU",
+        "MONETcommon/MONETcommon/FB_MonetPowerMonitoring.TcPOU",
+        "MONETcommon/MONETcommon/FB_MonetSafetyHandling.TcPOU",
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1790103726,
+      "closed": "2026-10-05T14:01:48Z",
+      "commit": "5c0be3f5d27a8b10bc1eb88ffadbca23d9c90b0f",
+      "commit_s": 1790103726,
+      "created": "2026-09-20T11:36:32Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-20T11:36:32Z",
+      "note_sha": "f03b0fc0d3b65f57829f20b389ace52894ed45b545898578a7814a3edcc88b04",
+      "number": 22,
+      "parent": "4a2b9bcadb5d5241e5b98c5b531c3ac2c076acd5",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-11T17:32:24Z",
+      "created": "2026-09-20T11:36:34Z",
+      "edited": null,
+      "last": "2026-09-20T11:36:34Z",
+      "note_sha": "97f8346a2a6309320d505831c25d5e5caa44c85d62055b3e798df321f6d16287",
+      "number": 23,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-11-06T13:02:54Z",
+      "created": "2026-09-20T11:36:36Z",
+      "edited": null,
+      "last": "2026-09-20T11:36:36Z",
+      "note_sha": "2290981a667e3541445fc93809f107ae5252ee7cb43dada6fb857f3408a92b7c",
+      "number": 24,
+      "status": "no_body_or_truncated"
+    },
+    {
+      "author_s": 1790150025,
+      "closed": "2026-11-06T12:27:18Z",
+      "commit": "da38547aea7abb74991e0d3e160c673a731142c2",
+      "commit_s": 1790150025,
+      "created": "2026-09-21T05:35:33Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-21T05:35:33Z",
+      "note_sha": "a391fa1f916c1355967975711580b297b436150872a56c08bedc68fb9a5c3786",
+      "number": 26,
+      "parent": "684297777e76d98f446c690c99bf7359852001af",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791737081,
+      "closed": "2026-11-18T09:38:50Z",
+      "commit": "9a2e1ac324554a80399585c5edf41e0721ae2c14",
+      "commit_s": 1791737081,
+      "created": "2026-09-21T08:47:01Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-21T08:47:01Z",
+      "note_sha": "cf27c9b403935fac955bb41cdadf6620c76b9a9aa66c3f2ff1cc6b3c185a4d69",
+      "number": 27,
+      "parent": "bd057ec5c777b6fb1475b01567bbb0e5908f86c4",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetCoverControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791736117,
+      "closed": "2026-11-18T09:38:53Z",
+      "commit": "bd057ec5c777b6fb1475b01567bbb0e5908f86c4",
+      "commit_s": 1791736117,
+      "created": "2026-09-21T08:47:02Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-21T08:47:02Z",
+      "note_sha": "03a51fd25983007698e83f4310be37cc4e7ecd9612249d075f3c509ec4e90eea",
+      "number": 28,
+      "parent": "e92f4592f1f1069a382d50211a3f92fa37117684",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetCoverControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-06T09:18:55Z",
+      "created": "2026-09-21T13:20:38Z",
+      "edited": null,
+      "last": "2026-09-21T13:20:38Z",
+      "note_sha": "e47c7bb8e02b94c2d48c53f130652d8309e3ef006b94f7325bc32c549c89aac5",
+      "number": 30,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1791732945,
+      "closed": "2026-11-06T09:13:46Z",
+      "commit": "11bd3741713515d319ad8be01c43b07539453c06",
+      "commit_s": 1791732945,
+      "created": "2026-09-22T09:36:47Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-22T09:36:47Z",
+      "note_sha": "8d1122c7f0072ae202436f38accae6ac246744b3486b4284b943441cb850ee4a",
+      "number": 32,
+      "parent": "a11fddce8b62e4260f8210389cb923c964512710",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetCabinetControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1791732940,
+      "closed": "2026-10-11T16:03:23Z",
+      "commit": "a11fddce8b62e4260f8210389cb923c964512710",
+      "commit_s": 1791732940,
+      "created": "2026-09-22T09:40:05Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-09-22T09:40:05Z",
+      "note_sha": "3e70a2c2d10da80d931e83498bffd1c4310641791ec4ce6babafa556b14a0c54",
+      "number": 34,
+      "parent": "c28599a79c85689458f23232a8554233180aa516",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-06T09:18:59Z",
+      "created": "2026-09-22T10:05:43Z",
+      "edited": null,
+      "last": "2026-09-22T10:05:43Z",
+      "note_sha": "38b757e3ba7f95ba3d69444a296ae5b7c7effa2d1e6ea9dc5ab65793fc30fda6",
+      "number": 35,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1791743238,
+      "closed": "2026-10-27T19:39:18Z",
+      "commit": "2fff3e143514d39d11c1b2a5643f5dfa210e20ff",
+      "commit_s": 1791743238,
+      "created": "2026-09-22T18:52:00Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-10-11T13:25:32Z",
+      "note_sha": "6a28bde71a6e0750319eaae11d6550525e97fe60955aec96d7bcb671526f0984",
+      "number": 36,
+      "parent": "abc3672de5925bca698e6017edf65da131ed0130",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "same_commit"
+    },
+    {
+      "author_s": 1791738373,
+      "closed": "2026-10-26T20:44:13Z",
+      "commit": "48829013e740fb883f258c6c5163af7721a1f566",
+      "commit_s": 1791738373,
+      "created": "2026-10-11T16:54:46Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-10-11T16:54:46Z",
+      "note_sha": "4a8692f91d9a8b9f48b34686b1fec0352ff5a5b8b545abbaad53096d01fdfd15",
+      "number": 56,
+      "parent": "9a2e1ac324554a80399585c5edf41e0721ae2c14",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-19T11:14:36Z",
+      "created": "2026-10-11T18:46:04Z",
+      "edited": null,
+      "last": "2026-10-11T18:46:04Z",
+      "note_sha": "c16fded0be92bde0ec41cff1e4fe06ece50151eb868d123765fb6a5ea683736d",
+      "number": 61,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-06T08:16:12Z",
+      "created": "2026-10-11T19:19:00Z",
+      "edited": null,
+      "last": "2026-10-11T19:19:00Z",
+      "note_sha": "ae6202bc41edf34f34ad0e015f3674d3e3ad2c2f0ddd35e2c8885d573c87a141",
+      "number": 62,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-12-14T10:48:51Z",
+      "created": "2026-10-11T19:19:02Z",
+      "edited": null,
+      "last": "2026-10-11T19:19:02Z",
+      "note_sha": "767e412681228082aa9146c81832cb4030828b99cb03e305b99071e8bbaebbf6",
+      "number": 63,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-06T09:13:56Z",
+      "created": "2026-10-11T19:19:03Z",
+      "edited": null,
+      "last": "2026-10-11T19:19:03Z",
+      "note_sha": "26f0be235c5b6cbbaa96691db85fa2cd3b482bce2470d68a183e8052c05d1d16",
+      "number": 64,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-06T09:13:50Z",
+      "created": "2026-10-11T19:21:43Z",
+      "edited": null,
+      "last": "2026-10-11T19:21:43Z",
+      "note_sha": "5a8dbe9d2add0c08e4f1064e77489ec8137d7b741ed5a35bce79a62ae38f2f4b",
+      "number": 65,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-26T20:44:10Z",
+      "created": "2026-10-11T19:24:00Z",
+      "edited": null,
+      "last": "2026-10-11T19:24:00Z",
+      "note_sha": "578b37a93bcfb4ddb0f9593cbdd7ae5b01e4d8e06dd6f499f96ad010ba98a0a5",
+      "number": 66,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-11-06T09:13:43Z",
+      "created": "2026-10-12T13:18:23Z",
+      "edited": null,
+      "last": "2026-10-12T13:18:23Z",
+      "note_sha": "325ed5fa60c2ef83fcc854283db9b682f8011d233f0cccd290abf8e28b449964",
+      "number": 69,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-06T12:27:16Z",
+      "created": "2026-10-16T08:28:39Z",
+      "edited": "2026-10-16T11:00:42Z",
+      "last": "2026-10-16T11:00:42Z",
+      "note_sha": "f9c6c3c83666b402353b1d0f0b5543e10a3574a475131b99e23520742058d3e9",
+      "number": 70,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1793132458,
+      "closed": "2026-10-27T20:39:43Z",
+      "commit": "6fa4635b60cce10f1e83fbae15850c38c4a5c72f",
+      "commit_s": 1793132458,
+      "created": "2026-10-16T13:38:46Z",
+      "direct": true,
+      "edited": "2026-10-16T13:49:03Z",
+      "last": "2026-10-16T13:49:03Z",
+      "note_sha": "472aeb714106a1c60be4fe3ec6fa9809b7bf4c0c67366325da80c03b504a165c",
+      "number": 72,
+      "parent": "f3fededb4711d0246d97b1227fc235a930e2b58b",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-30T13:25:01Z",
+      "created": "2026-10-19T07:59:00Z",
+      "edited": "2026-10-19T09:09:30Z",
+      "last": "2026-10-19T09:09:30Z",
+      "note_sha": "9dc336b843b4bf6c0a85fa13257349887531ff97d5a6dc4abc8f2477f013492f",
+      "number": 76,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-20T11:43:30Z",
+      "created": "2026-10-19T11:47:50Z",
+      "edited": null,
+      "last": "2026-10-19T11:47:50Z",
+      "note_sha": "9a7207ee865903ab39ff833bb8a52640ccc9a8f396320f3232fcfb5870ddc4c6",
+      "number": 77,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-19T20:05:20Z",
+      "created": "2026-10-19T18:19:08Z",
+      "edited": null,
+      "last": "2026-10-19T18:19:08Z",
+      "note_sha": "7c558eef5c774426cd97fc1cb6c58539b118776778b2e9dfb2e461b1e4193d7c",
+      "number": 80,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-27T05:21:01Z",
+      "created": "2026-10-19T18:56:17Z",
+      "edited": null,
+      "last": "2026-10-19T18:56:17Z",
+      "note_sha": "a70bd0afa6adcc29c6cbf693e9aeace11005ac9169ded4e1f700898c2930c314",
+      "number": 83,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-21T13:50:40Z",
+      "created": "2026-10-19T19:04:28Z",
+      "edited": null,
+      "last": "2026-10-19T19:04:28Z",
+      "note_sha": "e7569bd186a155ae9396e7543943634e61e3b19a05a3cb05e08275fbd8fe7a38",
+      "number": 84,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-20T11:43:34Z",
+      "created": "2026-10-19T19:18:37Z",
+      "edited": null,
+      "last": "2026-10-19T19:18:37Z",
+      "note_sha": "1492b5d671c56512ee7052abf239ab0f1951f60ac5056fa840b4299d9ffa018c",
+      "number": 85,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-27T05:23:47Z",
+      "created": "2026-10-19T19:42:33Z",
+      "edited": null,
+      "last": "2026-10-19T19:42:33Z",
+      "note_sha": "80621ea9561d20a7cc5d1874fea3c53ab1b430a6ba7277c56a86064515d95bb7",
+      "number": 86,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-27T07:50:16Z",
+      "created": "2026-10-19T20:04:36Z",
+      "edited": null,
+      "last": "2026-10-19T20:04:36Z",
+      "note_sha": "d84d1085b1166859cf94f2b1ed1c25f20105b713a5e801c4e32291b92a2051d0",
+      "number": 87,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-20T11:43:32Z",
+      "created": "2026-10-19T20:04:37Z",
+      "edited": null,
+      "last": "2026-10-19T20:04:37Z",
+      "note_sha": "0b09f8c1613ac1f68b6da1ff5c7e7423cf657e1bc597bdccbf703e7fa7e607e8",
+      "number": 88,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-28T10:00:40Z",
+      "created": "2026-10-20T07:30:14Z",
+      "edited": null,
+      "last": "2026-10-20T07:30:14Z",
+      "note_sha": "37fcc0bdbd29fbbe0a9fd59e7ba80d4fa8180a391ecc0ff440c58e48bc19d687",
+      "number": 89,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-21T14:00:33Z",
+      "created": "2026-10-20T08:30:54Z",
+      "edited": null,
+      "last": "2026-10-20T08:30:54Z",
+      "note_sha": "c4735662c8552e7d490fd979e3033dbbd5f9a491f02835449a9870689ad6dbea",
+      "number": 94,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-27T07:57:22Z",
+      "created": "2026-10-20T09:05:25Z",
+      "edited": null,
+      "last": "2026-10-20T09:05:25Z",
+      "note_sha": "a459ee6a9e71d916e5846887f9f3643fe8d51b2e460e1d2b16e402a705c48494",
+      "number": 96,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-20T14:41:45Z",
+      "created": "2026-10-20T14:28:23Z",
+      "edited": null,
+      "last": "2026-10-20T14:28:23Z",
+      "note_sha": "eb81f13953edcefe18751aeb07c862d7791313dede103d3f59b965ab30fc14ec",
+      "number": 109,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-27T07:50:19Z",
+      "created": "2026-10-20T16:02:33Z",
+      "edited": null,
+      "last": "2026-10-20T16:02:33Z",
+      "note_sha": "f51726a3f2918eac32290288a7b324210488dfccca11106fcec9f9ce79846c4c",
+      "number": 113,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-27T07:54:29Z",
+      "created": "2026-10-21T07:21:14Z",
+      "edited": null,
+      "last": "2026-10-21T07:21:14Z",
+      "note_sha": "b767c33ae4941f97339fbc68dd01e2428d5ca6d56d50f08cb76dd7cc896d9da6",
+      "number": 118,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-21T09:17:03Z",
+      "created": "2026-10-21T08:33:17Z",
+      "edited": "2026-10-21T08:37:08Z",
+      "last": "2026-10-21T08:37:08Z",
+      "note_sha": "6208a17f8200da89e3e12a50a01931d9263ece702b25282aa1b82e44a48c12b8",
+      "number": 121,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-26T20:45:42Z",
+      "created": "2026-10-21T08:44:07Z",
+      "edited": null,
+      "last": "2026-10-21T08:44:07Z",
+      "note_sha": "9efe74c4a4936bb257a3c9b102fbcc321cd8e6eca24278d01486b7769ccd173f",
+      "number": 122,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1793091588,
+      "closed": "2026-10-27T09:14:29Z",
+      "commit": "904d4fadcd90b6cc225dba800e24732d609f9958",
+      "commit_s": 1793091588,
+      "created": "2026-10-23T08:56:53Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-23T08:56:53Z",
+      "note_sha": "45f5c19bd5c3e023bb5cb8350eebac46c4d8a5edb3a51c04ea600e406b51b6e2",
+      "number": 150,
+      "parent": "ff662389b0c99abcfc4318c2c2aa492989219b5f",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetStopTransaction.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1792936972,
+      "closed": "2026-10-25T14:28:14Z",
+      "commit": "8574c4df30f3b6f7aab681d3db46b59d7e826abf",
+      "commit_s": 1792936972,
+      "created": "2026-10-25T12:58:41Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-10-25T12:58:41Z",
+      "note_sha": "1efca1a449ed02b71f7afb06985543f271c8f26a5726536d65b1f0ce7253827f",
+      "number": 151,
+      "parent": "d6b65ed684da13a5f37a52194d5c5f5835ef086a",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetDiagnostics.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-27T05:53:48Z",
+      "created": "2026-10-26T10:08:40Z",
+      "edited": null,
+      "last": "2026-10-26T10:08:40Z",
+      "note_sha": "fb92814d0cb1eea94da1e79f1aea84055013f1cf547c8169fe87ed99441aa8e1",
+      "number": 155,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-30T14:12:06Z",
+      "created": "2026-10-26T10:15:50Z",
+      "edited": null,
+      "last": "2026-10-26T10:15:50Z",
+      "note_sha": "ac0280694b1f6c68106b564eb511fd3105185b4171a462593f00bf580c7d1587",
+      "number": 156,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-10-26T21:04:36Z",
+      "created": "2026-10-26T20:53:18Z",
+      "edited": null,
+      "last": "2026-10-26T20:53:18Z",
+      "note_sha": "82bfe8890fc67a6b403baabf6b5e0f319c3c812f8e3af6afb0f90217ef82e73b",
+      "number": 158,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1793970259,
+      "closed": "2026-11-06T14:47:31Z",
+      "commit": "683b857415b197e12c189fa4a1f1b8c10ef38b25",
+      "commit_s": 1793970259,
+      "created": "2026-10-30T13:48:43Z",
+      "direct": true,
+      "edited": "2026-10-30T13:48:50Z",
+      "last": "2026-10-30T13:48:50Z",
+      "note_sha": "0254951dcb0c27e8b444e09b58ba4cf96c21285be3a7f2a9c7b5a52645baef12",
+      "number": 177,
+      "parent": "082c96fc88e7da91fa151fd7b2c5a0d536345c58",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetPendantControl.TcPOU",
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU",
+        "MONETcommon/MONETcommon/FB_MonetTelescopeTelemetry.TcPOU",
+        "MONETcommon/MONETcommon/ST_MonetTelemetry.TcDUT"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-06T10:13:42Z",
+      "created": "2026-11-06T09:08:13Z",
+      "edited": null,
+      "last": "2026-11-06T09:08:13Z",
+      "note_sha": "9d792819a4846cafd3eb526da1e3057b77f70e6782de86b953a124d141a554a5",
+      "number": 212,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "author_s": 1793972146,
+      "closed": "2026-11-06T13:46:27Z",
+      "commit": "18ce85310134056333f0c642c5f16535cc4f0537",
+      "commit_s": 1793972146,
+      "created": "2026-11-06T09:13:22Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-11-06T09:13:22Z",
+      "note_sha": "6596376bc7d5138853823e93d9f03a06824844570d0d88c3018a4dab79d25281",
+      "number": 213,
+      "parent": "b9606e68fb68af821ab7dc19f7b4771814bcc057",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-06T14:48:02Z",
+      "created": "2026-11-06T13:48:07Z",
+      "edited": null,
+      "last": "2026-11-06T13:48:07Z",
+      "note_sha": "a3f475d0d8c1043c0b60d21a9cba046f7d3fd004ee10f985ef6dd87ca40f4c31",
+      "number": 225,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1794223984,
+      "closed": "2026-11-09T19:52:38Z",
+      "commit": "201c8f05c16edfbe126714919abde938501e6b94",
+      "commit_s": 1794223984,
+      "created": "2026-11-09T11:29:29Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-11-09T11:29:29Z",
+      "note_sha": "396b17e303b5f52912b2e6342a1d5e1d4bec0ded4a2817f5ba90864591f88d14",
+      "number": 230,
+      "parent": "a8d91c97000f2e0722b60ec29eb9f36980f98eb1",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1794227612,
+      "closed": "2026-11-09T19:52:38Z",
+      "commit": "c68895370d4272d81e452859e0dfd8287886a8a9",
+      "commit_s": 1794227612,
+      "created": "2026-11-09T12:28:08Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-11-09T12:28:08Z",
+      "note_sha": "7a364e2fdadcb87bc4d5da1e6e13ea64f26bda147d8df501264972e38d544a6e",
+      "number": 232,
+      "parent": "3f3c71792f5331e4a8164f934fce577eab83bbd1",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1794230275,
+      "closed": "2026-11-09T19:52:39Z",
+      "commit": "423124af12e406ec739216d96f09f9449e8d91d3",
+      "commit_s": 1794230275,
+      "created": "2026-11-09T13:16:59Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-11-09T13:16:59Z",
+      "note_sha": "e9f7b7e023bb28ec90c1fca77b4d99ac618c25ef81bca71710b76ec9f360eebf",
+      "number": 234,
+      "parent": "3cccad181a359f0bc7a044fefe16c1dca6bab34c",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1794231882,
+      "closed": "2026-11-09T19:52:39Z",
+      "commit": "76418b30f1a632b17bdfdacc14f30dec0cfa185e",
+      "commit_s": 1794231882,
+      "created": "2026-11-09T13:43:13Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-11-09T13:43:13Z",
+      "note_sha": "1a9f5486c69c4c134da160c8285b6412b526843a8634df1aa4b237506b8be32c",
+      "number": 236,
+      "parent": "1d573f1113153c95268abcdea66a050c4760bbaa",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1794300459,
+      "closed": "2026-11-10T18:39:02Z",
+      "commit": "0fbcfdbaeccdb7f8c07bc2998e3ab5154b34c112",
+      "commit_s": 1794300459,
+      "created": "2026-11-10T08:42:40Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-11-10T08:42:40Z",
+      "note_sha": "aafd5ba4c4cf96f7bb34543b423c2a265c9764498d7f3bafeb1ab20d40166a47",
+      "number": 246,
+      "parent": "6608f8842e82dd467ffd9a943ab748def758497e",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1794414958,
+      "closed": "2026-12-14T10:34:55Z",
+      "commit": "b66bf20c9aeaa60c065d07271b5d6f82bc9d620e",
+      "commit_s": 1794414958,
+      "created": "2026-11-11T13:29:27Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-11-11T13:29:27Z",
+      "note_sha": "bda6c4f455037d0250f9d47ed2fe30a5d585d16fca2161c04fdbfe5693b41967",
+      "number": 251,
+      "parent": "131fc57d5116794d52e81d9f83c6e0bcdab19de0",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1794425260,
+      "closed": "2026-11-11T19:33:52Z",
+      "commit": "bba17708551d327263518735b4705d0df2904e92",
+      "commit_s": 1794425260,
+      "created": "2026-11-11T19:11:39Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-11-11T19:11:39Z",
+      "note_sha": "eebe007bc98c70e941db2319e1b013a98c3af8089c6ea1ab262f1d144411a701",
+      "number": 264,
+      "parent": "c957781cda9c187316720f21b1b96f15f108def1",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1794428486,
+      "closed": "2026-11-12T09:58:44Z",
+      "commit": "4e756647337e90d2071024fec6b0df2926487eb5",
+      "commit_s": 1794428486,
+      "created": "2026-11-11T20:07:37Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-11-11T20:07:37Z",
+      "note_sha": "d783a59226bf2ab8ed3ddbca9b147648735cca924fbba13e0ea5a68c5d7e0759",
+      "number": 267,
+      "parent": "bfb791525fcb3bb5e08f01661861e2b2b3a4a5dc",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1794559327,
+      "closed": "2026-11-13T15:20:17Z",
+      "commit": "5f2aa6e7eb8b430039f87c5b362827b3136c28a1",
+      "commit_s": 1794559327,
+      "created": "2026-11-12T11:25:29Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-11-12T11:25:29Z",
+      "note_sha": "f9f26140fd8349fa8e555071fe666e5d96ddc8bf5d3334c094cbd48c07d0aaf8",
+      "number": 272,
+      "parent": "61f26f3edb4d344830a4adc7de1cdfb9970f3171",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-11-13T11:37:44Z",
+      "created": "2026-11-13T09:34:14Z",
+      "edited": null,
+      "last": "2026-11-13T09:34:14Z",
+      "note_sha": "a375323b63cdaa03289e9efec0d0df57af6537664ba49b8a68b45fbdb653da45",
+      "number": 277,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-13T16:24:49Z",
+      "created": "2026-11-13T09:34:22Z",
+      "edited": null,
+      "last": "2026-11-13T09:34:22Z",
+      "note_sha": "24a4ba94f3aec1024474f41aabecbd1796ba2dfed9a4892c72e31de7867e38f7",
+      "number": 278,
+      "status": "no_prior_ticket_or_modified_source"
+    },
+    {
+      "closed": "2026-11-13T16:57:24Z",
+      "created": "2026-11-13T09:34:24Z",
+      "edited": null,
+      "last": "2026-11-13T09:34:24Z",
+      "note_sha": "9d0ddc39499eb221545f35babe39f84dd6b2e60cd6107d82f26ebdb80b6d495b",
+      "number": 279,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-13T18:21:00Z",
+      "created": "2026-11-13T17:17:51Z",
+      "edited": "2026-11-13T17:17:57Z",
+      "last": "2026-11-13T17:17:57Z",
+      "note_sha": "b558df04cc5dea7faeb14fbaa844629e752ec333183d2d8bbaa37a37b7a824d3",
+      "number": 286,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-11-13T18:21:02Z",
+      "created": "2026-11-13T17:18:07Z",
+      "edited": null,
+      "last": "2026-11-13T17:18:07Z",
+      "note_sha": "e49f977c05a46393447d73a8f6a834af6dc49b12918da46eef5d97be7facb592",
+      "number": 287,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-12-14T09:39:16Z",
+      "created": "2026-12-13T15:54:40Z",
+      "edited": null,
+      "last": "2026-12-13T15:54:40Z",
+      "note_sha": "e4b3af372c780ceeb922eb229f96b74b0e67533091b27e5a662bb6fc90309215",
+      "number": 299,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-12-14T09:39:18Z",
+      "created": "2026-12-13T16:18:24Z",
+      "edited": "2026-12-13T16:24:36Z",
+      "last": "2026-12-13T16:24:36Z",
+      "note_sha": "b3324ef4a9e554a5d457d9e6c4fe7300716e669696bb81852435238017f039cc",
+      "number": 300,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1797827821,
+      "closed": "2026-12-21T05:21:42Z",
+      "commit": "e0ecf236ffa8a6f85573b035ca8c65f37a19251d",
+      "commit_s": 1797827821,
+      "created": "2026-12-21T04:17:48Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-12-21T04:17:48Z",
+      "note_sha": "016ad84d7650cbb643f9d98466d75b7a02454252fad6d9db5fc53e4b0f657425",
+      "number": 338,
+      "parent": "1383d7910a77e6fc5ab6cd4ca14d13b0d983aabb",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU",
+        "MONETcommon/MONETcommon/FB_MonetTelescopeTelemetry.TcPOU",
+        "MONETcommon/MONETcommon/ST_MonetTelemetry.TcDUT"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1797827821,
+      "closed": "2026-12-21T05:21:42Z",
+      "commit": "e0ecf236ffa8a6f85573b035ca8c65f37a19251d",
+      "commit_s": 1797827821,
+      "created": "2026-12-21T04:17:49Z",
+      "direct": false,
+      "edited": null,
+      "last": "2026-12-21T04:17:49Z",
+      "note_sha": "bbafe0ac80e954cf5393508cffe60d314a20609fe792a922dd9de9bccfe061c3",
+      "number": 339,
+      "parent": "1383d7910a77e6fc5ab6cd4ca14d13b0d983aabb",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU",
+        "MONETcommon/MONETcommon/FB_MonetTelescopeTelemetry.TcPOU",
+        "MONETcommon/MONETcommon/ST_MonetTelemetry.TcDUT"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "same_commit"
+    },
+    {
+      "author_s": 1797879332,
+      "closed": "2026-12-21T19:04:35Z",
+      "commit": "905f30ad27bd2bfdff5f2babb8cb817a9f205d50",
+      "commit_s": 1797879332,
+      "created": "2026-12-21T17:16:26Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-12-21T17:16:26Z",
+      "note_sha": "12cfadb87a5ece26ab0d86657b7ca5098378250be55d2e566776f44a49543169",
+      "number": 342,
+      "parent": "3d2c93ef0ad4eeed9c21cd321f4b21f864de57f0",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "linked"
+    },
+    {
+      "author_s": 1797879332,
+      "closed": "2026-12-21T19:54:32Z",
+      "commit": "905f30ad27bd2bfdff5f2babb8cb817a9f205d50",
+      "commit_s": 1797879332,
+      "created": "2026-12-21T17:26:52Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-12-21T17:26:52Z",
+      "note_sha": "2d4473dfc7bb980ed423d36963f62357ef37ee15537648872940b92c1505e8b2",
+      "number": 343,
+      "parent": "3d2c93ef0ad4eeed9c21cd321f4b21f864de57f0",
+      "paths": [
+        "MONETcommon/MONETcommon/FB_MonetTelescopeControl.TcPOU"
+      ],
+      "repo": "BROTLib/MONETcommon",
+      "status": "same_commit"
+    },
+    {
+      "closed": "2026-12-21T20:13:23Z",
+      "created": "2026-12-21T19:27:37Z",
+      "edited": null,
+      "last": "2026-12-21T19:27:37Z",
+      "note_sha": "57b2714336a1405345e9df7743b7b31b902ffc3d6520d9d15a8d6b8e8f4dd077",
+      "number": 346,
+      "status": "no_direct_revision"
+    }
+  ],
+  "SampleEnvironment/SECoP-PLC": [
+    {
+      "closed": "2026-11-13T15:18:08Z",
+      "created": "2026-10-23T15:35:50Z",
+      "edited": null,
+      "last": "2026-10-23T15:35:50Z",
+      "note_sha": "35463feeb6e9c43eaf8a16c45b236a6dfd04089ece663bf157c77614315e7f34",
+      "number": 1,
+      "status": "no_direct_revision"
+    }
+  ],
+  "stefanbesler/struckig": [
+    {
+      "closed": "2021-06-17T07:38:57Z",
+      "created": "2021-06-17T07:38:52Z",
+      "edited": null,
+      "last": "2021-06-17T07:38:52Z",
+      "note_sha": "afcba2340ea887513e09b7b628596d1a7f3f8b3dcf09535cb2acb84d1c86a8db",
+      "number": 1,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2021-06-18T16:20:13Z",
+      "created": "2021-06-18T14:52:42Z",
+      "edited": null,
+      "last": "2021-06-18T14:52:42Z",
+      "note_sha": "595dff818391eb90538effdea9131c6bcf0da84a950a296f956ef873c752f8c8",
+      "number": 2,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1628955190,
+      "closed": "2021-08-14T15:35:29Z",
+      "commit": "7c7800d2b8f803c0d96e2cd5324b3a7651948955",
+      "commit_s": 1628955302,
+      "created": "2021-08-14T11:42:45Z",
+      "direct": false,
+      "edited": null,
+      "last": "2021-08-14T11:42:45Z",
+      "note_sha": "f9ffa32aa024910171b3d6906000a46477a5c3d5c01ac95e3cc88d833b124677",
+      "number": 8,
+      "parent": "099b6150da06ca35e0c6bce2e2c76701b5f952ea",
+      "paths": [
+        "Struckig/Struckig/Struckig/Trajectory/TrajectoryDesc.TcPOU"
+      ],
+      "repo": "stefanbesler/struckig",
+      "status": "linked"
+    },
+    {
+      "closed": "2021-08-15T15:10:01Z",
+      "created": "2021-08-14T11:48:35Z",
+      "edited": null,
+      "last": "2021-08-14T11:48:35Z",
+      "note_sha": "d2825f2a775e4fdeee403d09850c9622d4ae165e4d96f6956aced3c29de7cc52",
+      "number": 9,
+      "status": "no_direct_revision"
+    },
+    {
+      "author_s": 1628955073,
+      "closed": "2022-07-08T18:56:20Z",
+      "commit": "d7578e0666d65562a2aee568384158917f6616c3",
+      "commit_s": 1628955073,
+      "created": "2021-08-14T11:49:00Z",
+      "direct": true,
+      "edited": "2021-08-14T12:06:12Z",
+      "last": "2021-08-14T12:06:12Z",
+      "note_sha": "a8822376461ef60c25bed16460bd47be7b04380fee2854b45f49f88f8b188938",
+      "number": 10,
+      "parent": "4a4ce7ca8498abc2a9bcaa313ad0eeea980837ab",
+      "paths": [
+        "Struckig/Struckig/Struckig/Ruckig.TcPOU",
+        "Struckig/Struckig/Struckig/Trajectory/InputParameter.TcPOU",
+        "Struckig/Struckig/Struckig/Trajectory/TrajectoryDesc.TcPOU"
+      ],
+      "repo": "stefanbesler/struckig",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-04-27T20:08:54Z",
+      "created": "2021-08-14T11:49:26Z",
+      "edited": null,
+      "last": "2021-08-14T11:49:26Z",
+      "note_sha": "5d29ef37e87319488ad5500e4861df721c20d6cb2dbdca3a62ee9c6033622357",
+      "number": 11,
+      "status": "no_body_or_truncated"
+    },
+    {
+      "closed": "2026-04-27T20:08:45Z",
+      "created": "2021-08-14T11:49:56Z",
+      "edited": null,
+      "last": "2021-08-14T11:49:56Z",
+      "note_sha": "3546a661bac378a2579fde3947059ef0d60a42b762179c7b48de9ce651cee595",
+      "number": 12,
+      "status": "no_body_or_truncated"
+    },
+    {
+      "author_s": 1629655937,
+      "closed": "2021-08-22T18:15:04Z",
+      "commit": "de749605ee39ac1186f7814df1e00a88eba5befa",
+      "commit_s": 1629656100,
+      "created": "2021-08-14T16:18:36Z",
+      "direct": true,
+      "edited": null,
+      "last": "2021-08-14T16:18:36Z",
+      "note_sha": "5c0b6da56ea2bbfd4cf0fdbde9687c23cb5d4f1fe7476535cb2da21cef32cc24",
+      "number": 13,
+      "parent": "f524471ab1f0a3c783ad4a2614df99d55d5b7943",
+      "paths": [
+        "Struckig/Struckig/Struckig/Profile/ProfileDesc.TcPOU",
+        "Struckig/Struckig/Struckig/Trajectory/TrajectoryDesc.TcPOU",
+        "Struckig/Struckig/Struckig/Velocity/VelocityStep1.TcPOU"
+      ],
+      "repo": "stefanbesler/struckig",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-04-27T20:08:21Z",
+      "created": "2021-08-14T16:21:38Z",
+      "edited": null,
+      "last": "2021-08-14T16:21:38Z",
+      "note_sha": "a83cbebca24ab7aeafd14c81e4730649afd2148cbe51432636702cb92fa4c662",
+      "number": 14,
+      "status": "no_body_or_truncated"
+    },
+    {
+      "author_s": 1713626820,
+      "closed": "2026-04-27T20:09:01Z",
+      "commit": "b9ca5aa700e8a879824e18173b1e809e9e4dd1a9",
+      "commit_s": 1713626820,
+      "created": "2024-04-20T01:39:49Z",
+      "direct": true,
+      "edited": "2024-04-20T04:45:22Z",
+      "last": "2024-04-20T04:45:22Z",
+      "note_sha": "7d77c4d6ed03eefdbd15815239a2594924106922aef64ae648a774b6f7b9d19d",
+      "number": 22,
+      "parent": "695b7fd58e1c3ef99c0c42de499a5586b548738f",
+      "paths": [
+        "Struckig/Struckig/Struckig/Struckig/Math/Roots.TcPOU",
+        "Struckig/Struckig/Struckig/Struckig/Position/PositionThirdOrderStep2.TcPOU"
+      ],
+      "repo": "stefanbesler/struckig",
+      "status": "linked"
+    },
+    {
+      "author_s": 1776103191,
+      "closed": "2026-04-15T13:10:13Z",
+      "commit": "61fbc19ea3790f0e51dd24f6bcef715fe0ae1d1e",
+      "commit_s": 1776258611,
+      "created": "2026-04-13T15:23:39Z",
+      "direct": true,
+      "edited": "2026-04-13T15:43:59Z",
+      "last": "2026-04-13T15:43:59Z",
+      "note_sha": "bc8eefafa1c97f0af02394423b351fca045a57a281d42e07451dc137de9210f6",
+      "number": 25,
+      "parent": "39160a21219ead90e98db759d9a387689c0dc95e",
+      "paths": [
+        "Struckig/Struckig/Struckig/ParameterList.TcGVL",
+        "Struckig/Struckig/Struckig/Struckig/BrakeProfile/BrakeProfile.TcPOU",
+        "Struckig/Struckig/Struckig/Struckig/Otg.TcPOU",
+        "Struckig/Struckig/Struckig/Struckig/Otg1.TcPOU",
+        "Struckig/Struckig/Struckig/Struckig/Profile/ProfileDesc.TcPOU"
+      ],
+      "repo": "stefanbesler/struckig",
+      "status": "linked"
+    },
+    {
+      "author_s": 1777540609,
+      "closed": "2026-04-30T09:16:51Z",
+      "commit": "3fba23fb685ca4e228bbe383d45477d0cab820b4",
+      "commit_s": 1777540609,
+      "created": "2026-04-30T08:22:52Z",
+      "direct": false,
+      "edited": "2026-04-30T09:00:00Z",
+      "last": "2026-04-30T09:00:00Z",
+      "note_sha": "19cfe4611aa9b917c87700e642cb0dfbb7bbfc220223c5267f4663772efd8f68",
+      "number": 28,
+      "parent": "c283a8109b37db8c165e94179869044a9bb5beff",
+      "paths": [
+        "Struckig/Struckig/Struckig/Struckig/Position/PositionThirdOrderStep2.TcPOU"
+      ],
+      "repo": "stefanbesler/struckig",
+      "status": "linked"
+    },
+    {
+      "author_s": 1777823651,
+      "closed": "2026-05-03T15:54:31Z",
+      "commit": "4d7e386e30f6ae9cadf433a9ecaaaadcc2ab7871",
+      "commit_s": 1777823651,
+      "created": "2026-05-03T09:28:13Z",
+      "direct": true,
+      "edited": null,
+      "last": "2026-05-03T09:28:13Z",
+      "note_sha": "00510ba9bfd386b29569c731e837ae04e94fbef34f2db5afa290fed0d4c808ed",
+      "number": 30,
+      "parent": "3fba23fb685ca4e228bbe383d45477d0cab820b4",
+      "paths": [
+        "Struckig/Struckig/Struckig/Struckig/Math/Roots.TcPOU"
+      ],
+      "repo": "stefanbesler/struckig",
+      "status": "linked"
+    },
+    {
+      "closed": "2026-10-30T14:53:38Z",
+      "created": "2026-10-29T13:56:23Z",
+      "edited": null,
+      "last": "2026-10-29T13:56:23Z",
+      "note_sha": "e297cb59c78eef7b91ac8c454ad1ac1eee3ec46ee1565ceefe7325f10fda8dc2",
+      "number": 32,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-30T14:54:14Z",
+      "created": "2026-10-29T13:59:28Z",
+      "edited": null,
+      "last": "2026-10-29T13:59:28Z",
+      "note_sha": "29b5f37a6db28d5e707eff0695027ed87cd345f965ef42eeafdc0bb82aa00c72",
+      "number": 33,
+      "status": "no_direct_revision"
+    }
+  ],
+  "weingrill/STELLA1": [
+    {
+      "closed": "2023-05-17T10:34:47Z",
+      "created": "2023-05-12T09:06:54Z",
+      "edited": null,
+      "last": "2023-05-12T09:06:54Z",
+      "note_sha": "71abfd6afbbbf0c2217c21834325d507f21cfb2f9444f08bb8e073e98c24056b",
+      "number": 1,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2023-05-12T10:05:51Z",
+      "created": "2023-05-12T09:07:54Z",
+      "edited": null,
+      "last": "2023-05-12T09:07:54Z",
+      "note_sha": "3237403602e13b5cb633919bc234581849245dc69b9da4f76e8e1d548d77094c",
+      "number": 3,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2023-05-12T09:52:50Z",
+      "created": "2023-05-12T09:29:27Z",
+      "edited": null,
+      "last": "2023-05-12T09:29:27Z",
+      "note_sha": "fe3869b0a0d61f9b2894e63875a5e7c4aebe6c1ba8545e395f2742313783067a",
+      "number": 4,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-20T11:01:45Z",
+      "created": "2024-01-30T10:48:10Z",
+      "edited": null,
+      "last": "2024-01-30T10:48:10Z",
+      "note_sha": "e70060be4bd6b8bbc90f1709bcf4272e628b40184f9e7d84d254fcbf7e35efe9",
+      "number": 7,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-20T11:01:47Z",
+      "created": "2024-02-01T11:27:24Z",
+      "edited": null,
+      "last": "2024-02-01T11:27:24Z",
+      "note_sha": "2fda64368c577c2f9040140fdffe68cdc211d62bb16e6406345123a3ef651ee3",
+      "number": 8,
+      "status": "no_direct_revision"
+    },
+    {
+      "closed": "2026-10-20T11:01:50Z",
+      "created": "2024-11-15T13:07:30Z",
+      "edited": null,
+      "last": "2024-11-15T13:07:30Z",
+      "note_sha": "1391b346d4240b5399ee66c2f542ed0d772d566d883afcefa02c5f8f4ce737be",
+      "number": 9,
+      "status": "no_direct_revision"
+    }
+  ]
+}
