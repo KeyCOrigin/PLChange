@@ -1,0 +1,774 @@
+{
+  "actual": {
+    "forward": {
+      "reader": {
+        "calls": 13,
+        "checked": 1494,
+        "delegated": [
+          "ce9721b2b9996727",
+          "119a1e13cf01cac0",
+          "6845c4728451f1b4",
+          "40c84add72cb2cbd",
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "5da59b9e6d7d8c81",
+          "9f7a9ca45c2f2279",
+          "bd0b5436b2b8a5ad",
+          "f89f91e6c8543f40",
+          "d56d9a204f1c090c",
+          "0e2e08fb7e91bc8c",
+          "233cd30e57350516"
+        ],
+        "failed": [
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 1,
+        "n": 13,
+        "passed": 9,
+        "probes": 21,
+        "writes": 29
+      },
+      "rule": {
+        "calls": 0,
+        "checked": 842,
+        "delegated": [],
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "n": 13,
+        "passed": 9,
+        "probes": 23,
+        "writes": 33
+      },
+      "selective": {
+        "calls": 6,
+        "checked": 830,
+        "delegated": [
+          "119a1e13cf01cac0",
+          "6845c4728451f1b4",
+          "b5c5e3062af411d7",
+          "9f7a9ca45c2f2279",
+          "bd0b5436b2b8a5ad",
+          "d56d9a204f1c090c"
+        ],
+        "failed": [
+          "40c84add72cb2cbd",
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 1,
+        "n": 13,
+        "passed": 8,
+        "probes": 21,
+        "writes": 31
+      }
+    },
+    "isolate": {
+      "reader": {
+        "calls": 13,
+        "checked": 1819,
+        "delegated": [
+          "ce9721b2b9996727",
+          "119a1e13cf01cac0",
+          "6845c4728451f1b4",
+          "40c84add72cb2cbd",
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "5da59b9e6d7d8c81",
+          "9f7a9ca45c2f2279",
+          "bd0b5436b2b8a5ad",
+          "f89f91e6c8543f40",
+          "d56d9a204f1c090c",
+          "0e2e08fb7e91bc8c",
+          "233cd30e57350516"
+        ],
+        "failed": [],
+        "first": 1,
+        "n": 13,
+        "passed": 13,
+        "probes": 15,
+        "writes": 26
+      },
+      "rule": {
+        "calls": 0,
+        "checked": 2230,
+        "delegated": [],
+        "failed": [],
+        "first": 0,
+        "n": 13,
+        "passed": 13,
+        "probes": 13,
+        "writes": 27
+      },
+      "selective": {
+        "calls": 6,
+        "checked": 2223,
+        "delegated": [
+          "119a1e13cf01cac0",
+          "6845c4728451f1b4",
+          "b5c5e3062af411d7",
+          "9f7a9ca45c2f2279",
+          "bd0b5436b2b8a5ad",
+          "d56d9a204f1c090c"
+        ],
+        "failed": [],
+        "first": 1,
+        "n": 13,
+        "passed": 13,
+        "probes": 15,
+        "writes": 26
+      }
+    },
+    "reverse": {
+      "reader": {
+        "calls": 13,
+        "checked": 2105,
+        "delegated": [
+          "ce9721b2b9996727",
+          "119a1e13cf01cac0",
+          "6845c4728451f1b4",
+          "40c84add72cb2cbd",
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "5da59b9e6d7d8c81",
+          "9f7a9ca45c2f2279",
+          "bd0b5436b2b8a5ad",
+          "f89f91e6c8543f40",
+          "d56d9a204f1c090c",
+          "0e2e08fb7e91bc8c",
+          "233cd30e57350516"
+        ],
+        "failed": [],
+        "first": 1,
+        "n": 13,
+        "passed": 13,
+        "probes": 15,
+        "writes": 26
+      },
+      "rule": {
+        "calls": 0,
+        "checked": 2192,
+        "delegated": [],
+        "failed": [],
+        "first": 0,
+        "n": 13,
+        "passed": 13,
+        "probes": 13,
+        "writes": 27
+      },
+      "selective": {
+        "calls": 6,
+        "checked": 2190,
+        "delegated": [
+          "119a1e13cf01cac0",
+          "6845c4728451f1b4",
+          "b5c5e3062af411d7",
+          "9f7a9ca45c2f2279",
+          "bd0b5436b2b8a5ad",
+          "d56d9a204f1c090c"
+        ],
+        "failed": [],
+        "first": 1,
+        "n": 13,
+        "passed": 13,
+        "probes": 15,
+        "writes": 26
+      }
+    },
+    "split": {
+      "reader": {
+        "calls": 13,
+        "checked": 1136,
+        "delegated": [
+          "ce9721b2b9996727",
+          "119a1e13cf01cac0",
+          "6845c4728451f1b4",
+          "40c84add72cb2cbd",
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "5da59b9e6d7d8c81",
+          "9f7a9ca45c2f2279",
+          "bd0b5436b2b8a5ad",
+          "f89f91e6c8543f40",
+          "d56d9a204f1c090c",
+          "0e2e08fb7e91bc8c",
+          "233cd30e57350516"
+        ],
+        "failed": [
+          "b5c5e3062af411d7",
+          "f89f91e6c8543f40"
+        ],
+        "first": 1,
+        "n": 13,
+        "passed": 11,
+        "probes": 21,
+        "writes": 28
+      },
+      "rule": {
+        "calls": 0,
+        "checked": 1558,
+        "delegated": [],
+        "failed": [
+          "9f17f02f71f706c7"
+        ],
+        "first": 0,
+        "n": 13,
+        "passed": 12,
+        "probes": 23,
+        "writes": 31
+      },
+      "selective": {
+        "calls": 6,
+        "checked": 1546,
+        "delegated": [
+          "119a1e13cf01cac0",
+          "6845c4728451f1b4",
+          "b5c5e3062af411d7",
+          "9f7a9ca45c2f2279",
+          "bd0b5436b2b8a5ad",
+          "d56d9a204f1c090c"
+        ],
+        "failed": [
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7"
+        ],
+        "first": 1,
+        "n": 13,
+        "passed": 11,
+        "probes": 21,
+        "writes": 29
+      }
+    }
+  },
+  "synthetic": {
+    "forward": {
+      "calls": 0,
+      "checked": 76431,
+      "first": 13,
+      "macro": 0.573572,
+      "minimum": 0.09375,
+      "n": 473,
+      "passed": 92,
+      "per_window": {
+        "0e2e08fb7e91bc8c": {
+          "calls": 0,
+          "checked": 6235,
+          "first": 1,
+          "n": 48,
+          "passed": 9,
+          "probes": 94,
+          "writes": 138
+        },
+        "119a1e13cf01cac0": {
+          "calls": 0,
+          "checked": 5,
+          "first": 1,
+          "n": 2,
+          "passed": 2,
+          "probes": 0,
+          "writes": 3
+        },
+        "233cd30e57350516": {
+          "calls": 0,
+          "checked": 22985,
+          "first": 1,
+          "n": 96,
+          "passed": 10,
+          "probes": 190,
+          "writes": 282
+        },
+        "40c84add72cb2cbd": {
+          "calls": 0,
+          "checked": 20401,
+          "first": 1,
+          "n": 96,
+          "passed": 9,
+          "probes": 190,
+          "writes": 282
+        },
+        "5da59b9e6d7d8c81": {
+          "calls": 0,
+          "checked": 6172,
+          "first": 1,
+          "n": 48,
+          "passed": 9,
+          "probes": 94,
+          "writes": 138
+        },
+        "6845c4728451f1b4": {
+          "calls": 0,
+          "checked": 45,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 7,
+          "writes": 10
+        },
+        "9f17f02f71f706c7": {
+          "calls": 0,
+          "checked": 6172,
+          "first": 1,
+          "n": 48,
+          "passed": 9,
+          "probes": 94,
+          "writes": 138
+        },
+        "9f7a9ca45c2f2279": {
+          "calls": 0,
+          "checked": 177,
+          "first": 1,
+          "n": 11,
+          "passed": 8,
+          "probes": 16,
+          "writes": 27
+        },
+        "b5c5e3062af411d7": {
+          "calls": 0,
+          "checked": 50,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 7,
+          "writes": 10
+        },
+        "bd0b5436b2b8a5ad": {
+          "calls": 0,
+          "checked": 38,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 7,
+          "writes": 10
+        },
+        "ce9721b2b9996727": {
+          "calls": 0,
+          "checked": 38,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 7,
+          "writes": 10
+        },
+        "d56d9a204f1c090c": {
+          "calls": 0,
+          "checked": 106,
+          "first": 1,
+          "n": 8,
+          "passed": 7,
+          "probes": 14,
+          "writes": 18
+        },
+        "f89f91e6c8543f40": {
+          "calls": 0,
+          "checked": 14007,
+          "first": 1,
+          "n": 96,
+          "passed": 9,
+          "probes": 190,
+          "writes": 282
+        }
+      },
+      "probes": 910,
+      "writes": 1348
+    },
+    "isolate": {
+      "calls": 0,
+      "checked": 155097,
+      "first": 13,
+      "macro": 1.0,
+      "minimum": 1.0,
+      "n": 473,
+      "passed": 473,
+      "per_window": {
+        "0e2e08fb7e91bc8c": {
+          "calls": 0,
+          "checked": 10304,
+          "first": 1,
+          "n": 48,
+          "passed": 48,
+          "probes": 87,
+          "writes": 95
+        },
+        "119a1e13cf01cac0": {
+          "calls": 0,
+          "checked": 5,
+          "first": 1,
+          "n": 2,
+          "passed": 2,
+          "probes": 0,
+          "writes": 3
+        },
+        "233cd30e57350516": {
+          "calls": 0,
+          "checked": 41247,
+          "first": 1,
+          "n": 96,
+          "passed": 96,
+          "probes": 170,
+          "writes": 213
+        },
+        "40c84add72cb2cbd": {
+          "calls": 0,
+          "checked": 41194,
+          "first": 1,
+          "n": 96,
+          "passed": 96,
+          "probes": 170,
+          "writes": 202
+        },
+        "5da59b9e6d7d8c81": {
+          "calls": 0,
+          "checked": 10328,
+          "first": 1,
+          "n": 48,
+          "passed": 48,
+          "probes": 87,
+          "writes": 95
+        },
+        "6845c4728451f1b4": {
+          "calls": 0,
+          "checked": 47,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 0,
+          "writes": 9
+        },
+        "9f17f02f71f706c7": {
+          "calls": 0,
+          "checked": 10331,
+          "first": 1,
+          "n": 48,
+          "passed": 48,
+          "probes": 87,
+          "writes": 95
+        },
+        "9f7a9ca45c2f2279": {
+          "calls": 0,
+          "checked": 209,
+          "first": 1,
+          "n": 11,
+          "passed": 11,
+          "probes": 3,
+          "writes": 23
+        },
+        "b5c5e3062af411d7": {
+          "calls": 0,
+          "checked": 56,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 0,
+          "writes": 9
+        },
+        "bd0b5436b2b8a5ad": {
+          "calls": 0,
+          "checked": 41,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 0,
+          "writes": 9
+        },
+        "ce9721b2b9996727": {
+          "calls": 0,
+          "checked": 40,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 0,
+          "writes": 9
+        },
+        "d56d9a204f1c090c": {
+          "calls": 0,
+          "checked": 110,
+          "first": 1,
+          "n": 8,
+          "passed": 8,
+          "probes": 4,
+          "writes": 16
+        },
+        "f89f91e6c8543f40": {
+          "calls": 0,
+          "checked": 41185,
+          "first": 1,
+          "n": 96,
+          "passed": 96,
+          "probes": 170,
+          "writes": 223
+        }
+      },
+      "probes": 778,
+      "writes": 1001
+    },
+    "reverse": {
+      "calls": 0,
+      "checked": 160051,
+      "first": 13,
+      "macro": 1.0,
+      "minimum": 1.0,
+      "n": 473,
+      "passed": 473,
+      "per_window": {
+        "0e2e08fb7e91bc8c": {
+          "calls": 0,
+          "checked": 10398,
+          "first": 1,
+          "n": 48,
+          "passed": 48,
+          "probes": 87,
+          "writes": 95
+        },
+        "119a1e13cf01cac0": {
+          "calls": 0,
+          "checked": 5,
+          "first": 1,
+          "n": 2,
+          "passed": 2,
+          "probes": 0,
+          "writes": 3
+        },
+        "233cd30e57350516": {
+          "calls": 0,
+          "checked": 43022,
+          "first": 1,
+          "n": 96,
+          "passed": 96,
+          "probes": 176,
+          "writes": 210
+        },
+        "40c84add72cb2cbd": {
+          "calls": 0,
+          "checked": 42440,
+          "first": 1,
+          "n": 96,
+          "passed": 96,
+          "probes": 176,
+          "writes": 199
+        },
+        "5da59b9e6d7d8c81": {
+          "calls": 0,
+          "checked": 10422,
+          "first": 1,
+          "n": 48,
+          "passed": 48,
+          "probes": 87,
+          "writes": 95
+        },
+        "6845c4728451f1b4": {
+          "calls": 0,
+          "checked": 46,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 0,
+          "writes": 9
+        },
+        "9f17f02f71f706c7": {
+          "calls": 0,
+          "checked": 10425,
+          "first": 1,
+          "n": 48,
+          "passed": 48,
+          "probes": 87,
+          "writes": 95
+        },
+        "9f7a9ca45c2f2279": {
+          "calls": 0,
+          "checked": 227,
+          "first": 1,
+          "n": 11,
+          "passed": 11,
+          "probes": 4,
+          "writes": 24
+        },
+        "b5c5e3062af411d7": {
+          "calls": 0,
+          "checked": 53,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 0,
+          "writes": 9
+        },
+        "bd0b5436b2b8a5ad": {
+          "calls": 0,
+          "checked": 42,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 0,
+          "writes": 9
+        },
+        "ce9721b2b9996727": {
+          "calls": 0,
+          "checked": 43,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 0,
+          "writes": 9
+        },
+        "d56d9a204f1c090c": {
+          "calls": 0,
+          "checked": 113,
+          "first": 1,
+          "n": 8,
+          "passed": 8,
+          "probes": 4,
+          "writes": 16
+        },
+        "f89f91e6c8543f40": {
+          "calls": 0,
+          "checked": 42815,
+          "first": 1,
+          "n": 96,
+          "passed": 96,
+          "probes": 176,
+          "writes": 220
+        }
+      },
+      "probes": 797,
+      "writes": 993
+    },
+    "split": {
+      "calls": 0,
+      "checked": 88933,
+      "first": 13,
+      "macro": 0.842803,
+      "minimum": 0.572917,
+      "n": 473,
+      "passed": 335,
+      "per_window": {
+        "0e2e08fb7e91bc8c": {
+          "calls": 0,
+          "checked": 7564,
+          "first": 1,
+          "n": 48,
+          "passed": 40,
+          "probes": 94,
+          "writes": 115
+        },
+        "119a1e13cf01cac0": {
+          "calls": 0,
+          "checked": 5,
+          "first": 1,
+          "n": 2,
+          "passed": 2,
+          "probes": 0,
+          "writes": 3
+        },
+        "233cd30e57350516": {
+          "calls": 0,
+          "checked": 22993,
+          "first": 1,
+          "n": 96,
+          "passed": 64,
+          "probes": 190,
+          "writes": 255
+        },
+        "40c84add72cb2cbd": {
+          "calls": 0,
+          "checked": 20918,
+          "first": 1,
+          "n": 96,
+          "passed": 55,
+          "probes": 190,
+          "writes": 265
+        },
+        "5da59b9e6d7d8c81": {
+          "calls": 0,
+          "checked": 7576,
+          "first": 1,
+          "n": 48,
+          "passed": 40,
+          "probes": 94,
+          "writes": 115
+        },
+        "6845c4728451f1b4": {
+          "calls": 0,
+          "checked": 40,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 7,
+          "writes": 10
+        },
+        "9f17f02f71f706c7": {
+          "calls": 0,
+          "checked": 7570,
+          "first": 1,
+          "n": 48,
+          "passed": 40,
+          "probes": 94,
+          "writes": 115
+        },
+        "9f7a9ca45c2f2279": {
+          "calls": 0,
+          "checked": 125,
+          "first": 1,
+          "n": 11,
+          "passed": 8,
+          "probes": 16,
+          "writes": 27
+        },
+        "b5c5e3062af411d7": {
+          "calls": 0,
+          "checked": 45,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 7,
+          "writes": 10
+        },
+        "bd0b5436b2b8a5ad": {
+          "calls": 0,
+          "checked": 35,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 7,
+          "writes": 10
+        },
+        "ce9721b2b9996727": {
+          "calls": 0,
+          "checked": 35,
+          "first": 1,
+          "n": 5,
+          "passed": 5,
+          "probes": 7,
+          "writes": 10
+        },
+        "d56d9a204f1c090c": {
+          "calls": 0,
+          "checked": 91,
+          "first": 1,
+          "n": 8,
+          "passed": 7,
+          "probes": 10,
+          "writes": 18
+        },
+        "f89f91e6c8543f40": {
+          "calls": 0,
+          "checked": 21936,
+          "first": 1,
+          "n": 96,
+          "passed": 59,
+          "probes": 190,
+          "writes": 271
+        }
+      },
+      "probes": 906,
+      "writes": 1224
+    }
+  }
+}
