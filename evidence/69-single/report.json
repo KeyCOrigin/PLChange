@@ -1,0 +1,177 @@
+{
+  "models": {
+    "deepseek": {
+      "full": {
+        "outcomes": {
+          "passed": 4
+        },
+        "passed": 4,
+        "position": 1,
+        "providers": {
+          "Alibaba": 1,
+          "Cohere": 2,
+          "InferenceNet": 1
+        },
+        "unique_answers": 1
+      },
+      "observations": {
+        "outcomes": {
+          "failed": 3,
+          "invalid_edit": 1
+        },
+        "passed": 0,
+        "position": 1,
+        "providers": {
+          "DeepInfra": 1,
+          "Fireworks": 1,
+          "River": 2
+        },
+        "unique_answers": 3
+      },
+      "remove_proposal": {
+        "outcomes": {
+          "failed": 4
+        },
+        "passed": 0,
+        "position": 1,
+        "providers": {
+          "CoreWeave": 3,
+          "DeepInfra": 1
+        },
+        "unique_answers": 1
+      },
+      "reverse": {
+        "outcomes": {
+          "passed": 4
+        },
+        "passed": 4,
+        "position": 205,
+        "providers": {
+          "DeepInfra": 1,
+          "Fireworks": 2,
+          "InferenceNet": 1
+        },
+        "unique_answers": 1
+      },
+      "title": {
+        "outcomes": {
+          "failed": 2,
+          "invalid_edit": 2
+        },
+        "passed": 0,
+        "position": 1,
+        "providers": {
+          "Crusoe": 1,
+          "DeepInfra": 1,
+          "Reka": 1,
+          "Wafer": 1
+        },
+        "unique_answers": 3
+      },
+      "title_retrieve": {
+        "outcomes": {
+          "failed": 2,
+          "invalid_edit": 2
+        },
+        "passed": 0,
+        "position": 12,
+        "providers": {
+          "CoreWeave": 1,
+          "DeepInfra": 1,
+          "Wafer": 2
+        },
+        "unique_answers": 3
+      }
+    },
+    "qwen": {
+      "full": {
+        "outcomes": {
+          "passed": 4
+        },
+        "passed": 4,
+        "position": 1,
+        "providers": {
+          "Alibaba": 4
+        },
+        "unique_answers": 2
+      },
+      "observations": {
+        "outcomes": {
+          "invalid_edit": 4
+        },
+        "passed": 0,
+        "position": 1,
+        "providers": {
+          "Alibaba": 4
+        },
+        "unique_answers": 2
+      },
+      "remove_proposal": {
+        "outcomes": {
+          "invalid_edit": 4
+        },
+        "passed": 0,
+        "position": 1,
+        "providers": {
+          "Alibaba": 4
+        },
+        "unique_answers": 3
+      },
+      "reverse": {
+        "outcomes": {
+          "failed": 1,
+          "passed": 3
+        },
+        "passed": 3,
+        "position": 205,
+        "providers": {
+          "Alibaba": 4
+        },
+        "unique_answers": 2
+      },
+      "title": {
+        "outcomes": {
+          "failed": 2,
+          "invalid_edit": 2
+        },
+        "passed": 0,
+        "position": 1,
+        "providers": {
+          "Alibaba": 4
+        },
+        "unique_answers": 3
+      },
+      "title_retrieve": {
+        "outcomes": {
+          "failed": 4
+        },
+        "passed": 0,
+        "position": 12,
+        "providers": {
+          "Alibaba": 4
+        },
+        "unique_answers": 2
+      }
+    }
+  },
+  "usage": {
+    "errors": {},
+    "output_tokens": 2049,
+    "prompt_tokens": 205933,
+    "providers": {
+      "Alibaba": 25,
+      "Cohere": 2,
+      "CoreWeave": 4,
+      "Crusoe": 1,
+      "DeepInfra": 5,
+      "Fireworks": 3,
+      "InferenceNet": 2,
+      "Reka": 1,
+      "River": 2,
+      "Wafer": 3
+    },
+    "requests": 48,
+    "reserved_usd": "0",
+    "usd": "0.0174954794"
+  }
+}
