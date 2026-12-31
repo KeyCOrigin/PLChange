@@ -104,6 +104,19 @@ class HistoricalLoop(unittest.TestCase):
             self.assertIn(goal,p.tables)
             self.assertEqual(sha(old),t["old"])
 
+    def test_transfer_exports_use_the_frozen_verifier(self):
+        with TemporaryDirectory() as temp:
+            for split,t in catalog_rows():
+                if split!="next":
+                    continue
+                for method in ("rule","compact","reader","selective"):
+                    d=Path(temp)/t["id"]/method
+                    d.parent.mkdir(exist_ok=True)
+                    trace=export(t["id"],method,d)
+                    self.assertEqual(trace["mode"],"forward" if method=="rule" else "compact")
+                    self.assertIn("plan",trace["events"][-1])
+                    self.assertEqual(trace["status"],"verified")
+
     def test_failed_and_repaired_exports(self):
         with TemporaryDirectory() as temp:
             d=Path(temp)

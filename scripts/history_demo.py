@@ -49,13 +49,14 @@ def reference(old,child,kind,index):
     return sites,goal
 
 
-def replay(old,sites,goal,text,method,output,session):
+def replay(old,sites,goal,text,method,output,session,*,transfer=False):
     p = problem(sites,text)
-    if method in ("compact","selective"):
+    if transfer or method in ("compact","selective"):
         opening = None
-        if method=="selective" and handoff(p):
+        if method=="reader" or (method=="selective" and handoff(p)):
             opening,_ = session(describe(p,list(range(len(p.actions))),[],[],5,3))
-        trace = execute(old,p,Verifier(goal),representative(p),"compact",opening,export=output)
+        mode = "forward" if method=="rule" else "compact"
+        trace = execute(old,p,Verifier(goal),representative(p),mode,opening,export=output)
     else:
         trace = run(old,p,goal,method,session,export=output)
     write(output/"input.json",dict(change=text,sites=sites,options=p.actions,rule_scores=p.scores))
@@ -85,14 +86,16 @@ def export(prefix,method,output):
         stored = combined(split)
     row, = [r for r in stored if r["id"]==t["id"]]
     session = Session(split,t["id"],saved=row["logs"])
-    trace = replay(old,sites,goal,note(t),method,output,session)
+    trace = replay(old,sites,goal,note(t),method,output,session,transfer=split=="next")
     source = STORE/split/t["id"]
     for path in source.glob("LICENSE*"):
         (output/path.name).write_bytes(path.read_bytes())
     if split!="next" and method in (*METHODS,*EXTRA) and dump(trace)!=dump(row["runs"][method]):
         raise ValueError("Different historical episode")
-    if split=="next" and method in ("compact","selective") and dump(trace)!=dump(row["runs"][method]):
-        raise ValueError("Different transfer episode")
+    if split=="next":
+        key = "forward" if method=="rule" else method
+        if dump(trace)!=dump(row["runs"][key]):
+            raise ValueError("Different transfer episode")
     write(output/"source.json",t)
     write(output/"summary.json",dict(task=t["id"],method=method,verification="local statement window",
                                    status=trace["status"],writes=trace["writes"],probes=trace["probes"],
