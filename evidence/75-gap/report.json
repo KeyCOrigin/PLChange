@@ -1,0 +1,106 @@
+{
+  "later": {
+    "all": {
+      "n": 9,
+      "passed": {
+        "baseline": 4,
+        "file": 5,
+        "site": 6
+      },
+      "possible": 6,
+      "reasons": {
+        "incomplete_grammar": 2,
+        "no_proposal_at_site": 1,
+        "site_rank": 2,
+        "within_budget": 4
+      }
+    },
+    "constant": {
+      "n": 2,
+      "passed": {
+        "baseline": 1,
+        "file": 2,
+        "site": 2
+      },
+      "possible": 2,
+      "reasons": {
+        "site_rank": 1,
+        "within_budget": 1
+      }
+    },
+    "disjoint": {
+      "n": 3,
+      "passed": {
+        "baseline": 0,
+        "file": 0,
+        "site": 0
+      },
+      "possible": 0,
+      "reasons": {
+        "incomplete_grammar": 2,
+        "no_proposal_at_site": 1
+      }
+    },
+    "shared": {
+      "n": 4,
+      "passed": {
+        "baseline": 3,
+        "file": 3,
+        "site": 4
+      },
+      "possible": 4,
+      "reasons": {
+        "site_rank": 1,
+        "within_budget": 3
+      }
+    }
+  },
+  "original": {
+    "all": {
+      "n": 10,
+      "passed": {
+        "baseline": 10,
+        "file": 10,
+        "site": 10
+      },
+      "possible": 10,
+      "reasons": {
+        "within_budget": 10
+      }
+    },
+    "constant": {
+      "n": 2,
+      "passed": {
+        "baseline": 2,
+        "file": 2,
+        "site": 2
+      },
+      "possible": 2,
+      "reasons": {
+        "within_budget": 2
+      }
+    },
+    "disjoint": {
+      "n": 0,
+      "passed": {
+        "baseline": 0,
+        "file": 0,
+        "site": 0
+      },
+      "possible": 0,
+      "reasons": {}
+    },
+    "shared": {
+      "n": 8,
+      "passed": {
+        "baseline": 8,
+        "file": 8,
+        "site": 8
+      },
+      "possible": 8,
+      "reasons": {
+        "within_budget": 8
+      }
+    }
+  }
+}
