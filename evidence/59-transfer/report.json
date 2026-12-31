@@ -1,0 +1,57 @@
+{
+  "compact": {
+    "calls": 0,
+    "checked": 9,
+    "failed": [],
+    "first": 2,
+    "n": 2,
+    "passed": 2,
+    "probes": 0,
+    "writes": 2
+  },
+  "forward": {
+    "calls": 0,
+    "checked": 9,
+    "failed": [],
+    "first": 2,
+    "n": 2,
+    "passed": 2,
+    "probes": 0,
+    "writes": 2
+  },
+  "n": 2,
+  "reader": {
+    "calls": 2,
+    "checked": 9,
+    "failed": [],
+    "first": 1,
+    "n": 2,
+    "passed": 2,
+    "probes": 1,
+    "writes": 2
+  },
+  "selective": {
+    "calls": 0,
+    "checked": 9,
+    "failed": [],
+    "first": 2,
+    "n": 2,
+    "passed": 2,
+    "probes": 0,
+    "writes": 2
+  },
+  "sources": 2,
+  "usage": {
+    "calls": 2,
+    "input": 681,
+    "invalid": 0,
+    "ms": 1728,
+    "output": 13,
+    "providers": {
+      "DeepInfra": 1,
+      "InferenceNet": 1
+    },
+    "unknown": 0,
+    "usd": "0.000113754"
+  }
+}
