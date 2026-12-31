@@ -1,0 +1,8 @@
+{
+  "evidence/47-deltas/seal.json": "15f4273ce55289878502f67690dcd9eb39d06a302fefc618832f25bf76d27d0d",
+  "evidence/48-lexicon/design.md": "9fd01d843fac2218e88da082cff0f101f2761af12655f3116d67f1446c229ca4",
+  "evidence/48-lexicon/report.json": "bae92c05c3ffabb4f44b3d87bc902ab986267d3e914b4ead157e30860191804b",
+  "evidence/48-lexicon/responses.json": "0e59925e898a750f3c383cc889759730e7ace0e6423699aac23e3cecd4959e60",
+  "evidence/48-lexicon/trials.json.gz": "500eaf97c31a3bd0346e218e35eb52ee52b3a8869cf809e3061fee57db2e8863",
+  "scripts/lexicon_study.py": "ff57743512c8bef16b622a6f7262ce84f3f5a99ff134f13c98d516facdc5bfcf"
+}
