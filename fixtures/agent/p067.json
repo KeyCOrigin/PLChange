@@ -1,0 +1,63 @@
+{
+  "id": "2b1b9a723b0d35a5",
+  "discovery": {
+    "decisions": [
+      {"choices": ["history"], "pick": "history", "prompt": "b7490001c6b7ecc741cecc6ddf69e56a50ef22cb9138bd4d2da58e6f967320f1"},
+      {"choices": ["0", "1", "2", "3"], "input_tokens": 197, "logits": {"0": 17.996559143066406, "1": 18.35106086730957, "2": 15.610215187072754, "3": 15.354520797729492}, "pick": "1", "prompt": "e46ba8581558c27e29711f9573400e2c51fa81f6c701c71e7d2b649b7f6595e5"},
+      {"choices": ["extend", "history", "before"], "input_tokens": 244, "logits": {"before": 15.558794975280762, "extend": 17.719402313232422, "history": 16.576087951660156}, "pick": "extend", "prompt": "43b87708bcc01c7a2bf0fd54fc45b637e022f2f8036220d16f59f108cddc1c9f"},
+      {"choices": ["0", "1", "2", "3"], "input_tokens": 218, "logits": {"0": 17.82029151916504, "1": 18.82223892211914, "2": 16.649160385131836, "3": 16.211021423339844}, "pick": "1", "prompt": "389ed8d8a0c80ecd3ec32e2ec9fd5123f2595bd5a16e6dc89e93ae1dc97afc56"},
+      {"choices": ["extend", "retry", "history", "before"], "input_tokens": 263, "logits": {"before": 15.407913208007812, "extend": 16.629329681396484, "history": 14.666971206665039, "retry": 15.832159042358398}, "pick": "extend", "prompt": "71db8e005c149bf963abeaad1116ef73362ef483fc597f8c649e54e079ea63eb"},
+      {"choices": ["0", "1", "2", "3"], "input_tokens": 219, "logits": {"0": 17.890283584594727, "1": 19.056865692138672, "2": 16.77581024169922, "3": 16.34066390991211}, "pick": "1", "prompt": "2eafb3d21cb983b7299c6cc348279ce7c89e0f9c0e457189a1e33c5dfe386135"},
+      {"choices": ["extend", "retry", "history", "before"], "input_tokens": 265, "logits": {"before": 14.7372407913208, "extend": 16.229705810546875, "history": 14.235954284667969, "retry": 15.66683578491211}, "pick": "extend", "prompt": "66ac1485bdc678ac445bef38ab560fffcf44c1b4b5b95198383c145d2a48cfb8"},
+      {"choices": ["0", "1", "2", "3"], "input_tokens": 222, "logits": {"0": 17.780500411987305, "1": 19.042943954467773, "2": 16.553823471069336, "3": 16.102094650268555}, "pick": "1", "prompt": "d6f6ba327c20dcf5fd161c6c4d1c005a26e2e77a206b83a03a9ca9e9d4e2e315"},
+      {"choices": ["extend", "retry", "history", "before"], "input_tokens": 269, "logits": {"before": 14.65087890625, "extend": 16.36334991455078, "history": 14.52780532836914, "retry": 15.629426956176758}, "pick": "extend", "prompt": "62a103be207da9e3e65630ba48e7d842148edcfb9514990c29f1688f15f5283a"},
+      {"choices": ["0", "1", "2", "3"], "input_tokens": 225, "logits": {"0": 17.953344345092773, "1": 19.160438537597656, "2": 16.618183135986328, "3": 16.20454978942871}, "pick": "1", "prompt": "b0f486d50ad3e4fd4614e8979eeb06ccf244452c9ab39918b39333ba8cb64cc3"},
+      {"choices": ["extend", "retry", "history", "before"], "input_tokens": 273, "logits": {"before": 14.706933975219727, "extend": 16.524673461914062, "history": 14.99692153930664, "retry": 15.628450393676758}, "pick": "extend", "prompt": "7cf27e4316d9ddf2e93d87fc1033cce2945f0958efae6387a9239f9d53821744"},
+      {"choices": ["0", "1", "2", "3"], "input_tokens": 228, "logits": {"0": 17.868616104125977, "1": 19.110673904418945, "2": 16.580671310424805, "3": 16.12908172607422}, "pick": "1", "prompt": "80cd70043977129d5d42cbfcd5917b463a8ad5259c892f8415e9fb129f3ae698"},
+      {"choices": ["extend", "retry", "history", "before"], "input_tokens": 277, "logits": {"before": 14.548891067504883, "extend": 16.245731353759766, "history": 14.288285255432129, "retry": 15.24541187286377}, "pick": "extend", "prompt": "8c952d1f8d0f146a1e78fd65c440ddf2a601e5cf392c36cf33975e763867ac55"},
+      {"choices": ["0", "1", "2", "3"], "input_tokens": 231, "logits": {"0": 17.92102813720703, "1": 19.11557388305664, "2": 16.575721740722656, "3": 16.131977081298828}, "pick": "1", "prompt": "f1acccb5fb8158cc849d92764775977e72ae541358fcb96603427e3841c4a657"}
+    ],
+    "trace": [
+      {"observation": {"delta": ["M"], "outputs": {}, "reference": [], "switched": ["M"]}, "phase": "before", "prefix": [1], "strategy": "history", "suffix": []},
+      {"observation": {"delta": ["U"], "outputs": {}, "reference": [], "switched": ["U"]}, "phase": "after", "prefix": [1], "strategy": "extend", "suffix": [1]},
+      {"observation": {"delta": ["T"], "outputs": {}, "reference": [], "switched": ["T"]}, "phase": "after", "prefix": [1], "strategy": "extend", "suffix": [1, 1]},
+      {"observation": {"delta": ["S"], "outputs": {}, "reference": [], "switched": ["S"]}, "phase": "after", "prefix": [1], "strategy": "extend", "suffix": [1, 1, 1]},
+      {"observation": {"delta": ["Q"], "outputs": {}, "reference": [], "switched": ["Q"]}, "phase": "after", "prefix": [1], "strategy": "extend", "suffix": [1, 1, 1, 1]},
+      {"observation": {"delta": ["P"], "outputs": {}, "reference": [], "switched": ["P"]}, "phase": "after", "prefix": [1], "strategy": "extend", "suffix": [1, 1, 1, 1, 1]},
+      {"observation": {"delta": ["X"], "outputs": {"X": [1, 0]}, "reference": [], "switched": ["X"]}, "phase": "after", "prefix": [1], "strategy": "extend", "suffix": [1, 1, 1, 1, 1, 1]}
+    ]
+  },
+  "search_budget": 12,
+  "policy": {
+    "assets": {"config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45", "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539", "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"},
+    "decoding": "argmax over offered action letters; one forward pass per step",
+    "device": "cpu",
+    "dtype": "float32",
+    "kind": "model",
+    "name": "Qwen/Qwen2.5-0.5B-Instruct",
+    "protocol": "interactive",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "threads": 4,
+    "torch": "2.8.0",
+    "transformers": "4.57.3",
+    "weights": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+  },
+  "repair": {
+    "decisions": [
+      {"choices": ["M"], "pick": "M", "prompt": "61215e3caee86acfd424ef248eac81fbf471af0d2bd40ea9f41afebcb964dbdc"},
+      {"choices": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"], "input_tokens": 235, "logits": {"0": 20.421077728271484, "1": 20.098670959472656, "2": 18.061967849731445, "3": 17.555416107177734, "4": 16.923709869384766, "5": 16.406494140625, "6": 17.001102447509766, "7": 16.3850040435791, "8": 17.070600509643555, "9": 16.825531005859375}, "pick": "0", "prompt": "0525422647f61f135bf84ff3d0da591bcaed5d3f03115b60ab425c2bf52b7b42"},
+      {"choices": ["M"], "pick": "M", "prompt": "659f785807d725efb6c1cbecc49110d6a7d048afafb92fa59799bf56b95fcf27"},
+      {"choices": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"], "input_tokens": 273, "logits": {"0": 20.638927459716797, "1": 20.421005249023438, "2": 18.479829788208008, "3": 18.438854217529297, "4": 17.46597671508789, "5": 17.042226791381836, "6": 18.167531967163086, "7": 17.09608268737793, "8": 17.806629180908203, "9": 16.949268341064453}, "pick": "0", "prompt": "36f99521d43a1492b0336a2957842ae864cb47fdf42579292d2dbb7918f61c2f"},
+      {"choices": ["M"], "pick": "M", "prompt": "4faf9c23d8f89656237e159cabb5d7f2184fc2f9130882b8e88a9098e8814551"},
+      {"choices": ["0"], "pick": "0", "prompt": "62b10fcb8ca471d679af6fbab03125078e09f598ac0693d80e78c42eab896e1d"}
+    ],
+    "initial": {"at_switch": {"migrated": ["M"], "old": ["M"], "reference": []}, "first": {"outputs": {"X": [1, 0]}, "scan": 6}, "prefix": [1], "suffix": [1, 1, 1, 1, 1, 1]},
+    "attempts": [
+      {"decisions": [0, 2], "edit": {"eligible": 79, "expression": "0", "shortlist": {"0": "0", "1": "N", "2": "P", "3": "Q", "4": "S", "5": "T", "6": "U", "7": "X", "8": "!M", "9": "M&N"}, "target": "M"}, "mapping": {"M": "0"}, "round": 1, "validation": {"checked": 2549, "complete": false, "counterexample": {"at_switch": {"migrated": ["N"], "old": ["M", "N"], "reference": ["M", "N"]}, "first": {"outputs": {"X": [0, 1]}, "scan": 6}, "prefix": [3], "suffix": [0, 0, 0, 0, 0, 0]}, "retested": 1, "status": "new_failure"}},
+      {"decisions": [2, 4], "edit": {"eligible": 14, "expression": "N", "shortlist": {"0": "N", "1": "M&N", "2": "N|P", "3": "N|Q", "4": "N|S", "5": "N|T", "6": "N|U", "7": "N|X", "8": "N^P", "9": "N^Q"}, "target": "M"}, "mapping": {"M": "N"}, "round": 2, "validation": {"checked": 2561, "complete": false, "counterexample": {"at_switch": {"migrated": ["M", "N"], "old": ["N"], "reference": ["N"]}, "first": {"outputs": {"X": [1, 0]}, "scan": 6}, "prefix": [2], "suffix": [0, 0, 0, 0, 0, 0]}, "retested": 2, "status": "new_failure"}},
+      {"decisions": [4, 6], "edit": {"eligible": 1, "expression": "M&N", "shortlist": {"0": "M&N"}, "target": "M"}, "mapping": {"M": "M&N"}, "round": 3, "validation": {"checked": 768, "complete": true, "histories": 256, "pairs": 192, "retested": 3, "status": "verified"}}
+    ],
+    "status": "verified"
+  },
+  "repair_budget": 8
+}
