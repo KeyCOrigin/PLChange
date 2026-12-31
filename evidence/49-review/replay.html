@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>PLChange · 变更单与反例回放</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#152e38;background:#f5f6f2}
+main{max-width:1050px;margin:auto;padding:35px 28px}header,.line,.buttons,.metric,.step{display:flex;align-items:center;gap:12px}header,.line{justify-content:space-between;flex-wrap:wrap}header{border-top:4px solid #153844;padding-top:14px;font:600 13px ui-monospace,monospace;letter-spacing:.7px;color:#315363}
+h1{font-size:clamp(25px,3.5vw,40px);line-height:1.3;letter-spacing:-.04em;margin:32px 0 8px}h2{font-size:21px;letter-spacing:-.02em;margin:0}p{margin:6px 0;color:#4d666c}section{background:white;border:1px solid #dce4e1;border-radius:14px;padding:24px 28px;margin:20px 0;box-shadow:0 3px 5px #16363b04}
+button,select{font:inherit;border:1px solid #d4e0db;border-radius:7px;background:white;color:#193947;padding:6px 12px;cursor:pointer;max-width:100%}button[aria-pressed=true]{background:#123744;color:white;border-color:#123744}button:focus-visible,select:focus-visible{outline:3px solid #d39455}select{background:#f8faf9;max-width:min(100%,410px)}
+.buttons{margin-top:19px;gap:6px;flex-wrap:wrap}.buttons span{margin-right:6px;font-weight:550}.metric{display:grid;grid-template-columns:165px minmax(60px,1fr) 70px 120px;margin:17px 0;font-variant-numeric:tabular-nums}
+.metric b{text-align:right}.metric small{text-align:right;font-size:13px;color:#50646b}.track{height:16px;border-radius:4px;background:#eef2ef}.track div{height:100%;border-radius:4px;background:#78949d;transition:width .2s ease}.track .model{background:#087e70}.track .rule{background:#315c8c}
+#summary{border-left:3px solid #098672;padding:9px 14px;background:#f0f8f5;color:#1b524d;font-weight:550;margin:18px 0 8px}
+small,footer{font-size:13px;color:#526770}.step{padding:10px 0;border-top:1px solid #e4e9e6;display:grid;grid-template-columns:28px 56px minmax(100px,1fr) minmax(125px,1.4fr)}
+.step i{font:600 12px/26px ui-monospace,monospace;color:#50666b;background:#eef3f3;border-radius:50%;text-align:center}.step strong{color:#a04d20}.step:last-child strong{color:#087363}code{font:14px ui-monospace,Menlo,monospace;overflow-wrap:anywhere}#note{padding:12px 0}details{margin-top:12px}summary{cursor:pointer}footer{margin-top:16px}
+@media(max-width:680px){main{padding:18px 10px}section{padding:16px}.metric{grid-template-columns:1fr 55px 102px;gap:4px}.track{grid-row:2;grid-column:1/-1;height:10px}.step{grid-template-columns:25px 43px 1fr}.step strong{grid-column:3}.line>*{width:100%}.buttons{gap:4px}.buttons button{padding:5px 9px}#group,#case{max-width:100%}header{font-size:11px}h1{margin-top:24px}}
+</style>
+<main>
+<header><span>PLChange　/　38–49</span><span>离线实验　·　工程变更与验证</span></header>
+<h1>给 Agent 几次机会，结果会变吗？</h1>
+<p>首步看需求理解，后续看相同搜索器如何利用反例。切换决策预算，比较各组能通过多少题。</p>
+<section>
+<div class="line"><h2>01　冻结后的首次评测</h2><select aria-label="选取评测组" id="group">
+<option>Exp43　情景需求 · 18 题</option><option>Exp47　增量变更 · 24 题</option>
+<option>Exp43　标准需求 · 18 题</option><option>Exp47　规范变更 · 24 题</option></select></div>
+<div class="buttons" id="controls"><span>决策上限</span></div>
+<div id="chart" aria-live="polite"></div>
+<div id="summary"></div>
+<small>每档独立运行，每题最多写入 4 次。无效回答也消耗一步。右列固定显示 6 步时整组写入数。无文本搜索也会在首步尝试提交。</small>
+<details><summary>这两组能说明什么</summary>
+<p>首组是未执行过的参数组合，增量组给出旧配置和新指令。题目由开发者编写，每张变更单各有两种表述，不合并统计。Exp43 要求四位编码，Exp47 要求四个具名字段。两组均使用同一个离散监测器空间，不能据此推断实体 PLC 的可靠性。</p></details>
+</section>
+<section>
+<div class="line"><h2>02　失败后怎样返工</h2><select aria-label="选取失败案例" id="case"></select></div>
+<p id="note"></p>
+<div id="timeline" aria-live="polite"></div>
+<p><small id="legend"></small></p>
+<details><summary>在案例包中定位原件</summary><code id="path"></code></details>
+</section>
+<footer>数据保存在页面内，不需要网络或密钥。时序案例是 Exp43 留出记录。XML 接管来自 Exp46 同题回放，不计入首测分数。</footer>
+</main>
+<script type="application/json" id="records">{"cases":[{"note":"上一版已经攒了20毫秒的高位，交接后再有20毫秒就锁住，空档不扣分。初始从零算总共四十毫秒。","path":"timing/rule_partition-c66848fb346d8291/","steps":[["反例","S210","1|1　实际 0，要求 1"],["反例","R211","10|1　实际 0，要求 1"],["验收","S211","全部可达状态通过"]],"title":"规则  ·  S210 → S211"},{"note":"模型原始运行未通过。按首个动作被拒后接管的策略，保留之前的输入与版本。","path":"xml/qwen-04838af3410d6ff7/","steps":[["模型","测 010, 100","已补测"],["模型","v0 翻转 [2]","未通过　反例 011 应输出 0"],["模型","v0 翻转 [2]","拒绝重复版本"],["规则","v0 翻转 [0]","全部输入通过"]],"title":"Qwen  ·  adamsrnmsu/2.xml  ·  04838"},{"note":"第二次进入无电状态时锁存。若断电横跨升级，不能当成又断了一次，原计数也要接续。","path":"timing/low_partition-9478f112394c8e97/","steps":[["读单","无有效配置","本轮扣一步"],["反例","E500","01|0　实际 0，要求 1"],["验收","E201","全部可达状态通过"]],"title":"DeepSeek low  ·  无效 → E201"},{"note":"从有电到没电的一刻才加一，满五回保持报警。换版不能丢计数，也不能把跨界的一段低电平重复计算。","path":"timing/low_partition-d734879240cda776/","steps":[["反例","E510","01010101|0　实际 0，要求 1"],["反例","E301","0101|0　实际 1，要求 0"],["反例","E311","1010|1　实际 1，要求 0"],["补测","0000|0","末拍输出 0"],["验收","E501","全部可达状态通过"]],"title":"DeepSeek low  ·  E510 → E501"},{"note":"曾经用累计时间，新需求是高电平中间不许断，满五拍点亮，一旦变低立即熄灭。只从新版起算。","path":"timing/rule_partition-0ade17ce5dc66f51/","steps":[["反例","E510","|11111　实际 0，要求 1"],["反例","R310","|111　实际 1，要求 0"],["反例","R511","1111|1　实际 1，要求 0"],["补测","1|1011011","末拍输出 0"],["验收","R510","全部可达状态通过"]],"title":"规则  ·  E510 → R510"},{"note":"采样为0时开始等，必须撑完整个十分之一秒。回到1就不算，固件交接时沿用进度。","path":"timing/rule_partition-a66e8469d96a5abd/","steps":[["反例","R201","0|0　实际 1，要求 0"],["反例","E500","0000|0　实际 0，要求 1"],["反例","R301","00|0　实际 1，要求 0"],["补测","0010010|0","末拍输出 0"],["验收","R501","全部可达状态通过"]],"title":"规则  ·  R201 → R501"},{"note":"两个零样本足以把标志锁住，即便被若干个1隔开也算。进入新版本后旧样本作废。","path":"timing/rule_partition-d32fa526720fe5d9/","steps":[["反例","E200","|00　实际 0，要求 1"],["反例","R201","0|0　实际 1，要求 0"],["反例","R200","|001　实际 0，要求 1"],["验收","S200","全部可达状态通过"]],"title":"规则  ·  E200 → S200"},{"note":"从有电到没电的一刻才加一，满五回保持报警。换版不能丢计数，也不能把跨界的一段低电平重复计算。","path":"timing/rule_partition-d734879240cda776/","steps":[["反例","E511","01010101|0　实际 0，要求 1"],["反例","E301","0101|0　实际 1，要求 0"],["反例","E311","1010|1　实际 1，要求 0"],["补测","0000|0","末拍输出 0"],["验收","E501","全部可达状态通过"]],"title":"规则  ·  E511 → E501"},{"note":"模型原始运行未通过。按首个动作被拒后接管的策略，保留之前的输入与版本。","path":"xml/deepseek-04838af3410d6ff7/","steps":[["模型","测 001, 010, 011","已补测"],["模型","测 000, 001, 010","拒绝无效补测"],["规则","v0 翻转 [0]","全部输入通过"]],"title":"Deepseek  ·  adamsrnmsu/2.xml  ·  04838"},{"note":"模型原始运行未通过。按首个动作被拒后接管的策略，保留之前的输入与版本。","path":"xml/deepseek-085012c33efa5749/","steps":[["模型","测 10110, 01110, 11110","拒绝无效补测"],["规则","v0 翻转 [1, 4]","全部输入通过"]],"title":"Deepseek  ·  tavysmikael/1.xml  ·  08501"},{"note":"模型原始运行未通过。按首个动作被拒后接管的策略，保留之前的输入与版本。","path":"xml/deepseek-0989ca81c31c6b7d/","steps":[["模型","测 001, 010, 011","已补测"],["模型","测 011, 110","拒绝无效补测"],["规则","v0 翻转 [1]","全部输入通过"]],"title":"Deepseek  ·  arunvenkatadri/3.xml  ·  0989c"},{"note":"模型原始运行未通过。按首个动作被拒后接管的策略，保留之前的输入与版本。","path":"xml/deepseek-141d3aa17b707b81/","steps":[["模型","测 01, 10, 11","已补测"],["模型","测 00, 01, 10","拒绝无效补测"],["规则","v0 翻转 [0, 1]","全部输入通过"]],"title":"Deepseek  ·  siegzeon0079/1.xml  ·  141d3"},{"note":"模型原始运行未通过。按首个动作被拒后接管的策略，保留之前的输入与版本。","path":"xml/deepseek-20ad99cb98a987e4/","steps":[["模型","测 01, 10","拒绝无效补测"],["规则","测 00","已补测"],["规则","测 01","已补测"],["规则","v0 翻转 [1]","全部输入通过"]],"title":"Deepseek  ·  siegzeon0079/1.xml  ·  20ad9"},{"note":"模型原始运行未通过。按首个动作被拒后接管的策略，保留之前的输入与版本。","path":"xml/deepseek-2cb5674365ea82b2/","steps":[["模型","测 1001, 1010, 1100","已补测"],["模型","测 1000, 1010, 1100","拒绝无效补测"],["规则","v0 翻转 [1, 3]","全部输入通过"]],"title":"Deepseek  ·  adamsrnmsu/1.xml  ·  2cb56"},{"note":"模型原始运行未通过。按首个动作被拒后接管的策略，保留之前的输入与版本。","path":"xml/deepseek-31fafbf94a66d92d/","steps":[["模型","测 001, 010, 011","已补测"],["模型","测 000, 001, 010","拒绝无效补测"],["规则","v0 翻转 [0]","全部输入通过"]],"title":"Deepseek  ·  johannesPettersson80/1.xml  ·  31faf"},{"note":"模型原始运行未通过。按首个动作被拒后接管的策略，保留之前的输入与版本。","path":"xml/qwen-00d16d71ab35b41c/","steps":[["模型","测 0010, 0100, 1000","已补测"],["模型","测 0111, 1011, 1101","已补测"],["模型","v0 翻转 [2]","未通过　反例 0001 应输出 1"],["模型","v0 翻转 [2]","拒绝重复版本"],["规则","v0 翻转 [0, 1, 2]","全部输入通过"]],"title":"Qwen  ·  tavysmikael/1.xml  ·  00d16"},{"note":"模型原始运行未通过。按首个动作被拒后接管的策略，保留之前的输入与版本。","path":"xml/qwen-31fafbf94a66d92d/","steps":[["模型","测 010, 100","已补测"],["模型","v0 翻转 [2]","未通过　反例 011 应输出 0"],["模型","v0 翻转 [2]","拒绝重复版本"],["规则","v0 翻转 [0]","全部输入通过"]],"title":"Qwen  ·  johannesPettersson80/1.xml  ·  31faf"}],"groups":[{"n":18,"rows":[["无文本搜索",[0,6,16,18],56],["语言规则",[13,13,18,18],32],["DeepSeek · low",[16,16,18,18],22]]},{"n":24,"rows":[["无文本搜索",[0,6,21,24],78],["增量规则",[20,20,23,24],34],["DeepSeek · none",[21,22,24,24],31],["DeepSeek · low",[20,20,23,24],34]]},{"n":18,"rows":[["无文本搜索",[0,6,16,18],56],["语言规则",[18,18,18,18],18],["DeepSeek · low",[18,18,18,18],18]]},{"n":24,"rows":[["无文本搜索",[0,6,21,24],78],["增量规则",[24,24,24,24],24],["DeepSeek · none",[24,24,24,24],24],["DeepSeek · low",[24,24,24,24],24]]}]}</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), data=JSON.parse(el("records").textContent);
+function make(tag,text,parent){const x=document.createElement(tag);x.textContent=text;parent.append(x);return x}
+let pos=0;
+const buttons=[1,2,4,6].map((n,i)=>{const b=make("button",n+" 步",el("controls"));b.onclick=()=>{pos=i;render()};return b});
+function render(){
+ const index=el("group").selectedIndex, {n,rows}=data.groups[index];
+ buttons.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===pos)));
+ const chart=el("chart");chart.replaceChildren();
+ rows.forEach(([name,result,writes],i)=>{
+  const row=make("div","",chart);row.className="metric";make("span",name,row);
+  const track=make("div","",row);track.className="track";
+  const bar=make("div","",track);bar.style.width=100*result[pos]/n+"%";bar.className=i===0?"":i===1?"rule":"model";
+  make("b",result[pos]+" / "+n,row);make("small","6 步写入 "+writes+" 次",row)
+ });
+ const rule=rows[1][1][pos], low=rows[rows.length-1][1][pos], d=low-rule;
+ let msg=d===0?"这档预算下，low 和规则通过的题数相同。":"这档预算下，low 比规则"+(d>0?"多":"少")+"通过 "+Math.abs(d)+" 题。";
+ if(index%2)msg+="关闭推理的 none 通过 "+rows[2][1][pos]+" 题。";
+ el("summary").textContent=msg
+}
+function show(){
+ const r=data.cases[el("case").selectedIndex],timeline=el("timeline");timeline.replaceChildren();
+ el("note").textContent=r.note;
+ r.steps.forEach(([actor,action,status],i)=>{
+ const tr=make("div","",timeline);tr.className="step";
+ make("i",i+1,tr);make("span",actor,tr);make("code",action,tr);make("strong",status,tr)
+ });
+ el("legend").textContent=r.path.startsWith("xml")?"补测按输入个数扣预算。被拒决策不写盘，仍扣一步。触点从 0 编号。":"竖线表示版本切换。R 连续计时，S 累计计时，E 统计进入有效的次数。后三位依次为门限、有效电平、是否继承。";
+ el("path").textContent="cases.zip / "+r.path
+}
+data.cases.forEach(r=>make("option",r.title,el("case")));
+el("case").onchange=show;el("group").onchange=render;
+render();show();
+</script>
+</html>

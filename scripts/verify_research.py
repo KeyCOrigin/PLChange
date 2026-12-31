@@ -64,7 +64,7 @@ def main(recent=False):
     modules = [
         ("adaptive_xml",), ("evaluate_intent","development"), ("planner_study",), ("negative_sampling",),
         ("evaluate_intent","holdout"), ("new_sources",), ("format_stress",), ("matched_sampling",),
-        ("replay_handoff",), ("delta_study",), ("lexicon_study",), ("route_study",), ("casebook",)
+        ("replay_handoff",), ("delta_study",), ("lexicon_study",), ("route_study",), ("casebook",), ("compare_view",)
     ]
     if recent:
         subprocess.run([sys.executable,"-B","-m","unittest","discover","-s","tests"],cwd=ROOT,env=env,check=True)
