@@ -1,0 +1,126 @@
+{
+  "previous": [
+    "Basil-Saad/openplc-ladder-logic-exercises",
+    "Dan-Blanchette/CS-566-PLCs",
+    "DericAugusto/ISN2023_SystSecurity",
+    "Gearpro17/codesys-industrial-machine-simulation",
+    "HEYAHONG/HCppBox",
+    "HaithemJebali/sps-kontaktplan-openplc",
+    "SDC-UIUC/FactoryIO-PLC",
+    "Vic-Wele/label-inspection-station",
+    "Wherriea2333/ICS_Water_testbed",
+    "YanSich/OpenPLC-Conveyor-Automation",
+    "adamsrnmsu/ferrofire",
+    "arunvenkatadri/rungstone",
+    "fatiwk123/scada-station-pompage-openplc",
+    "gigimcc4/PLC-yolo-garagedoor",
+    "jjv432/SeniorDesign",
+    "johannesPettersson80/codesys-mcp-toolkit",
+    "khandaghiamir-gif/PLC_Ladder_Logic_Portfolio",
+    "roniksa/ladder-plc",
+    "sakunamary/Roaster_s7-200",
+    "sarincr/PLC-Programming-using-OpenPLC",
+    "siegzeon0079/open-ab",
+    "solarfiretech/Pallas",
+    "tavysmikael/plc-conveyor-automation",
+    "virajdesai0309/OpenPLC_Tutorials"
+  ],
+  "repositories": {
+    "Auda29/ST_HA_Automation": {
+      "rev": "e4874251f6f26aa61efa652ad4525eb32300337d",
+      "split": "first"
+    },
+    "BurksEngineering/TcMatrix": {
+      "rev": "b2d71a3cb664a625fd7f8853bc7c2f4354b90362",
+      "split": "dev"
+    },
+    "Intecre/twincat-utils": {
+      "rev": "e1d10fa4fa35af4da983603758734f19572c0318",
+      "split": "first"
+    },
+    "Krystian-L-Lis/Stage": {
+      "rev": "bf7d7597a47c5c6a25d396e8bd9ff0c6b209b150",
+      "split": "first"
+    },
+    "PTKu/TcOpen-Examples": {
+      "rev": "1dc9acc8a5f7f20f31c7c0b1c75a830ca510731f",
+      "split": "first"
+    },
+    "RWTH-EBC/AixOCAT": {
+      "rev": "580100c2eb280a9e50ce7f22ae6bc9536157900b",
+      "split": "first"
+    },
+    "Roald87/TcError": {
+      "rev": "74cd652ff8be8759f1f083ea90379472316cce3e",
+      "split": "first"
+    },
+    "TcOpenGroup/TcOpen": {
+      "rev": "1756327443e8bb98db6334eb1d72fbfa1f59baaf",
+      "split": "first"
+    },
+    "ahuca/TcBase": {
+      "rev": "430f700da552ebeb65a759e270f19dce7f998299",
+      "split": "first"
+    },
+    "bengeisler/TcLog": {
+      "rev": "01e00ce13a09b5fdea0a1a9ac9a0892d40642d1b",
+      "split": "first"
+    },
+    "fisothemes/TwinCAT-Retentive-Timers": {
+      "rev": "8b3d50ce89ba1bb26f17314a8c1bab688dc20770",
+      "split": "dev"
+    },
+    "pcdshub/lcls-twincat-common-components": {
+      "rev": "871a479167a44e607e27c2584883c4080e66398a",
+      "split": "first"
+    },
+    "pcdshub/lcls-twincat-general": {
+      "rev": "071073654b7b9118ea7882df0070901093ffb7d0",
+      "split": "dev"
+    },
+    "pcdshub/lcls-twincat-math": {
+      "rev": "775a509266550ba880aba23d0c8e20e83240f12b",
+      "split": "first"
+    },
+    "pcdshub/lcls-twincat-motion": {
+      "rev": "d04a1ee82e27af0fafe013622ee37e28825e2c2f",
+      "split": "first"
+    },
+    "pcdshub/lcls-twincat-optics": {
+      "rev": "776bfc19773e915993aaec5bdd22d1e37c7d31c8",
+      "split": "first"
+    },
+    "pcdshub/lcls-twincat-physics": {
+      "rev": "fb5395a0fc11ab89fbb6077ea2c2a759cf3eaca7",
+      "split": "first"
+    },
+    "pcdshub/lcls-twincat-sample-delivery": {
+      "rev": "2e762b09e210df04c6add14d6055fc90ab057628",
+      "split": "first"
+    },
+    "pcdshub/lcls-twincat-vacuum": {
+      "rev": "c0c66622d729fe5aca91843ce80248e7299cacc4",
+      "split": "first"
+    },
+    "pcdshub/lcls-twincat-vacuum-sim": {
+      "rev": "4aedf3c3ce1610939e66dc7c889b8aa762fcd615",
+      "split": "first"
+    },
+    "rruiter87/TcControl": {
+      "rev": "a220b2ac52648ffef44942f52afcda2f72eb4d66",
+      "split": "first"
+    },
+    "tcunit/TcUnit": {
+      "rev": "425c62939bb81810879a244270d47d1b610a3bd3",
+      "split": "dev"
+    },
+    "tomookay/TOAST": {
+      "rev": "b14c22cfb2c9b28af248dc60efaecdca845821e3",
+      "split": "dev"
+    },
+    "trofimich/TwinCAT.OpenFramework": {
+      "rev": "013f648c6743291ffef1c762d6f326c19ba5a037",
+      "split": "first"
+    }
+  }
+}
