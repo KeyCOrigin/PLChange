@@ -135,6 +135,36 @@ def split_probe(remaining, cold):
     return best[-1] if best else None
 
 
+@lru_cache(None)
+def partition(remaining, left, writes, cold):
+    """Predict the split using public hypotheses only. Score by worst residual set.
+
+    A predicted failing edit reveals one witnessed bit. Other inputs are not
+    inferred from the verifier's traversal order. Passing ends the episode.
+    """
+    predictions = {}
+    def keep(word, value):
+        if (word,value) not in predictions:
+            predictions[word,value] = sum(observation(c,word) == value for c in remaining)
+        return predictions[word,value]
+    choices = []
+    if left > 1:
+        word = split_probe(remaining,cold)
+        if word:
+            a,b = keep(word,0),keep(word,1)
+            choices.append((max(a,b), a*a+b*b, 1, "probe", word))
+    for proposed in remaining:
+        sizes = []
+        for possible in remaining:
+            reply = verify(proposed,possible,cold)
+            size = 0 if reply["ok"] else keep(reply["trace"],reply["want"])
+            if size and writes == 3:
+                size = len(remaining) + 1
+            sizes.append(size)
+        choices.append((max(sizes),sum(sizes),0,"write",proposed))
+    return min(choices)[-2:]
+
+
 def policy(remaining, prior, probes, left, writes, strategy, cold):
     if not remaining:
         return "stop", None
@@ -142,6 +172,8 @@ def policy(remaining, prior, probes, left, writes, strategy, cold):
         return "invalid", None
     if prior in remaining:
         return "write", prior
+    if strategy == "partition":
+        return partition(tuple(remaining), left, writes, cold)
     cap = min(4-writes, left)
     if ((strategy=="dynamic" and len(remaining)>cap and left>2)
             or (strategy=="fixed" and probes<2 and left>1)):
@@ -155,6 +187,9 @@ def policy(remaining, prior, probes, left, writes, strategy, cold):
 
 def episode(target, prior="", strategy="dynamic", feedback=True, cold=False, steps=6):
     """The policy only sees surviving hypotheses and public hints, never the target."""
+    if (target not in CODES or (prior not in (None,"") and prior not in CODES)
+            or not 1 <= steps <= 6 or strategy not in ("dynamic","fixed","write","partition")):
+        raise ValueError("Unknown code, budget or strategy")
     remaining = list(CODES)
     events, probes, writes, scans = [], 0, 0, 0
     with TemporaryDirectory() as tmp:

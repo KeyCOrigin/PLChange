@@ -12,7 +12,8 @@ from plcbench.workspace import ROOT, dump, read, write
 from scripts.adaptive_xml import archive
 from scripts.intent_calls import BATCH, ROUTES, bundle
 
-METHODS = ("no_text", "bigram", "rule", *ROUTES, "dispatch")
+METHODS = ("no_text", "bigram", "rule", *ROUTES, "dispatch",
+           "no_text_partition", "rule_partition", "low_partition")
 STYLES = ("explicit", "narrative")
 
 
@@ -21,7 +22,8 @@ def predictions(text, responses):
     known = {canonical(k): k for k in CODES}
     answers = {name: row.get("code") for name, row in responses.items()}
     return dict(no_text="", bigram=retrieval(text), rule=language_rule(text), **answers,
-                dispatch=known.get(text, answers["deepseek-low"]))
+                dispatch=known.get(text, answers["deepseek-low"]), no_text_partition="",
+                rule_partition=language_rule(text), low_partition=answers["deepseek-low"])
 
 
 def exhaustive():
@@ -99,12 +101,13 @@ def evaluate(split, save=False):
         responses[record["id"]][record["route"]] = record
     outcomes = []
     @lru_cache(None)
-    def replay(code, prior, steps):
-        return episode(code,prior=prior,steps=steps)
+    def replay(code, prior, steps, planner):
+        return episode(code,prior=prior,steps=steps,strategy=planner)
     for task in tasks:
         key, truth = task["id"], task["target"]
         for method, prior in predictions(task["text"],responses[key]).items():
-            runs = [replay(truth,prior,n) for n in range(1,7)]
+            planner = "partition" if method.endswith("_partition") else "dynamic"
+            runs = [replay(truth,prior,n,planner) for n in range(1,7)]
             if any(len(r["events"])>j or r["writes"]>4 for j,r in enumerate(runs,1)):
                 raise ValueError("Exceeded trial budget")
             outcomes.append(dict(id=key, target=truth, method=method, prior=prior, full=runs[-1],

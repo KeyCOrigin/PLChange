@@ -160,6 +160,23 @@
           "verification_transitions": 544,
           "writes": 18
         },
+        "low_partition": {
+          "budget": [
+            18,
+            18,
+            18,
+            18,
+            18,
+            18
+          ],
+          "field_errors": {},
+          "initial_failures": [],
+          "n": 18,
+          "observed_ticks": 0,
+          "probes": 0,
+          "verification_transitions": 544,
+          "writes": 18
+        },
         "no_text": {
           "budget": [
             1,
@@ -195,6 +212,41 @@
           "verification_transitions": 876,
           "writes": 28
         },
+        "no_text_partition": {
+          "budget": [
+            1,
+            6,
+            10,
+            16,
+            18,
+            18
+          ],
+          "field_errors": {},
+          "initial_failures": [
+            "06996abae7dfb012",
+            "0c7d5c8b330a6ea7",
+            "0e7253c489e25140",
+            "11cd136c46e48a33",
+            "1b52b95703b427f8",
+            "39520a7a62cb3862",
+            "3f66ec90faf11452",
+            "40dd9447b086dd17",
+            "45ed95d45c19c054",
+            "6243bdd56049643b",
+            "6eec495779d1f06e",
+            "8505af640b3f1936",
+            "901bf0dba1adaab1",
+            "9a44a332de3a58d7",
+            "acf2450f3addcfb9",
+            "bdda3947e36d9736",
+            "ca46e68da7c34ded"
+          ],
+          "n": 18,
+          "observed_ticks": 160,
+          "probes": 5,
+          "verification_transitions": 1450,
+          "writes": 55
+        },
         "qwen-none": {
           "budget": [
             18,
@@ -213,6 +265,23 @@
           "writes": 18
         },
         "rule": {
+          "budget": [
+            18,
+            18,
+            18,
+            18,
+            18,
+            18
+          ],
+          "field_errors": {},
+          "initial_failures": [],
+          "n": 18,
+          "observed_ticks": 0,
+          "probes": 0,
+          "verification_transitions": 544,
+          "writes": 18
+        },
+        "rule_partition": {
           "budget": [
             18,
             18,
@@ -520,6 +589,23 @@
           "verification_transitions": 544,
           "writes": 18
         },
+        "low_partition": {
+          "budget": [
+            18,
+            18,
+            18,
+            18,
+            18,
+            18
+          ],
+          "field_errors": {},
+          "initial_failures": [],
+          "n": 18,
+          "observed_ticks": 0,
+          "probes": 0,
+          "verification_transitions": 544,
+          "writes": 18
+        },
         "no_text": {
           "budget": [
             1,
@@ -554,6 +640,41 @@
           "probes": 72,
           "verification_transitions": 876,
           "writes": 28
+        },
+        "no_text_partition": {
+          "budget": [
+            1,
+            6,
+            10,
+            16,
+            18,
+            18
+          ],
+          "field_errors": {},
+          "initial_failures": [
+            "00374b0cc065bceb",
+            "24bfaadc3f2298ff",
+            "336a0b0040ddf979",
+            "3751d1c64a1d6a27",
+            "68d08da85c65486c",
+            "6dba86b60e0f4b2e",
+            "6dea9fc6b3f1363d",
+            "805e9f8d8ed6d9d5",
+            "9076a6e535488baa",
+            "9e0cc4c97fb2b2a0",
+            "9f254de2e7b1602e",
+            "ba5a6f88a6917b19",
+            "c96a36fe628af9ab",
+            "d0d376b77dff6ff1",
+            "df6313a29b902a8a",
+            "efba6085470dd986",
+            "f9949b52a02f2b98"
+          ],
+          "n": 18,
+          "observed_ticks": 160,
+          "probes": 5,
+          "verification_transitions": 1450,
+          "writes": 55
         },
         "qwen-none": {
           "budget": [
@@ -600,6 +721,29 @@
           "probes": 5,
           "verification_transitions": 589,
           "writes": 20
+        },
+        "rule_partition": {
+          "budget": [
+            16,
+            16,
+            16,
+            17,
+            17,
+            18
+          ],
+          "field_errors": {
+            "level": 1,
+            "threshold": 1
+          },
+          "initial_failures": [
+            "68d08da85c65486c",
+            "df6313a29b902a8a"
+          ],
+          "n": 18,
+          "observed_ticks": 44,
+          "probes": 3,
+          "verification_transitions": 719,
+          "writes": 24
         }
       },
       "qwen_vs_rule": {
