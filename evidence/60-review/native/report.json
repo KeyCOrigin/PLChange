@@ -1,0 +1,13 @@
+{
+  "c_sha": "7a8c61b58975f9b78aeaa11df61cabf299ddfeaa1a3771de3557d8d19e03b4e9",
+  "domains": {
+    "BOOL": 6
+  },
+  "entries": 18,
+  "manifest_sha": "33f110e40d4070c04b43454271e51a67138ad01737b57f8ac5c83d08d93bd088",
+  "mismatch": [],
+  "scans": 6,
+  "sha256": "7b9453f4b6c2ef939d3959400b0ef356025da295b5402bab5e3ec0312f166c52",
+  "st_sha": "472eb6ef02ae03446e85a47c7c8ffb3ce66a4ec4713c6503d2981ee04317e70f",
+  "unique": 4
+}

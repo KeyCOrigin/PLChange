@@ -37,10 +37,10 @@ def expression(text,k):
     return "BOOL",re.sub(NAME,alias,text)
 
 
-def material():
+def material(extra=False):
     unique = {}
     manifest = []
-    for split,stage in STAGES.items():
+    for split,stage in ({"next":"59-transfer"} if extra else STAGES).items():
         for t in read(EV/stage/"tasks.json"):
             _,sites,_ = load_pair(split,t)
             k = t["kind"]
@@ -73,8 +73,8 @@ def block(tag,kind,body):
     return "\n".join(header+["END_FUNCTION_BLOCK",""])
 
 
-def harness():
-    sources,index = material()
+def harness(extra=False):
+    sources,index = material(extra)
     st,expected = [],bytearray()
     c = ['#include <stdio.h>','#include "iec_std_lib.h"','#include "accessor.h"',
          '#include "POUS.h"','#include "POUS.c"','TIME __CURRENT_TIME;',
@@ -137,21 +137,22 @@ def compile_test(st,c,source,compiler):
             rev=MATIEC,iec=cmd(compiler,"-v"),cc=cmd("clang","--version").splitlines()[0])
 
 
-def check(build=None):
-    st,c,expected,r = harness()
+def check(build=None,extra=False):
+    dest = EV/"60-review/native" if extra else OUT
+    st,c,expected,r = harness(extra)
     if build:
         native,meta = compile_test(st,c,*build)
-        write(OUT/"compiler.json",meta)
-        (OUT/"outputs.bin.gz").write_bytes(gzip.compress(native,mtime=0))
-    native = gzip.decompress((OUT/"outputs.bin.gz").read_bytes())
-    if read(OUT/"compiler.json")["rev"]!=MATIEC:
+        write(dest/"compiler.json",meta)
+        (dest/"outputs.bin.gz").write_bytes(gzip.compress(native,mtime=0))
+    native = gzip.decompress((dest/"outputs.bin.gz").read_bytes())
+    if read(dest/"compiler.json")["rev"]!=MATIEC:
         raise ValueError("Compiler changed")
     if len(native)!=len(expected):
         raise ValueError("Incomplete output")
     r.update(mismatch=[i for i,(x,y) in enumerate(zip(expected,native)) if x!=y],sha256=sha(native))
     if build:
-        write(OUT/"report.json",r)
-    if r!=read(OUT/"report.json") or r["mismatch"]:
+        write(dest/"report.json",r)
+    if r!=read(dest/"report.json") or r["mismatch"]:
         raise ValueError("Native disagreement")
     print(r["scans"],"scans",r["unique"],"blocks",r["domains"],"no mismatches")
     return r
@@ -160,5 +161,6 @@ def check(build=None):
 if __name__=="__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--build",nargs=2,type=Path,metavar=("MATIEC","IEC2C"))
+    p.add_argument("--extra",action="store_true")
     args=p.parse_args()
-    check([x.resolve() for x in args.build] if args.build else None)
+    check([x.resolve() for x in args.build] if args.build else None,args.extra)
