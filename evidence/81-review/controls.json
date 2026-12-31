@@ -1,0 +1,222 @@
+{
+  "holdout": {
+    "all": {
+      "direct": 8,
+      "flagged_hits": [
+        "Beckhoff-JP--PLC_JobManagementFramework-27"
+      ],
+      "literal_attempts": 4,
+      "literal_by_type": {
+        "bool": 2,
+        "num": 1
+      },
+      "literal_matches": [
+        "Beckhoff-JP--PLC_JobManagementFramework-19",
+        "Beckhoff-JP--PLC_JobManagementFramework-27",
+        "TcOpenGroup--TcOpen-712"
+      ],
+      "n": 14,
+      "no_solution": [
+        "TcOpenGroup--TcOpen-730",
+        "fisothemes--TwinCat-Dynamic-Collections-3",
+        "pcdshub--lcls-twincat-motion-78"
+      ],
+      "prior": 7,
+      "recovered": [
+        "TcOpenGroup--TcOpen-699"
+      ]
+    },
+    "constant": {
+      "direct": 4,
+      "flagged_hits": [],
+      "literal_attempts": 0,
+      "literal_by_type": {},
+      "literal_matches": [],
+      "n": 4,
+      "no_solution": [],
+      "prior": 3,
+      "recovered": [
+        "TcOpenGroup--TcOpen-699"
+      ]
+    },
+    "new_variables": {
+      "direct": 0,
+      "flagged_hits": [],
+      "literal_attempts": 0,
+      "literal_by_type": {},
+      "literal_matches": [],
+      "n": 2,
+      "no_solution": [
+        "TcOpenGroup--TcOpen-730",
+        "fisothemes--TwinCat-Dynamic-Collections-3"
+      ],
+      "prior": 0,
+      "recovered": []
+    },
+    "shared": {
+      "direct": 4,
+      "flagged_hits": [],
+      "literal_attempts": 1,
+      "literal_by_type": {},
+      "literal_matches": [],
+      "n": 5,
+      "no_solution": [
+        "pcdshub--lcls-twincat-motion-78"
+      ],
+      "prior": 4,
+      "recovered": []
+    },
+    "to_constant": {
+      "direct": 0,
+      "flagged_hits": [
+        "Beckhoff-JP--PLC_JobManagementFramework-27"
+      ],
+      "literal_attempts": 3,
+      "literal_by_type": {
+        "bool": 2,
+        "num": 1
+      },
+      "literal_matches": [
+        "Beckhoff-JP--PLC_JobManagementFramework-19",
+        "Beckhoff-JP--PLC_JobManagementFramework-27",
+        "TcOpenGroup--TcOpen-712"
+      ],
+      "n": 3,
+      "no_solution": [],
+      "prior": 0,
+      "recovered": []
+    }
+  },
+  "later": {
+    "all": {
+      "direct": 6,
+      "flagged_hits": [
+        "BROTLib--HalfBROT-152"
+      ],
+      "literal_attempts": 3,
+      "literal_by_type": {
+        "bool": 1
+      },
+      "literal_matches": [
+        "BROTLib--HalfBROT-152"
+      ],
+      "n": 9,
+      "no_solution": [
+        "BROTLib--HalfBROT-136",
+        "BROTLib--MONETcommon-156"
+      ],
+      "prior": 6,
+      "recovered": []
+    },
+    "constant": {
+      "direct": 2,
+      "flagged_hits": [],
+      "literal_attempts": 0,
+      "literal_by_type": {},
+      "literal_matches": [],
+      "n": 2,
+      "no_solution": [],
+      "prior": 2,
+      "recovered": []
+    },
+    "new_variables": {
+      "direct": 0,
+      "flagged_hits": [],
+      "literal_attempts": 0,
+      "literal_by_type": {},
+      "literal_matches": [],
+      "n": 2,
+      "no_solution": [
+        "BROTLib--HalfBROT-136",
+        "BROTLib--MONETcommon-156"
+      ],
+      "prior": 0,
+      "recovered": []
+    },
+    "shared": {
+      "direct": 4,
+      "flagged_hits": [],
+      "literal_attempts": 2,
+      "literal_by_type": {},
+      "literal_matches": [],
+      "n": 4,
+      "no_solution": [],
+      "prior": 4,
+      "recovered": []
+    },
+    "to_constant": {
+      "direct": 0,
+      "flagged_hits": [
+        "BROTLib--HalfBROT-152"
+      ],
+      "literal_attempts": 1,
+      "literal_by_type": {
+        "bool": 1
+      },
+      "literal_matches": [
+        "BROTLib--HalfBROT-152"
+      ],
+      "n": 1,
+      "no_solution": [],
+      "prior": 0,
+      "recovered": []
+    }
+  },
+  "original": {
+    "all": {
+      "direct": 10,
+      "flagged_hits": [],
+      "literal_attempts": 1,
+      "literal_by_type": {},
+      "literal_matches": [],
+      "n": 10,
+      "no_solution": [],
+      "prior": 10,
+      "recovered": []
+    },
+    "constant": {
+      "direct": 2,
+      "flagged_hits": [],
+      "literal_attempts": 0,
+      "literal_by_type": {},
+      "literal_matches": [],
+      "n": 2,
+      "no_solution": [],
+      "prior": 2,
+      "recovered": []
+    },
+    "new_variables": {
+      "direct": 0,
+      "flagged_hits": [],
+      "literal_attempts": 0,
+      "literal_by_type": {},
+      "literal_matches": [],
+      "n": 0,
+      "no_solution": [],
+      "prior": 0,
+      "recovered": []
+    },
+    "shared": {
+      "direct": 8,
+      "flagged_hits": [],
+      "literal_attempts": 1,
+      "literal_by_type": {},
+      "literal_matches": [],
+      "n": 8,
+      "no_solution": [],
+      "prior": 8,
+      "recovered": []
+    },
+    "to_constant": {
+      "direct": 0,
+      "flagged_hits": [],
+      "literal_attempts": 0,
+      "literal_by_type": {},
+      "literal_matches": [],
+      "n": 0,
+      "no_solution": [],
+      "prior": 0,
+      "recovered": []
+    }
+  }
+}
