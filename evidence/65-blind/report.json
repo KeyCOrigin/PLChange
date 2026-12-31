@@ -1,0 +1,358 @@
+{
+  "location": {
+    "lexical": 60,
+    "lexical_top5": 79,
+    "local_only": [
+      "BROTLib--HalfBROT-8",
+      "BROTLib--MONETRoof-9",
+      "BROTLib--MONETcommon-11",
+      "BROTLib--MONETcommon-14",
+      "BROTLib--MONETcommon-213",
+      "BROTLib--MONETcommon-72"
+    ],
+    "model": 62,
+    "model_only": [
+      "BROTLib--HalfBROT-20",
+      "BROTLib--HalfBROT-7",
+      "BROTLib--IAG50cm-96",
+      "BROTLib--MONETRoof-19",
+      "BROTLib--MONETRoof-24",
+      "BROTLib--MONETRoof-6",
+      "BROTLib--MONETcommon-150",
+      "BROTLib--MONETcommon-236"
+    ],
+    "n": 80
+  },
+  "methods": {
+    "agent_binary": {
+      "attempts": 28,
+      "by_two": 1,
+      "calls": 56,
+      "checked": 480,
+      "failed": [
+        "BROTLib--HalfBROT-16",
+        "BROTLib--HalfBROT-114",
+        "BROTLib--IAG50cm-15",
+        "BROTLib--IAG50cm-109",
+        "BROTLib--MONETRoof-8",
+        "BROTLib--MONETRoof-9",
+        "BROTLib--MONETS-58",
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-21"
+      ],
+      "first": [
+        "BROTLib--MONETcommon-246"
+      ],
+      "n": 10,
+      "passed": [
+        "BROTLib--MONETcommon-246"
+      ],
+      "results": {
+        "failed": 8,
+        "invalid_edit": 12,
+        "passed": 1,
+        "repeated": 7
+      },
+      "writes": 11
+    },
+    "agent_witness": {
+      "attempts": 27,
+      "by_two": 2,
+      "calls": 54,
+      "checked": 480,
+      "failed": [
+        "BROTLib--HalfBROT-16",
+        "BROTLib--HalfBROT-114",
+        "BROTLib--IAG50cm-15",
+        "BROTLib--IAG50cm-109",
+        "BROTLib--MONETRoof-8",
+        "BROTLib--MONETRoof-9",
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-21"
+      ],
+      "first": [
+        "BROTLib--MONETcommon-246"
+      ],
+      "n": 10,
+      "passed": [
+        "BROTLib--MONETS-58",
+        "BROTLib--MONETcommon-246"
+      ],
+      "results": {
+        "failed": 7,
+        "invalid_edit": 12,
+        "passed": 2,
+        "repeated": 6
+      },
+      "writes": 11
+    },
+    "local_binary": {
+      "attempts": 30,
+      "by_two": 0,
+      "calls": 0,
+      "checked": 1622,
+      "failed": [
+        "BROTLib--HalfBROT-16",
+        "BROTLib--HalfBROT-114",
+        "BROTLib--IAG50cm-15",
+        "BROTLib--IAG50cm-109",
+        "BROTLib--MONETRoof-8",
+        "BROTLib--MONETRoof-9",
+        "BROTLib--MONETS-58",
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-21",
+        "BROTLib--MONETcommon-246"
+      ],
+      "first": [],
+      "n": 10,
+      "passed": [],
+      "results": {
+        "failed": 30
+      },
+      "writes": 30
+    },
+    "local_witness": {
+      "attempts": 28,
+      "by_two": 2,
+      "calls": 0,
+      "checked": 2009,
+      "failed": [
+        "BROTLib--HalfBROT-16",
+        "BROTLib--HalfBROT-114",
+        "BROTLib--IAG50cm-15",
+        "BROTLib--IAG50cm-109",
+        "BROTLib--MONETRoof-8",
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-21",
+        "BROTLib--MONETcommon-246"
+      ],
+      "first": [],
+      "n": 10,
+      "passed": [
+        "BROTLib--MONETRoof-9",
+        "BROTLib--MONETS-58"
+      ],
+      "results": {
+        "failed": 26,
+        "passed": 2
+      },
+      "writes": 28
+    },
+    "locate_binary": {
+      "attempts": 30,
+      "by_two": 0,
+      "calls": 30,
+      "checked": 1622,
+      "failed": [
+        "BROTLib--HalfBROT-16",
+        "BROTLib--HalfBROT-114",
+        "BROTLib--IAG50cm-15",
+        "BROTLib--IAG50cm-109",
+        "BROTLib--MONETRoof-8",
+        "BROTLib--MONETRoof-9",
+        "BROTLib--MONETS-58",
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-21",
+        "BROTLib--MONETcommon-246"
+      ],
+      "first": [],
+      "n": 10,
+      "passed": [],
+      "results": {
+        "failed": 30
+      },
+      "writes": 30
+    },
+    "locate_witness": {
+      "attempts": 28,
+      "by_two": 2,
+      "calls": 28,
+      "checked": 2222,
+      "failed": [
+        "BROTLib--HalfBROT-16",
+        "BROTLib--HalfBROT-114",
+        "BROTLib--IAG50cm-15",
+        "BROTLib--IAG50cm-109",
+        "BROTLib--MONETRoof-8",
+        "BROTLib--MONETRoof-9",
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-246"
+      ],
+      "first": [],
+      "n": 10,
+      "passed": [
+        "BROTLib--MONETS-58",
+        "BROTLib--MONETcommon-21"
+      ],
+      "results": {
+        "failed": 26,
+        "passed": 2
+      },
+      "writes": 28
+    },
+    "write_binary": {
+      "attempts": 28,
+      "by_two": 1,
+      "calls": 28,
+      "checked": 479,
+      "failed": [
+        "BROTLib--HalfBROT-16",
+        "BROTLib--HalfBROT-114",
+        "BROTLib--IAG50cm-15",
+        "BROTLib--IAG50cm-109",
+        "BROTLib--MONETRoof-8",
+        "BROTLib--MONETRoof-9",
+        "BROTLib--MONETS-58",
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-21"
+      ],
+      "first": [
+        "BROTLib--MONETcommon-246"
+      ],
+      "n": 10,
+      "passed": [
+        "BROTLib--MONETcommon-246"
+      ],
+      "results": {
+        "failed": 7,
+        "invalid_edit": 10,
+        "passed": 1,
+        "repeated": 10
+      },
+      "writes": 10
+    },
+    "write_witness": {
+      "attempts": 27,
+      "by_two": 2,
+      "calls": 27,
+      "checked": 484,
+      "failed": [
+        "BROTLib--HalfBROT-16",
+        "BROTLib--HalfBROT-114",
+        "BROTLib--IAG50cm-15",
+        "BROTLib--IAG50cm-109",
+        "BROTLib--MONETRoof-8",
+        "BROTLib--MONETRoof-9",
+        "BROTLib--MONETcommon-8",
+        "BROTLib--MONETcommon-21"
+      ],
+      "first": [
+        "BROTLib--MONETcommon-246"
+      ],
+      "n": 10,
+      "passed": [
+        "BROTLib--MONETS-58",
+        "BROTLib--MONETcommon-246"
+      ],
+      "results": {
+        "failed": 8,
+        "invalid_edit": 10,
+        "passed": 2,
+        "repeated": 7
+      },
+      "writes": 12
+    }
+  },
+  "repos": {
+    "BROTLib--HalfBROT": {
+      "lexical": 15,
+      "lexical_top5": 19,
+      "local_only": [
+        "BROTLib--HalfBROT-8"
+      ],
+      "model": 16,
+      "model_only": [
+        "BROTLib--HalfBROT-20",
+        "BROTLib--HalfBROT-7"
+      ],
+      "n": 19
+    },
+    "BROTLib--IAG50cm": {
+      "lexical": 7,
+      "lexical_top5": 9,
+      "local_only": [],
+      "model": 8,
+      "model_only": [
+        "BROTLib--IAG50cm-96"
+      ],
+      "n": 9
+    },
+    "BROTLib--MONETN": {
+      "lexical": 1,
+      "lexical_top5": 1,
+      "local_only": [],
+      "model": 1,
+      "model_only": [],
+      "n": 1
+    },
+    "BROTLib--MONETRoof": {
+      "lexical": 6,
+      "lexical_top5": 13,
+      "local_only": [
+        "BROTLib--MONETRoof-9"
+      ],
+      "model": 8,
+      "model_only": [
+        "BROTLib--MONETRoof-19",
+        "BROTLib--MONETRoof-24",
+        "BROTLib--MONETRoof-6"
+      ],
+      "n": 13
+    },
+    "BROTLib--MONETS": {
+      "lexical": 2,
+      "lexical_top5": 2,
+      "local_only": [],
+      "model": 2,
+      "model_only": [],
+      "n": 2
+    },
+    "BROTLib--MONETcommon": {
+      "lexical": 27,
+      "lexical_top5": 30,
+      "local_only": [
+        "BROTLib--MONETcommon-11",
+        "BROTLib--MONETcommon-14",
+        "BROTLib--MONETcommon-213",
+        "BROTLib--MONETcommon-72"
+      ],
+      "model": 25,
+      "model_only": [
+        "BROTLib--MONETcommon-150",
+        "BROTLib--MONETcommon-236"
+      ],
+      "n": 31
+    },
+    "stefanbesler--struckig": {
+      "lexical": 2,
+      "lexical_top5": 5,
+      "local_only": [],
+      "model": 2,
+      "model_only": [],
+      "n": 5
+    }
+  },
+  "usage": {
+    "errors": {},
+    "output_tokens": 1933,
+    "prompt_tokens": 214167,
+    "providers": {
+      "Alibaba": 3,
+      "Cohere": 13,
+      "CoreWeave": 25,
+      "Crusoe": 8,
+      "DeepInfra": 22,
+      "DigitalOcean": 8,
+      "Fireworks": 12,
+      "InferenceNet": 15,
+      "PrimeIntellect": 5,
+      "Reka": 21,
+      "River": 19,
+      "Together": 18,
+      "Wafer": 29
+    },
+    "requests": 198,
+    "reserved_usd": "0",
+    "usd": "0.03401032896"
+  }
+}
