@@ -5,9 +5,11 @@ from pathlib import Path
 
 from plcbench.issue_st import aligned,scan
 from plcbench.ticket_agent import Project,rule_edit,excerpt
+from plcbench.ticket_context import review
 from scripts.ticket_intake import clean
 from scripts.ticket_run import CACHE,Session,Router,episode,write,sha
 from scripts.ticket_repair import repair
+from scripts.ticket_methods import run as methods_run
 from scripts.ticket_sources import source
 
 
@@ -66,11 +68,11 @@ def work(project,issue,out,reference=None,method=None,live=False):
         raise ValueError("Provide an issue description")
     files=sorted(old)
     p=Project(files,old)
-    method=method or ("preflight" if reference else "local")
-    valid=("preflight","probe","model_after","local","agent","write","locate") if reference else ("local","agent")
+    method=method or ("methods" if reference else "local")
+    valid=("methods","preflight","probe","model_after","local","agent","write","locate") if reference else ("local","agent")
     if method not in valid:
         raise ValueError("Requested policy requires a reference")
-    network=method not in ("local","preflight","probe")
+    network=method not in ("local","methods","preflight","probe")
     if network and not live:
         raise ValueError("Use --live only if the ticket and project excerpts can be sent to OpenRouter")
     if network and any(clean(s)!=s for s in p.names):
@@ -78,12 +80,16 @@ def work(project,issue,out,reference=None,method=None,live=False):
     router=Router(CACHE/"demo-ledger","0.20") if network else None
     session=Session("user/"+sha(text.encode()),router,unwrap=True)
     goals={}
+    warnings=[]
     if reference:
         accepted=load(reference)
         for i,path in enumerate(files):
             if path in accepted and old[path]!=accepted[path]:
-                for s,_,g in aligned(old[path],accepted[path]):
+                for s,fixed,g in aligned(old[path],accepted[path]):
                     goals[(str(i)+".xml",s.line)]=g
+                    scope=review(path,old[path],accepted[path],s,fixed)
+                    if scope["flags"]:
+                        warnings.append(dict(file=path,**scope))
         if not goals:
             raise ValueError("Need a corresponding path with an executable expression change")
     out.mkdir(parents=True)
@@ -93,14 +99,18 @@ def work(project,issue,out,reference=None,method=None,live=False):
         result=propose(p,old,text,session,out,network)
     else:
         dest=out/"attempts"
-        if method in ("preflight","probe","model_after"):
+        if method=="methods":
+            events=methods_run(p,old,goals,text,dest)
+        elif method in ("preflight","probe","model_after"):
             events=repair(method,p,old,goals,text,session,{},dest)
         else:
             events=episode(p,old,goals,text,method,"witness",session,dest)
         last=events[-1]
         success=last.get("result")=="passed"
-        result=dict(status="one_expression_verified" if success else "unresolved",
-                    actions=len(events),targets=len(goals),method=method)
+        status="one_expression_verified" if success else "unresolved"
+        result=dict(status="review_required" if warnings else status,local_match=success,
+                    actions=len(events),targets=len(goals),method=method,scope_warnings=warnings,
+                    multiple_targets=len(goals)>1)
         if success:
             result.update(file=files[last["file"]],line=last["line"],value=last["value"])
     write(out/"summary.json",result)
@@ -112,7 +122,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for key in ("project","issue","reference","out"):
         p.add_argument("--"+key,type=Path,required=key!="reference")
-    p.add_argument("--method",choices=("local","agent","write","locate","preflight","probe","model_after"))
+    p.add_argument("--method",choices=("local","agent","write","locate","methods","preflight","probe","model_after"))
     p.add_argument("--live",action="store_true",help="Allow the selected model policy to send source excerpts")
     a=p.parse_args()
     print(work(a.project,a.issue,a.out,a.reference,a.method,a.live))

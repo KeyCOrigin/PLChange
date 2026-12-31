@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 
 from plcbench.issue_st import aligned, same
-from plcbench.ticket_repair import meta
+from plcbench.ticket_context import review
 from scripts.ticket_sources import EV, git, read, write, sha, dump
 from scripts.ticket_gap import cases, workspace
 from scripts.ticket_crosscheck import pack, unpack
@@ -22,13 +22,6 @@ BODIES={
 }
 
 
-def depth(raw,line):
-    prefix=raw.decode().splitlines()[:line-1]
-    body="\n".join(prefix).rsplit("<ST><![CDATA[",1)[-1]
-    body=re.sub(r"\(\*.*?\*\)|//[^\n]*","",body,flags=re.S)
-    return len(re.findall(r"(?im)^\s*IF\b",body))-len(re.findall(r"(?im)^\s*END_IF\b",body))
-
-
 def scope():
     report=[]
     for split,t in cases():
@@ -39,15 +32,6 @@ def scope():
             a=old[path]
             b=git(t["repo"],"show",t["commit"]+":"+path)
             x,y=next((x,y) for x,y,_ in aligned(a,b) if x.line==n)
-            left,right=meta(x.text)[1],meta(y.text)[1]
-            d0,d1=depth(a,n),depth(b,y.line)
-            flags=[]
-            if re.search("version|build",Path(path).stem,re.I) and re.search("build|version|revision",x.key,re.I):
-                flags.append("metadata")
-            if x.key in ("if","elsif","while") and left and right and left.keys().isdisjoint(right):
-                flags.append("disjoint_conditions")
-            if d0!=d1:
-                flags.append("branch_depth")
             if t["id"]=="BROTLib--HalfBROT-152":
                 def collapse(z):
                     return re.sub(r"\s+","",re.sub(r"//[^\n]*","",z.decode())).lower()
@@ -55,7 +39,7 @@ def scope():
                     or "ifbcalibratedthenbrestoretarget:=true;frestoretarget:=ftarget;elsifnotbrestoretargetthenfrestoretarget:=0.0;end_if"
                     not in collapse(b)):
                     raise ValueError("Retention slice changed")
-            checks.append(dict(line=n,after_line=y.line,depth=[d0,d1],flags=flags,shared=len(left.keys()&right)))
+            checks.append(review(path,a,b,x,y))
         report.append(dict(id=t["id"],split=split,sites=checks,ambiguous=any(s["flags"] for s in checks)))
     return report
 
