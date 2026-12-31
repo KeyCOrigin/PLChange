@@ -1,0 +1,16 @@
+{
+  "c_sha": "e8101d88934ab85906a39d4e92ea37850a7ee56bc55070cb9a90245f21d2733e",
+  "domains": {
+    "BOOL": 42,
+    "DINT": 720,
+    "TON": 7975,
+    "restarts": 55
+  },
+  "entries": 814,
+  "manifest_sha": "856ea2e0e39009a8f457a42590581b1ebf48418313abaad3daf1af310e30d28f",
+  "mismatch": [],
+  "scans": 17042,
+  "sha256": "c0013028ad949829833ed53d66cb4461af11414f31d44e94cece3578bf155648",
+  "st_sha": "e562fb94ebc185b91171b9ac1f7cae4309de901aaa8ee5e52fc2b0700fa14a48",
+  "unique": 116
+}
