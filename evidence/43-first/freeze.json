@@ -1,0 +1,12 @@
+{
+  "evidence/43-first/design.md": "3380b84d89f3db692f449ff87c732a1a8bad6fea44a765070774a10f5a64e3b6",
+  "fixtures/timing/development.tsv": "2d2e7932dca8e23097e23dc734d1aeb8c248c84007746ef3e3e3c5f31242501b",
+  "fixtures/timing/holdout.tsv": "f033a1bcd1c25017c5bec8ff34041d9ff77b6547d5b18727f525f9c9b2bcb1d4",
+  "plcbench/router.py": "ad4cb71fd8a6729e9ee9713ce9fb3ba3d492059e1077be1d23dd6fb4d60093df",
+  "plcbench/tickets.py": "0dce088dd30aa6b5325e514bdf76b7e43f53afb2f16662c4162c34e2f048db14",
+  "plcbench/timing.py": "69021e62dd4052a675a3c3cfdc4408f49cc6f73497563233ea690369f0ae28d0",
+  "plcbench/workspace.py": "2743c433b945eed64c9ddb1c5841c6fea74ad8832081ee1f4f820f4c79ec02c4",
+  "scripts/adaptive_xml.py": "6214a9e84dd9da73ba3c37303a76e8b426fffc065062ee393edd6a093e0b070e",
+  "scripts/evaluate_intent.py": "b1fdfca466eff5c5563c05ae1ce8cbd9561a0cbca5811088c62208be2e2f21c2",
+  "scripts/intent_calls.py": "286c2451a3f66664fa82ad543ec142b9f6980a01548742c1005cab9feb65e8ee"
+}
