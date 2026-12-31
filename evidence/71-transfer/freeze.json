@@ -1,0 +1,8 @@
+{
+  "evidence/64-routing/freeze.json": "bea9d5ef0af06635957f80a187247f8a3da7791f4791aff4ab21bb9bd5f85c31",
+  "evidence/65-blind/intake.json": "206fa2c2f7f8b6086df296f887c970358a69bc03eb93246f6e152a322b3de676",
+  "evidence/71-transfer/design.md": "8b0e0649b6fc81ac8a24819c27e7c3b6e9dba78568078d82e6a11b8ae34d56a5",
+  "plcbench/ticket_repair.py": "b2403d4a0391cd77f5291e42ef709851290bba50f3a95a3ae6abdf82894fb405",
+  "scripts/ticket_repair.py": "fe76bf17c40c4e3ad1cb5946fbfa2ed950a8d18dd0a4f96d9ce98a82dc7e6db7",
+  "scripts/ticket_transfer.py": "5c2a416710a22ba66cfa4fc2c20e6d2b74d616376140cc8f2d8fe0a4fd43ceb5"
+}
