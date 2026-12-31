@@ -1,0 +1,536 @@
+{
+  "33": {
+    "deepseek": {
+      "alternatives": {
+        "always": {
+          "calls": 0,
+          "gained": [
+            "0067c1a7034eda87",
+            "013f234254e4ff36"
+          ],
+          "handoffs": 6,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0",
+          "probes": 6,
+          "remaining": [],
+          "writes": 6
+        },
+        "any_failure": {
+          "calls": 11,
+          "gained": [
+            "0067c1a7034eda87",
+            "013f234254e4ff36"
+          ],
+          "handoffs": 6,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0.000676610",
+          "probes": 14,
+          "remaining": [],
+          "writes": 8
+        },
+        "first": {
+          "calls": 12,
+          "gained": [
+            "0067c1a7034eda87",
+            "013f234254e4ff36"
+          ],
+          "handoffs": 6,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0.000737690",
+          "probes": 14,
+          "remaining": [],
+          "writes": 8
+        },
+        "second": {
+          "calls": 22,
+          "gained": [
+            "0067c1a7034eda87"
+          ],
+          "handoffs": 5,
+          "lost": [],
+          "passed": 5,
+          "prefix_usd": "0.001282752",
+          "probes": 23,
+          "remaining": [
+            "013f234254e4ff36"
+          ],
+          "writes": 7
+        }
+      },
+      "original": {
+        "attempts": {
+          "duplicate_version": 1,
+          "failed": 2,
+          "invalid_probe": 17,
+          "tested": 11,
+          "verified": 4
+        },
+        "backtracks": 1,
+        "calls": 35,
+        "cost": "0.001906722",
+        "input": 12975,
+        "ms": 46995,
+        "output": 453,
+        "passed": 4,
+        "probes": 32,
+        "tasks": 6,
+        "unknown_cost": 0,
+        "writes": 6
+      },
+      "reasons": {
+        "bad_bits": 4,
+        "duplicate_version": 1,
+        "exceeds_budget": 4,
+        "invalid_probe": 17,
+        "last_turn": 1,
+        "previous_input": 11
+      }
+    },
+    "qwen": {
+      "alternatives": {
+        "always": {
+          "calls": 0,
+          "gained": [
+            "013f234254e4ff36"
+          ],
+          "handoffs": 6,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0",
+          "probes": 6,
+          "remaining": [],
+          "writes": 6
+        },
+        "any_failure": {
+          "calls": 10,
+          "gained": [
+            "013f234254e4ff36"
+          ],
+          "handoffs": 2,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0.00064523",
+          "probes": 9,
+          "remaining": [],
+          "writes": 6
+        },
+        "first": {
+          "calls": 10,
+          "gained": [
+            "013f234254e4ff36"
+          ],
+          "handoffs": 2,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0.00064523",
+          "probes": 9,
+          "remaining": [],
+          "writes": 6
+        },
+        "second": {
+          "calls": 12,
+          "gained": [
+            "013f234254e4ff36"
+          ],
+          "handoffs": 1,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0.00077769",
+          "probes": 9,
+          "remaining": [],
+          "writes": 6
+        }
+      },
+      "original": {
+        "attempts": {
+          "failed": 1,
+          "invalid_probe": 5,
+          "tested": 4,
+          "verified": 5
+        },
+        "backtracks": 0,
+        "calls": 15,
+        "cost": "0.00100016",
+        "input": 5875,
+        "ms": 23363,
+        "output": 253,
+        "passed": 5,
+        "probes": 9,
+        "tasks": 6,
+        "unknown_cost": 0,
+        "writes": 6
+      },
+      "reasons": {
+        "bad_bits": 1,
+        "invalid_probe": 5,
+        "previous_input": 4
+      }
+    }
+  },
+  "36": {
+    "deepseek": {
+      "alternatives": {
+        "always": {
+          "calls": 0,
+          "gained": [
+            "0561a1cd95c530f1",
+            "0f3b07e8651513bf"
+          ],
+          "handoffs": 6,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0",
+          "probes": 6,
+          "remaining": [],
+          "writes": 6
+        },
+        "any_failure": {
+          "calls": 11,
+          "gained": [
+            "0561a1cd95c530f1",
+            "0f3b07e8651513bf"
+          ],
+          "handoffs": 5,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0.000525810",
+          "probes": 18,
+          "remaining": [],
+          "writes": 6
+        },
+        "first": {
+          "calls": 11,
+          "gained": [
+            "0561a1cd95c530f1",
+            "0f3b07e8651513bf"
+          ],
+          "handoffs": 5,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0.000525810",
+          "probes": 18,
+          "remaining": [],
+          "writes": 6
+        },
+        "second": {
+          "calls": 19,
+          "gained": [
+            "0561a1cd95c530f1",
+            "0f3b07e8651513bf"
+          ],
+          "handoffs": 4,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0.000944023",
+          "probes": 24,
+          "remaining": [],
+          "writes": 6
+        }
+      },
+      "original": {
+        "attempts": {
+          "invalid_probe": 18,
+          "tested": 9,
+          "verified": 4
+        },
+        "backtracks": 0,
+        "calls": 31,
+        "cost": "0.001474013",
+        "input": 10214,
+        "ms": 39121,
+        "output": 383,
+        "passed": 4,
+        "probes": 27,
+        "tasks": 6,
+        "unknown_cost": 0,
+        "writes": 4
+      },
+      "reasons": {
+        "invalid_probe": 18,
+        "last_turn": 2,
+        "previous_input": 18
+      }
+    },
+    "qwen": {
+      "alternatives": {
+        "always": {
+          "calls": 0,
+          "gained": [
+            "0218cf37229af1ac",
+            "0f3b07e8651513bf"
+          ],
+          "handoffs": 6,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0",
+          "probes": 6,
+          "remaining": [],
+          "writes": 6
+        },
+        "any_failure": {
+          "calls": 12,
+          "gained": [
+            "0218cf37229af1ac",
+            "0f3b07e8651513bf"
+          ],
+          "handoffs": 3,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0.00068889",
+          "probes": 12,
+          "remaining": [],
+          "writes": 9
+        },
+        "first": {
+          "calls": 18,
+          "gained": [
+            "0218cf37229af1ac",
+            "0f3b07e8651513bf"
+          ],
+          "handoffs": 3,
+          "lost": [],
+          "passed": 6,
+          "prefix_usd": "0.00107032",
+          "probes": 13,
+          "remaining": [],
+          "writes": 11
+        },
+        "second": {
+          "calls": 21,
+          "gained": [
+            "0f3b07e8651513bf"
+          ],
+          "handoffs": 2,
+          "lost": [],
+          "passed": 5,
+          "prefix_usd": "0.00126789",
+          "probes": 13,
+          "remaining": [
+            "0218cf37229af1ac"
+          ],
+          "writes": 10
+        }
+      },
+      "original": {
+        "attempts": {
+          "duplicate_version": 8,
+          "failed": 5,
+          "tested": 7,
+          "verified": 4
+        },
+        "backtracks": 3,
+        "calls": 24,
+        "cost": "0.00145104",
+        "input": 8837,
+        "ms": 29798,
+        "output": 267,
+        "passed": 4,
+        "probes": 13,
+        "tasks": 6,
+        "unknown_cost": 0,
+        "writes": 9
+      },
+      "reasons": {
+        "duplicate_version": 8
+      }
+    }
+  },
+  "43": {
+    "deepseek": {
+      "alternatives": {
+        "always": {
+          "calls": 0,
+          "gained": [
+            "04838af3410d6ff7",
+            "085012c33efa5749",
+            "0989ca81c31c6b7d",
+            "141d3aa17b707b81",
+            "20ad99cb98a987e4",
+            "2cb5674365ea82b2",
+            "31fafbf94a66d92d"
+          ],
+          "handoffs": 9,
+          "lost": [],
+          "passed": 9,
+          "prefix_usd": "0",
+          "probes": 9,
+          "remaining": [],
+          "writes": 10
+        },
+        "any_failure": {
+          "calls": 16,
+          "gained": [
+            "04838af3410d6ff7",
+            "085012c33efa5749",
+            "0989ca81c31c6b7d",
+            "141d3aa17b707b81",
+            "20ad99cb98a987e4",
+            "2cb5674365ea82b2",
+            "31fafbf94a66d92d"
+          ],
+          "handoffs": 8,
+          "lost": [],
+          "passed": 9,
+          "prefix_usd": "0.000738296",
+          "probes": 23,
+          "remaining": [],
+          "writes": 9
+        },
+        "first": {
+          "calls": 16,
+          "gained": [
+            "04838af3410d6ff7",
+            "085012c33efa5749",
+            "0989ca81c31c6b7d",
+            "141d3aa17b707b81",
+            "20ad99cb98a987e4",
+            "2cb5674365ea82b2",
+            "31fafbf94a66d92d"
+          ],
+          "handoffs": 8,
+          "lost": [],
+          "passed": 9,
+          "prefix_usd": "0.000738296",
+          "probes": 23,
+          "remaining": [],
+          "writes": 9
+        },
+        "second": {
+          "calls": 26,
+          "gained": [
+            "04838af3410d6ff7",
+            "085012c33efa5749",
+            "0989ca81c31c6b7d",
+            "141d3aa17b707b81",
+            "20ad99cb98a987e4",
+            "2cb5674365ea82b2",
+            "31fafbf94a66d92d"
+          ],
+          "handoffs": 8,
+          "lost": [],
+          "passed": 9,
+          "prefix_usd": "0.001185736",
+          "probes": 26,
+          "remaining": [],
+          "writes": 9
+        }
+      },
+      "original": {
+        "attempts": {
+          "invalid_probe": 40,
+          "tested": 9,
+          "verified": 2
+        },
+        "backtracks": 0,
+        "calls": 51,
+        "cost": "0.002377772",
+        "input": 16795,
+        "ms": 51637,
+        "output": 612,
+        "passed": 2,
+        "probes": 26,
+        "tasks": 9,
+        "unknown_cost": 0,
+        "writes": 2
+      },
+      "reasons": {
+        "bad_bits": 3,
+        "invalid_probe": 40,
+        "last_turn": 7,
+        "previous_input": 37
+      }
+    },
+    "qwen": {
+      "alternatives": {
+        "always": {
+          "calls": 0,
+          "gained": [
+            "00d16d71ab35b41c",
+            "04838af3410d6ff7",
+            "31fafbf94a66d92d"
+          ],
+          "handoffs": 9,
+          "lost": [],
+          "passed": 9,
+          "prefix_usd": "0",
+          "probes": 9,
+          "remaining": [],
+          "writes": 10
+        },
+        "any_failure": {
+          "calls": 18,
+          "gained": [
+            "00d16d71ab35b41c",
+            "04838af3410d6ff7",
+            "31fafbf94a66d92d"
+          ],
+          "handoffs": 4,
+          "lost": [],
+          "passed": 9,
+          "prefix_usd": "0.00106479",
+          "probes": 23,
+          "remaining": [],
+          "writes": 13
+        },
+        "first": {
+          "calls": 21,
+          "gained": [
+            "00d16d71ab35b41c",
+            "04838af3410d6ff7",
+            "31fafbf94a66d92d"
+          ],
+          "handoffs": 4,
+          "lost": [],
+          "passed": 9,
+          "prefix_usd": "0.00125677",
+          "probes": 23,
+          "remaining": [],
+          "writes": 13
+        },
+        "second": {
+          "calls": 26,
+          "gained": [
+            "00d16d71ab35b41c",
+            "04838af3410d6ff7",
+            "31fafbf94a66d92d"
+          ],
+          "handoffs": 3,
+          "lost": [],
+          "passed": 9,
+          "prefix_usd": "0.00158680",
+          "probes": 23,
+          "remaining": [],
+          "writes": 13
+        }
+      },
+      "original": {
+        "attempts": {
+          "duplicate_version": 11,
+          "failed": 4,
+          "invalid_probe": 1,
+          "tested": 9,
+          "verified": 6
+        },
+        "backtracks": 1,
+        "calls": 31,
+        "cost": "0.00190503",
+        "input": 11450,
+        "ms": 42264,
+        "output": 399,
+        "passed": 6,
+        "probes": 23,
+        "tasks": 9,
+        "unknown_cost": 0,
+        "writes": 10
+      },
+      "reasons": {
+        "duplicate_version": 11,
+        "exceeds_budget": 1,
+        "invalid_probe": 1
+      }
+    }
+  }
+}
