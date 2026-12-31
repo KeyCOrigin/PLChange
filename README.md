@@ -2,6 +2,10 @@
 
 English · [简体中文](README.zh-CN.md)
 
+[Experiments 50–60](evidence/60-review/README.md) · [Offline replay](evidence/60-review/replay.html) · [Seven edit histories](evidence/60-review/examples.zip)
+
+On 13 historical TwinCAT changes from five held-out repositories, local repair after the same model opening solved 9 cases. Model-led repair solved 5. A deterministic baseline also solved 9. An improved test order reached 13/13 on the same cases in regression. A second holdout yielded only two Boolean tasks. Run `python3 -B -m scripts.verify_history` offline to verify all stages.
+
 [Experiments 38–49](evidence/49-review/README.md) · [Offline comparison and replay](evidence/49-review/replay.html) · [17 failure and recovery cases](evidence/49-review/cases.zip)
 
 A deterministic policy solved all nine scoped XML tasks from five new repositories. In a separate evaluation of 18 authored monitoring requests, DeepSeek low solved 16 on the first attempt and a language rule solved 13. With the same planner, both solved all 18 in four decisions. Format, vocabulary and handoff regressions are reported separately. Run `python3 -B -m scripts.verify_research` for offline reproduction.

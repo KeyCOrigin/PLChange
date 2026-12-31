@@ -2,6 +2,10 @@
 
 [English](README.md) · 简体中文
 
+[Exp50–60 实验报告](evidence/60-review/README.md) · [13 题逐步回放](evidence/60-review/replay.html) · [7 条完整编辑轨迹](evidence/60-review/examples.zip)
+
+首次在 5 个留出仓库的 13 个 TwinCAT 历史变更上测试。固定模型首步，本地返工通过 9 题，模型返工通过 5 题，纯规则也通过 9 题。调整反例顺序后的 13/13 属于同题回归，第二次跨仓盲测只筛出 2 道布尔题。运行 `python3 -B -m scripts.verify_history` 可离线复核全部阶段。
+
 [Exp38–49 实验报告](evidence/49-review/README.md) · [离线交互回放](evidence/49-review/replay.html) · [17 个失败与修复案例](evidence/49-review/cases.zip)
 
 新一轮五仓 XML 首测中，规则通过 9/9。另在 18 道自拟时序变更单上，DeepSeek low 情景首步通过 16/18，规则 13/18，接入相同搜索器后四步都能通过 18/18。格式、术语和接管实验单列为回归。运行 `python3 -B -m scripts.verify_research` 可复核全部阶段。

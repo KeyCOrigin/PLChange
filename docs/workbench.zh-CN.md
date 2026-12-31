@@ -2,6 +2,8 @@
 
 直接运行 Python 标准库版本，推荐 Python 3.12 或更新版本。命令从仓库根目录执行。默认使用本地规则，无需联网、模型权重或密钥。只在离线副本中工作，不连接设备。
 
+[Exp50–60 TwinCAT 工作台](../evidence/60-review/README.md)支持真实历史变更回放和自带旧版、参考文件的局部编辑。[离线页面](../evidence/60-review/replay.html)可切换返工策略和反例顺序。运行 `python3 -B -m scripts.verify_history --recent` 复核本轮，去掉 `--recent` 可一并复查此前实验。
+
 [Exp38–49 离线交互回放](../evidence/49-review/replay.html)可在本地浏览器切换不同预算与失败案例。下载[案例包](../evidence/49-review/cases.zip)后可按页面中的路径找到原 XML、每次写入、反例和接管轨迹。运行 `python3 -B -m scripts.verify_research --recent` 复核新增阶段。见[读单、搜索和训练对照报告](../evidence/49-review/README.md)。
 
 ## 五步复现

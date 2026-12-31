@@ -1,4 +1,4 @@
-33f241ea5938f3602d8535a8ed0986b4dae67795
+390a1227bba0cd2ff2c79c944b5316e948203ac6
 Python 3.14.8
 Checking verify_research
 Pinned source lists, policies and result seals passed.
@@ -21,6 +21,7 @@ test_reachability_and_no_implicit_extra_targets (test_history.HistoricalLoop.tes
 test_schema_and_archive (test_history.HistoricalLoop.test_schema_and_archive) ... ok
 test_scope_guard (test_history.HistoricalLoop.test_scope_guard) ... ok
 test_st_domains (test_history.HistoricalLoop.test_st_domains) ... ok
+test_transfer_exports_use_the_frozen_verifier (test_history.HistoricalLoop.test_transfer_exports_use_the_frozen_verifier) ... ok
 test_whole_file_roundtrip (test_history.HistoricalLoop.test_whole_file_roundtrip) ... ok
 test_api_reserve_and_cache (test_intent.IntentChecks.test_api_reserve_and_cache) ... ok
 test_bound_and_final_oracle (test_intent.IntentChecks.test_bound_and_final_oracle) ... ok
@@ -91,7 +92,7 @@ test_replay_and_visibility (test_xml_agent.AgentTest.test_replay_and_visibility)
 test_timeout_debits_reserve (test_xml_agent.AgentTest.test_timeout_debits_reserve) ... ok
 
 ----------------------------------------------------------------------
-Ran 86 tests in 3.975s
+Ran 87 tests in 4.097s
 
 OK
 {"failures":{},"passed":104,"replayed":104,"status":{"passed":104},"steps":442,"total":104}
@@ -206,6 +207,8 @@ Checking history_transfer
 {'sources': 2, 'n': 2, 'usage': {'calls': 2, 'usd': '0.000113754', 'unknown': 0, 'input': 681, 'output': 13, 'ms': 1728, 'providers': {'InferenceNet': 1, 'DeepInfra': 1}, 'invalid': 0}, 'forward': {'n': 2, 'passed': 2, 'first': 2, 'writes': 2, 'checked': 9, 'probes': 0, 'calls': 0, 'failed': []}, 'compact': {'n': 2, 'passed': 2, 'first': 2, 'writes': 2, 'checked': 9, 'probes': 0, 'calls': 0, 'failed': []}, 'reader': {'n': 2, 'passed': 2, 'first': 1, 'writes': 2, 'checked': 9, 'probes': 1, 'calls': 2, 'failed': []}, 'selective': {'n': 2, 'passed': 2, 'first': 2, 'writes': 2, 'checked': 9, 'probes': 0, 'calls': 0, 'failed': []}}
 Checking history_native --extra
 6 scans 4 blocks {'BOOL': 6} no mismatches
+Checking history_view
+13 cases 4 rescues
 7 exported paths, 81 files verified.
 22 historical edits {'groups': {'dev': {'requests': 23, 'usd': '0.0019465522'}, 'first': {'requests': 56, 'usd': '0.0042740988'}, 'regression': {'requests': 61, 'usd': '0.002947388'}, 'new': {'requests': 2, 'usd': '0.000113754'}}, 'completed': 142, 'reported_usd': '0.0092817930', 'unavailable_receipts': 6, 'local_reservations_usd': '0.060'}
 Offline historical verification passed.
