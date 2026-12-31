@@ -1,0 +1,79 @@
+{
+  "historical": {
+    "compact": {
+      "calls": 0,
+      "checked": 1665,
+      "first": 0,
+      "n": 13,
+      "passed": 13,
+      "probes": 13,
+      "writes": 27
+    },
+    "isolate": {
+      "calls": 0,
+      "checked": 2230,
+      "first": 0,
+      "n": 13,
+      "passed": 13,
+      "probes": 13,
+      "writes": 27
+    }
+  },
+  "periods": {
+    "1": {
+      "affected": 0,
+      "false_pass": 0,
+      "unchanged": 0
+    },
+    "10": {
+      "affected": 0,
+      "false_pass": 0,
+      "unchanged": 0
+    },
+    "100": {
+      "affected": 2,
+      "false_pass": 13,
+      "unchanged": 0
+    },
+    "1000": {
+      "affected": 4,
+      "false_pass": 69,
+      "unchanged": 2
+    },
+    "20": {
+      "affected": 1,
+      "false_pass": 4,
+      "unchanged": 0
+    },
+    "50": {
+      "affected": 1,
+      "false_pass": 8,
+      "unchanged": 0
+    },
+    "500": {
+      "affected": 2,
+      "false_pass": 40,
+      "unchanged": 1
+    }
+  },
+  "synthetic": {
+    "compact": {
+      "calls": 0,
+      "checked": 122051,
+      "first": 13,
+      "n": 473,
+      "passed": 473,
+      "probes": 778,
+      "writes": 1001
+    },
+    "isolate": {
+      "calls": 0,
+      "checked": 155097,
+      "first": 13,
+      "n": 473,
+      "passed": 473,
+      "probes": 778,
+      "writes": 1001
+    }
+  }
+}
