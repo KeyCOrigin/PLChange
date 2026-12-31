@@ -1,0 +1,19 @@
+{
+  "BASG-Support/TwinCAT_3_Lib": "1a07a1592a6c8e76eb378cba5727368e965e4668",
+  "Beckhoff-JP/PLC_JobManagementFramework": "d6230013fa670a8493980070d57d97a2b16b4367",
+  "Beckhoff-USA-Community/XPlanarApplicationLibrary": "2280000a8fe0d2d965c50dcd969c079649ea0951",
+  "BurksEngineering/TcTransform": "9ae8dbf16c8bf8c858c61322d29264d0dc217254",
+  "OpenCommissioning/OC_TwinCAT_Core": "43d0cb2407dbf8622db8e1e9cf86cba9efb86d19",
+  "OpenCommissioning/OC_TwinCAT_EtherCAT": "d3011fa0e0135dfa97ad7bcd5df96a3847f200c5",
+  "OpenCommissioning/OC_TwinCAT_Profinet": "b67d0d8cd937a97aed4fd9f44d769d8c2bc04c77",
+  "RedRockControls/tcl_TwinCAT_UnitTestLibrary": "880d72008cde24ff096596f50d2f4ff93d594b34",
+  "SmailG/plc-programming": "5fd2f1023ee78243f19b37f534b01feb9a3adfc0",
+  "Zeugwerk/Testbench": "69a9445181acbd4ee3f18eeb64bc8b5d04bc6b63",
+  "fisothemes/FisoThemes-Controller-Toolbox-Library-for-TwinCAT": "5bf3ac407f14932a57dea7ad49ff5d6ffd7e4ec0",
+  "fisothemes/FisoThemes-Time-Library-for-TwinCAT": "a50a9fab9181796dd1012815f9fd6f33d59aabe1",
+  "fisothemes/TwinCat-Dynamic-Collections": "b8be8de48bc0d2103a49d506f1e8c94f9ea0ea02",
+  "milanlazov/twincat-dual-axis-coordinator": "f58f35600584d09b5341581370af5198d89b3ae4",
+  "pcdshub/lcls-twincat-vacuum-serialdrivers": "87b66f3ae047ebbf4b52be5e09b866892ebe4702",
+  "rruiter87/TcCoE": "1ba471b8ce53d8b41efa35404de11fbebcc34636",
+  "teodorapetrovska02/twincat3-plc-projects": "dd0e1843568413fbcfe4e0727634cba5a169e57a"
+}
