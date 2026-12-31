@@ -1,0 +1,269 @@
+{
+  "location": {
+    "lexical": 19,
+    "lexical_top5": 24,
+    "local_only": [
+      "BROTLib--BROTLib-22"
+    ],
+    "model": 21,
+    "model_only": [
+      "BROTLib--BROTLib-10",
+      "BROTLib--BROTLib-4",
+      "pcdshub--lcls-twincat-pmps-81"
+    ],
+    "n": 25
+  },
+  "methods": {
+    "agent_binary": {
+      "attempts": 11,
+      "by_two": 2,
+      "calls": 22,
+      "checked": 2752,
+      "failed": [
+        "BROTLib--BROTLib-7",
+        "BROTLib--BROTLib-17",
+        "BROTLib--BROTLib-18"
+      ],
+      "first": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "n": 5,
+      "passed": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "results": {
+        "invalid_edit": 7,
+        "passed": 2,
+        "repeated": 2
+      },
+      "writes": 2
+    },
+    "agent_witness": {
+      "attempts": 11,
+      "by_two": 2,
+      "calls": 22,
+      "checked": 2752,
+      "failed": [
+        "BROTLib--BROTLib-7",
+        "BROTLib--BROTLib-17",
+        "BROTLib--BROTLib-18"
+      ],
+      "first": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "n": 5,
+      "passed": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "results": {
+        "invalid_edit": 7,
+        "passed": 2,
+        "repeated": 2
+      },
+      "writes": 2
+    },
+    "local_binary": {
+      "attempts": 11,
+      "by_two": 2,
+      "calls": 0,
+      "checked": 2875,
+      "failed": [
+        "BROTLib--BROTLib-7",
+        "BROTLib--BROTLib-17",
+        "BROTLib--BROTLib-18"
+      ],
+      "first": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "n": 5,
+      "passed": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "results": {
+        "failed": 9,
+        "passed": 2
+      },
+      "writes": 11
+    },
+    "local_witness": {
+      "attempts": 9,
+      "by_two": 4,
+      "calls": 0,
+      "checked": 2882,
+      "failed": [
+        "BROTLib--BROTLib-7"
+      ],
+      "first": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "n": 5,
+      "passed": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15",
+        "BROTLib--BROTLib-17",
+        "BROTLib--BROTLib-18"
+      ],
+      "results": {
+        "failed": 5,
+        "passed": 4
+      },
+      "writes": 9
+    },
+    "locate_binary": {
+      "attempts": 11,
+      "by_two": 2,
+      "calls": 11,
+      "checked": 2875,
+      "failed": [
+        "BROTLib--BROTLib-7",
+        "BROTLib--BROTLib-17",
+        "BROTLib--BROTLib-18"
+      ],
+      "first": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "n": 5,
+      "passed": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "results": {
+        "failed": 9,
+        "passed": 2
+      },
+      "writes": 11
+    },
+    "locate_witness": {
+      "attempts": 10,
+      "by_two": 3,
+      "calls": 10,
+      "checked": 2883,
+      "failed": [
+        "BROTLib--BROTLib-7"
+      ],
+      "first": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "n": 5,
+      "passed": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15",
+        "BROTLib--BROTLib-17",
+        "BROTLib--BROTLib-18"
+      ],
+      "results": {
+        "failed": 6,
+        "passed": 4
+      },
+      "writes": 10
+    },
+    "write_binary": {
+      "attempts": 11,
+      "by_two": 2,
+      "calls": 11,
+      "checked": 2752,
+      "failed": [
+        "BROTLib--BROTLib-7",
+        "BROTLib--BROTLib-17",
+        "BROTLib--BROTLib-18"
+      ],
+      "first": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "n": 5,
+      "passed": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "results": {
+        "invalid_edit": 7,
+        "passed": 2,
+        "repeated": 2
+      },
+      "writes": 2
+    },
+    "write_witness": {
+      "attempts": 11,
+      "by_two": 2,
+      "calls": 11,
+      "checked": 2752,
+      "failed": [
+        "BROTLib--BROTLib-7",
+        "BROTLib--BROTLib-17",
+        "BROTLib--BROTLib-18"
+      ],
+      "first": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "n": 5,
+      "passed": [
+        "BROTLib--BROTLib-9",
+        "BROTLib--BROTLib-15"
+      ],
+      "results": {
+        "invalid_edit": 7,
+        "passed": 2,
+        "repeated": 2
+      },
+      "writes": 2
+    }
+  },
+  "repos": {
+    "BROTLib--BROTLib": {
+      "lexical": 18,
+      "lexical_top5": 22,
+      "local_only": [
+        "BROTLib--BROTLib-22"
+      ],
+      "model": 19,
+      "model_only": [
+        "BROTLib--BROTLib-10",
+        "BROTLib--BROTLib-4"
+      ],
+      "n": 23
+    },
+    "pcdshub--lcls-twincat-pmps": {
+      "lexical": 1,
+      "lexical_top5": 2,
+      "local_only": [],
+      "model": 2,
+      "model_only": [
+        "pcdshub--lcls-twincat-pmps-81"
+      ],
+      "n": 2
+    }
+  },
+  "usage": {
+    "errors": {},
+    "output_tokens": 531,
+    "prompt_tokens": 43213,
+    "providers": {
+      "Alibaba": 1,
+      "Cohere": 5,
+      "CoreWeave": 7,
+      "DeepInfra": 6,
+      "DigitalOcean": 2,
+      "Fireworks": 3,
+      "InferenceNet": 6,
+      "PrimeIntellect": 1,
+      "Reka": 4,
+      "River": 6,
+      "Together": 3,
+      "Wafer": 11
+    },
+    "requests": 55,
+    "reserved_usd": "0",
+    "usd": "0.0059638418"
+  }
+}
