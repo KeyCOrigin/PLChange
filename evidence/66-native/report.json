@@ -1,0 +1,45 @@
+{
+  "c": "a32e7b28ca0c14f7163f2473e7936de9d36c00b20c9a6cfa322378451d6f65b3",
+  "differences": 910,
+  "groups": {
+    "dev_before": {
+      "blocks": 7,
+      "differences": 910,
+      "scans": 3105
+    },
+    "dev_passed": {
+      "blocks": 6,
+      "differences": 0,
+      "scans": 5521
+    },
+    "dev_target": {
+      "blocks": 7,
+      "differences": 0,
+      "scans": 3105
+    },
+    "first_before": {
+      "blocks": 12,
+      "differences": 0,
+      "scans": 2044
+    },
+    "first_failed": {
+      "blocks": 20,
+      "differences": 0,
+      "scans": 3773
+    },
+    "first_passed": {
+      "blocks": 4,
+      "differences": 0,
+      "scans": 72
+    },
+    "first_target": {
+      "blocks": 12,
+      "differences": 0,
+      "scans": 2044
+    }
+  },
+  "n": 19664,
+  "native": "3c44dc7f1ecb1c58aeaab1a2ca36264974917c446521f8a42d692c571c95bfed",
+  "source": "bf65f29da0c997a503efd8d223190b7a18c8548052ed0bd07f982d9d0bb181cc",
+  "st": "babada56a38f25006e849672f80eb2af7131e8adf51f2a7f0aa194f9cd569669"
+}
