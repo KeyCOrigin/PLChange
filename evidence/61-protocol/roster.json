@@ -1,0 +1,57 @@
+{
+  "BROTLib/BROTLib": {
+    "closed": 50,
+    "head": "c18f82a7bd90ac65ce32b2af3cb447203616a0c5",
+    "split": "dev"
+  },
+  "BROTLib/HalfBROT": {
+    "closed": 60,
+    "head": "b95c6b631aee49cd286f61387a8cd887ac6b6655",
+    "split": "first"
+  },
+  "BROTLib/IAG50cm": {
+    "closed": 82,
+    "head": "8e34770e9001e0b36169d3a542a79c7c59bbc74b",
+    "split": "first"
+  },
+  "BROTLib/MONETN": {
+    "closed": 7,
+    "head": "107f153c702910d38f05bceb36dd3d02b6c4cc14",
+    "split": "first"
+  },
+  "BROTLib/MONETRoof": {
+    "closed": 27,
+    "head": "909ea3ef049dd8736104e35a6734c2529a43b505",
+    "split": "first"
+  },
+  "BROTLib/MONETS": {
+    "closed": 14,
+    "head": "43805486f632005402010f5bc989494f1bf0d513",
+    "split": "first"
+  },
+  "BROTLib/MONETcommon": {
+    "closed": 87,
+    "head": "63e516eb17b37fa3d77d0dab1228474adc1a2f9c",
+    "split": "first"
+  },
+  "SampleEnvironment/SECoP-PLC": {
+    "closed": 1,
+    "head": "f40783892a4e8edc4d7adf4a13783ff65ac38106",
+    "split": "first"
+  },
+  "pcdshub/lcls-twincat-pmps": {
+    "closed": 26,
+    "head": "cee05012c0815103c28ebd915cfd2d858aec4328",
+    "split": "dev"
+  },
+  "stefanbesler/struckig": {
+    "closed": 15,
+    "head": "1e4192db79edef0b844f80123e87d587c4135b20",
+    "split": "first"
+  },
+  "weingrill/STELLA1": {
+    "closed": 6,
+    "head": "e1836506b712a2f1c070fd43437ade7e75e78580",
+    "split": "first"
+  }
+}
