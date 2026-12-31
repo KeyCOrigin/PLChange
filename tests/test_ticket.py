@@ -97,3 +97,12 @@ class DecisionTests(unittest.TestCase):
         self.assertEqual(decode('{"line":-1,"value":"1"}',["line","value"]),{})
         self.assertEqual(decode('{"file":0,"line":1}',["file"]),{})
         self.assertEqual(decode('{"file":2}',["file"]),{"file":2})
+
+    def test_preserve_both_sides_of_wrapper(self):
+        from plcbench.ticket_agent import expression_only
+        sites=scan(fixture("IF A THEN\nx := 5;\nEND_IF"))
+        self.assertEqual(expression_only(dict(line=1,value="IF A AND B THEN"),sites),
+                          ({"line":1,"value":"A AND B"},True))
+        for n,s in [(1,"ELSIF a THEN"),(2,"y := 1;"),(2,"x := 1; a := TRUE;")]:
+            with self.assertRaises(ValueError):
+                expression_only(dict(line=n,value=s),sites)

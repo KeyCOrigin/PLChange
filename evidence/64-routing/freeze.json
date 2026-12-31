@@ -1,0 +1,13 @@
+{
+  "evidence/61-protocol/README.md": "933a065d1ab076400a06b714a93f50a4ebbb0d1ecec65637e5e7b0882c2f6012",
+  "evidence/61-protocol/roster.json": "94818a6b27d03f7933a433ee5f1dd498609aeaf49ea80bd5e43af315bcffd457",
+  "evidence/63-development/intake.json": "ef00d183e50331a616ed2aec589be4199d42e2defb39f7d3f66b4457decafaaf",
+  "evidence/64-routing/design.md": "985dba04369e5aeab9afa536a886abad8d7b66649d1191af35ffda26474a331b",
+  "plcbench/issue_st.py": "18e7d8e85e8b2b8fd805472b03a46687d1eb2dd1c37f1e8a72f728e4aec709db",
+  "plcbench/router.py": "ad4cb71fd8a6729e9ee9713ce9fb3ba3d492059e1077be1d23dd6fb4d60093df",
+  "plcbench/ticket_agent.py": "4491d119052178f0b0208f010f157e02288795b574f6e882ca06780bb72152f5",
+  "plcbench/workspace.py": "2743c433b945eed64c9ddb1c5841c6fea74ad8832081ee1f4f820f4c79ec02c4",
+  "scripts/ticket_intake.py": "8975327901a188eac95800ec3eac4b6126fe4c39ee718bf4e000f4574f29f83e",
+  "scripts/ticket_run.py": "968b7c2daa30970c0d391af5ee723788f2a94f0251ba80961404b92e758c3678",
+  "scripts/ticket_sources.py": "d408727155d157d5f208b99ec7ec611de27b0ae7fef0eb689e9b211cc2342952"
+}

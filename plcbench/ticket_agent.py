@@ -5,7 +5,7 @@ import json
 import math
 import re
 
-from .issue_st import scan,parse,interpret,same
+from .issue_st import scan,parse,interpret,same,ROW
 from .workspace import dump
 
 STOP=set("the a is as to or and of with it if at for in from to then by that end_if end_var this be on not true false fb f var function_block".split())
@@ -109,6 +109,27 @@ def decode(answer,keys):
         return obj
     except (ValueError,TypeError):
         return {}
+
+
+def expression_only(action,sites):
+    """Accept a wrapped expression only if both sides exactly match the old statement."""
+    value=action["value"].strip()
+    try:
+        parse(value)
+        return dict(action,value=value),False
+    except ValueError:
+        pass
+    site=next((s for s in sites if s.line==action["line"]),None)
+    m=ROW.fullmatch(value)
+    if not site or not m:
+        raise ValueError("Unknown wrapper")
+    j=next(i for i in (1,4,7) if m[i])
+    key=lambda s:re.sub(r"\s+","",s.lower())
+    orig=ROW.fullmatch(site.code)
+    if key(m[j])!=site.key or key(m[j+2])!=key(orig[j+2]):
+        raise ValueError("Changed another token")
+    parse(m[j+1])
+    return dict(action,value=m[j+1]),True
 
 
 def changes(s,text):

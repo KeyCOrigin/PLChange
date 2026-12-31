@@ -11,7 +11,7 @@ import json
 
 from plcbench.issue_st import check_patch,parse
 from plcbench.router import Router,request
-from plcbench.ticket_agent import Project,excerpt,decode,rule_edit
+from plcbench.ticket_agent import Project,excerpt,decode,rule_edit,expression_only
 from plcbench.workspace import ROOT,sha,dump,read,write
 from scripts.ticket_intake import CACHE,EV,ROSTER,STAGES,workspace,issue,clean,tree
 
@@ -34,11 +34,12 @@ def assert_frozen():
 
 
 class Session:
-    def __init__(self,tag,router=None,existing=None,model=MODEL):
+    def __init__(self,tag,router=None,existing=None,model=MODEL,unwrap=False):
         self.tag,self.router,self.model=tag,router,model
+        self.unwrap=unwrap
         self.logs={} if existing is None else existing
 
-    def ask(self,prompt,locate=False):
+    def ask(self,prompt,locate=False,sites=()):
         clean(prompt)
         key=sha(dump(request(self.model,prompt)).encode())
         if key not in self.logs:
@@ -49,13 +50,19 @@ class Session:
                 raise ValueError("Bad receipt")
             answer=res.get("answer","")
             action=decode(answer,["file"] if locate else ["line","value"])
+            unwrapped=False
             if "value" in action:
                 try:
-                    parse(action["value"])
+                    if self.unwrap:
+                        action,unwrapped=expression_only(action,sites)
+                    else:
+                        parse(action["value"])
                 except ValueError:
                     action={}
             self.logs[key]=dict(action=action,response_sha=sha(answer.encode()),
                                 **{k:v for k,v in res.items() if k not in ("answer","request")})
+            if unwrapped:
+                self.logs[key]["unwrapped"]=True
         return self.logs[key]["action"],key
 
 
@@ -87,7 +94,7 @@ def episode(p,old,goals,text,mode,signal,session,out,reverse=False,turns=3,fixed
         else:
             name=p.files[ix]
             if mode in ("write","agent"):
-                act,key=session.ask(p.writer(ix,text,feedback,reverse))
+                act,key=session.ask(p.writer(ix,text,feedback,reverse),sites=p.sites[ix])
                 e["calls"].append(key)
             else:
                 act=rule_edit(p,ix,text,feedback)
@@ -132,9 +139,9 @@ def project_for(t):
     return Project(files,old),old,goals,excerpt(clean(issue(t)))
 
 
-def trial(t,router,saved,base):
+def trial(t,router,saved,base,unwrap=False):
     p,old,goals,text=project_for(t)
-    session=Session(t["id"],router,saved)
+    session=Session(t["id"],router,saved,unwrap=unwrap)
     rank=p.rank(text,[])
     data={"id":t["id"],"files":len(p.files),"truth":[p.files.index(f) for f in t["paths"]],
           "lexical":rank[:5],"runs":{}}
@@ -214,9 +221,9 @@ def run(split,live=False):
     stored={} if live else {r["id"]:r["logs"] for r in json.loads(gzip.decompress((out/"records.json.gz").read_bytes()))}
     router=Router(CACHE/"ledger","0.90") if live else None
     with TemporaryDirectory() as d:
-        base=CACHE/"episodes"/split if live else Path(d)
+        base=CACHE/"episodes"/split if live else Path(d)/split
         def evaluate(t):
-            item=trial(t,router,stored.get(t["id"]),base)
+            item=trial(t,router,stored.get(t["id"]),base,unwrap=split=="first")
             if live:
                 print(t["id"],len(item["logs"]),flush=True)
             return item
