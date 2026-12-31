@@ -1,0 +1,418 @@
+{
+  "later": {
+    "methods": {
+      "continue": {
+        "1": {
+          "attempts": 9,
+          "conflicts": 4,
+          "passed": [
+            "BROTLib--IAG50cm-57",
+            "BROTLib--MONETcommon-10"
+          ],
+          "strict_hits": 0,
+          "writes": 9
+        },
+        "2": {
+          "attempts": 16,
+          "conflicts": 7,
+          "passed": [
+            "BROTLib--IAG50cm-57",
+            "BROTLib--IAG50cm-187",
+            "BROTLib--MONETcommon-10",
+            "stefanbesler--struckig-9"
+          ],
+          "strict_hits": 0,
+          "writes": 16
+        },
+        "4": {
+          "attempts": 26,
+          "conflicts": 14,
+          "passed": [
+            "BROTLib--IAG50cm-69",
+            "BROTLib--IAG50cm-57",
+            "BROTLib--IAG50cm-187",
+            "BROTLib--MONETcommon-10",
+            "stefanbesler--struckig-9"
+          ],
+          "strict_hits": 1,
+          "writes": 26
+        },
+        "8": {
+          "attempts": 42,
+          "conflicts": 30,
+          "passed": [
+            "BROTLib--IAG50cm-69",
+            "BROTLib--IAG50cm-57",
+            "BROTLib--IAG50cm-187",
+            "BROTLib--MONETcommon-10",
+            "stefanbesler--struckig-9"
+          ],
+          "strict_hits": 1,
+          "writes": 42
+        }
+      },
+      "extend": {
+        "1": {
+          "attempts": 9,
+          "conflicts": 4,
+          "passed": [
+            "BROTLib--IAG50cm-57",
+            "BROTLib--MONETcommon-10"
+          ],
+          "strict_hits": 0,
+          "writes": 9
+        },
+        "2": {
+          "attempts": 16,
+          "conflicts": 7,
+          "passed": [
+            "BROTLib--HalfBROT-136",
+            "BROTLib--HalfBROT-152",
+            "BROTLib--IAG50cm-57",
+            "BROTLib--MONETcommon-156",
+            "BROTLib--MONETcommon-10",
+            "stefanbesler--struckig-9"
+          ],
+          "strict_hits": 0,
+          "writes": 16
+        },
+        "4": {
+          "attempts": 22,
+          "conflicts": 11,
+          "passed": [
+            "BROTLib--HalfBROT-136",
+            "BROTLib--HalfBROT-152",
+            "BROTLib--IAG50cm-57",
+            "BROTLib--IAG50cm-187",
+            "BROTLib--MONETcommon-156",
+            "BROTLib--MONETcommon-10",
+            "stefanbesler--struckig-9"
+          ],
+          "strict_hits": 0,
+          "writes": 22
+        },
+        "8": {
+          "attempts": 30,
+          "conflicts": 19,
+          "passed": [
+            "BROTLib--HalfBROT-136",
+            "BROTLib--HalfBROT-152",
+            "BROTLib--IAG50cm-57",
+            "BROTLib--IAG50cm-187",
+            "BROTLib--MONETcommon-156",
+            "BROTLib--MONETcommon-10",
+            "stefanbesler--struckig-9"
+          ],
+          "strict_hits": 0,
+          "writes": 30
+        }
+      },
+      "move": {
+        "1": {
+          "attempts": 9,
+          "conflicts": 4,
+          "passed": [
+            "BROTLib--IAG50cm-57",
+            "BROTLib--MONETcommon-10"
+          ],
+          "strict_hits": 0,
+          "writes": 9
+        },
+        "2": {
+          "attempts": 16,
+          "conflicts": 7,
+          "passed": [
+            "BROTLib--IAG50cm-57",
+            "BROTLib--IAG50cm-187",
+            "BROTLib--MONETcommon-10",
+            "stefanbesler--struckig-9"
+          ],
+          "strict_hits": 0,
+          "writes": 16
+        },
+        "4": {
+          "attempts": 26,
+          "conflicts": 14,
+          "passed": [
+            "BROTLib--IAG50cm-69",
+            "BROTLib--IAG50cm-57",
+            "BROTLib--IAG50cm-187",
+            "BROTLib--MONETcommon-10",
+            "stefanbesler--struckig-9"
+          ],
+          "strict_hits": 1,
+          "writes": 26
+        },
+        "8": {
+          "attempts": 42,
+          "conflicts": 30,
+          "passed": [
+            "BROTLib--IAG50cm-69",
+            "BROTLib--IAG50cm-57",
+            "BROTLib--IAG50cm-187",
+            "BROTLib--MONETcommon-10",
+            "stefanbesler--struckig-9"
+          ],
+          "strict_hits": 1,
+          "writes": 42
+        }
+      }
+    },
+    "n": 9,
+    "tags": {
+      "disjoint": [
+        "BROTLib--HalfBROT-136",
+        "BROTLib--HalfBROT-152",
+        "BROTLib--MONETcommon-156"
+      ],
+      "multiple": [
+        "BROTLib--IAG50cm-187",
+        "BROTLib--MONETcommon-10"
+      ],
+      "scalar": [
+        "BROTLib--MONETcommon-96",
+        "stefanbesler--struckig-9"
+      ],
+      "strict": [
+        "BROTLib--IAG50cm-69"
+      ]
+    }
+  },
+  "original": {
+    "methods": {
+      "continue": {
+        "1": {
+          "attempts": 10,
+          "conflicts": 0,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 3,
+          "writes": 10
+        },
+        "2": {
+          "attempts": 11,
+          "conflicts": 0,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--HalfBROT-114",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 4,
+          "writes": 11
+        },
+        "4": {
+          "attempts": 11,
+          "conflicts": 0,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--HalfBROT-114",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 4,
+          "writes": 11
+        },
+        "8": {
+          "attempts": 11,
+          "conflicts": 0,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--HalfBROT-114",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 4,
+          "writes": 11
+        }
+      },
+      "extend": {
+        "1": {
+          "attempts": 10,
+          "conflicts": 0,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 3,
+          "writes": 10
+        },
+        "2": {
+          "attempts": 11,
+          "conflicts": 0,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 3,
+          "writes": 11
+        },
+        "4": {
+          "attempts": 13,
+          "conflicts": 2,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 3,
+          "writes": 13
+        },
+        "8": {
+          "attempts": 17,
+          "conflicts": 6,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 3,
+          "writes": 17
+        }
+      },
+      "move": {
+        "1": {
+          "attempts": 10,
+          "conflicts": 0,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 3,
+          "writes": 10
+        },
+        "2": {
+          "attempts": 11,
+          "conflicts": 0,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--HalfBROT-114",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 4,
+          "writes": 11
+        },
+        "4": {
+          "attempts": 11,
+          "conflicts": 0,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--HalfBROT-114",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 4,
+          "writes": 11
+        },
+        "8": {
+          "attempts": 11,
+          "conflicts": 0,
+          "passed": [
+            "BROTLib--HalfBROT-16",
+            "BROTLib--HalfBROT-114",
+            "BROTLib--IAG50cm-15",
+            "BROTLib--IAG50cm-109",
+            "BROTLib--MONETRoof-8",
+            "BROTLib--MONETRoof-9",
+            "BROTLib--MONETS-58",
+            "BROTLib--MONETcommon-8",
+            "BROTLib--MONETcommon-21",
+            "BROTLib--MONETcommon-246"
+          ],
+          "strict_hits": 4,
+          "writes": 11
+        }
+      }
+    },
+    "n": 10,
+    "tags": {
+      "disjoint": [],
+      "multiple": [
+        "BROTLib--IAG50cm-15"
+      ],
+      "scalar": [
+        "BROTLib--MONETRoof-9",
+        "BROTLib--MONETS-58"
+      ],
+      "strict": [
+        "BROTLib--HalfBROT-114",
+        "BROTLib--IAG50cm-109",
+        "BROTLib--MONETcommon-21",
+        "BROTLib--MONETcommon-246"
+      ]
+    }
+  }
+}
