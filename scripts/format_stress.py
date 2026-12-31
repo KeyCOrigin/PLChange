@@ -96,9 +96,10 @@ def query(job):
     return result
 
 
-def collect(live):
-    path = DEST/"responses.json"
-    work = jobs()
+def collect(live, *, folder=DEST, work=None):
+    path = folder/"responses.json"
+    if work is None:
+        work = jobs()
     if live and not path.exists():
         if not os.environ.get("OPENROUTER_API_KEY", "").strip():
             raise ValueError("Missing key")
