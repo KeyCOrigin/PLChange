@@ -1,0 +1,8 @@
+{
+  "evidence/43-first/freeze.json": "b3902129ca36eba75be350a33db8cadd0942ff9757b08b7dc84e8632c5bf887b",
+  "evidence/47-deltas/design.md": "d75a1302bb2d25683bbefd5a7252fef9341007b017de8bc60a516f109445defb",
+  "fixtures/timing/deltas.tsv": "ee08337f737a1546e7bb93a105976093fe00e7b8d398271ad2942e2e42a3cfc6",
+  "plcbench/deltas.py": "12933b36871b9afe2ea3dbe78ff3c65d0349daf6037bea3a174f9bb6f23dc4fd",
+  "scripts/delta_study.py": "ba2d31ffd8f124a74f7bd3aeea80a9293a123a65a979fc22cbb09b9e9f940511",
+  "scripts/format_stress.py": "206cc5bacee32c74de7944ed31e018b44650ba0857e6401613eb1e887fe1dffb"
+}
