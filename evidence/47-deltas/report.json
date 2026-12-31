@@ -1,0 +1,1684 @@
+{
+  "explicit_all": {
+    "methods": {
+      "base": {
+        "first_errors": [
+          "15a65eb2acd65192",
+          "44b702c8f60e9e44",
+          "45d7a9e64eba84ac",
+          "4a12834d37a899dc",
+          "5239095cb686687b",
+          "54765a9e58049b41",
+          "55332c88a0046f8a",
+          "5b60c843a9ba54e0",
+          "5f690dedbd4a8b18",
+          "6ffa2d50ca5a5dca",
+          "707d7060ba05314a",
+          "7a0fbdd5c9e9843b",
+          "94a532b3356705e3",
+          "98ba7553e9e07529",
+          "9d1388494a82ace7",
+          "9f04a05174ee0675",
+          "b2569cb5ff0da999",
+          "c2cee7c095cee6e5",
+          "cbb071bb986a3373",
+          "dcb6659e17fcab5a",
+          "f0cd764d5d0368b4",
+          "f447121f447732a4",
+          "f6defb587de422c9",
+          "f857d48390e9f0a7"
+        ],
+        "missed": {
+          "carry": 12,
+          "level": 11,
+          "mode": 11,
+          "threshold": 14
+        },
+        "passed": [
+          0,
+          3,
+          20,
+          24
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          10
+        ],
+        "unnecessary": {},
+        "writes": [
+          24,
+          48,
+          80,
+          80
+        ],
+        "wrong_replacement": {}
+      },
+      "low": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 24,
+          "errors": [],
+          "finish": {
+            "stop": 24
+          },
+          "input": 6862,
+          "invalid": [],
+          "median_ms": 1919.5,
+          "missing_usage": 0,
+          "output": 5876,
+          "providers": {
+            "Relace": 24
+          },
+          "reasoning": 5863,
+          "usd": "0.00220450"
+        },
+        "writes": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "wrong_replacement": {}
+      },
+      "no_text": {
+        "first_errors": [
+          "15a65eb2acd65192",
+          "44b702c8f60e9e44",
+          "45d7a9e64eba84ac",
+          "4a12834d37a899dc",
+          "5239095cb686687b",
+          "54765a9e58049b41",
+          "55332c88a0046f8a",
+          "5b60c843a9ba54e0",
+          "5f690dedbd4a8b18",
+          "6ffa2d50ca5a5dca",
+          "707d7060ba05314a",
+          "7a0fbdd5c9e9843b",
+          "94a532b3356705e3",
+          "98ba7553e9e07529",
+          "9d1388494a82ace7",
+          "9f04a05174ee0675",
+          "b2569cb5ff0da999",
+          "c2cee7c095cee6e5",
+          "cbb071bb986a3373",
+          "dcb6659e17fcab5a",
+          "f0cd764d5d0368b4",
+          "f447121f447732a4",
+          "f6defb587de422c9",
+          "f857d48390e9f0a7"
+        ],
+        "missed": {},
+        "passed": [
+          0,
+          6,
+          21,
+          24
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          9
+        ],
+        "unnecessary": {},
+        "writes": [
+          24,
+          48,
+          78,
+          78
+        ],
+        "wrong_replacement": {}
+      },
+      "none": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 24,
+          "errors": [],
+          "finish": {
+            "stop": 24
+          },
+          "input": 6286,
+          "invalid": [],
+          "median_ms": 1334.0,
+          "missing_usage": 0,
+          "output": 456,
+          "providers": {
+            "Relace": 24
+          },
+          "reasoning": 0,
+          "usd": "0.00103410"
+        },
+        "writes": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "wrong_replacement": {}
+      },
+      "rule": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "writes": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "wrong_replacement": {}
+      }
+    },
+    "n": 24,
+    "pairs": {
+      "low_vs_none": {
+        "both": [
+          "15a65eb2acd65192",
+          "44b702c8f60e9e44",
+          "45d7a9e64eba84ac",
+          "4a12834d37a899dc",
+          "5239095cb686687b",
+          "54765a9e58049b41",
+          "55332c88a0046f8a",
+          "5b60c843a9ba54e0",
+          "5f690dedbd4a8b18",
+          "6ffa2d50ca5a5dca",
+          "707d7060ba05314a",
+          "7a0fbdd5c9e9843b",
+          "94a532b3356705e3",
+          "98ba7553e9e07529",
+          "9d1388494a82ace7",
+          "9f04a05174ee0675",
+          "b2569cb5ff0da999",
+          "c2cee7c095cee6e5",
+          "cbb071bb986a3373",
+          "dcb6659e17fcab5a",
+          "f0cd764d5d0368b4",
+          "f447121f447732a4",
+          "f6defb587de422c9",
+          "f857d48390e9f0a7"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      },
+      "low_vs_rule": {
+        "both": [
+          "15a65eb2acd65192",
+          "44b702c8f60e9e44",
+          "45d7a9e64eba84ac",
+          "4a12834d37a899dc",
+          "5239095cb686687b",
+          "54765a9e58049b41",
+          "55332c88a0046f8a",
+          "5b60c843a9ba54e0",
+          "5f690dedbd4a8b18",
+          "6ffa2d50ca5a5dca",
+          "707d7060ba05314a",
+          "7a0fbdd5c9e9843b",
+          "94a532b3356705e3",
+          "98ba7553e9e07529",
+          "9d1388494a82ace7",
+          "9f04a05174ee0675",
+          "b2569cb5ff0da999",
+          "c2cee7c095cee6e5",
+          "cbb071bb986a3373",
+          "dcb6659e17fcab5a",
+          "f0cd764d5d0368b4",
+          "f447121f447732a4",
+          "f6defb587de422c9",
+          "f857d48390e9f0a7"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      },
+      "none_vs_rule": {
+        "both": [
+          "15a65eb2acd65192",
+          "44b702c8f60e9e44",
+          "45d7a9e64eba84ac",
+          "4a12834d37a899dc",
+          "5239095cb686687b",
+          "54765a9e58049b41",
+          "55332c88a0046f8a",
+          "5b60c843a9ba54e0",
+          "5f690dedbd4a8b18",
+          "6ffa2d50ca5a5dca",
+          "707d7060ba05314a",
+          "7a0fbdd5c9e9843b",
+          "94a532b3356705e3",
+          "98ba7553e9e07529",
+          "9d1388494a82ace7",
+          "9f04a05174ee0675",
+          "b2569cb5ff0da999",
+          "c2cee7c095cee6e5",
+          "cbb071bb986a3373",
+          "dcb6659e17fcab5a",
+          "f0cd764d5d0368b4",
+          "f447121f447732a4",
+          "f6defb587de422c9",
+          "f857d48390e9f0a7"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      }
+    }
+  },
+  "explicit_multiple": {
+    "methods": {
+      "base": {
+        "first_errors": [
+          "44b702c8f60e9e44",
+          "5239095cb686687b",
+          "54765a9e58049b41",
+          "7a0fbdd5c9e9843b",
+          "94a532b3356705e3",
+          "98ba7553e9e07529",
+          "9d1388494a82ace7",
+          "9f04a05174ee0675",
+          "cbb071bb986a3373",
+          "dcb6659e17fcab5a",
+          "f0cd764d5d0368b4",
+          "f447121f447732a4"
+        ],
+        "missed": {
+          "carry": 9,
+          "level": 8,
+          "mode": 8,
+          "threshold": 11
+        },
+        "passed": [
+          0,
+          2,
+          10,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          24,
+          38,
+          38
+        ],
+        "wrong_replacement": {}
+      },
+      "low": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 12,
+          "errors": [],
+          "finish": {
+            "stop": 12
+          },
+          "input": 3496,
+          "invalid": [],
+          "median_ms": 2164.0,
+          "missing_usage": 0,
+          "output": 3454,
+          "providers": {
+            "Relace": 12
+          },
+          "reasoning": 3441,
+          "usd": "0.00121520"
+        },
+        "writes": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "wrong_replacement": {}
+      },
+      "no_text": {
+        "first_errors": [
+          "44b702c8f60e9e44",
+          "5239095cb686687b",
+          "54765a9e58049b41",
+          "7a0fbdd5c9e9843b",
+          "94a532b3356705e3",
+          "98ba7553e9e07529",
+          "9d1388494a82ace7",
+          "9f04a05174ee0675",
+          "cbb071bb986a3373",
+          "dcb6659e17fcab5a",
+          "f0cd764d5d0368b4",
+          "f447121f447732a4"
+        ],
+        "missed": {},
+        "passed": [
+          0,
+          3,
+          10,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          24,
+          38,
+          38
+        ],
+        "wrong_replacement": {}
+      },
+      "none": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 12,
+          "errors": [],
+          "finish": {
+            "stop": 12
+          },
+          "input": 3208,
+          "invalid": [],
+          "median_ms": 1336.0,
+          "missing_usage": 0,
+          "output": 228,
+          "providers": {
+            "Relace": 12
+          },
+          "reasoning": 0,
+          "usd": "0.00052680"
+        },
+        "writes": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "wrong_replacement": {}
+      },
+      "rule": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "wrong_replacement": {}
+      }
+    },
+    "n": 12,
+    "pairs": {
+      "low_vs_none": {
+        "both": [
+          "44b702c8f60e9e44",
+          "5239095cb686687b",
+          "54765a9e58049b41",
+          "7a0fbdd5c9e9843b",
+          "94a532b3356705e3",
+          "98ba7553e9e07529",
+          "9d1388494a82ace7",
+          "9f04a05174ee0675",
+          "cbb071bb986a3373",
+          "dcb6659e17fcab5a",
+          "f0cd764d5d0368b4",
+          "f447121f447732a4"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      },
+      "low_vs_rule": {
+        "both": [
+          "44b702c8f60e9e44",
+          "5239095cb686687b",
+          "54765a9e58049b41",
+          "7a0fbdd5c9e9843b",
+          "94a532b3356705e3",
+          "98ba7553e9e07529",
+          "9d1388494a82ace7",
+          "9f04a05174ee0675",
+          "cbb071bb986a3373",
+          "dcb6659e17fcab5a",
+          "f0cd764d5d0368b4",
+          "f447121f447732a4"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      },
+      "none_vs_rule": {
+        "both": [
+          "44b702c8f60e9e44",
+          "5239095cb686687b",
+          "54765a9e58049b41",
+          "7a0fbdd5c9e9843b",
+          "94a532b3356705e3",
+          "98ba7553e9e07529",
+          "9d1388494a82ace7",
+          "9f04a05174ee0675",
+          "cbb071bb986a3373",
+          "dcb6659e17fcab5a",
+          "f0cd764d5d0368b4",
+          "f447121f447732a4"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      }
+    }
+  },
+  "explicit_single": {
+    "methods": {
+      "base": {
+        "first_errors": [
+          "15a65eb2acd65192",
+          "45d7a9e64eba84ac",
+          "4a12834d37a899dc",
+          "55332c88a0046f8a",
+          "5b60c843a9ba54e0",
+          "5f690dedbd4a8b18",
+          "6ffa2d50ca5a5dca",
+          "707d7060ba05314a",
+          "b2569cb5ff0da999",
+          "c2cee7c095cee6e5",
+          "f6defb587de422c9",
+          "f857d48390e9f0a7"
+        ],
+        "missed": {
+          "carry": 3,
+          "level": 3,
+          "mode": 3,
+          "threshold": 3
+        },
+        "passed": [
+          0,
+          1,
+          10,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          24,
+          42,
+          42
+        ],
+        "wrong_replacement": {}
+      },
+      "low": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 12,
+          "errors": [],
+          "finish": {
+            "stop": 12
+          },
+          "input": 3366,
+          "invalid": [],
+          "median_ms": 1853.5,
+          "missing_usage": 0,
+          "output": 2422,
+          "providers": {
+            "Relace": 12
+          },
+          "reasoning": 2422,
+          "usd": "0.00098930"
+        },
+        "writes": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "wrong_replacement": {}
+      },
+      "no_text": {
+        "first_errors": [
+          "15a65eb2acd65192",
+          "45d7a9e64eba84ac",
+          "4a12834d37a899dc",
+          "55332c88a0046f8a",
+          "5b60c843a9ba54e0",
+          "5f690dedbd4a8b18",
+          "6ffa2d50ca5a5dca",
+          "707d7060ba05314a",
+          "b2569cb5ff0da999",
+          "c2cee7c095cee6e5",
+          "f6defb587de422c9",
+          "f857d48390e9f0a7"
+        ],
+        "missed": {},
+        "passed": [
+          0,
+          3,
+          11,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          24,
+          40,
+          40
+        ],
+        "wrong_replacement": {}
+      },
+      "none": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 12,
+          "errors": [],
+          "finish": {
+            "stop": 12
+          },
+          "input": 3078,
+          "invalid": [],
+          "median_ms": 1321.5,
+          "missing_usage": 0,
+          "output": 228,
+          "providers": {
+            "Relace": 12
+          },
+          "reasoning": 0,
+          "usd": "0.00050730"
+        },
+        "writes": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "wrong_replacement": {}
+      },
+      "rule": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "wrong_replacement": {}
+      }
+    },
+    "n": 12,
+    "pairs": {
+      "low_vs_none": {
+        "both": [
+          "15a65eb2acd65192",
+          "45d7a9e64eba84ac",
+          "4a12834d37a899dc",
+          "55332c88a0046f8a",
+          "5b60c843a9ba54e0",
+          "5f690dedbd4a8b18",
+          "6ffa2d50ca5a5dca",
+          "707d7060ba05314a",
+          "b2569cb5ff0da999",
+          "c2cee7c095cee6e5",
+          "f6defb587de422c9",
+          "f857d48390e9f0a7"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      },
+      "low_vs_rule": {
+        "both": [
+          "15a65eb2acd65192",
+          "45d7a9e64eba84ac",
+          "4a12834d37a899dc",
+          "55332c88a0046f8a",
+          "5b60c843a9ba54e0",
+          "5f690dedbd4a8b18",
+          "6ffa2d50ca5a5dca",
+          "707d7060ba05314a",
+          "b2569cb5ff0da999",
+          "c2cee7c095cee6e5",
+          "f6defb587de422c9",
+          "f857d48390e9f0a7"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      },
+      "none_vs_rule": {
+        "both": [
+          "15a65eb2acd65192",
+          "45d7a9e64eba84ac",
+          "4a12834d37a899dc",
+          "55332c88a0046f8a",
+          "5b60c843a9ba54e0",
+          "5f690dedbd4a8b18",
+          "6ffa2d50ca5a5dca",
+          "707d7060ba05314a",
+          "b2569cb5ff0da999",
+          "c2cee7c095cee6e5",
+          "f6defb587de422c9",
+          "f857d48390e9f0a7"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      }
+    }
+  },
+  "narrative_all": {
+    "methods": {
+      "base": {
+        "first_errors": [
+          "0232e64de29ce434",
+          "0d59b758818f2ce1",
+          "175ca0fa9ce11409",
+          "2614783056976738",
+          "4efefa069c3e425f",
+          "6f75c2857e4806e5",
+          "72daae8560e79e77",
+          "8bc5ccd25dd020c3",
+          "8d81a420cb37ef7c",
+          "915592e69fea12ab",
+          "950c20ae99cba10a",
+          "96ddbec3ab0bd0e6",
+          "a09710e5b6fa33f7",
+          "a16e1d9388a313da",
+          "a9bd75ff5dc261d2",
+          "aa1cc00f0d4e26ae",
+          "c8446107831c5423",
+          "d2830fd14441e68f",
+          "dd75ac2386ceb88e",
+          "e153b18f528b0746",
+          "e20c4c42c1705f16",
+          "e550d165c3a31a3e",
+          "ec3aa74128c87022",
+          "f04d9b59a8585a70"
+        ],
+        "missed": {
+          "carry": 12,
+          "level": 11,
+          "mode": 11,
+          "threshold": 14
+        },
+        "passed": [
+          0,
+          3,
+          20,
+          24
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          10
+        ],
+        "unnecessary": {},
+        "writes": [
+          24,
+          48,
+          80,
+          80
+        ],
+        "wrong_replacement": {}
+      },
+      "low": {
+        "first_errors": [
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6",
+          "a16e1d9388a313da",
+          "ec3aa74128c87022"
+        ],
+        "missed": {
+          "level": 2
+        },
+        "passed": [
+          20,
+          20,
+          23,
+          24
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 24,
+          "errors": [],
+          "finish": {
+            "length": 2,
+            "stop": 22
+          },
+          "input": 7142,
+          "invalid": [
+            "96ddbec3ab0bd0e6",
+            "a16e1d9388a313da"
+          ],
+          "median_ms": 2499.0,
+          "missing_usage": 0,
+          "output": 11176,
+          "providers": {
+            "Relace": 24
+          },
+          "reasoning": 11175,
+          "usd": "0.00330650"
+        },
+        "writes": [
+          22,
+          26,
+          33,
+          34
+        ],
+        "wrong_replacement": {}
+      },
+      "no_text": {
+        "first_errors": [
+          "0232e64de29ce434",
+          "0d59b758818f2ce1",
+          "175ca0fa9ce11409",
+          "2614783056976738",
+          "4efefa069c3e425f",
+          "6f75c2857e4806e5",
+          "72daae8560e79e77",
+          "8bc5ccd25dd020c3",
+          "8d81a420cb37ef7c",
+          "915592e69fea12ab",
+          "950c20ae99cba10a",
+          "96ddbec3ab0bd0e6",
+          "a09710e5b6fa33f7",
+          "a16e1d9388a313da",
+          "a9bd75ff5dc261d2",
+          "aa1cc00f0d4e26ae",
+          "c8446107831c5423",
+          "d2830fd14441e68f",
+          "dd75ac2386ceb88e",
+          "e153b18f528b0746",
+          "e20c4c42c1705f16",
+          "e550d165c3a31a3e",
+          "ec3aa74128c87022",
+          "f04d9b59a8585a70"
+        ],
+        "missed": {},
+        "passed": [
+          0,
+          6,
+          21,
+          24
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          9
+        ],
+        "unnecessary": {},
+        "writes": [
+          24,
+          48,
+          78,
+          78
+        ],
+        "wrong_replacement": {}
+      },
+      "none": {
+        "first_errors": [
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6",
+          "ec3aa74128c87022"
+        ],
+        "missed": {
+          "level": 3
+        },
+        "passed": [
+          21,
+          22,
+          24,
+          24
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 24,
+          "errors": [],
+          "finish": {
+            "stop": 24
+          },
+          "input": 6566,
+          "invalid": [],
+          "median_ms": 1288.5,
+          "missing_usage": 0,
+          "output": 456,
+          "providers": {
+            "Relace": 24
+          },
+          "reasoning": 0,
+          "usd": "0.00107610"
+        },
+        "writes": [
+          24,
+          27,
+          31,
+          31
+        ],
+        "wrong_replacement": {}
+      },
+      "rule": {
+        "first_errors": [
+          "0d59b758818f2ce1",
+          "2614783056976738",
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6"
+        ],
+        "missed": {
+          "carry": 2,
+          "level": 2,
+          "mode": 1
+        },
+        "passed": [
+          20,
+          20,
+          23,
+          24
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "unnecessary": {},
+        "writes": [
+          24,
+          28,
+          34,
+          34
+        ],
+        "wrong_replacement": {}
+      }
+    },
+    "n": 24,
+    "pairs": {
+      "low_vs_none": {
+        "both": [
+          "0232e64de29ce434",
+          "0d59b758818f2ce1",
+          "175ca0fa9ce11409",
+          "2614783056976738",
+          "4efefa069c3e425f",
+          "72daae8560e79e77",
+          "8bc5ccd25dd020c3",
+          "8d81a420cb37ef7c",
+          "915592e69fea12ab",
+          "950c20ae99cba10a",
+          "a09710e5b6fa33f7",
+          "a9bd75ff5dc261d2",
+          "aa1cc00f0d4e26ae",
+          "c8446107831c5423",
+          "d2830fd14441e68f",
+          "dd75ac2386ceb88e",
+          "e153b18f528b0746",
+          "e20c4c42c1705f16",
+          "e550d165c3a31a3e",
+          "f04d9b59a8585a70"
+        ],
+        "lost": [
+          "a16e1d9388a313da"
+        ],
+        "neither": [
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6",
+          "ec3aa74128c87022"
+        ],
+        "won": []
+      },
+      "low_vs_rule": {
+        "both": [
+          "0232e64de29ce434",
+          "175ca0fa9ce11409",
+          "4efefa069c3e425f",
+          "72daae8560e79e77",
+          "8bc5ccd25dd020c3",
+          "8d81a420cb37ef7c",
+          "915592e69fea12ab",
+          "950c20ae99cba10a",
+          "a09710e5b6fa33f7",
+          "a9bd75ff5dc261d2",
+          "aa1cc00f0d4e26ae",
+          "c8446107831c5423",
+          "d2830fd14441e68f",
+          "dd75ac2386ceb88e",
+          "e153b18f528b0746",
+          "e20c4c42c1705f16",
+          "e550d165c3a31a3e",
+          "f04d9b59a8585a70"
+        ],
+        "lost": [
+          "a16e1d9388a313da",
+          "ec3aa74128c87022"
+        ],
+        "neither": [
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6"
+        ],
+        "won": [
+          "0d59b758818f2ce1",
+          "2614783056976738"
+        ]
+      },
+      "none_vs_rule": {
+        "both": [
+          "0232e64de29ce434",
+          "175ca0fa9ce11409",
+          "4efefa069c3e425f",
+          "72daae8560e79e77",
+          "8bc5ccd25dd020c3",
+          "8d81a420cb37ef7c",
+          "915592e69fea12ab",
+          "950c20ae99cba10a",
+          "a09710e5b6fa33f7",
+          "a16e1d9388a313da",
+          "a9bd75ff5dc261d2",
+          "aa1cc00f0d4e26ae",
+          "c8446107831c5423",
+          "d2830fd14441e68f",
+          "dd75ac2386ceb88e",
+          "e153b18f528b0746",
+          "e20c4c42c1705f16",
+          "e550d165c3a31a3e",
+          "f04d9b59a8585a70"
+        ],
+        "lost": [
+          "ec3aa74128c87022"
+        ],
+        "neither": [
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6"
+        ],
+        "won": [
+          "0d59b758818f2ce1",
+          "2614783056976738"
+        ]
+      }
+    }
+  },
+  "narrative_multiple": {
+    "methods": {
+      "base": {
+        "first_errors": [
+          "0232e64de29ce434",
+          "0d59b758818f2ce1",
+          "175ca0fa9ce11409",
+          "2614783056976738",
+          "4efefa069c3e425f",
+          "6f75c2857e4806e5",
+          "915592e69fea12ab",
+          "96ddbec3ab0bd0e6",
+          "a09710e5b6fa33f7",
+          "a16e1d9388a313da",
+          "dd75ac2386ceb88e",
+          "ec3aa74128c87022"
+        ],
+        "missed": {
+          "carry": 9,
+          "level": 8,
+          "mode": 8,
+          "threshold": 11
+        },
+        "passed": [
+          0,
+          2,
+          10,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          24,
+          38,
+          38
+        ],
+        "wrong_replacement": {}
+      },
+      "low": {
+        "first_errors": [
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6",
+          "a16e1d9388a313da",
+          "ec3aa74128c87022"
+        ],
+        "missed": {
+          "level": 2
+        },
+        "passed": [
+          8,
+          8,
+          11,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 12,
+          "errors": [],
+          "finish": {
+            "length": 2,
+            "stop": 10
+          },
+          "input": 3600,
+          "invalid": [
+            "96ddbec3ab0bd0e6",
+            "a16e1d9388a313da"
+          ],
+          "median_ms": 3051.5,
+          "missing_usage": 0,
+          "output": 7043,
+          "providers": {
+            "Relace": 12
+          },
+          "reasoning": 7042,
+          "usd": "0.00194860"
+        },
+        "writes": [
+          10,
+          14,
+          21,
+          22
+        ],
+        "wrong_replacement": {}
+      },
+      "no_text": {
+        "first_errors": [
+          "0232e64de29ce434",
+          "0d59b758818f2ce1",
+          "175ca0fa9ce11409",
+          "2614783056976738",
+          "4efefa069c3e425f",
+          "6f75c2857e4806e5",
+          "915592e69fea12ab",
+          "96ddbec3ab0bd0e6",
+          "a09710e5b6fa33f7",
+          "a16e1d9388a313da",
+          "dd75ac2386ceb88e",
+          "ec3aa74128c87022"
+        ],
+        "missed": {},
+        "passed": [
+          0,
+          3,
+          10,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          24,
+          38,
+          38
+        ],
+        "wrong_replacement": {}
+      },
+      "none": {
+        "first_errors": [
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6",
+          "ec3aa74128c87022"
+        ],
+        "missed": {
+          "level": 3
+        },
+        "passed": [
+          9,
+          10,
+          12,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 12,
+          "errors": [],
+          "finish": {
+            "stop": 12
+          },
+          "input": 3312,
+          "invalid": [],
+          "median_ms": 1304.0,
+          "missing_usage": 0,
+          "output": 228,
+          "providers": {
+            "Relace": 12
+          },
+          "reasoning": 0,
+          "usd": "0.00054240"
+        },
+        "writes": [
+          12,
+          15,
+          19,
+          19
+        ],
+        "wrong_replacement": {}
+      },
+      "rule": {
+        "first_errors": [
+          "0d59b758818f2ce1",
+          "2614783056976738",
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6"
+        ],
+        "missed": {
+          "carry": 2,
+          "level": 2,
+          "mode": 1
+        },
+        "passed": [
+          8,
+          8,
+          11,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          16,
+          22,
+          22
+        ],
+        "wrong_replacement": {}
+      }
+    },
+    "n": 12,
+    "pairs": {
+      "low_vs_none": {
+        "both": [
+          "0232e64de29ce434",
+          "0d59b758818f2ce1",
+          "175ca0fa9ce11409",
+          "2614783056976738",
+          "4efefa069c3e425f",
+          "915592e69fea12ab",
+          "a09710e5b6fa33f7",
+          "dd75ac2386ceb88e"
+        ],
+        "lost": [
+          "a16e1d9388a313da"
+        ],
+        "neither": [
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6",
+          "ec3aa74128c87022"
+        ],
+        "won": []
+      },
+      "low_vs_rule": {
+        "both": [
+          "0232e64de29ce434",
+          "175ca0fa9ce11409",
+          "4efefa069c3e425f",
+          "915592e69fea12ab",
+          "a09710e5b6fa33f7",
+          "dd75ac2386ceb88e"
+        ],
+        "lost": [
+          "a16e1d9388a313da",
+          "ec3aa74128c87022"
+        ],
+        "neither": [
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6"
+        ],
+        "won": [
+          "0d59b758818f2ce1",
+          "2614783056976738"
+        ]
+      },
+      "none_vs_rule": {
+        "both": [
+          "0232e64de29ce434",
+          "175ca0fa9ce11409",
+          "4efefa069c3e425f",
+          "915592e69fea12ab",
+          "a09710e5b6fa33f7",
+          "a16e1d9388a313da",
+          "dd75ac2386ceb88e"
+        ],
+        "lost": [
+          "ec3aa74128c87022"
+        ],
+        "neither": [
+          "6f75c2857e4806e5",
+          "96ddbec3ab0bd0e6"
+        ],
+        "won": [
+          "0d59b758818f2ce1",
+          "2614783056976738"
+        ]
+      }
+    }
+  },
+  "narrative_single": {
+    "methods": {
+      "base": {
+        "first_errors": [
+          "72daae8560e79e77",
+          "8bc5ccd25dd020c3",
+          "8d81a420cb37ef7c",
+          "950c20ae99cba10a",
+          "a9bd75ff5dc261d2",
+          "aa1cc00f0d4e26ae",
+          "c8446107831c5423",
+          "d2830fd14441e68f",
+          "e153b18f528b0746",
+          "e20c4c42c1705f16",
+          "e550d165c3a31a3e",
+          "f04d9b59a8585a70"
+        ],
+        "missed": {
+          "carry": 3,
+          "level": 3,
+          "mode": 3,
+          "threshold": 3
+        },
+        "passed": [
+          0,
+          1,
+          10,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          24,
+          42,
+          42
+        ],
+        "wrong_replacement": {}
+      },
+      "low": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 12,
+          "errors": [],
+          "finish": {
+            "stop": 12
+          },
+          "input": 3542,
+          "invalid": [],
+          "median_ms": 2344.0,
+          "missing_usage": 0,
+          "output": 4133,
+          "providers": {
+            "Relace": 12
+          },
+          "reasoning": 4133,
+          "usd": "0.00135790"
+        },
+        "writes": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "wrong_replacement": {}
+      },
+      "no_text": {
+        "first_errors": [
+          "72daae8560e79e77",
+          "8bc5ccd25dd020c3",
+          "8d81a420cb37ef7c",
+          "950c20ae99cba10a",
+          "a9bd75ff5dc261d2",
+          "aa1cc00f0d4e26ae",
+          "c8446107831c5423",
+          "d2830fd14441e68f",
+          "e153b18f528b0746",
+          "e20c4c42c1705f16",
+          "e550d165c3a31a3e",
+          "f04d9b59a8585a70"
+        ],
+        "missed": {},
+        "passed": [
+          0,
+          3,
+          11,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          24,
+          40,
+          40
+        ],
+        "wrong_replacement": {}
+      },
+      "none": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "usage": {
+          "calls": 12,
+          "errors": [],
+          "finish": {
+            "stop": 12
+          },
+          "input": 3254,
+          "invalid": [],
+          "median_ms": 1277.0,
+          "missing_usage": 0,
+          "output": 228,
+          "providers": {
+            "Relace": 12
+          },
+          "reasoning": 0,
+          "usd": "0.00053370"
+        },
+        "writes": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "wrong_replacement": {}
+      },
+      "rule": {
+        "first_errors": [],
+        "missed": {},
+        "passed": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "probes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unnecessary": {},
+        "writes": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "wrong_replacement": {}
+      }
+    },
+    "n": 12,
+    "pairs": {
+      "low_vs_none": {
+        "both": [
+          "72daae8560e79e77",
+          "8bc5ccd25dd020c3",
+          "8d81a420cb37ef7c",
+          "950c20ae99cba10a",
+          "a9bd75ff5dc261d2",
+          "aa1cc00f0d4e26ae",
+          "c8446107831c5423",
+          "d2830fd14441e68f",
+          "e153b18f528b0746",
+          "e20c4c42c1705f16",
+          "e550d165c3a31a3e",
+          "f04d9b59a8585a70"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      },
+      "low_vs_rule": {
+        "both": [
+          "72daae8560e79e77",
+          "8bc5ccd25dd020c3",
+          "8d81a420cb37ef7c",
+          "950c20ae99cba10a",
+          "a9bd75ff5dc261d2",
+          "aa1cc00f0d4e26ae",
+          "c8446107831c5423",
+          "d2830fd14441e68f",
+          "e153b18f528b0746",
+          "e20c4c42c1705f16",
+          "e550d165c3a31a3e",
+          "f04d9b59a8585a70"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      },
+      "none_vs_rule": {
+        "both": [
+          "72daae8560e79e77",
+          "8bc5ccd25dd020c3",
+          "8d81a420cb37ef7c",
+          "950c20ae99cba10a",
+          "a9bd75ff5dc261d2",
+          "aa1cc00f0d4e26ae",
+          "c8446107831c5423",
+          "d2830fd14441e68f",
+          "e153b18f528b0746",
+          "e20c4c42c1705f16",
+          "e550d165c3a31a3e",
+          "f04d9b59a8585a70"
+        ],
+        "lost": [],
+        "neither": [],
+        "won": []
+      }
+    }
+  }
+}
