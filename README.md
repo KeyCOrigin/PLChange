@@ -2,6 +2,10 @@
 
 English · [简体中文](README.zh-CN.md)
 
+[Experiments 38–49](evidence/49-review/README.md) · [Offline comparison and replay](evidence/49-review/replay.html) · [17 failure and recovery cases](evidence/49-review/cases.zip)
+
+A deterministic policy solved all nine scoped XML tasks from five new repositories. In a separate evaluation of 18 authored monitoring requests, DeepSeek low solved 16 on the first attempt and a language rule solved 13. With the same planner, both solved all 18 in four decisions. Format, vocabulary and handoff regressions are reported separately. Run `python3 -B -m scripts.verify_research` for offline reproduction.
+
 [PLCopen workbench and experiments 30–37](evidence/37-review/README.md) · [Reproduction guide](docs/workbench.zh-CN.md) · [Successful and failed XML edits](evidence/37-review/rework.zip)
 
 The development set contains 168 scoped Boolean editing tasks. In a separate six-task cross-repository evaluation, Qwen and DeepSeek each passed four tasks. A deterministic policy passed all six. Run `python3 -B -m scripts.verify_workbench` for offline replay without model weights or API credentials.

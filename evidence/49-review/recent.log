@@ -1,0 +1,25 @@
+b73ed670b672c873baf400ec065215ba39ef5035
+Python 3.14.8
+Pinned source lists, policies and result seals passed.
+.............................................................................
+----------------------------------------------------------------------
+Ran 77 tests in 4.021s
+
+OK
+Replaying adaptive_xml
+Replaying evaluate_intent development
+Replaying planner_study
+Replaying negative_sampling
+Replaying evaluate_intent holdout
+Replaying new_sources
+Replaying format_stress
+Replaying matched_sampling
+Replaying replay_handoff
+Replaying delta_study
+Replaying lexicon_study
+Replaying route_study
+Replaying casebook
+Replaying compare_view
+538 prior calls, 0.044997581 reported USD. No requests on replay.
+Offline reproduction complete.
+Git working tree clean after verification.

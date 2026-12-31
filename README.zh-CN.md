@@ -2,6 +2,10 @@
 
 [English](README.md) · 简体中文
 
+[Exp38–49 实验报告](evidence/49-review/README.md) · [离线交互回放](evidence/49-review/replay.html) · [17 个失败与修复案例](evidence/49-review/cases.zip)
+
+新一轮五仓 XML 首测中，规则通过 9/9。另在 18 道自拟时序变更单上，DeepSeek low 情景首步通过 16/18，规则 13/18，接入相同搜索器后四步都能通过 18/18。格式、术语和接管实验单列为回归。运行 `python3 -B -m scripts.verify_research` 可复核全部阶段。
+
 [Exp30–37 实验报告](evidence/37-review/README.md) · [五步复现](docs/workbench.zh-CN.md) · [返工成功与失败的 XML 案例](evidence/37-review/rework.zip) · [开发计划](docs/roadmap.zh-CN.md)
 
 新增 168 个 PLCopen 局部编辑任务。在另行冻结的跨仓首测中，Qwen 和 DeepSeek 分别通过 4/6，规则组通过 6/6。运行 `python3 -B -m scripts.verify_workbench` 可离线复核，包含旧版评测和新实验，无需密钥或模型权重。

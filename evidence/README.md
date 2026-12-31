@@ -1,5 +1,7 @@
 # PLChange 本地验证报告
 
+[Exp38–49 实验总结](49-review/README.md)比较规则、推理档位与搜索预算，附[交互页面](49-review/replay.html)、[案例包](49-review/cases.zip)和[完整验证日志](49-review/verification.log)。
+
 [冻结首测与后续回归](29-review/README.md)分别统计三仓五工程的十项变更，并记录针对性压力测试。
 
 新一轮[工程文件编辑](18-delivery/README.md)保留了跨仓首测失败、每次补丁和独立编译结果。
