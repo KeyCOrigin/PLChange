@@ -1,0 +1,143 @@
+{
+  "after": {
+    "gained": [],
+    "lost": [
+      "233cd30e57350516",
+      "5da59b9e6d7d8c81",
+      "b5c5e3062af411d7",
+      "ce9721b2b9996727"
+    ],
+    "outcomes": {
+      "failed": 32,
+      "tested": 3,
+      "verified": 5
+    },
+    "passed": 5,
+    "probes": 3,
+    "usage": {
+      "calls": 27,
+      "input": 16314,
+      "invalid": 0,
+      "ms": 22516,
+      "output": 165,
+      "providers": {
+        "Cohere": 1,
+        "CoreWeave": 4,
+        "Crusoe": 1,
+        "DeepInfra": 4,
+        "DigitalOcean": 2,
+        "Fireworks": 4,
+        "Reka": 4,
+        "River": 3,
+        "Wafer": 4
+      },
+      "unknown": 0,
+      "usd": "0.0021982528"
+    },
+    "writes": 37
+  },
+  "combined_usage": {
+    "calls": 56,
+    "input": 33566,
+    "invalid": 0,
+    "ms": 55773,
+    "output": 344,
+    "providers": {
+      "BaseTen": 1,
+      "Cohere": 2,
+      "CoreWeave": 10,
+      "Crusoe": 1,
+      "DeepInfra": 8,
+      "DigitalOcean": 3,
+      "Fireworks": 5,
+      "InferenceNet": 1,
+      "Reka": 6,
+      "River": 6,
+      "Wafer": 13
+    },
+    "unknown": 0,
+    "usd": "0.0042740988"
+  },
+  "extra_usage": {
+    "calls": 16,
+    "input": 10610,
+    "invalid": 0,
+    "ms": 13334,
+    "output": 98,
+    "providers": {
+      "CoreWeave": 4,
+      "Crusoe": 1,
+      "DeepInfra": 3,
+      "DigitalOcean": 1,
+      "Fireworks": 3,
+      "Reka": 1,
+      "River": 2,
+      "Wafer": 1
+    },
+    "unknown": 0,
+    "usd": "0.0015340628"
+  },
+  "hard": {
+    "gained": [],
+    "lost": [
+      "b5c5e3062af411d7"
+    ],
+    "outcomes": {
+      "failed": 29,
+      "tested": 13,
+      "verified": 8
+    },
+    "passed": 8,
+    "probes": 13,
+    "usage": {
+      "calls": 12,
+      "input": 7983,
+      "invalid": 0,
+      "ms": 9469,
+      "output": 75,
+      "providers": {
+        "Cohere": 1,
+        "CoreWeave": 3,
+        "DeepInfra": 3,
+        "Fireworks": 2,
+        "River": 1,
+        "Wafer": 2
+      },
+      "unknown": 0,
+      "usd": "0.0010891642"
+    },
+    "writes": 37
+  },
+  "once": {
+    "gained": [],
+    "lost": [
+      "b5c5e3062af411d7"
+    ],
+    "outcomes": {
+      "failed": 29,
+      "tested": 13,
+      "verified": 8
+    },
+    "passed": 8,
+    "probes": 13,
+    "usage": {
+      "calls": 13,
+      "input": 8326,
+      "invalid": 0,
+      "ms": 10231,
+      "output": 81,
+      "providers": {
+        "Cohere": 1,
+        "CoreWeave": 3,
+        "DeepInfra": 3,
+        "Fireworks": 2,
+        "Reka": 1,
+        "River": 1,
+        "Wafer": 2
+      },
+      "unknown": 0,
+      "usd": "0.0011198282"
+    },
+    "writes": 37
+  }
+}

@@ -1,0 +1,2355 @@
+{
+  "actual": {
+    "calls": 40,
+    "input": 22956,
+    "invalid": 0,
+    "ms": 42439,
+    "output": 246,
+    "providers": {
+      "BaseTen": 1,
+      "Cohere": 2,
+      "CoreWeave": 6,
+      "DeepInfra": 5,
+      "DigitalOcean": 2,
+      "Fireworks": 2,
+      "InferenceNet": 1,
+      "Reka": 5,
+      "River": 4,
+      "Wafer": 12
+    },
+    "unknown": 0,
+    "usd": "0.002740036"
+  },
+  "all": {
+    "agent": {
+      "failed": [
+        "ce9721b2b9996727",
+        "40c84add72cb2cbd",
+        "b5c5e3062af411d7",
+        "9f17f02f71f706c7",
+        "5da59b9e6d7d8c81",
+        "9f7a9ca45c2f2279",
+        "f89f91e6c8543f40",
+        "0e2e08fb7e91bc8c"
+      ],
+      "first": 1,
+      "first_gained": [
+        "bd0b5436b2b8a5ad"
+      ],
+      "first_lost": [],
+      "n": 13,
+      "outcomes": {
+        "failed": 29,
+        "invalid": 3,
+        "tested": 3,
+        "verified": 5
+      },
+      "passed": 5,
+      "probes": 3,
+      "usage": {
+        "calls": 40,
+        "input": 22956,
+        "invalid": 0,
+        "ms": 42439,
+        "output": 246,
+        "providers": {
+          "BaseTen": 1,
+          "Cohere": 2,
+          "CoreWeave": 6,
+          "DeepInfra": 5,
+          "DigitalOcean": 2,
+          "Fireworks": 2,
+          "InferenceNet": 1,
+          "Reka": 5,
+          "River": 4,
+          "Wafer": 12
+        },
+        "unknown": 0,
+        "usd": "0.002740036"
+      },
+      "writes": 34
+    },
+    "order": {
+      "failed": [
+        "40c84add72cb2cbd",
+        "9f17f02f71f706c7",
+        "f89f91e6c8543f40",
+        "0e2e08fb7e91bc8c"
+      ],
+      "first": 0,
+      "first_gained": [],
+      "first_lost": [],
+      "n": 13,
+      "outcomes": {
+        "failed": 24,
+        "tested": 23,
+        "verified": 9
+      },
+      "passed": 9,
+      "probes": 23,
+      "usage": {
+        "calls": 0,
+        "input": 0,
+        "invalid": 0,
+        "ms": 0,
+        "output": 0,
+        "providers": {},
+        "unknown": 0,
+        "usd": "0"
+      },
+      "writes": 33
+    },
+    "reader": {
+      "failed": [
+        "b5c5e3062af411d7",
+        "9f17f02f71f706c7",
+        "f89f91e6c8543f40",
+        "0e2e08fb7e91bc8c"
+      ],
+      "first": 1,
+      "first_gained": [
+        "bd0b5436b2b8a5ad"
+      ],
+      "first_lost": [],
+      "n": 13,
+      "outcomes": {
+        "failed": 20,
+        "invalid": 3,
+        "tested": 21,
+        "verified": 9
+      },
+      "passed": 9,
+      "probes": 21,
+      "usage": {
+        "calls": 13,
+        "input": 7773,
+        "invalid": 0,
+        "ms": 12921,
+        "output": 81,
+        "providers": {
+          "CoreWeave": 4,
+          "DeepInfra": 2,
+          "DigitalOcean": 1,
+          "Reka": 1,
+          "River": 1,
+          "Wafer": 4
+        },
+        "unknown": 0,
+        "usd": "0.000885551"
+      },
+      "writes": 29
+    },
+    "route": {
+      "failed": [
+        "b5c5e3062af411d7",
+        "9f17f02f71f706c7",
+        "f89f91e6c8543f40",
+        "0e2e08fb7e91bc8c"
+      ],
+      "first": 1,
+      "first_gained": [
+        "bd0b5436b2b8a5ad"
+      ],
+      "first_lost": [],
+      "n": 13,
+      "outcomes": {
+        "failed": 20,
+        "invalid": 3,
+        "tested": 21,
+        "verified": 9
+      },
+      "passed": 9,
+      "probes": 21,
+      "usage": {
+        "calls": 13,
+        "input": 7773,
+        "invalid": 0,
+        "ms": 12921,
+        "output": 81,
+        "providers": {
+          "CoreWeave": 4,
+          "DeepInfra": 2,
+          "DigitalOcean": 1,
+          "Reka": 1,
+          "River": 1,
+          "Wafer": 4
+        },
+        "unknown": 0,
+        "usd": "0.000885551"
+      },
+      "writes": 29
+    },
+    "rule": {
+      "failed": [
+        "40c84add72cb2cbd",
+        "9f17f02f71f706c7",
+        "f89f91e6c8543f40",
+        "0e2e08fb7e91bc8c"
+      ],
+      "first": 0,
+      "first_gained": [],
+      "first_lost": [],
+      "n": 13,
+      "outcomes": {
+        "failed": 24,
+        "tested": 23,
+        "verified": 9
+      },
+      "passed": 9,
+      "probes": 23,
+      "usage": {
+        "calls": 0,
+        "input": 0,
+        "invalid": 0,
+        "ms": 0,
+        "output": 0,
+        "providers": {},
+        "unknown": 0,
+        "usd": "0"
+      },
+      "writes": 33
+    }
+  },
+  "example": {
+    "example": {
+      "agent": {
+        "failed": [
+          "ce9721b2b9996727",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 3,
+        "outcomes": {
+          "failed": 7,
+          "tested": 2,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 2,
+        "usage": {
+          "calls": 10,
+          "input": 5638,
+          "invalid": 0,
+          "ms": 8144,
+          "output": 62,
+          "providers": {
+            "CoreWeave": 1,
+            "DeepInfra": 1,
+            "DigitalOcean": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 5
+          },
+          "unknown": 0,
+          "usd": "0.000553686"
+        },
+        "writes": 8
+      },
+      "order": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 3,
+        "outcomes": {
+          "failed": 5,
+          "tested": 6,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 6,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 7
+      },
+      "reader": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 3,
+        "outcomes": {
+          "failed": 5,
+          "tested": 6,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 6,
+        "usage": {
+          "calls": 3,
+          "input": 1991,
+          "invalid": 0,
+          "ms": 2098,
+          "output": 18,
+          "providers": {
+            "CoreWeave": 1,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000173426"
+        },
+        "writes": 7
+      },
+      "route": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 3,
+        "outcomes": {
+          "failed": 5,
+          "tested": 6,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 6,
+        "usage": {
+          "calls": 3,
+          "input": 1991,
+          "invalid": 0,
+          "ms": 2098,
+          "output": 18,
+          "providers": {
+            "CoreWeave": 1,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000173426"
+        },
+        "writes": 7
+      },
+      "rule": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 3,
+        "outcomes": {
+          "failed": 5,
+          "tested": 6,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 6,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 7
+      }
+    },
+    "other": {
+      "agent": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "5da59b9e6d7d8c81",
+          "9f7a9ca45c2f2279",
+          "f89f91e6c8543f40"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 10,
+        "outcomes": {
+          "failed": 22,
+          "invalid": 3,
+          "tested": 1,
+          "verified": 4
+        },
+        "passed": 4,
+        "probes": 1,
+        "usage": {
+          "calls": 30,
+          "input": 17318,
+          "invalid": 0,
+          "ms": 34295,
+          "output": 184,
+          "providers": {
+            "BaseTen": 1,
+            "Cohere": 2,
+            "CoreWeave": 5,
+            "DeepInfra": 4,
+            "DigitalOcean": 1,
+            "Fireworks": 2,
+            "InferenceNet": 1,
+            "Reka": 4,
+            "River": 3,
+            "Wafer": 7
+          },
+          "unknown": 0,
+          "usd": "0.002186350"
+        },
+        "writes": 26
+      },
+      "order": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 10,
+        "outcomes": {
+          "failed": 19,
+          "tested": 17,
+          "verified": 7
+        },
+        "passed": 7,
+        "probes": 17,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 26
+      },
+      "reader": {
+        "failed": [
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 10,
+        "outcomes": {
+          "failed": 15,
+          "invalid": 3,
+          "tested": 15,
+          "verified": 7
+        },
+        "passed": 7,
+        "probes": 15,
+        "usage": {
+          "calls": 10,
+          "input": 5782,
+          "invalid": 0,
+          "ms": 10823,
+          "output": 63,
+          "providers": {
+            "CoreWeave": 3,
+            "DeepInfra": 2,
+            "DigitalOcean": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000712125"
+        },
+        "writes": 22
+      },
+      "route": {
+        "failed": [
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 10,
+        "outcomes": {
+          "failed": 15,
+          "invalid": 3,
+          "tested": 15,
+          "verified": 7
+        },
+        "passed": 7,
+        "probes": 15,
+        "usage": {
+          "calls": 10,
+          "input": 5782,
+          "invalid": 0,
+          "ms": 10823,
+          "output": 63,
+          "providers": {
+            "CoreWeave": 3,
+            "DeepInfra": 2,
+            "DigitalOcean": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000712125"
+        },
+        "writes": 22
+      },
+      "rule": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 10,
+        "outcomes": {
+          "failed": 19,
+          "tested": 17,
+          "verified": 7
+        },
+        "passed": 7,
+        "probes": 17,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 26
+      }
+    }
+  },
+  "kind": {
+    "bool": {
+      "agent": {
+        "failed": [
+          "ce9721b2b9996727",
+          "b5c5e3062af411d7",
+          "9f7a9ca45c2f2279"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 7,
+        "outcomes": {
+          "failed": 13,
+          "invalid": 1,
+          "verified": 4
+        },
+        "passed": 4,
+        "probes": 0,
+        "usage": {
+          "calls": 18,
+          "input": 8059,
+          "invalid": 0,
+          "ms": 17603,
+          "output": 109,
+          "providers": {
+            "Cohere": 1,
+            "CoreWeave": 2,
+            "DeepInfra": 1,
+            "DigitalOcean": 1,
+            "Fireworks": 1,
+            "Reka": 3,
+            "River": 3,
+            "Wafer": 6
+          },
+          "unknown": 0,
+          "usd": "0.000967229"
+        },
+        "writes": 17
+      },
+      "order": {
+        "failed": [],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 7,
+        "outcomes": {
+          "failed": 9,
+          "tested": 11,
+          "verified": 7
+        },
+        "passed": 7,
+        "probes": 11,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 16
+      },
+      "reader": {
+        "failed": [
+          "b5c5e3062af411d7"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 7,
+        "outcomes": {
+          "failed": 8,
+          "invalid": 1,
+          "tested": 9,
+          "verified": 6
+        },
+        "passed": 6,
+        "probes": 9,
+        "usage": {
+          "calls": 7,
+          "input": 2956,
+          "invalid": 0,
+          "ms": 6761,
+          "output": 43,
+          "providers": {
+            "CoreWeave": 2,
+            "DigitalOcean": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000396637"
+        },
+        "writes": 14
+      },
+      "route": {
+        "failed": [
+          "b5c5e3062af411d7"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 7,
+        "outcomes": {
+          "failed": 8,
+          "invalid": 1,
+          "tested": 9,
+          "verified": 6
+        },
+        "passed": 6,
+        "probes": 9,
+        "usage": {
+          "calls": 7,
+          "input": 2956,
+          "invalid": 0,
+          "ms": 6761,
+          "output": 43,
+          "providers": {
+            "CoreWeave": 2,
+            "DigitalOcean": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000396637"
+        },
+        "writes": 14
+      },
+      "rule": {
+        "failed": [],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 7,
+        "outcomes": {
+          "failed": 9,
+          "tested": 11,
+          "verified": 7
+        },
+        "passed": 7,
+        "probes": 11,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 16
+      }
+    },
+    "time": {
+      "agent": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7",
+          "5da59b9e6d7d8c81",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 6,
+        "outcomes": {
+          "failed": 16,
+          "invalid": 2,
+          "tested": 3,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 3,
+        "usage": {
+          "calls": 22,
+          "input": 14897,
+          "invalid": 0,
+          "ms": 24836,
+          "output": 137,
+          "providers": {
+            "BaseTen": 1,
+            "Cohere": 1,
+            "CoreWeave": 4,
+            "DeepInfra": 4,
+            "DigitalOcean": 1,
+            "Fireworks": 1,
+            "InferenceNet": 1,
+            "Reka": 2,
+            "River": 1,
+            "Wafer": 6
+          },
+          "unknown": 0,
+          "usd": "0.001772807"
+        },
+        "writes": 17
+      },
+      "order": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 6,
+        "outcomes": {
+          "failed": 15,
+          "tested": 12,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 12,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 17
+      },
+      "reader": {
+        "failed": [
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 6,
+        "outcomes": {
+          "failed": 12,
+          "invalid": 2,
+          "tested": 12,
+          "verified": 3
+        },
+        "passed": 3,
+        "probes": 12,
+        "usage": {
+          "calls": 6,
+          "input": 4817,
+          "invalid": 0,
+          "ms": 6160,
+          "output": 38,
+          "providers": {
+            "CoreWeave": 2,
+            "DeepInfra": 2,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000488914"
+        },
+        "writes": 15
+      },
+      "route": {
+        "failed": [
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 6,
+        "outcomes": {
+          "failed": 12,
+          "invalid": 2,
+          "tested": 12,
+          "verified": 3
+        },
+        "passed": 3,
+        "probes": 12,
+        "usage": {
+          "calls": 6,
+          "input": 4817,
+          "invalid": 0,
+          "ms": 6160,
+          "output": 38,
+          "providers": {
+            "CoreWeave": 2,
+            "DeepInfra": 2,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000488914"
+        },
+        "writes": 15
+      },
+      "rule": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 6,
+        "outcomes": {
+          "failed": 15,
+          "tested": 12,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 12,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 17
+      }
+    }
+  },
+  "multi": {
+    "agent": {
+      "failed": [
+        "ce9721b2b9996727",
+        "40c84add72cb2cbd",
+        "b5c5e3062af411d7",
+        "9f17f02f71f706c7",
+        "5da59b9e6d7d8c81",
+        "9f7a9ca45c2f2279",
+        "f89f91e6c8543f40",
+        "0e2e08fb7e91bc8c"
+      ],
+      "first": 1,
+      "first_gained": [
+        "bd0b5436b2b8a5ad"
+      ],
+      "first_lost": [],
+      "n": 13,
+      "outcomes": {
+        "failed": 29,
+        "invalid": 3,
+        "tested": 3,
+        "verified": 5
+      },
+      "passed": 5,
+      "probes": 3,
+      "usage": {
+        "calls": 40,
+        "input": 22956,
+        "invalid": 0,
+        "ms": 42439,
+        "output": 246,
+        "providers": {
+          "BaseTen": 1,
+          "Cohere": 2,
+          "CoreWeave": 6,
+          "DeepInfra": 5,
+          "DigitalOcean": 2,
+          "Fireworks": 2,
+          "InferenceNet": 1,
+          "Reka": 5,
+          "River": 4,
+          "Wafer": 12
+        },
+        "unknown": 0,
+        "usd": "0.002740036"
+      },
+      "writes": 34
+    },
+    "order": {
+      "failed": [
+        "40c84add72cb2cbd",
+        "9f17f02f71f706c7",
+        "f89f91e6c8543f40",
+        "0e2e08fb7e91bc8c"
+      ],
+      "first": 0,
+      "first_gained": [],
+      "first_lost": [],
+      "n": 13,
+      "outcomes": {
+        "failed": 24,
+        "tested": 23,
+        "verified": 9
+      },
+      "passed": 9,
+      "probes": 23,
+      "usage": {
+        "calls": 0,
+        "input": 0,
+        "invalid": 0,
+        "ms": 0,
+        "output": 0,
+        "providers": {},
+        "unknown": 0,
+        "usd": "0"
+      },
+      "writes": 33
+    },
+    "reader": {
+      "failed": [
+        "b5c5e3062af411d7",
+        "9f17f02f71f706c7",
+        "f89f91e6c8543f40",
+        "0e2e08fb7e91bc8c"
+      ],
+      "first": 1,
+      "first_gained": [
+        "bd0b5436b2b8a5ad"
+      ],
+      "first_lost": [],
+      "n": 13,
+      "outcomes": {
+        "failed": 20,
+        "invalid": 3,
+        "tested": 21,
+        "verified": 9
+      },
+      "passed": 9,
+      "probes": 21,
+      "usage": {
+        "calls": 13,
+        "input": 7773,
+        "invalid": 0,
+        "ms": 12921,
+        "output": 81,
+        "providers": {
+          "CoreWeave": 4,
+          "DeepInfra": 2,
+          "DigitalOcean": 1,
+          "Reka": 1,
+          "River": 1,
+          "Wafer": 4
+        },
+        "unknown": 0,
+        "usd": "0.000885551"
+      },
+      "writes": 29
+    },
+    "route": {
+      "failed": [
+        "b5c5e3062af411d7",
+        "9f17f02f71f706c7",
+        "f89f91e6c8543f40",
+        "0e2e08fb7e91bc8c"
+      ],
+      "first": 1,
+      "first_gained": [
+        "bd0b5436b2b8a5ad"
+      ],
+      "first_lost": [],
+      "n": 13,
+      "outcomes": {
+        "failed": 20,
+        "invalid": 3,
+        "tested": 21,
+        "verified": 9
+      },
+      "passed": 9,
+      "probes": 21,
+      "usage": {
+        "calls": 13,
+        "input": 7773,
+        "invalid": 0,
+        "ms": 12921,
+        "output": 81,
+        "providers": {
+          "CoreWeave": 4,
+          "DeepInfra": 2,
+          "DigitalOcean": 1,
+          "Reka": 1,
+          "River": 1,
+          "Wafer": 4
+        },
+        "unknown": 0,
+        "usd": "0.000885551"
+      },
+      "writes": 29
+    },
+    "rule": {
+      "failed": [
+        "40c84add72cb2cbd",
+        "9f17f02f71f706c7",
+        "f89f91e6c8543f40",
+        "0e2e08fb7e91bc8c"
+      ],
+      "first": 0,
+      "first_gained": [],
+      "first_lost": [],
+      "n": 13,
+      "outcomes": {
+        "failed": 24,
+        "tested": 23,
+        "verified": 9
+      },
+      "passed": 9,
+      "probes": 23,
+      "usage": {
+        "calls": 0,
+        "input": 0,
+        "invalid": 0,
+        "ms": 0,
+        "output": 0,
+        "providers": {},
+        "unknown": 0,
+        "usd": "0"
+      },
+      "writes": 33
+    }
+  },
+  "repo": {
+    "Krystian-L-Lis/Stage": {
+      "agent": {
+        "failed": [
+          "ce9721b2b9996727"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 1,
+        "outcomes": {
+          "failed": 3
+        },
+        "passed": 0,
+        "probes": 0,
+        "usage": {
+          "calls": 3,
+          "input": 1272,
+          "invalid": 0,
+          "ms": 2123,
+          "output": 18,
+          "providers": {
+            "Wafer": 3
+          },
+          "unknown": 0,
+          "usd": "0.000049616"
+        },
+        "writes": 3
+      },
+      "order": {
+        "failed": [],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 1,
+        "outcomes": {
+          "failed": 1,
+          "tested": 2,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 2,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 2
+      },
+      "reader": {
+        "failed": [],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 1,
+        "outcomes": {
+          "failed": 1,
+          "tested": 2,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 2,
+        "usage": {
+          "calls": 1,
+          "input": 384,
+          "invalid": 0,
+          "ms": 649,
+          "output": 6,
+          "providers": {
+            "Wafer": 1
+          },
+          "unknown": 0,
+          "usd": "0.000015648"
+        },
+        "writes": 2
+      },
+      "route": {
+        "failed": [],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 1,
+        "outcomes": {
+          "failed": 1,
+          "tested": 2,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 2,
+        "usage": {
+          "calls": 1,
+          "input": 384,
+          "invalid": 0,
+          "ms": 649,
+          "output": 6,
+          "providers": {
+            "Wafer": 1
+          },
+          "unknown": 0,
+          "usd": "0.000015648"
+        },
+        "writes": 2
+      },
+      "rule": {
+        "failed": [],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 1,
+        "outcomes": {
+          "failed": 1,
+          "tested": 2,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 2,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 2
+      }
+    },
+    "pcdshub/lcls-twincat-common-components": {
+      "agent": {
+        "failed": [],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 2,
+        "outcomes": {
+          "failed": 3,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 0,
+        "usage": {
+          "calls": 5,
+          "input": 1882,
+          "invalid": 0,
+          "ms": 3706,
+          "output": 30,
+          "providers": {
+            "Reka": 3,
+            "River": 1,
+            "Wafer": 1
+          },
+          "unknown": 0,
+          "usd": "0.000224932"
+        },
+        "writes": 5
+      },
+      "order": {
+        "failed": [],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 2,
+        "outcomes": {
+          "failed": 2,
+          "tested": 1,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 1,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 4
+      },
+      "reader": {
+        "failed": [],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 2,
+        "outcomes": {
+          "failed": 2,
+          "tested": 1,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 1,
+        "usage": {
+          "calls": 2,
+          "input": 710,
+          "invalid": 0,
+          "ms": 1417,
+          "output": 12,
+          "providers": {
+            "Reka": 1,
+            "Wafer": 1
+          },
+          "unknown": 0,
+          "usd": "0.000102404"
+        },
+        "writes": 4
+      },
+      "route": {
+        "failed": [],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 2,
+        "outcomes": {
+          "failed": 2,
+          "tested": 1,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 1,
+        "usage": {
+          "calls": 2,
+          "input": 710,
+          "invalid": 0,
+          "ms": 1417,
+          "output": 12,
+          "providers": {
+            "Reka": 1,
+            "Wafer": 1
+          },
+          "unknown": 0,
+          "usd": "0.000102404"
+        },
+        "writes": 4
+      },
+      "rule": {
+        "failed": [],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 2,
+        "outcomes": {
+          "failed": 2,
+          "tested": 1,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 1,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 4
+      }
+    },
+    "pcdshub/lcls-twincat-motion": {
+      "agent": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 3,
+        "outcomes": {
+          "failed": 9,
+          "invalid": 2
+        },
+        "passed": 0,
+        "probes": 0,
+        "usage": {
+          "calls": 11,
+          "input": 6156,
+          "invalid": 0,
+          "ms": 16139,
+          "output": 68,
+          "providers": {
+            "BaseTen": 1,
+            "CoreWeave": 1,
+            "DeepInfra": 2,
+            "DigitalOcean": 1,
+            "Fireworks": 1,
+            "InferenceNet": 1,
+            "River": 1,
+            "Wafer": 3
+          },
+          "unknown": 0,
+          "usd": "0.000768520"
+        },
+        "writes": 9
+      },
+      "order": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 3,
+        "outcomes": {
+          "failed": 8,
+          "tested": 6,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 6,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 9
+      },
+      "reader": {
+        "failed": [
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 3,
+        "outcomes": {
+          "failed": 6,
+          "invalid": 2,
+          "tested": 6,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 6,
+        "usage": {
+          "calls": 3,
+          "input": 2026,
+          "invalid": 0,
+          "ms": 3306,
+          "output": 20,
+          "providers": {
+            "DeepInfra": 1,
+            "DigitalOcean": 1,
+            "Wafer": 1
+          },
+          "unknown": 0,
+          "usd": "0.000218563"
+        },
+        "writes": 7
+      },
+      "route": {
+        "failed": [
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 3,
+        "outcomes": {
+          "failed": 6,
+          "invalid": 2,
+          "tested": 6,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 6,
+        "usage": {
+          "calls": 3,
+          "input": 2026,
+          "invalid": 0,
+          "ms": 3306,
+          "output": 20,
+          "providers": {
+            "DeepInfra": 1,
+            "DigitalOcean": 1,
+            "Wafer": 1
+          },
+          "unknown": 0,
+          "usd": "0.000218563"
+        },
+        "writes": 7
+      },
+      "rule": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 3,
+        "outcomes": {
+          "failed": 8,
+          "tested": 6,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 6,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 9
+      }
+    },
+    "pcdshub/lcls-twincat-vacuum": {
+      "agent": {
+        "failed": [
+          "5da59b9e6d7d8c81",
+          "9f7a9ca45c2f2279",
+          "f89f91e6c8543f40"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 5,
+        "outcomes": {
+          "failed": 10,
+          "invalid": 1,
+          "tested": 1,
+          "verified": 2
+        },
+        "passed": 2,
+        "probes": 1,
+        "usage": {
+          "calls": 14,
+          "input": 9280,
+          "invalid": 0,
+          "ms": 14450,
+          "output": 86,
+          "providers": {
+            "Cohere": 2,
+            "CoreWeave": 4,
+            "DeepInfra": 2,
+            "Fireworks": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 3
+          },
+          "unknown": 0,
+          "usd": "0.001192898"
+        },
+        "writes": 12
+      },
+      "order": {
+        "failed": [
+          "f89f91e6c8543f40"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 5,
+        "outcomes": {
+          "failed": 9,
+          "tested": 10,
+          "verified": 4
+        },
+        "passed": 4,
+        "probes": 10,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 13
+      },
+      "reader": {
+        "failed": [
+          "f89f91e6c8543f40"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 5,
+        "outcomes": {
+          "failed": 7,
+          "invalid": 1,
+          "tested": 8,
+          "verified": 4
+        },
+        "passed": 4,
+        "probes": 8,
+        "usage": {
+          "calls": 5,
+          "input": 3046,
+          "invalid": 0,
+          "ms": 6100,
+          "output": 31,
+          "providers": {
+            "CoreWeave": 3,
+            "DeepInfra": 1,
+            "River": 1
+          },
+          "unknown": 0,
+          "usd": "0.000391158"
+        },
+        "writes": 11
+      },
+      "route": {
+        "failed": [
+          "f89f91e6c8543f40"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 5,
+        "outcomes": {
+          "failed": 7,
+          "invalid": 1,
+          "tested": 8,
+          "verified": 4
+        },
+        "passed": 4,
+        "probes": 8,
+        "usage": {
+          "calls": 5,
+          "input": 3046,
+          "invalid": 0,
+          "ms": 6100,
+          "output": 31,
+          "providers": {
+            "CoreWeave": 3,
+            "DeepInfra": 1,
+            "River": 1
+          },
+          "unknown": 0,
+          "usd": "0.000391158"
+        },
+        "writes": 11
+      },
+      "rule": {
+        "failed": [
+          "f89f91e6c8543f40"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 5,
+        "outcomes": {
+          "failed": 9,
+          "tested": 10,
+          "verified": 4
+        },
+        "passed": 4,
+        "probes": 10,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 13
+      }
+    },
+    "trofimich/TwinCAT.OpenFramework": {
+      "agent": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 2,
+        "outcomes": {
+          "failed": 4,
+          "tested": 2,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 2,
+        "usage": {
+          "calls": 7,
+          "input": 4366,
+          "invalid": 0,
+          "ms": 6021,
+          "output": 44,
+          "providers": {
+            "CoreWeave": 1,
+            "DeepInfra": 1,
+            "DigitalOcean": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000504070"
+        },
+        "writes": 5
+      },
+      "order": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 2,
+        "outcomes": {
+          "failed": 4,
+          "tested": 4,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 4,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 5
+      },
+      "reader": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 2,
+        "outcomes": {
+          "failed": 4,
+          "tested": 4,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 4,
+        "usage": {
+          "calls": 2,
+          "input": 1607,
+          "invalid": 0,
+          "ms": 1449,
+          "output": 12,
+          "providers": {
+            "CoreWeave": 1,
+            "Wafer": 1
+          },
+          "unknown": 0,
+          "usd": "0.000157778"
+        },
+        "writes": 5
+      },
+      "route": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 2,
+        "outcomes": {
+          "failed": 4,
+          "tested": 4,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 4,
+        "usage": {
+          "calls": 2,
+          "input": 1607,
+          "invalid": 0,
+          "ms": 1449,
+          "output": 12,
+          "providers": {
+            "CoreWeave": 1,
+            "Wafer": 1
+          },
+          "unknown": 0,
+          "usd": "0.000157778"
+        },
+        "writes": 5
+      },
+      "rule": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 2,
+        "outcomes": {
+          "failed": 4,
+          "tested": 4,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 4,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 5
+      }
+    }
+  },
+  "request_source": {
+    "PR": {
+      "agent": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "9f7a9ca45c2f2279",
+          "f89f91e6c8543f40"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 9,
+        "outcomes": {
+          "failed": 19,
+          "invalid": 3,
+          "tested": 1,
+          "verified": 4
+        },
+        "passed": 4,
+        "probes": 1,
+        "usage": {
+          "calls": 27,
+          "input": 15291,
+          "invalid": 0,
+          "ms": 31760,
+          "output": 166,
+          "providers": {
+            "BaseTen": 1,
+            "Cohere": 2,
+            "CoreWeave": 4,
+            "DeepInfra": 4,
+            "DigitalOcean": 1,
+            "Fireworks": 1,
+            "InferenceNet": 1,
+            "Reka": 4,
+            "River": 3,
+            "Wafer": 6
+          },
+          "unknown": 0,
+          "usd": "0.001954600"
+        },
+        "writes": 23
+      },
+      "order": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 9,
+        "outcomes": {
+          "failed": 17,
+          "tested": 15,
+          "verified": 6
+        },
+        "passed": 6,
+        "probes": 15,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 23
+      },
+      "reader": {
+        "failed": [
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 9,
+        "outcomes": {
+          "failed": 13,
+          "invalid": 3,
+          "tested": 13,
+          "verified": 6
+        },
+        "passed": 6,
+        "probes": 13,
+        "usage": {
+          "calls": 9,
+          "input": 5153,
+          "invalid": 0,
+          "ms": 9964,
+          "output": 57,
+          "providers": {
+            "CoreWeave": 2,
+            "DeepInfra": 2,
+            "DigitalOcean": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000626815"
+        },
+        "writes": 19
+      },
+      "route": {
+        "failed": [
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 9,
+        "outcomes": {
+          "failed": 13,
+          "invalid": 3,
+          "tested": 13,
+          "verified": 6
+        },
+        "passed": 6,
+        "probes": 13,
+        "usage": {
+          "calls": 9,
+          "input": 5153,
+          "invalid": 0,
+          "ms": 9964,
+          "output": 57,
+          "providers": {
+            "CoreWeave": 2,
+            "DeepInfra": 2,
+            "DigitalOcean": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000626815"
+        },
+        "writes": 19
+      },
+      "rule": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 9,
+        "outcomes": {
+          "failed": 17,
+          "tested": 15,
+          "verified": 6
+        },
+        "passed": 6,
+        "probes": 15,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 23
+      }
+    },
+    "commit": {
+      "agent": {
+        "failed": [
+          "ce9721b2b9996727",
+          "5da59b9e6d7d8c81",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 4,
+        "outcomes": {
+          "failed": 10,
+          "tested": 2,
+          "verified": 1
+        },
+        "passed": 1,
+        "probes": 2,
+        "usage": {
+          "calls": 13,
+          "input": 7665,
+          "invalid": 0,
+          "ms": 10679,
+          "output": 80,
+          "providers": {
+            "CoreWeave": 2,
+            "DeepInfra": 1,
+            "DigitalOcean": 1,
+            "Fireworks": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 6
+          },
+          "unknown": 0,
+          "usd": "0.000785436"
+        },
+        "writes": 11
+      },
+      "order": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 4,
+        "outcomes": {
+          "failed": 7,
+          "tested": 8,
+          "verified": 3
+        },
+        "passed": 3,
+        "probes": 8,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 10
+      },
+      "reader": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 4,
+        "outcomes": {
+          "failed": 7,
+          "tested": 8,
+          "verified": 3
+        },
+        "passed": 3,
+        "probes": 8,
+        "usage": {
+          "calls": 4,
+          "input": 2620,
+          "invalid": 0,
+          "ms": 2957,
+          "output": 24,
+          "providers": {
+            "CoreWeave": 2,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000258736"
+        },
+        "writes": 10
+      },
+      "route": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 4,
+        "outcomes": {
+          "failed": 7,
+          "tested": 8,
+          "verified": 3
+        },
+        "passed": 3,
+        "probes": 8,
+        "usage": {
+          "calls": 4,
+          "input": 2620,
+          "invalid": 0,
+          "ms": 2957,
+          "output": 24,
+          "providers": {
+            "CoreWeave": 2,
+            "Wafer": 2
+          },
+          "unknown": 0,
+          "usd": "0.000258736"
+        },
+        "writes": 10
+      },
+      "rule": {
+        "failed": [
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 4,
+        "outcomes": {
+          "failed": 7,
+          "tested": 8,
+          "verified": 3
+        },
+        "passed": 3,
+        "probes": 8,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 10
+      }
+    }
+  },
+  "route": {
+    "delegate": {
+      "agent": {
+        "failed": [
+          "ce9721b2b9996727",
+          "40c84add72cb2cbd",
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "5da59b9e6d7d8c81",
+          "9f7a9ca45c2f2279",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 13,
+        "outcomes": {
+          "failed": 29,
+          "invalid": 3,
+          "tested": 3,
+          "verified": 5
+        },
+        "passed": 5,
+        "probes": 3,
+        "usage": {
+          "calls": 40,
+          "input": 22956,
+          "invalid": 0,
+          "ms": 42439,
+          "output": 246,
+          "providers": {
+            "BaseTen": 1,
+            "Cohere": 2,
+            "CoreWeave": 6,
+            "DeepInfra": 5,
+            "DigitalOcean": 2,
+            "Fireworks": 2,
+            "InferenceNet": 1,
+            "Reka": 5,
+            "River": 4,
+            "Wafer": 12
+          },
+          "unknown": 0,
+          "usd": "0.002740036"
+        },
+        "writes": 34
+      },
+      "order": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 13,
+        "outcomes": {
+          "failed": 24,
+          "tested": 23,
+          "verified": 9
+        },
+        "passed": 9,
+        "probes": 23,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 33
+      },
+      "reader": {
+        "failed": [
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 13,
+        "outcomes": {
+          "failed": 20,
+          "invalid": 3,
+          "tested": 21,
+          "verified": 9
+        },
+        "passed": 9,
+        "probes": 21,
+        "usage": {
+          "calls": 13,
+          "input": 7773,
+          "invalid": 0,
+          "ms": 12921,
+          "output": 81,
+          "providers": {
+            "CoreWeave": 4,
+            "DeepInfra": 2,
+            "DigitalOcean": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 4
+          },
+          "unknown": 0,
+          "usd": "0.000885551"
+        },
+        "writes": 29
+      },
+      "route": {
+        "failed": [
+          "b5c5e3062af411d7",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 1,
+        "first_gained": [
+          "bd0b5436b2b8a5ad"
+        ],
+        "first_lost": [],
+        "n": 13,
+        "outcomes": {
+          "failed": 20,
+          "invalid": 3,
+          "tested": 21,
+          "verified": 9
+        },
+        "passed": 9,
+        "probes": 21,
+        "usage": {
+          "calls": 13,
+          "input": 7773,
+          "invalid": 0,
+          "ms": 12921,
+          "output": 81,
+          "providers": {
+            "CoreWeave": 4,
+            "DeepInfra": 2,
+            "DigitalOcean": 1,
+            "Reka": 1,
+            "River": 1,
+            "Wafer": 4
+          },
+          "unknown": 0,
+          "usd": "0.000885551"
+        },
+        "writes": 29
+      },
+      "rule": {
+        "failed": [
+          "40c84add72cb2cbd",
+          "9f17f02f71f706c7",
+          "f89f91e6c8543f40",
+          "0e2e08fb7e91bc8c"
+        ],
+        "first": 0,
+        "first_gained": [],
+        "first_lost": [],
+        "n": 13,
+        "outcomes": {
+          "failed": 24,
+          "tested": 23,
+          "verified": 9
+        },
+        "passed": 9,
+        "probes": 23,
+        "usage": {
+          "calls": 0,
+          "input": 0,
+          "invalid": 0,
+          "ms": 0,
+          "output": 0,
+          "providers": {},
+          "unknown": 0,
+          "usd": "0"
+        },
+        "writes": 33
+      }
+    }
+  }
+}
