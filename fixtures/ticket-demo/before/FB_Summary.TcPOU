@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.0">
+  <POU Name="FB_Summary" Id="{1542D689-6028-47F2-84D0-D2AA710EB284}">
+    <Declaration><![CDATA[FUNCTION_BLOCK FB_Summary
+VAR_INPUT
+    bBatchPrinted : BOOL;
+    bBatchArchived : BOOL;
+END_VAR
+VAR_OUTPUT
+    bShowSummary : BOOL;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[IF bBatchPrinted AND bBatchArchived THEN
+    bShowSummary := TRUE;
+ELSE
+    bShowSummary := FALSE;
+END_IF
+]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
