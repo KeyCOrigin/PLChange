@@ -75,13 +75,8 @@ def train(inputs,pairs,pools,arm,seed):
     return dict(weights=[round(w,8) for w in weights],loss=history)
 
 
-def experiment():
-    test,inputs,pairs,train_ids=corpus()
-    if (len(train_ids),len(pairs),len(test))!=(59,51,85):
-        raise ValueError("Split drift")
-    pools,composition=prepare(inputs,pairs)
-    runs={f"{arm}-{seed}":train(inputs,pairs,pools,arm,seed) for arm in ARMS for seed in range(5)}
-    old=read(EXP35/"report.json")["runs"]
+def assess(test, inputs, runs):
+    """Evaluate frozen rankings by writing and reloading every distinct chosen XML."""
     for key,r in runs.items():
         r.update(forward=[],reverse=[])
     cases=[]
@@ -115,6 +110,17 @@ def experiment():
                         r=runs[key]
                         r[order].append(t["id"])
             cases.append(result)
+    return cases
+
+
+def experiment():
+    test,inputs,pairs,train_ids=corpus()
+    if (len(train_ids),len(pairs),len(test))!=(59,51,85):
+        raise ValueError("Split drift")
+    pools,composition=prepare(inputs,pairs)
+    runs={f"{arm}-{seed}":train(inputs,pairs,pools,arm,seed) for arm in ARMS for seed in range(5)}
+    old=read(EXP35/"report.json")["runs"]
+    cases = assess(test, inputs, runs)
     for seed in range(5):
         for arm,previous in [("random","success"),("failed","failure")]:
             a,b=runs[f"{arm}-{seed}"],old[f"{previous}-{seed}"]

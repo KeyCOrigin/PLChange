@@ -1,0 +1,613 @@
+{
+  "evaluation": 85,
+  "results": {
+    "earlier": {
+      "candidates": 370,
+      "mean_size": 1.3765,
+      "seeds": [
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 18
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 18
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 18
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 18
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 18
+        }
+      ]
+    },
+    "failed": {
+      "candidates": 286,
+      "mean_size": 1.7408,
+      "seeds": [
+        {
+          "gained": [],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590"
+          ],
+          "passed": 17
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 18
+        },
+        {
+          "gained": [],
+          "lost": [
+            "1d87b93bcbcbf480"
+          ],
+          "passed": 20
+        },
+        {
+          "gained": [],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2"
+          ],
+          "passed": 19
+        },
+        {
+          "gained": [],
+          "lost": [
+            "1d87b93bcbcbf480"
+          ],
+          "passed": 20
+        }
+      ]
+    },
+    "later": {
+      "candidates": 370,
+      "mean_size": 2.6301,
+      "seeds": [
+        {
+          "gained": [
+            "01d3c063cc5ab87d",
+            "01e0c533499eeeeb",
+            "0ea91770091e8f75",
+            "199c5953ad151b1f",
+            "2bf1cfe5e9318067",
+            "40bf716daa3dcd86",
+            "46fa1fc63188265c",
+            "6b77eacef693792f",
+            "744deb10006bab07",
+            "855ace06af8d347d",
+            "f15d62fc8c20ed6b"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233",
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 25
+        },
+        {
+          "gained": [
+            "01d3c063cc5ab87d",
+            "01e0c533499eeeeb",
+            "0ea91770091e8f75",
+            "199c5953ad151b1f",
+            "2bf1cfe5e9318067",
+            "40bf716daa3dcd86",
+            "46fa1fc63188265c",
+            "6b77eacef693792f",
+            "744deb10006bab07",
+            "855ace06af8d347d",
+            "f15d62fc8c20ed6b"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233",
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 25
+        },
+        {
+          "gained": [
+            "01d3c063cc5ab87d",
+            "01e0c533499eeeeb",
+            "0ea91770091e8f75",
+            "199c5953ad151b1f",
+            "2bf1cfe5e9318067",
+            "40bf716daa3dcd86",
+            "46fa1fc63188265c",
+            "6b77eacef693792f",
+            "744deb10006bab07",
+            "855ace06af8d347d",
+            "f15d62fc8c20ed6b"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233",
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 25
+        },
+        {
+          "gained": [
+            "01d3c063cc5ab87d",
+            "01e0c533499eeeeb",
+            "0ea91770091e8f75",
+            "199c5953ad151b1f",
+            "2bf1cfe5e9318067",
+            "40bf716daa3dcd86",
+            "46fa1fc63188265c",
+            "6b77eacef693792f",
+            "744deb10006bab07",
+            "855ace06af8d347d",
+            "f15d62fc8c20ed6b"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233",
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 25
+        },
+        {
+          "gained": [
+            "01d3c063cc5ab87d",
+            "01e0c533499eeeeb",
+            "0ea91770091e8f75",
+            "199c5953ad151b1f",
+            "2bf1cfe5e9318067",
+            "40bf716daa3dcd86",
+            "46fa1fc63188265c",
+            "6b77eacef693792f",
+            "744deb10006bab07",
+            "855ace06af8d347d",
+            "f15d62fc8c20ed6b"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233",
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 25
+        }
+      ]
+    },
+    "miss_first": {
+      "candidates": 51,
+      "mean_size": 2.1569,
+      "seeds": [
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "34164a226c026af9",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 19
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "34164a226c026af9",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 19
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "34164a226c026af9",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 19
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "34164a226c026af9",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 19
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "34164a226c026af9",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 19
+        }
+      ]
+    },
+    "miss_last": {
+      "candidates": 51,
+      "mean_size": 1.8039,
+      "seeds": [
+        {
+          "gained": [
+            "3e7c81ffcb76ce66",
+            "a903e930db779847",
+            "cc4fa1bc7931933f"
+          ],
+          "lost": [
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 23
+        },
+        {
+          "gained": [
+            "3e7c81ffcb76ce66",
+            "a903e930db779847",
+            "cc4fa1bc7931933f"
+          ],
+          "lost": [
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 23
+        },
+        {
+          "gained": [
+            "220b33ac7d2512eb",
+            "3e7c81ffcb76ce66",
+            "a903e930db779847",
+            "cc4fa1bc7931933f"
+          ],
+          "lost": [
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 23
+        },
+        {
+          "gained": [
+            "3e7c81ffcb76ce66",
+            "a903e930db779847",
+            "cc4fa1bc7931933f"
+          ],
+          "lost": [
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 23
+        },
+        {
+          "gained": [
+            "220b33ac7d2512eb",
+            "3e7c81ffcb76ce66",
+            "a903e930db779847",
+            "cc4fa1bc7931933f"
+          ],
+          "lost": [
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 23
+        }
+      ]
+    },
+    "pass_first": {
+      "candidates": 700,
+      "mean_size": 2.0051,
+      "seeds": [
+        {
+          "gained": [
+            "3e7c81ffcb76ce66",
+            "a903e930db779847",
+            "cc4fa1bc7931933f"
+          ],
+          "lost": [
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 23
+        },
+        {
+          "gained": [
+            "3e7c81ffcb76ce66",
+            "a903e930db779847",
+            "cc4fa1bc7931933f"
+          ],
+          "lost": [
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 23
+        },
+        {
+          "gained": [
+            "220b33ac7d2512eb",
+            "3e7c81ffcb76ce66",
+            "a903e930db779847",
+            "cc4fa1bc7931933f"
+          ],
+          "lost": [
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 23
+        },
+        {
+          "gained": [
+            "3e7c81ffcb76ce66",
+            "a903e930db779847",
+            "cc4fa1bc7931933f"
+          ],
+          "lost": [
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 23
+        },
+        {
+          "gained": [
+            "220b33ac7d2512eb",
+            "3e7c81ffcb76ce66",
+            "a903e930db779847",
+            "cc4fa1bc7931933f"
+          ],
+          "lost": [
+            "a63cf54240d646c1",
+            "d09b6cd0283b4363"
+          ],
+          "passed": 23
+        }
+      ]
+    },
+    "pass_last": {
+      "candidates": 700,
+      "mean_size": 2.0077,
+      "seeds": [
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 18
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 18
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 18
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "220b33ac7d2512eb",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 18
+        },
+        {
+          "gained": [
+            "0e302a87032a5536",
+            "8920106b34005470"
+          ],
+          "lost": [
+            "1d87b93bcbcbf480",
+            "25c73ed41c709ae2",
+            "425c8f03fe305a58",
+            "5b5a9fe336dd3590",
+            "6cb92a564b90a233"
+          ],
+          "passed": 18
+        }
+      ]
+    },
+    "true_negative": {
+      "candidates": 751,
+      "mean_size": 2.0018,
+      "seeds": [
+        {
+          "gained": [],
+          "lost": [],
+          "passed": 22
+        },
+        {
+          "gained": [],
+          "lost": [],
+          "passed": 22
+        },
+        {
+          "gained": [],
+          "lost": [],
+          "passed": 21
+        },
+        {
+          "gained": [],
+          "lost": [],
+          "passed": 22
+        },
+        {
+          "gained": [],
+          "lost": [],
+          "passed": 21
+        }
+      ]
+    }
+  },
+  "support": {
+    "all_miss": 37,
+    "all_pass": 14,
+    "alternatives": 751,
+    "equal_error_count": 51,
+    "paired": 0,
+    "second_probe": 51,
+    "tasks": 51,
+    "tied": 51
+  }
+}
