@@ -1,0 +1,211 @@
+{
+  "Auda29/ST_HA_Automation": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {}
+  },
+  "Intecre/twincat-utils": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 9,
+      "other_changes_in_window": 2,
+      "other_statements": 527,
+      "short_or_housekeeping_commits": 3,
+      "unaligned_or_large_hunks": 295
+    }
+  },
+  "Krystian-L-Lis/Stage": {
+    "chosen": [
+      "ce9721b2b9996727"
+    ],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 20,
+      "other_changes_in_window": 17,
+      "other_statements": 741,
+      "outside_edit_grammar": 11,
+      "short_or_housekeeping_commits": 30,
+      "unaligned_or_large_hunks": 755
+    }
+  },
+  "PTKu/TcOpen-Examples": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {}
+  },
+  "RWTH-EBC/AixOCAT": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "other_statements": 49,
+      "outside_edit_grammar": 2,
+      "short_or_housekeeping_commits": 2,
+      "unaligned_or_large_hunks": 61
+    }
+  },
+  "Roald87/TcError": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 9,
+      "other_statements": 5,
+      "short_or_housekeeping_commits": 4,
+      "unaligned_or_large_hunks": 5
+    }
+  },
+  "TcOpenGroup/TcOpen": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 154,
+      "other_changes_in_window": 35,
+      "other_statements": 979,
+      "outside_edit_grammar": 7,
+      "short_or_housekeeping_commits": 19,
+      "unaligned_or_large_hunks": 1185
+    }
+  },
+  "ahuca/TcBase": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 30,
+      "other_statements": 72,
+      "short_or_housekeeping_commits": 1,
+      "unaligned_or_large_hunks": 226
+    }
+  },
+  "bengeisler/TcLog": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 35,
+      "other_changes_in_window": 5,
+      "other_statements": 217,
+      "outside_edit_grammar": 1,
+      "short_or_housekeeping_commits": 5,
+      "unaligned_or_large_hunks": 150
+    }
+  },
+  "pcdshub/lcls-twincat-common-components": {
+    "chosen": [
+      "119a1e13cf01cac0",
+      "6845c4728451f1b4"
+    ],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 148,
+      "other_changes_in_window": 10,
+      "other_statements": 942,
+      "outside_edit_grammar": 3,
+      "short_or_housekeeping_commits": 12,
+      "unaligned_or_large_hunks": 1672
+    }
+  },
+  "pcdshub/lcls-twincat-math": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 10,
+      "other_statements": 75,
+      "unaligned_or_large_hunks": 28
+    }
+  },
+  "pcdshub/lcls-twincat-motion": {
+    "chosen": [
+      "40c84add72cb2cbd",
+      "b5c5e3062af411d7",
+      "9f17f02f71f706c7"
+    ],
+    "license_path": "LICENSE.md",
+    "rejections": {
+      "excluded_files": 186,
+      "other_changes_in_window": 57,
+      "other_statements": 1907,
+      "outside_edit_grammar": 49,
+      "short_or_housekeeping_commits": 42,
+      "unaligned_or_large_hunks": 1970
+    }
+  },
+  "pcdshub/lcls-twincat-optics": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 4,
+      "other_changes_in_window": 6,
+      "other_statements": 141,
+      "outside_edit_grammar": 2,
+      "short_or_housekeeping_commits": 11,
+      "unaligned_or_large_hunks": 142
+    }
+  },
+  "pcdshub/lcls-twincat-physics": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 9,
+      "other_statements": 14,
+      "unaligned_or_large_hunks": 25
+    }
+  },
+  "pcdshub/lcls-twincat-sample-delivery": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 10,
+      "other_changes_in_window": 1,
+      "other_statements": 92,
+      "short_or_housekeeping_commits": 6,
+      "unaligned_or_large_hunks": 69
+    }
+  },
+  "pcdshub/lcls-twincat-vacuum": {
+    "chosen": [
+      "5da59b9e6d7d8c81",
+      "9f7a9ca45c2f2279",
+      "bd0b5436b2b8a5ad",
+      "f89f91e6c8543f40",
+      "d56d9a204f1c090c"
+    ],
+    "license_path": "LICENSE.md",
+    "rejections": {
+      "excluded_files": 16,
+      "other_changes_in_window": 25,
+      "other_statements": 925,
+      "outside_edit_grammar": 19,
+      "short_or_housekeeping_commits": 49,
+      "unaligned_or_large_hunks": 1176
+    }
+  },
+  "pcdshub/lcls-twincat-vacuum-sim": {
+    "chosen": [],
+    "license_path": "LICENSE.md",
+    "rejections": {}
+  },
+  "rruiter87/TcControl": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 7,
+      "other_statements": 4,
+      "short_or_housekeeping_commits": 1,
+      "unaligned_or_large_hunks": 18
+    }
+  },
+  "trofimich/TwinCAT.OpenFramework": {
+    "chosen": [
+      "0e2e08fb7e91bc8c",
+      "233cd30e57350516"
+    ],
+    "license_path": "LICENSE.txt",
+    "rejections": {
+      "excluded_files": 620,
+      "other_changes_in_window": 185,
+      "other_statements": 11212,
+      "outside_edit_grammar": 90,
+      "short_or_housekeeping_commits": 22,
+      "unaligned_or_large_hunks": 10546
+    }
+  }
+}
