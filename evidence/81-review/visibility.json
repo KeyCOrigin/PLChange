@@ -1,0 +1,659 @@
+{
+  "cases": [
+    {
+      "count": 117,
+      "id": "BROTLib--HalfBROT-16",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "failed",
+          "selected": true
+        },
+        "deepseek_note": {
+          "reason": "failed",
+          "selected": true
+        },
+        "local": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "failed",
+          "selected": true
+        }
+      },
+      "split": "original",
+      "visible": true
+    },
+    {
+      "count": 168,
+      "id": "BROTLib--HalfBROT-114",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "no_action",
+          "selected": false
+        },
+        "deepseek_note": {
+          "reason": "unchanged",
+          "selected": false
+        },
+        "local": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "unchanged",
+          "selected": true
+        }
+      },
+      "split": "original",
+      "visible": true
+    },
+    {
+      "count": 31,
+      "id": "BROTLib--IAG50cm-15",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "failed",
+          "selected": true
+        },
+        "deepseek_note": {
+          "reason": "unchanged",
+          "selected": true
+        },
+        "local": {
+          "reason": "passed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "unchanged",
+          "selected": true
+        }
+      },
+      "split": "original",
+      "visible": true
+    },
+    {
+      "count": 255,
+      "id": "BROTLib--IAG50cm-109",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "rejected",
+          "selected": true
+        },
+        "deepseek_note": {
+          "reason": "failed",
+          "selected": true
+        },
+        "local": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "other_site",
+          "selected": false
+        }
+      },
+      "split": "original",
+      "visible": true
+    },
+    {
+      "count": 111,
+      "id": "BROTLib--MONETRoof-8",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "deepseek_note": {
+          "reason": "no_action",
+          "selected": false
+        },
+        "local": {
+          "reason": "passed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "rejected",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "no_action",
+          "selected": false
+        }
+      },
+      "split": "original",
+      "visible": true
+    },
+    {
+      "count": 50,
+      "id": "BROTLib--MONETRoof-9",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "deepseek_note": {
+          "reason": "failed",
+          "selected": true
+        },
+        "local": {
+          "reason": "passed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "unchanged",
+          "selected": false
+        },
+        "qwen_note": {
+          "reason": "failed",
+          "selected": true
+        }
+      },
+      "split": "original",
+      "visible": true
+    },
+    {
+      "count": 73,
+      "id": "BROTLib--MONETS-58",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "passed",
+          "selected": true
+        },
+        "deepseek_note": {
+          "reason": "passed",
+          "selected": true
+        },
+        "local": {
+          "reason": "passed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "passed",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "passed",
+          "selected": true
+        }
+      },
+      "split": "original",
+      "visible": true
+    },
+    {
+      "count": 296,
+      "id": "BROTLib--MONETcommon-8",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "deepseek_note": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "local": {
+          "reason": "passed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "passed",
+          "selected": true
+        }
+      },
+      "split": "original",
+      "visible": true
+    },
+    {
+      "count": 47,
+      "id": "BROTLib--MONETcommon-21",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "passed",
+          "selected": true
+        },
+        "deepseek_note": {
+          "reason": "passed",
+          "selected": true
+        },
+        "local": {
+          "reason": "passed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "passed",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "passed",
+          "selected": true
+        }
+      },
+      "split": "original",
+      "visible": true
+    },
+    {
+      "count": 203,
+      "id": "BROTLib--MONETcommon-246",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "failed",
+          "selected": true
+        },
+        "deepseek_note": {
+          "reason": "passed",
+          "selected": true
+        },
+        "local": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "passed",
+          "selected": true
+        }
+      },
+      "split": "original",
+      "visible": true
+    },
+    {
+      "count": 67,
+      "id": "BROTLib--HalfBROT-136",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "unchanged",
+          "selected": true
+        },
+        "deepseek_note": {
+          "reason": "rejected",
+          "selected": true
+        },
+        "local": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "unchanged",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "rejected",
+          "selected": true
+        }
+      },
+      "split": "later",
+      "visible": true
+    },
+    {
+      "count": 174,
+      "id": "BROTLib--HalfBROT-152",
+      "in_file": false,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "unchanged",
+          "selected": false
+        },
+        "deepseek_note": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "local": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "qwen_empty": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "qwen_note": {
+          "reason": "unchanged",
+          "selected": false
+        }
+      },
+      "split": "later",
+      "visible": false
+    },
+    {
+      "count": 246,
+      "id": "BROTLib--IAG50cm-69",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "unchanged",
+          "selected": false
+        },
+        "deepseek_note": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "local": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "unchanged",
+          "selected": false
+        },
+        "qwen_note": {
+          "reason": "other_site",
+          "selected": false
+        }
+      },
+      "split": "later",
+      "visible": true
+    },
+    {
+      "count": 277,
+      "id": "BROTLib--IAG50cm-57",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "rejected",
+          "selected": true
+        },
+        "deepseek_note": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "local": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "unchanged",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "other_site",
+          "selected": false
+        }
+      },
+      "split": "later",
+      "visible": true
+    },
+    {
+      "count": 234,
+      "id": "BROTLib--IAG50cm-187",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "no_action",
+          "selected": false
+        },
+        "deepseek_note": {
+          "reason": "no_action",
+          "selected": false
+        },
+        "local": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "unchanged",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "rejected",
+          "selected": true
+        }
+      },
+      "split": "later",
+      "visible": true
+    },
+    {
+      "count": 222,
+      "id": "BROTLib--MONETcommon-96",
+      "in_file": false,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "unchanged",
+          "selected": false
+        },
+        "deepseek_note": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "local": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "qwen_empty": {
+          "reason": "unchanged",
+          "selected": false
+        },
+        "qwen_note": {
+          "reason": "other_site",
+          "selected": false
+        }
+      },
+      "split": "later",
+      "visible": false
+    },
+    {
+      "count": 221,
+      "id": "BROTLib--MONETcommon-156",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "unchanged",
+          "selected": false
+        },
+        "deepseek_note": {
+          "reason": "unchanged",
+          "selected": false
+        },
+        "local": {
+          "reason": "failed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "unchanged",
+          "selected": false
+        },
+        "qwen_note": {
+          "reason": "other_site",
+          "selected": false
+        }
+      },
+      "split": "later",
+      "visible": true
+    },
+    {
+      "count": 75,
+      "id": "BROTLib--MONETcommon-10",
+      "in_file": true,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "failed",
+          "selected": true
+        },
+        "deepseek_note": {
+          "reason": "unchanged",
+          "selected": true
+        },
+        "local": {
+          "reason": "passed",
+          "selected": true
+        },
+        "qwen_empty": {
+          "reason": "unchanged",
+          "selected": true
+        },
+        "qwen_note": {
+          "reason": "other_site",
+          "selected": false
+        }
+      },
+      "split": "later",
+      "visible": true
+    },
+    {
+      "count": 37,
+      "id": "stefanbesler--struckig-9",
+      "in_file": false,
+      "outcomes": {
+        "deepseek_empty": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "deepseek_note": {
+          "reason": "unchanged",
+          "selected": false
+        },
+        "local": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "qwen_empty": {
+          "reason": "other_site",
+          "selected": false
+        },
+        "qwen_note": {
+          "reason": "unchanged",
+          "selected": false
+        }
+      },
+      "split": "later",
+      "visible": false
+    }
+  ],
+  "panels": {
+    "later": {
+      "first": {
+        "deepseek_empty": {
+          "reasons": {
+            "failed": 1,
+            "no_action": 1,
+            "other_site": 1,
+            "rejected": 1,
+            "unchanged": 5
+          },
+          "selected": 3
+        },
+        "deepseek_note": {
+          "reasons": {
+            "no_action": 1,
+            "other_site": 4,
+            "rejected": 1,
+            "unchanged": 3
+          },
+          "selected": 2
+        },
+        "local": {
+          "reasons": {
+            "failed": 5,
+            "other_site": 3,
+            "passed": 1
+          },
+          "selected": 6
+        },
+        "qwen_empty": {
+          "reasons": {
+            "other_site": 2,
+            "unchanged": 7
+          },
+          "selected": 4
+        },
+        "qwen_note": {
+          "reasons": {
+            "other_site": 5,
+            "rejected": 2,
+            "unchanged": 2
+          },
+          "selected": 2
+        }
+      },
+      "in_file": 6,
+      "n": 9,
+      "visible": 6
+    },
+    "original": {
+      "first": {
+        "deepseek_empty": {
+          "reasons": {
+            "failed": 3,
+            "no_action": 1,
+            "other_site": 3,
+            "passed": 2,
+            "rejected": 1
+          },
+          "selected": 6
+        },
+        "deepseek_note": {
+          "reasons": {
+            "failed": 3,
+            "no_action": 1,
+            "other_site": 1,
+            "passed": 3,
+            "unchanged": 2
+          },
+          "selected": 7
+        },
+        "local": {
+          "reasons": {
+            "failed": 4,
+            "passed": 6
+          },
+          "selected": 10
+        },
+        "qwen_empty": {
+          "reasons": {
+            "failed": 6,
+            "passed": 2,
+            "rejected": 1,
+            "unchanged": 1
+          },
+          "selected": 9
+        },
+        "qwen_note": {
+          "reasons": {
+            "failed": 2,
+            "no_action": 1,
+            "other_site": 1,
+            "passed": 4,
+            "unchanged": 2
+          },
+          "selected": 8
+        }
+      },
+      "in_file": 10,
+      "n": 10,
+      "visible": 10
+    }
+  }
+}
