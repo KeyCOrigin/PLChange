@@ -1,0 +1,68 @@
+{
+  "BurksEngineering/TcMatrix": {
+    "chosen": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 2,
+      "other_statements": 6,
+      "short_or_housekeeping_commits": 8,
+      "unaligned_or_large_hunks": 4
+    }
+  },
+  "fisothemes/TwinCAT-Retentive-Timers": {
+    "chosen": [
+      "311429f54503a582"
+    ],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 1,
+      "other_statements": 89,
+      "short_or_housekeeping_commits": 6,
+      "unaligned_or_large_hunks": 60
+    }
+  },
+  "pcdshub/lcls-twincat-general": {
+    "chosen": [],
+    "license_path": "LICENSE.md",
+    "rejections": {
+      "excluded_files": 31,
+      "other_changes_in_window": 11,
+      "other_statements": 501,
+      "outside_edit_grammar": 7,
+      "short_or_housekeeping_commits": 7,
+      "unaligned_or_large_hunks": 558
+    }
+  },
+  "tcunit/TcUnit": {
+    "chosen": [
+      "c567302ff6bf2575"
+    ],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 350,
+      "other_changes_in_window": 53,
+      "other_statements": 1764,
+      "outside_edit_grammar": 6,
+      "short_or_housekeeping_commits": 8,
+      "unaligned_or_large_hunks": 825
+    }
+  },
+  "tomookay/TOAST": {
+    "chosen": [
+      "3dab0798381e4b66",
+      "563614d6f5db8daa",
+      "66e8174dfb9a4a6b",
+      "ccbd20ea009a887b",
+      "d94d202f8969ac8f"
+    ],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 66,
+      "other_changes_in_window": 83,
+      "other_statements": 13364,
+      "outside_edit_grammar": 17,
+      "short_or_housekeeping_commits": 14,
+      "unaligned_or_large_hunks": 5529
+    }
+  }
+}
