@@ -7,3 +7,7 @@ exp6a/results*/
 full/cache/
 full/results*/
 PLChange-Bench-v1/
+
+# Local environments and uncurated agent runs
+.venv-plchange/
+.plchange-evidence/
