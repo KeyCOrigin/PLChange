@@ -1,0 +1,613 @@
+[
+  {
+    "accept": [
+      {
+        "file": 52,
+        "flags": [],
+        "grid": "de19c0ff2092e4c80fcfcd0f5e7b66dc35d756b51a81a7d1e25c3b2f6d1d477e",
+        "line": 163,
+        "n": 1000,
+        "original": "5741a533474a0c315f4dbaa1418a53867bb7195d4c07d314e7a7e036c4551d01",
+        "scalar": false,
+        "target": "37cf0422c83930140523e2b5875c6c11be04ccc7f8562613c4fc85e45c92bdcd"
+      }
+    ],
+    "author_s": 1475716366,
+    "closed": "2016-10-14T09:50:03Z",
+    "commit": "e1e6fe7f3f22ffbee5f1447ffc858e905e7041e1",
+    "commit_s": 1475716366,
+    "created": "2016-10-05T10:04:23Z",
+    "edited": null,
+    "files": 58,
+    "id": "BASG-Support--TwinCAT_3_Lib-20",
+    "issue": "https://github.com/BASG-Support/TwinCAT_3_Lib/issues/20",
+    "last": "2016-10-05T10:04:23Z",
+    "manifest": "b371ad579c54a89d12495475d7a387dbcfcddd68ab26ab30ceb9559cead27284",
+    "merged": "2016-10-14T09:49:23Z",
+    "note_sha": "19f264e5a5a9cf74aee2e49c046dbe6e799b6933655d2ba5b238e78d960babad",
+    "number": 20,
+    "opened": "2016-10-14T09:49:05Z",
+    "parent": "5a983b99053be2e03161b112e24966021dee06c2",
+    "paths": [
+      "TwinCAT 3/TwinCAT 3/Stream_lib/Base Component/Class/Stream/C_HTTPSTREAM.TcPOU"
+    ],
+    "pull": 21,
+    "reason": "admitted",
+    "repo": "BASG-Support/TwinCAT_3_Lib"
+  },
+  {
+    "accept": [
+      {
+        "file": 40,
+        "flags": [],
+        "grid": "46e05afcf19d60f0ccf164d51a40e50a18126808f5336a6ed17c341b63deb30a",
+        "line": 54,
+        "n": 2,
+        "original": "1955473e493f7572a0e572c3e0c412264f893829e5be590db36a764d902e0e27",
+        "scalar": false,
+        "target": "4e523a5ae5b4636c75901b79fafbd3912e41dc7987414e688b09d4b436ff22b3"
+      }
+    ],
+    "author_s": 1739593344,
+    "closed": "2025-03-04T02:05:29Z",
+    "commit": "713957cf299e14731e9dc6c123461c078ae6a83e",
+    "commit_s": 1739599793,
+    "created": "2025-02-14T11:12:39Z",
+    "direct": true,
+    "edited": null,
+    "files": 48,
+    "id": "Beckhoff-JP--PLC_JobManagementFramework-19",
+    "issue": "https://github.com/Beckhoff-JP/PLC_JobManagementFramework/issues/19",
+    "last": "2025-02-14T11:12:39Z",
+    "manifest": "50845622155c8080a82ec967b2a51b7c3eb0787aa8437bc91b5a54a493467a2c",
+    "note_sha": "81917b88f1da0e6b3d7f4d615c5f1a0ed826bbe8bf80fb6568be2f3474bd88d3",
+    "number": 19,
+    "parent": "6de7f2d6e9c3a33cb8755ec4d4bd4a7e5faa6416",
+    "paths": [
+      "JobManagementFramework/JobManagement/POUs/model/library/FB_Executor.TcPOU"
+    ],
+    "reason": "admitted",
+    "repo": "Beckhoff-JP/PLC_JobManagementFramework"
+  },
+  {
+    "accept": [
+      {
+        "file": 43,
+        "flags": [
+          "branch_depth"
+        ],
+        "grid": "79752f787d5c3761aa1bc48a67d445786e708e38e0d7729423d973f239b204c6",
+        "line": 268,
+        "n": 100,
+        "original": "570e16c8067fc0efe8108e8eddc54bdbd67b129e0f22b3f2925ef70470fc671e",
+        "scalar": false,
+        "target": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+      },
+      {
+        "file": 43,
+        "flags": [
+          "branch_depth"
+        ],
+        "grid": "5109e3b2ee06dcf446dd4e3138fe41de4a4a36b5dc8445c386da77f667f0d25e",
+        "line": 269,
+        "n": 10,
+        "original": "570e16c8067fc0efe8108e8eddc54bdbd67b129e0f22b3f2925ef70470fc671e",
+        "scalar": false,
+        "target": "dfe88090c5ed7ac2f32571f0fc822fda4d8cd281fc7138c7cd6db656f6e2d081"
+      }
+    ],
+    "author_s": 1777439787,
+    "closed": "2026-04-29T05:16:43Z",
+    "commit": "b79dd4afe1a66d37b89e85e3eebb9254d1ce130d",
+    "commit_s": 1777439787,
+    "created": "2026-04-01T07:26:44Z",
+    "direct": true,
+    "edited": null,
+    "files": 58,
+    "id": "Beckhoff-JP--PLC_JobManagementFramework-27",
+    "issue": "https://github.com/Beckhoff-JP/PLC_JobManagementFramework/issues/27",
+    "last": "2026-04-01T07:26:44Z",
+    "manifest": "246f6b7c8416b1331bde386aa3f2532d7c3a70b2bd131554e3bab34c5e915736",
+    "note_sha": "1126ac18ccf92d765b784b535272d2de44c3378f87b90cfcc8a072dc5399e145",
+    "number": 27,
+    "parent": "9df3cc63ecfe55456f741e8f8762330d9ac1c52b",
+    "paths": [
+      "JobManagementFramework/JobManagement/POUs/model/library/FB_AbstructContainer.TcPOU"
+    ],
+    "reason": "admitted",
+    "repo": "Beckhoff-JP/PLC_JobManagementFramework"
+  },
+  {
+    "accept": [
+      {
+        "file": 172,
+        "flags": [],
+        "grid": "1aafaee95c62823ab05f65511df1b0dadc2cc0b8417a76432fb30ca1e35a79fd",
+        "line": 59,
+        "n": 200,
+        "original": "1ca9dd191038b438a1b19d8998c6ba31ee906564eddc94403f0c88ed18d1a194",
+        "scalar": false,
+        "target": "edb92ddd30f475dbd10a45979c5499f7422d3359a74b498dce5f58ea76ece444"
+      },
+      {
+        "file": 172,
+        "flags": [],
+        "grid": "095fd0959348790d0d62cdd4f93ae36ebde81726d8741354170d54a132d549a1",
+        "line": 63,
+        "n": 200,
+        "original": "1ca9dd191038b438a1b19d8998c6ba31ee906564eddc94403f0c88ed18d1a194",
+        "scalar": false,
+        "target": "13994579dad182b241809bf6fe6f4fc1f1991db3b42a227f2223aa41296a81b8"
+      }
+    ],
+    "author_s": 1697538872,
+    "closed": "2023-10-19T10:16:44Z",
+    "commit": "7f7a9f129112ad0a516f8ee059f7b3bd2fcf342c",
+    "commit_s": 1697538872,
+    "created": "2023-10-02T14:47:14Z",
+    "edited": null,
+    "files": 951,
+    "id": "RWTH-EBC--AixOCAT-98",
+    "issue": "https://github.com/RWTH-EBC/AixOCAT/issues/98",
+    "last": "2023-10-02T14:47:14Z",
+    "manifest": "f9813349b44614f4f7d738b5e4bc3d7c9ee8c4fb6a001ce471a88162c527c2b4",
+    "merged": "2023-10-19T10:16:42Z",
+    "note_sha": "b4a360bcb6f7a9da46870a51117c2ff943d929de3333247a4c5632682d81d2c0",
+    "number": 98,
+    "opened": "2023-10-17T10:34:57Z",
+    "parent": "5f055a7a4ae5a43fc6a6bcb687c515954cd15ab0",
+    "paths": [
+      "OSCAT/OSCAT/OSCAT/oscat_basic/POUs/Engineering/Control/FB_PID.TcPOU"
+    ],
+    "pull": 99,
+    "reason": "admitted",
+    "repo": "RWTH-EBC/AixOCAT"
+  },
+  {
+    "accept": [
+      {
+        "file": 251,
+        "flags": [],
+        "grid": "f5078605d77964f39ac96c9a0e8fdbf8da6a51d299d86b4506b05bfde929e706",
+        "line": 235,
+        "n": 1,
+        "original": "57a770d60c718e83aaa225997141a56f25fa75c31d54a0b41db6d2e4a208e2cb",
+        "scalar": true,
+        "target": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+      }
+    ],
+    "author_s": 1711013141,
+    "closed": "2024-03-25T10:33:49Z",
+    "commit": "d5d7913c9462d3c0da879ae1cb37025bcc2e3982",
+    "commit_s": 1711013141,
+    "created": "2024-03-21T08:23:14Z",
+    "edited": null,
+    "files": 610,
+    "id": "TcOpenGroup--TcOpen-699",
+    "issue": "https://github.com/TcOpenGroup/TcOpen/issues/699",
+    "last": "2024-03-21T08:23:14Z",
+    "manifest": "f2bab2830cac948879be90c37af7eb915d380934e79ad942dca046d4a13f848c",
+    "merged": "2024-03-25T10:33:48Z",
+    "note_sha": "c5cb7f500368a799596bcf36bd2359e04ee302a1edbb1c448cbb209f963b404d",
+    "number": 699,
+    "opened": "2024-03-21T09:25:43Z",
+    "parent": "bfaf92a79cd07830ba186d85f304b42ab33ff72e",
+    "paths": [
+      "src/TcoCore/src/XaeTcoCore/TcoCoreExamples/Examples/Dialogs/DiaglogsContext.TcPOU"
+    ],
+    "pull": 700,
+    "reason": "admitted",
+    "repo": "TcOpenGroup/TcOpen"
+  },
+  {
+    "accept": [
+      {
+        "file": 158,
+        "flags": [],
+        "grid": "2d87b49a2a90c96c8f1d026d610f03cb3075d5c26cead3c78cc03ab97bb509e7",
+        "line": 74,
+        "n": 2,
+        "original": "eb9936c19e1b371a05c0cb5d85e08e470b2f42deed360e0afad91ab1459d2ee4",
+        "scalar": false,
+        "target": "dfe88090c5ed7ac2f32571f0fc822fda4d8cd281fc7138c7cd6db656f6e2d081"
+      },
+      {
+        "file": 158,
+        "flags": [],
+        "grid": "f6bbe416e44e61bf667cfe9be395f8137c62cb817f6ac298acd746b9e9d19cd8",
+        "line": 102,
+        "n": 16,
+        "original": "eb9936c19e1b371a05c0cb5d85e08e470b2f42deed360e0afad91ab1459d2ee4",
+        "scalar": false,
+        "target": "8e53b3aafbabdc79924d0c23f7f20044b6733e0bc367491055fd723462706090"
+      },
+      {
+        "file": 158,
+        "flags": [],
+        "grid": "caa9a89fdff3ababb2104a96eb072abc79f34bb654dc7a36e3ac7fe2d28498fd",
+        "line": 115,
+        "n": 16,
+        "original": "eb9936c19e1b371a05c0cb5d85e08e470b2f42deed360e0afad91ab1459d2ee4",
+        "scalar": false,
+        "target": "345ca704eb99e8abfd7ae6bb20bc933ffc6cd0fe80308ed401677454430a54e9"
+      }
+    ],
+    "author_s": 1716969901,
+    "closed": "2024-05-31T09:30:06Z",
+    "commit": "555a98922d45b65eeed068171c2ef1a6dd7809c8",
+    "commit_s": 1716969901,
+    "created": "2024-05-06T13:53:30Z",
+    "edited": null,
+    "files": 625,
+    "id": "TcOpenGroup--TcOpen-712",
+    "issue": "https://github.com/TcOpenGroup/TcOpen/issues/712",
+    "last": "2024-05-06T13:53:30Z",
+    "manifest": "0710343144f44340800805beb7ba7d976bde2e542d297dbf63255c2ecf936058",
+    "merged": "2024-05-31T09:30:05Z",
+    "note_sha": "d35e5108e348723adca213aaecafe6de8013146c3c9476d4bf1696396c0d766d",
+    "number": 712,
+    "opened": "2024-05-29T08:05:04Z",
+    "parent": "c7ef91f9099ffd1a784ecc200078dd1e96267f6e",
+    "paths": [
+      "src/TcoCognexVision/src/XAE/XAE/TcoCognexVision/POUs/TcoDesigner/Structs/TcoDesignerGenericResults_v_2_x_x.TcDUT",
+      "src/TcoCognexVision/src/XAE/XAE/TcoCognexVision/POUs/TcoDesigner/Structs/TcoDesignerPcToPlc_v_2_x_x.TcDUT",
+      "src/TcoCognexVision/src/XAE/XAE/TcoCognexVision/POUs/TcoDesigner/Structs/TcoDesignerPlcToPc_v_2_x_x.TcDUT",
+      "src/TcoCognexVision/src/XAE/XAE/TcoCognexVision/POUs/TcoDesigner/Tasks/TcoDesignerClearInspectionResults_v_2_x_x.TcPOU",
+      "src/TcoCognexVision/src/XAE/XAE/TcoCognexVision/POUs/TcoDesigner/Tasks/TcoDesignerTrigger_v_2_x_x.TcPOU",
+      "src/TcoCognexVision/src/XAE/XAE/TcoCognexVision/POUs/TcoDesigner/TcoDesigner_v_2_x_x.TcPOU",
+      "src/TcoElements/src/XAE/XAE/TcoElements/Carousel/TcoCarousel.TcPOU"
+    ],
+    "pull": 716,
+    "reason": "admitted",
+    "repo": "TcOpenGroup/TcOpen"
+  },
+  {
+    "accept": [
+      {
+        "file": 547,
+        "flags": [
+          "disjoint_conditions"
+        ],
+        "grid": "4378ba4364c478a7a2d04a295afa51e557e85fc666d675f0489fa4da8b52786f",
+        "line": 49,
+        "n": 16,
+        "original": "baebbaa778cb5960d21ce1a2573932fa8b903233b8c2e14ca77db30cacc9106b",
+        "scalar": false,
+        "target": "50afbe45697d36dcfbf32ac7b0f1cc95f478bfdfc91d001f6ad55946a38f9039"
+      },
+      {
+        "file": 550,
+        "flags": [
+          "disjoint_conditions"
+        ],
+        "grid": "4378ba4364c478a7a2d04a295afa51e557e85fc666d675f0489fa4da8b52786f",
+        "line": 48,
+        "n": 16,
+        "original": "fc405bfbdf4a6d3fe3da9f32cec899a46bd0ab3e32ac8755af3a9a0559bb7bea",
+        "scalar": false,
+        "target": "50afbe45697d36dcfbf32ac7b0f1cc95f478bfdfc91d001f6ad55946a38f9039"
+      }
+    ],
+    "author_s": 1719213075,
+    "closed": "2024-06-25T05:54:45Z",
+    "commit": "b79223472bae9b66cfcf0b5f33809d76e895f1b2",
+    "commit_s": 1719213075,
+    "created": "2024-06-18T13:33:38Z",
+    "edited": null,
+    "files": 626,
+    "id": "TcOpenGroup--TcOpen-730",
+    "issue": "https://github.com/TcOpenGroup/TcOpen/issues/730",
+    "last": "2024-06-18T13:34:19Z",
+    "manifest": "4f101cf83a46de29b190344dee8fa83dedf5e816ae55a5f6e186369404ef64ff",
+    "merged": "2024-06-25T05:54:44Z",
+    "note_sha": "6cdd49582af12d21769d649d1da1ff3effce5251799e877b6d60d0f49f046548",
+    "number": 730,
+    "opened": "2024-06-24T07:11:18Z",
+    "parent": "803996ad3a01f75324bd3491fd3b5f00b9b1f6fa",
+    "paths": [
+      "src/TcoDrivesBeckhoff/src/XaeTcoDrivesBeckhoff/TcoDrivesBeckhoff/POUs/Prototypes/TcoDriveSimple/TcoDriveSimple.TcPOU",
+      "src/TcoTixonFeeding/src/XaeTcoTixonFeeding/TcoTixonFeeding/DUTs/TcoTixonGenericConfig.TcDUT",
+      "src/TcoTixonFeeding/src/XaeTcoTixonFeeding/TcoTixonFeeding/DUTs/TixonStep/TcoTixonStep_Config_v_1_x_x.TcDUT",
+      "src/TcoTixonFeeding/src/XaeTcoTixonFeeding/TcoTixonFeeding/POUs/Prototypes/TiconPickStep/TcoTixonPickStep_v_1_x_x.TcPOU",
+      "src/TcoTixonFeeding/src/XaeTcoTixonFeeding/TcoTixonFeeding/POUs/Prototypes/TiconPickVibro/TcoTixonPickVibro_v_1_x_x.TcPOU",
+      "src/TcoTixonFeeding/src/XaeTcoTixonFeeding/TcoTixonFeeding/POUs/Prototypes/TixonPickVibroBasic/TcoTixonPickVibroBasic_v_1_x_x.TcPOU",
+      "src/TcoTixonFeeding/src/XaeTcoTixonFeeding/TcoTixonFeeding/POUs/Prototypes/TixonStep/Tasks/Separe/TcoTixonStepSeparatorTask.TcPOU",
+      "src/TcoTixonFeeding/src/XaeTcoTixonFeeding/TcoTixonFeeding/POUs/Prototypes/TixonStep/Tasks/Step/TcoTixonStepTask.TcPOU",
+      "src/TcoTixonFeeding/src/XaeTcoTixonFeeding/TcoTixonFeeding/POUs/Prototypes/TixonStep/TcoTixonStep_v_1_x_x.TcPOU",
+      "src/TcoTixonFeeding/src/XaeTcoTixonFeeding/TcoTixonFeeding/POUs/Prototypes/TixonVibro/Tasks/Separe/TcoTixonVibroSeparatorTask.TcPOU",
+      "src/TcoTixonFeeding/src/XaeTcoTixonFeeding/TcoTixonFeeding/POUs/Prototypes/TixonVibro/TcoTixonVibro_v_1_x_x.TcPOU"
+    ],
+    "pull": 732,
+    "reason": "admitted",
+    "repo": "TcOpenGroup/TcOpen"
+  },
+  {
+    "accept": [
+      {
+        "file": 12,
+        "flags": [],
+        "grid": "c9f128ebeee16cbe5d0c6063263b1027d4f928b87f76041251a1e6f0db467142",
+        "line": 302,
+        "n": 20,
+        "original": "d8e01ac89725dcabca9605cd7ba11710273bf9722cb2b08ae02fe1aacf572564",
+        "scalar": false,
+        "target": "1ca19188993684b7e20f4d1ebbbf4c3f3947437f5a18c450255194ce72dc23a1"
+      }
+    ],
+    "author_s": 1693518654,
+    "closed": "2023-08-31T23:05:02Z",
+    "commit": "69a22f748c330bcedefc2d0e0cbf3cd31e4eef65",
+    "commit_s": 1693518745,
+    "created": "2023-08-31T21:40:37Z",
+    "direct": true,
+    "edited": null,
+    "files": 16,
+    "id": "bengeisler--TcLog-4",
+    "issue": "https://github.com/bengeisler/TcLog/issues/4",
+    "last": "2023-08-31T21:41:17Z",
+    "manifest": "6d76f1cd5eaabfc0eb08d2fa687f6ba8ca0d051ad1c3e9b79c9d59f5a9e726c2",
+    "note_sha": "c8568375c4a8741b97dcb675d2941054be32dd74c2d5c363c8d7273adf7be896",
+    "number": 4,
+    "parent": "76fdfd46bec694ca48a22c54b9f423ac6cf41004",
+    "paths": [
+      "TcLogProj/TcLog/Helper functions/DynamicStringBuffer.TcPOU",
+      "TcLogProj/TcLog/Logger/POU/TcLogCore.TcPOU"
+    ],
+    "reason": "admitted",
+    "repo": "bengeisler/TcLog"
+  },
+  {
+    "accept": [
+      {
+        "file": 33,
+        "flags": [
+          "disjoint_conditions"
+        ],
+        "grid": "2f484a6490ee6c6d266cd7c581037b40312eaa7e3d8fd2cf3fbd13647e921bd0",
+        "line": 632,
+        "n": 20,
+        "original": "482fa89ef8d9b7c0b768596dd325f7fa6af78800feb94a9e64def74b95b06c5f",
+        "scalar": false,
+        "target": "af9d49c394c9aa4ca9015709c49e77b24d4e1472f6277b8ff7d3123c0f035bab"
+      },
+      {
+        "file": 66,
+        "flags": [
+          "metadata"
+        ],
+        "grid": "12f82c8978e0b170b2e80f2dd1b5076fed5e3f658d208a12425f52457c7e5a1a",
+        "line": 16,
+        "n": 1,
+        "original": "762e79192eadb70af43f5f45a7a9f2132c90e563f04ad3e16fc1e07aafa9a035",
+        "scalar": true,
+        "target": "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09"
+      }
+    ],
+    "author_s": 1710977394,
+    "closed": "2024-03-24T03:50:51Z",
+    "commit": "597d849478059b7042e2204ba20ca5e3f98d3595",
+    "commit_s": 1710977394,
+    "created": "2024-02-20T11:15:00Z",
+    "direct": true,
+    "edited": "2024-02-20T12:48:43Z",
+    "files": 68,
+    "id": "fisothemes--TwinCat-Dynamic-Collections-3",
+    "issue": "https://github.com/fisothemes/TwinCat-Dynamic-Collections/issues/3",
+    "last": "2024-02-20T12:48:43Z",
+    "manifest": "d17b41c5444a91af34a399e84273c41a49fe8eb62ebc7c25fc6dd640cd212bf6",
+    "note_sha": "06b5858e91e64ba8d648d64e5a3c770fa60771cd8be7436cc24b373ccc93dbef",
+    "number": 3,
+    "parent": "03b28746cae3cfa04a615392e755553c64bbc0eb",
+    "paths": [
+      "src/TwinCat Dynamic Collections/TcDynCollections/POUs/Function Blocks/Collections/FB_Tree_Map.TcPOU",
+      "src/TwinCat Dynamic Collections/TcDynCollections/POUs/Function Blocks/Collections/FB_Tree_Set.TcPOU",
+      "src/TwinCat Dynamic Collections/TcDynCollections/Project Information/F_GetVersion.TcPOU",
+      "src/TwinCat Dynamic Collections/TcDynCollections/Version/Global_Version.TcGVL"
+    ],
+    "reason": "admitted",
+    "repo": "fisothemes/TwinCat-Dynamic-Collections"
+  },
+  {
+    "accept": [
+      {
+        "file": 70,
+        "flags": [
+          "metadata"
+        ],
+        "grid": "a6f2a1f6f812c7f9cb7566c933e3827558d2bc1a1d6395006fda5d2f3850f867",
+        "line": 15,
+        "n": 1,
+        "original": "1d4421c9bc716c04bc42333e2e74e38550ecfcb1d8e61929e536451b9892eebb",
+        "scalar": true,
+        "target": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+      }
+    ],
+    "author_s": 1782206292,
+    "closed": "2026-06-23T10:12:18Z",
+    "commit": "e50d8f42d49da5bf1b069788af7b375e78a20fc6",
+    "commit_s": 1782206292,
+    "created": "2026-06-23T03:08:57Z",
+    "edited": "2026-06-23T03:10:22Z",
+    "files": 72,
+    "id": "fisothemes--TwinCat-Dynamic-Collections-21",
+    "issue": "https://github.com/fisothemes/TwinCat-Dynamic-Collections/issues/21",
+    "last": "2026-06-23T03:10:22Z",
+    "manifest": "42c6fe2a734073218883bc1da4da8109c99322826af4a470ba2e10fa8461f6d2",
+    "merged": "2026-06-23T10:03:34Z",
+    "note_sha": "405dc1060d5fac4786abcf3439dc161405e70dfad92fe6e074d9232aa4f3ea1f",
+    "number": 21,
+    "opened": "2026-06-23T10:02:03Z",
+    "parent": "e6a68ed2b1ac3dff0ce6d4ff78a174cbfaff36c5",
+    "paths": [
+      "src/TwinCat Dynamic Collections/TcDynCollections/POUs/Function Blocks/Collections/FB_Ordered_Hash_Map.TcPOU",
+      "src/TwinCat Dynamic Collections/TcDynCollections/POUs/Function Blocks/Collections/FB_Ordered_Hash_Set.TcPOU",
+      "src/TwinCat Dynamic Collections/TcDynCollections/Project Information/F_GetVersion.TcPOU",
+      "src/TwinCat Dynamic Collections/TcDynCollections/Version/Global_Version.TcGVL"
+    ],
+    "pull": 22,
+    "reason": "admitted",
+    "repo": "fisothemes/TwinCat-Dynamic-Collections"
+  },
+  {
+    "accept": [
+      {
+        "file": 3,
+        "flags": [],
+        "grid": "830419761754eacf6841d1c8494b37b9a2f6b8ee45167c0e9bd6cb9e477e00da",
+        "line": 81,
+        "n": 1,
+        "original": "7266306839106a631277a6e39ffe8cd775308dbb075624da741c16b632529323",
+        "scalar": true,
+        "target": "39e5b4830d4d9c14db7368a95b65d5463ea3d09520373723430c03a5a453b5df"
+      }
+    ],
+    "author_s": 1587596845,
+    "closed": "2020-04-24T16:24:02Z",
+    "commit": "1dba9015a13edbde909549116e5a71f515d889c5",
+    "commit_s": 1587597030,
+    "created": "2020-04-14T20:47:26Z",
+    "edited": null,
+    "files": 18,
+    "id": "pcdshub--lcls-twincat-common-components-32",
+    "issue": "https://github.com/pcdshub/lcls-twincat-common-components/issues/32",
+    "last": "2020-04-14T20:47:26Z",
+    "manifest": "6a0af6865a422e2d88230e53567af6c1e4e85e909e72589691b475b8409a0b55",
+    "merged": "2020-04-24T16:24:02Z",
+    "note_sha": "c0d3806247e96cd59ed9b65b449d53187f3724e72a9b38705e8f619c4e64d4e3",
+    "number": 32,
+    "opened": "2020-04-22T23:08:36Z",
+    "parent": "7b23ec047b132012fe7dacc562be3e0732c1ee1c",
+    "paths": [
+      "lcls2-cc-lib/Library/Devices/PPM/FB_PPM_PowerMeter.TcPOU"
+    ],
+    "pull": 34,
+    "reason": "admitted",
+    "repo": "pcdshub/lcls-twincat-common-components"
+  },
+  {
+    "accept": [
+      {
+        "file": 20,
+        "flags": [
+          "branch_depth"
+        ],
+        "grid": "0b3921948bea9fc75e1cc6674f44749ef082d995150290f57af2a65eba5214c6",
+        "line": 61,
+        "n": 8,
+        "original": "0ffe6724c854f1ac17d4d162cf56371c159238c1132e4df30dc6fdfe6f47194b",
+        "scalar": false,
+        "target": "05d85949d6418f1bdef086e0c00a5bdaebee6534e438883b2516e3e5c866679d"
+      },
+      {
+        "file": 20,
+        "flags": [],
+        "grid": "00f63ed73332d3937ece4ec433d3e96f530338624518674144d4d3a0190dbf75",
+        "line": 147,
+        "n": 400,
+        "original": "0ffe6724c854f1ac17d4d162cf56371c159238c1132e4df30dc6fdfe6f47194b",
+        "scalar": false,
+        "target": "c1adbfbed6e4de74c8b09fcff4b5cff79f1366a4232241739acb9b285ca75d9f"
+      }
+    ],
+    "author_s": 1593110661,
+    "closed": "2020-07-15T16:19:38Z",
+    "commit": "da42772db0866fd26f9f6513cc5447dc527e0007",
+    "commit_s": 1593110661,
+    "created": "2020-06-23T22:38:43Z",
+    "edited": null,
+    "files": 32,
+    "id": "pcdshub--lcls-twincat-motion-78",
+    "issue": "https://github.com/pcdshub/lcls-twincat-motion/issues/78",
+    "last": "2020-06-23T22:38:43Z",
+    "manifest": "0ca25ae3b31939399d8b4c80686404f7ee9e177a06495c0b7b5005c4184b88d3",
+    "merged": "2020-07-15T16:19:38Z",
+    "note_sha": "1382af5ceea99bc82ee1dfcb32a2e6b555a19cf97ef83ddb4c7afa5448f62a7b",
+    "number": 78,
+    "opened": "2020-06-25T18:50:08Z",
+    "parent": "47c48680b45a5a4258851d6311d17a21862a7229",
+    "paths": [
+      "lcls-twincat-motion/Library/DUTs/DUT_MotionStage.TcDUT",
+      "lcls-twincat-motion/Library/DUTs/DUT_PositionState.TcDUT",
+      "lcls-twincat-motion/Library/POUs/Motion/FB_MotionStage.TcPOU",
+      "lcls-twincat-motion/Library/POUs/Motion/States/FB_PositionStateMove.TcPOU"
+    ],
+    "pull": 80,
+    "reason": "admitted",
+    "repo": "pcdshub/lcls-twincat-motion"
+  },
+  {
+    "accept": [
+      {
+        "file": 86,
+        "flags": [],
+        "grid": "0e79f399f50a74d66b025dbf06a6eb08953868fd91333638165b89004ee26711",
+        "line": 45,
+        "n": 4,
+        "original": "ea85fc9bb33ef63c7127643f45716dba0018bf2f6086aa1b59cab32c232f4293",
+        "scalar": false,
+        "target": "01d86a33d3c525436523c0cf1007ccc810dc25426cb5323d1ef4ad172e37861e"
+      }
+    ],
+    "author_s": 1694045310,
+    "closed": "2023-09-12T20:14:20Z",
+    "commit": "84f1b81bc105111e096a06e6c608100fd04197ae",
+    "commit_s": 1694045310,
+    "created": "2023-09-06T21:18:02Z",
+    "edited": "2023-09-06T21:23:24Z",
+    "files": 98,
+    "id": "pcdshub--lcls-twincat-motion-197",
+    "issue": "https://github.com/pcdshub/lcls-twincat-motion/issues/197",
+    "last": "2023-09-06T21:23:24Z",
+    "manifest": "ad98646717a5115bdeab3d96617960a31e04a40d0f604d5daeeed070569ab7d9",
+    "merged": "2023-09-12T20:14:19Z",
+    "note_sha": "2a7f65b3d6e4785f90eaa7b5eff374f220be772b2407832219993edfc835cd93",
+    "number": 197,
+    "opened": "2023-09-07T00:12:10Z",
+    "parent": "073980b34f316cbefd5d82fafc090d9300575220",
+    "paths": [
+      "lcls-twincat-motion/Library/POUs/Motion/States/FB_StatesInputHandler.TcPOU"
+    ],
+    "pull": 198,
+    "reason": "admitted",
+    "repo": "pcdshub/lcls-twincat-motion"
+  },
+  {
+    "accept": [
+      {
+        "file": 31,
+        "flags": [],
+        "grid": "b6273c53291f3be85c6f80c865baa8275ab80ca12e70892147a1a90b8595f416",
+        "line": 25,
+        "n": 1,
+        "original": "550c340e69b0c567360d2d1bdc14cb10c9747ba624a98d59f9cacb168e5ebfe6",
+        "scalar": true,
+        "target": "0448629e5a6914f1e5ce3be5aee83cbe8daeec40367d42cff850050e1fc137af"
+      }
+    ],
+    "author_s": 1585236785,
+    "closed": "2020-03-26T15:33:06Z",
+    "commit": "f97f1799ab36c39ae9e6d7df0c7d3d675e952d80",
+    "commit_s": 1585236785,
+    "created": "2020-03-18T17:44:13Z",
+    "direct": true,
+    "edited": null,
+    "files": 94,
+    "id": "pcdshub--lcls-twincat-vacuum-22",
+    "issue": "https://github.com/pcdshub/lcls-twincat-vacuum/issues/22",
+    "last": "2020-03-18T17:44:13Z",
+    "manifest": "9162c08d7d0a233eeae82129023af44cb343a879c27dd041ebe122cbca02792c",
+    "note_sha": "4c0d1ae33099d7baff06320e0c25afea00b308f5cfd85be87397314b902fac91",
+    "number": 22,
+    "parent": "82cbf37797e08ab7e6cdaff3f3268c406e77a438",
+    "paths": [
+      "L2SIVacuum/DUTs/Pumps/ST_PIP.TcDUT",
+      "L2SIVacuum/POUs/Functions/Gauges/FB_972.TcPOU",
+      "L2SIVacuum/POUs/Functions/Gauges/FB_9XX.TcPOU",
+      "L2SIVacuum/POUs/Functions/Gauges/FB_MKS422.TcPOU",
+      "L2SIVacuum/POUs/Functions/Pumps/FB_PIP_Gamma.TcPOU",
+      "L2SIVacuum/POUs/Functions/Valves/FB_Valve.TcPOU"
+    ],
+    "reason": "admitted",
+    "repo": "pcdshub/lcls-twincat-vacuum"
+  }
+]
