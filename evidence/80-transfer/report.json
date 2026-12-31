@@ -1,0 +1,128 @@
+{
+  "arms": {
+    "baseline": {
+      "failed": [
+        "Beckhoff-JP--PLC_JobManagementFramework-19",
+        "Beckhoff-JP--PLC_JobManagementFramework-27",
+        "TcOpenGroup--TcOpen-699",
+        "TcOpenGroup--TcOpen-712",
+        "TcOpenGroup--TcOpen-730",
+        "fisothemes--TwinCat-Dynamic-Collections-3",
+        "pcdshub--lcls-twincat-motion-78",
+        "pcdshub--lcls-twincat-vacuum-22"
+      ],
+      "passed": [
+        "BASG-Support--TwinCAT_3_Lib-20",
+        "RWTH-EBC--AixOCAT-98",
+        "bengeisler--TcLog-4",
+        "fisothemes--TwinCat-Dynamic-Collections-21",
+        "pcdshub--lcls-twincat-common-components-32",
+        "pcdshub--lcls-twincat-motion-197"
+      ],
+      "single_unflagged": [
+        "BASG-Support--TwinCAT_3_Lib-20",
+        "bengeisler--TcLog-4",
+        "pcdshub--lcls-twincat-common-components-32",
+        "pcdshub--lcls-twincat-motion-197"
+      ],
+      "writes": 23
+    },
+    "methods": {
+      "failed": [
+        "Beckhoff-JP--PLC_JobManagementFramework-19",
+        "Beckhoff-JP--PLC_JobManagementFramework-27",
+        "TcOpenGroup--TcOpen-699",
+        "TcOpenGroup--TcOpen-712",
+        "TcOpenGroup--TcOpen-730",
+        "fisothemes--TwinCat-Dynamic-Collections-3",
+        "pcdshub--lcls-twincat-motion-78",
+        "pcdshub--lcls-twincat-vacuum-22"
+      ],
+      "passed": [
+        "BASG-Support--TwinCAT_3_Lib-20",
+        "RWTH-EBC--AixOCAT-98",
+        "bengeisler--TcLog-4",
+        "fisothemes--TwinCat-Dynamic-Collections-21",
+        "pcdshub--lcls-twincat-common-components-32",
+        "pcdshub--lcls-twincat-motion-197"
+      ],
+      "single_unflagged": [
+        "BASG-Support--TwinCAT_3_Lib-20",
+        "bengeisler--TcLog-4",
+        "pcdshub--lcls-twincat-common-components-32",
+        "pcdshub--lcls-twincat-motion-197"
+      ],
+      "writes": 23
+    },
+    "no_text": {
+      "failed": [
+        "Beckhoff-JP--PLC_JobManagementFramework-19",
+        "Beckhoff-JP--PLC_JobManagementFramework-27",
+        "TcOpenGroup--TcOpen-699",
+        "TcOpenGroup--TcOpen-712",
+        "TcOpenGroup--TcOpen-730",
+        "fisothemes--TwinCat-Dynamic-Collections-3",
+        "pcdshub--lcls-twincat-motion-78",
+        "pcdshub--lcls-twincat-motion-197"
+      ],
+      "passed": [
+        "BASG-Support--TwinCAT_3_Lib-20",
+        "RWTH-EBC--AixOCAT-98",
+        "bengeisler--TcLog-4",
+        "fisothemes--TwinCat-Dynamic-Collections-21",
+        "pcdshub--lcls-twincat-common-components-32",
+        "pcdshub--lcls-twincat-vacuum-22"
+      ],
+      "single_unflagged": [
+        "BASG-Support--TwinCAT_3_Lib-20",
+        "bengeisler--TcLog-4",
+        "pcdshub--lcls-twincat-common-components-32",
+        "pcdshub--lcls-twincat-vacuum-22"
+      ],
+      "writes": 24
+    },
+    "old_operands": {
+      "failed": [
+        "Beckhoff-JP--PLC_JobManagementFramework-19",
+        "Beckhoff-JP--PLC_JobManagementFramework-27",
+        "TcOpenGroup--TcOpen-699",
+        "TcOpenGroup--TcOpen-712",
+        "TcOpenGroup--TcOpen-730",
+        "bengeisler--TcLog-4",
+        "fisothemes--TwinCat-Dynamic-Collections-3",
+        "pcdshub--lcls-twincat-motion-78",
+        "pcdshub--lcls-twincat-motion-197",
+        "pcdshub--lcls-twincat-vacuum-22"
+      ],
+      "passed": [
+        "BASG-Support--TwinCAT_3_Lib-20",
+        "RWTH-EBC--AixOCAT-98",
+        "fisothemes--TwinCat-Dynamic-Collections-21",
+        "pcdshub--lcls-twincat-common-components-32"
+      ],
+      "single_unflagged": [
+        "BASG-Support--TwinCAT_3_Lib-20",
+        "pcdshub--lcls-twincat-common-components-32"
+      ],
+      "writes": 24
+    }
+  },
+  "issues": 314,
+  "multiple": [
+    "Beckhoff-JP--PLC_JobManagementFramework-27",
+    "RWTH-EBC--AixOCAT-98",
+    "TcOpenGroup--TcOpen-712",
+    "TcOpenGroup--TcOpen-730",
+    "fisothemes--TwinCat-Dynamic-Collections-3",
+    "pcdshub--lcls-twincat-motion-78"
+  ],
+  "n": 14,
+  "repositories": 9,
+  "reviewed": [
+    "Beckhoff-JP--PLC_JobManagementFramework-27",
+    "TcOpenGroup--TcOpen-730",
+    "fisothemes--TwinCat-Dynamic-Collections-3",
+    "fisothemes--TwinCat-Dynamic-Collections-21",
+    "pcdshub--lcls-twincat-motion-78"
+  ]
+}
