@@ -1,0 +1,34 @@
+{
+  "blind_files": 9,
+  "blind_repositories": 5,
+  "development": 85,
+  "overlap": [],
+  "parity": {
+    "0": 18,
+    "1": 18
+  },
+  "previous_repositories": [
+    "Basil-Saad/openplc-ladder-logic-exercises",
+    "Dan-Blanchette/CS-566-PLCs",
+    "DericAugusto/ISN2023_SystSecurity",
+    "Gearpro17/codesys-industrial-machine-simulation",
+    "HEYAHONG/HCppBox",
+    "HaithemJebali/sps-kontaktplan-openplc",
+    "SDC-UIUC/FactoryIO-PLC",
+    "Vic-Wele/label-inspection-station",
+    "Wherriea2333/ICS_Water_testbed",
+    "YanSich/OpenPLC-Conveyor-Automation",
+    "fatiwk123/scada-station-pompage-openplc",
+    "gigimcc4/PLC-yolo-garagedoor",
+    "jjv432/SeniorDesign",
+    "khandaghiamir-gif/PLC_Ladder_Logic_Portfolio",
+    "roniksa/ladder-plc",
+    "sakunamary/Roaster_s7-200",
+    "sarincr/PLC-Programming-using-OpenPLC",
+    "solarfiretech/Pallas",
+    "virajdesai0309/OpenPLC_Tutorials"
+  ],
+  "training": 51,
+  "xml_n": 168,
+  "xml_pass": 160
+}

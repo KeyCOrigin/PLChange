@@ -1,0 +1,41 @@
+{
+  "adamsrnmsu/ferrofire": {
+    "commit": "214558da7cc96e8b65a11d057d1e3a963ce1d1d2",
+    "files": {
+      "tests/fixtures/tc6/export_everything.xml": "7bc300e0e7e4b1720df999c170256c4cbadaf6ad",
+      "tests/fixtures/tc6/openplc_three_rungs.xml": "118d27ca0bf91dc338647d52d3fac1c99d0d51a2"
+    },
+    "license": "MIT"
+  },
+  "arunvenkatadri/rungstone": {
+    "commit": "58b4eee07510f6a6a7aceef58d696214a594db84",
+    "files": {
+      "fixtures/plc/ai_change/after/Press_Cell_PLCopen.xml": "882a161dcce0a4afb56eb8fd7c29d557815d68ca",
+      "fixtures/plc/ai_change/before/Press_Cell_PLCopen.xml": "08e7da5cc1c7c56113cf0a0a593993b7aba69674",
+      "fixtures/plc/graphical/plcopen/Batch_v1.xml": "bab775b66878a9d827bb9fe5122dc5f94f1b3b92"
+    },
+    "license": "MIT"
+  },
+  "johannesPettersson80/codesys-mcp-toolkit": {
+    "commit": "d56431837a3cb96fd6d18465cc734c9d8f6fd92e",
+    "files": {
+      "test/fixtures/graphical/LD_Motor.xml": "b2adf13438b3daef0f6fad42a8fb5c67788627dd"
+    },
+    "license": "MIT"
+  },
+  "siegzeon0079/open-ab": {
+    "commit": "fecdf5165307fc51b5ac10636d0b670257f7ecbe",
+    "files": {
+      "web/demos/02_water_treatment_optix.plcopen.xml": "e5525168ff8261533bddf60c5a6a35765d04e08c",
+      "web/demos/03_kiln_furnace_slc500.plcopen.xml": "702e3d4e819bb90b01513a50e53259bfab10368c"
+    },
+    "license": "MIT"
+  },
+  "tavysmikael/plc-conveyor-automation": {
+    "commit": "993a8d56375973478b0927d645a908d9391f87b8",
+    "files": {
+      "plc/project.xml": "6ac9f2f38329f2a5dd74988908a5b6fa103fdefd"
+    },
+    "license": "MIT"
+  }
+}
