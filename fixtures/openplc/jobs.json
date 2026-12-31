@@ -1,0 +1,20 @@
+{
+  "latch": {
+    "split": "development",
+    "ticket": "Offline panel with active-low Start_Btn and Stop_Btn. A pressed stop always clears System_Active. A pressed start sets it, otherwise hold the previous state.",
+    "output": "System_Active",
+    "allow_rebind": false
+  },
+  "switches": {
+    "split": "development",
+    "ticket": "On the simulated panel, light Lamp when any switch is pressed unless Master_Stop is high. SW1 and SW3 are active-low. SW2 remains active-high.",
+    "output": "Lamp",
+    "allow_rebind": false
+  },
+  "conveyor": {
+    "split": "transfer",
+    "ticket": "Offline diagnostic display only. FAULT_LIGHT must go low during a live FAULT_DETECTED input and return high as soon as it clears, regardless of the latched flag. Preserve every other signal, including MOTOR and FAULT_LATCHED.",
+    "output": "FAULT_LIGHT",
+    "allow_rebind": true
+  }
+}
