@@ -1,5 +1,6 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
+import json
 import unittest
 
 from plcbench.ticket_agent import Project
@@ -43,6 +44,7 @@ class TestContext(unittest.TestCase):
             for index,(old,new,label) in enumerate((
                 ("iBuild := 2;","iBuild := 3;","metadata"),
                 ("IF x AND y THEN\nz := TRUE;\nEND_IF","IF z THEN\nz := TRUE;\nEND_IF","disjoint_conditions"),
+                ("value := NOT pending;","value := FALSE;","variable_to_constant"),
                 ("flag := checked;","IF checked THEN\nflag := TRUE;\nEND_IF","branch_depth"))):
                 f="Global_Version.TcGVL"
                 (a/f).write_bytes(xml(old))
@@ -53,6 +55,28 @@ class TestContext(unittest.TestCase):
                 self.assertEqual((a/f).read_bytes(),xml(old))
                 if index==0:
                     self.assertTrue(result["local_match"])
+
+    def test_feedback_only_exposes_old_inputs(self):
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            a,b=root/"a",root/"b"
+            a.mkdir()
+            b.mkdir()
+            (root/"note").write_text("Check badge")
+            for folder,expr in ((a,"a OR b"),(b,"a OR b OR c")):
+                (folder/"Badges.TcPOU").write_bytes(xml("IF "+expr+" THEN\nx := c;\nEND_IF"))
+            for mode in ("methods","redacted"):
+                out=root/mode
+                work(a,root/"note",out,b,method=mode)
+                events=json.loads((out/"attempts/events.json").read_text())
+                self.assertEqual(set(events[0]["shown"]["inputs"]),set("abc" if mode=="methods" else "ab"))
+                if mode=="redacted":
+                    self.assertTrue(any(e.get("bad") for e in events[1:]))
+                    for e in events[1:]:
+                        if e.get("bad"):
+                            self.assertNotIn("c",e["shown"]["inputs"])
+            with self.assertRaises(ValueError):
+                work(a,root/"note",root/"missing",method="redacted")
 
     def test_last_valid_input(self):
         self.assertEqual(spec((0,3)),(False,0.0))
