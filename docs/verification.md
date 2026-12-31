@@ -17,6 +17,12 @@ python3 -B -m plcbench.verification --id 2b1b9a723b0d35a5
 - [迁移验证](../plcbench/verification/migration.py)先复测历史失败，再穷尽剩余状态对。[独立复核](../plcbench/verification/crosscheck.py)使用 v1 归档的编译转移表，以深度优先搜索核对 97 个已接受方向。p067 的错误赋值可通过一条反例，但会在另一条历史下失败。
 - [时序监测器](../plcbench/verification/timing.py)复用 Exp40–41 的离散监测器。三种模式分别检查连续、累计、边沿次数。216 个单字段扰动中有 36 个通过冷启动检查，切换验证可检出全部 216 个。这是合成对照，不能外推到现场设备。
 
+## PLCopen 工程材料
+
+[局部任务生成器](../plcbench/verification/corpus.py)保留 Exp31 的接线复核、生成、结构去重和源文件校验。`generate(raw, failures)` 逐个返回候选任务、解析结果和参考编辑。`certify` 在修改后的 XML 上重新读线。每个布尔网络只考虑独立的入口值，不能从局部等价推断工程可达性或在线更新安全性。单元测试使用上游包自带的 XML。
+
+复查旧版 168 道局部题时，可将冻结提交的 `fixtures/feeds` 提取到独立目录，再调用 `materialize(source, output)`。参数是包含 `sources.json` 的本地目录和新输出目录，均为 `pathlib.Path`。日常测试无需这些材料。
+
 ## 范围与来源
 
 本程序只覆盖仓库描述的布尔子集和离散监测器。命令行只读本地归档，不连接 PLC。现有代码提供完整搜索基线，跨周期依赖图和影响切片仍有待研究。
