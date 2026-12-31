@@ -89,3 +89,13 @@ class ResearchTests(unittest.TestCase):
         r = episode("S211","S210",strategy="partition")
         self.assertTrue(r["passed"])
         self.assertEqual([e["proof"].get("trace") for e in r["events"]],["1|1","10|1",None])
+
+    def test_reset_and_polarity(self):
+        from plcbench.change_order import propose
+        self.assertEqual(propose("S311","更新时清零。"),"S310")
+        self.assertEqual(propose("S311","更新时不清零。"),"S311")
+        self.assertEqual(propose("R510","每次从有电变成没电时算一次。"),"E500")
+        self.assertEqual(propose("E200","从低电平转为高电平。"),"E210")
+        self.assertEqual(propose("R301","门限改为5。","selective"),"R501")
+        with self.assertRaisesRegex(ValueError,"No proposal reader"):
+            propose("S200","通电时累计。","selective")

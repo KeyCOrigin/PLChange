@@ -1,0 +1,139 @@
+{
+  "explicit": {
+    "edges": {
+      "calls": [],
+      "failures": [],
+      "final": 24,
+      "first": 24,
+      "gained": [],
+      "lost": [],
+      "usd": "0",
+      "writes": 24
+    },
+    "levels": {
+      "calls": [],
+      "failures": [],
+      "final": 24,
+      "first": 24,
+      "gained": [],
+      "lost": [],
+      "usd": "0",
+      "writes": 24
+    },
+    "original": {
+      "calls": [],
+      "failures": [],
+      "final": 24,
+      "first": 24,
+      "gained": [],
+      "lost": [],
+      "usd": "0",
+      "writes": 24
+    },
+    "reset": {
+      "calls": [],
+      "failures": [],
+      "final": 24,
+      "first": 24,
+      "gained": [],
+      "lost": [],
+      "usd": "0",
+      "writes": 24
+    },
+    "selective": {
+      "calls": [],
+      "failures": [],
+      "final": 24,
+      "first": 24,
+      "gained": [],
+      "lost": [],
+      "usd": "0",
+      "writes": 24
+    }
+  },
+  "narrative": {
+    "edges": {
+      "calls": [],
+      "failures": [
+        "0d59b758818f2ce1"
+      ],
+      "final": 24,
+      "first": 23,
+      "gained": [
+        "2614783056976738",
+        "6f75c2857e4806e5",
+        "96ddbec3ab0bd0e6"
+      ],
+      "lost": [],
+      "usd": "0",
+      "writes": 26
+    },
+    "levels": {
+      "calls": [],
+      "failures": [
+        "0d59b758818f2ce1",
+        "96ddbec3ab0bd0e6"
+      ],
+      "final": 24,
+      "first": 22,
+      "gained": [
+        "2614783056976738",
+        "6f75c2857e4806e5"
+      ],
+      "lost": [],
+      "usd": "0",
+      "writes": 28
+    },
+    "original": {
+      "calls": [],
+      "failures": [
+        "0d59b758818f2ce1",
+        "2614783056976738",
+        "6f75c2857e4806e5",
+        "96ddbec3ab0bd0e6"
+      ],
+      "final": 24,
+      "first": 20,
+      "gained": [],
+      "lost": [],
+      "usd": "0",
+      "writes": 34
+    },
+    "reset": {
+      "calls": [],
+      "failures": [
+        "0d59b758818f2ce1",
+        "6f75c2857e4806e5",
+        "96ddbec3ab0bd0e6"
+      ],
+      "final": 24,
+      "first": 21,
+      "gained": [
+        "2614783056976738"
+      ],
+      "lost": [],
+      "usd": "0",
+      "writes": 31
+    },
+    "selective": {
+      "calls": [
+        "96ddbec3ab0bd0e6",
+        "ec3aa74128c87022",
+        "6f75c2857e4806e5"
+      ],
+      "failures": [
+        "0d59b758818f2ce1"
+      ],
+      "final": 24,
+      "first": 23,
+      "gained": [
+        "2614783056976738",
+        "6f75c2857e4806e5",
+        "96ddbec3ab0bd0e6"
+      ],
+      "lost": [],
+      "usd": "0.00014865",
+      "writes": 26
+    }
+  }
+}
