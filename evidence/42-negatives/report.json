@@ -1,0 +1,454 @@
+{
+  "arms": {
+    "easy": [
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590"
+        ],
+        "passed": 17,
+        "reverse": 17
+      },
+      {
+        "gained": [
+          "0e302a87032a5536",
+          "8920106b34005470"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 18,
+        "reverse": 18
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480"
+        ],
+        "passed": 20,
+        "reverse": 20
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2"
+        ],
+        "passed": 19,
+        "reverse": 19
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480"
+        ],
+        "passed": 20,
+        "reverse": 20
+      }
+    ],
+    "failed": [
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590"
+        ],
+        "passed": 17,
+        "reverse": 17
+      },
+      {
+        "gained": [
+          "0e302a87032a5536",
+          "8920106b34005470"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 18,
+        "reverse": 18
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480"
+        ],
+        "passed": 20,
+        "reverse": 20
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2"
+        ],
+        "passed": 19,
+        "reverse": 19
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480"
+        ],
+        "passed": 20,
+        "reverse": 20
+      }
+    ],
+    "failed_drop": [
+      {
+        "gained": [
+          "34164a226c026af9",
+          "855ace06af8d347d"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 18,
+        "reverse": 18
+      },
+      {
+        "gained": [
+          "34164a226c026af9",
+          "855ace06af8d347d"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 18,
+        "reverse": 18
+      },
+      {
+        "gained": [
+          "855ace06af8d347d"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 17,
+        "reverse": 17
+      },
+      {
+        "gained": [
+          "0e302a87032a5536",
+          "855ace06af8d347d"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 18,
+        "reverse": 18
+      },
+      {
+        "gained": [
+          "855ace06af8d347d"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 17,
+        "reverse": 17
+      }
+    ],
+    "hard": [
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590"
+        ],
+        "passed": 17,
+        "reverse": 17
+      },
+      {
+        "gained": [
+          "0e302a87032a5536",
+          "8920106b34005470"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 18,
+        "reverse": 18
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480"
+        ],
+        "passed": 20,
+        "reverse": 20
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2"
+        ],
+        "passed": 19,
+        "reverse": 19
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480"
+        ],
+        "passed": 20,
+        "reverse": 20
+      }
+    ],
+    "mix": [
+      {
+        "gained": [],
+        "lost": [
+          "220b33ac7d2512eb"
+        ],
+        "passed": 21,
+        "reverse": 21
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "5b5a9fe336dd3590"
+        ],
+        "passed": 18,
+        "reverse": 18
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480"
+        ],
+        "passed": 20,
+        "reverse": 20
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb"
+        ],
+        "passed": 20,
+        "reverse": 20
+      },
+      {
+        "gained": [],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "425c8f03fe305a58"
+        ],
+        "passed": 19,
+        "reverse": 19
+      }
+    ],
+    "random": [
+      {
+        "gained": [],
+        "lost": [],
+        "passed": 22,
+        "reverse": 22
+      },
+      {
+        "gained": [],
+        "lost": [],
+        "passed": 22,
+        "reverse": 22
+      },
+      {
+        "gained": [],
+        "lost": [],
+        "passed": 21,
+        "reverse": 21
+      },
+      {
+        "gained": [],
+        "lost": [],
+        "passed": 22,
+        "reverse": 22
+      },
+      {
+        "gained": [],
+        "lost": [],
+        "passed": 21,
+        "reverse": 21
+      }
+    ],
+    "random_drop": [
+      {
+        "gained": [
+          "0ea91770091e8f75",
+          "199c5953ad151b1f",
+          "855ace06af8d347d"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 20,
+        "reverse": 20
+      },
+      {
+        "gained": [
+          "0ea91770091e8f75",
+          "199c5953ad151b1f",
+          "855ace06af8d347d"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 20,
+        "reverse": 20
+      },
+      {
+        "gained": [
+          "0ea91770091e8f75",
+          "199c5953ad151b1f",
+          "855ace06af8d347d"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 19,
+        "reverse": 19
+      },
+      {
+        "gained": [
+          "0ea91770091e8f75",
+          "199c5953ad151b1f",
+          "855ace06af8d347d"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "220b33ac7d2512eb",
+          "25c73ed41c709ae2",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 20,
+        "reverse": 20
+      },
+      {
+        "gained": [
+          "0ea91770091e8f75",
+          "199c5953ad151b1f",
+          "855ace06af8d347d"
+        ],
+        "lost": [
+          "1d87b93bcbcbf480",
+          "25c73ed41c709ae2",
+          "425c8f03fe305a58",
+          "5b5a9fe336dd3590",
+          "6cb92a564b90a233"
+        ],
+        "passed": 19,
+        "reverse": 19
+      }
+    ],
+    "true_negative": [
+      {
+        "gained": [],
+        "lost": [],
+        "passed": 22,
+        "reverse": 22
+      },
+      {
+        "gained": [],
+        "lost": [],
+        "passed": 22,
+        "reverse": 22
+      },
+      {
+        "gained": [],
+        "lost": [],
+        "passed": 21,
+        "reverse": 21
+      },
+      {
+        "gained": [],
+        "lost": [],
+        "passed": 22,
+        "reverse": 22
+      },
+      {
+        "gained": [],
+        "lost": [],
+        "passed": 21,
+        "reverse": 21
+      }
+    ]
+  },
+  "composition": {
+    "alternatives": 751,
+    "easy": 234,
+    "equivalent": 0,
+    "hard": 52,
+    "has_both": 0,
+    "has_easy": 37,
+    "has_hard": 14,
+    "real_failures": 286,
+    "tasks": 51
+  }
+}
