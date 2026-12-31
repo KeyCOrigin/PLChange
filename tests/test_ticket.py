@@ -106,3 +106,36 @@ class DecisionTests(unittest.TestCase):
         for n,s in [(1,"ELSIF a THEN"),(2,"y := 1;"),(2,"x := 1; a := TRUE;")]:
             with self.assertRaises(ValueError):
                 expression_only(dict(line=n,value=s),sites)
+
+
+class AdaptiveRepair(unittest.TestCase):
+    def test_disagreement_only_uses_public_hypotheses(self):
+        from plcbench.ticket_repair import distinguish
+        x={"a":False,"b":False}
+        q=distinguish([dict(file=0,line=1,value="a"),dict(file=0,line=1,value="b")],x)
+        self.assertIsNotNone(q)
+        self.assertNotEqual(q["a"],q["b"])
+        self.assertEqual(x,{"a":False,"b":False})
+
+    def test_offline_feedback_repair(self):
+        from scripts.ticket_repair import repair,Session
+        from plcbench.ticket_agent import Project
+        old=fixture("IF requested AND armed THEN\nEND_IF")
+        target=old.replace(b"AND",b"OR")
+        _,_,goal=next(aligned(old,target))
+        files={"decoy.TcPOU":fixture("x := 1;"),"test.TcPOU":old}
+        p=Project(list(files),files)
+        with TemporaryDirectory() as tmp:
+            run=repair("preflight",p,files,{("1.xml",1):goal},"accept either condition",
+                       Session("offline"),{},Path(tmp))
+            self.assertEqual(run[0]["type"],"baseline")
+            self.assertNotIn("file",run[0]["shown"])
+            self.assertEqual(run[-1]["result"],"passed")
+            self.assertLessEqual(len(run),3)
+
+    def test_scalar_is_separate(self):
+        from scripts.ticket_repair import visible
+        point=dict(inputs=dict(a=True),observed=True,expected=False)
+        self.assertEqual(visible(point,"outputs"),{})
+        self.assertEqual(visible(point,"names"),{"inputs":{"a":False}})
+        self.assertEqual(visible(dict(inputs={},observed=5,expected=3),"outputs")["expected"],3)
