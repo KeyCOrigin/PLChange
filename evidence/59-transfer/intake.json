@@ -1,0 +1,166 @@
+{
+  "BASG-Support/TwinCAT_3_Lib": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "other_statements": 61,
+      "short_or_housekeeping_commits": 15,
+      "unaligned_or_large_hunks": 42
+    }
+  },
+  "Beckhoff-JP/PLC_JobManagementFramework": {
+    "chosen": [
+      "2361780665108efe"
+    ],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 2,
+      "other_changes_in_window": 40,
+      "other_statements": 1365,
+      "outside_edit_grammar": 10,
+      "short_or_housekeeping_commits": 1,
+      "unaligned_or_large_hunks": 1646
+    }
+  },
+  "Beckhoff-USA-Community/XPlanarApplicationLibrary": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {}
+  },
+  "BurksEngineering/TcTransform": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 3,
+      "other_statements": 4,
+      "short_or_housekeeping_commits": 6
+    }
+  },
+  "OpenCommissioning/OC_TwinCAT_Core": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE.md",
+    "rejections": {
+      "excluded_files": 36,
+      "other_changes_in_window": 18,
+      "other_statements": 224,
+      "outside_edit_grammar": 7,
+      "short_or_housekeeping_commits": 2,
+      "unaligned_or_large_hunks": 149
+    }
+  },
+  "OpenCommissioning/OC_TwinCAT_EtherCAT": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE.md",
+    "rejections": {
+      "excluded_files": 7,
+      "other_changes_in_window": 3,
+      "other_statements": 32,
+      "short_or_housekeeping_commits": 1,
+      "unaligned_or_large_hunks": 15
+    }
+  },
+  "OpenCommissioning/OC_TwinCAT_Profinet": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE.md",
+    "rejections": {
+      "excluded_files": 4,
+      "other_changes_in_window": 14,
+      "other_statements": 29,
+      "outside_edit_grammar": 2,
+      "unaligned_or_large_hunks": 28
+    }
+  },
+  "RedRockControls/tcl_TwinCAT_UnitTestLibrary": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 46,
+      "short_or_housekeeping_commits": 12
+    }
+  },
+  "SmailG/plc-programming": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {}
+  },
+  "Zeugwerk/Testbench": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 1
+    }
+  },
+  "fisothemes/FisoThemes-Controller-Toolbox-Library-for-TwinCAT": {
+    "chosen": [
+      "a972817f60256585"
+    ],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "other_statements": 148,
+      "unaligned_or_large_hunks": 93
+    }
+  },
+  "fisothemes/FisoThemes-Time-Library-for-TwinCAT": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {}
+  },
+  "fisothemes/TwinCat-Dynamic-Collections": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "excluded_files": 25,
+      "other_changes_in_window": 5,
+      "other_statements": 483,
+      "short_or_housekeeping_commits": 25,
+      "unaligned_or_large_hunks": 578
+    }
+  },
+  "milanlazov/twincat-dual-axis-coordinator": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "other_changes_in_window": 1,
+      "other_statements": 5,
+      "outside_edit_grammar": 1,
+      "unaligned_or_large_hunks": 7
+    }
+  },
+  "pcdshub/lcls-twincat-vacuum-serialdrivers": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {
+      "other_statements": 79,
+      "outside_edit_grammar": 1,
+      "short_or_housekeeping_commits": 1,
+      "unaligned_or_large_hunks": 79
+    }
+  },
+  "rruiter87/TcCoE": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {}
+  },
+  "teodorapetrovska02/twincat3-plc-projects": {
+    "chosen": [],
+    "duplicate": [],
+    "license_path": "LICENSE",
+    "rejections": {}
+  }
+}

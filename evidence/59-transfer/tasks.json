@@ -1,0 +1,40 @@
+[
+  {
+    "block": 0,
+    "commit": "7fa183d1b7f7560708a1d3be8b1d348b55fcc1e8",
+    "example": false,
+    "id": "2361780665108efe",
+    "kind": "bool",
+    "license": "26565869dd1fa3d64415d02b01d0b620e947da6e26c9284aa866e0e5e1566006",
+    "line": 18,
+    "n": 5,
+    "new": "7944825b3f896dadd85c6d547045dc51550e9635f492008792a2579ec5d4cd40",
+    "new_line": 19,
+    "old": "e4fb372b6bd0d3ba4ad207abbc5be791e0a4c17314670d0780ea2c2e49b1c130",
+    "parent": "00dc3cd8bd6f1cabf443544711df09fa55ddf2e2",
+    "path": "JobManagementFramework/JobManagement/POUs/model/library/FB_Executor.TcPOU",
+    "pull": null,
+    "repo": "Beckhoff-JP/PLC_JobManagementFramework",
+    "sites": 5,
+    "subject": "Add Task runner feature"
+  },
+  {
+    "block": 0,
+    "commit": "99d7ff60614a908a08022aba400b9727622e0bf1",
+    "example": false,
+    "id": "a972817f60256585",
+    "kind": "bool",
+    "license": "e56b2cae58efa5ff145a11b1cd802f8cc1b3b90e13ac66111c96698caf772bdc",
+    "line": 48,
+    "n": 3,
+    "new": "bfc945aba8276b4f6882f4023804431680da542789bdcea72b141695ad738d0b",
+    "new_line": 48,
+    "old": "f4cb9cfdbd423f791d55da0c691c806a807a43af515ac8192965c81e86275bfc",
+    "parent": "c0a2cbf6f8dcb0cbfd4a971ec08827e97b3b92f5",
+    "path": "src/FsControllerToolbox/Control/FB_LADRC.TcPOU",
+    "pull": null,
+    "repo": "fisothemes/FisoThemes-Controller-Toolbox-Library-for-TwinCAT",
+    "sites": 3,
+    "subject": "fix: update product version and change default AutoTn to FALSE for integral action"
+  }
+]
