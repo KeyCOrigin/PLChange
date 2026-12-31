@@ -16,7 +16,7 @@ a{color:#00665a;text-decoration-thickness:1px;text-underline-offset:3px}
 .controls{margin-bottom:20px;gap:10px;justify-content:start}
 button,select{padding:9px 12px;background:#fff;border:1px solid #c8d3d0;border-radius:7px;color:inherit;font:inherit;max-width:100%;cursor:pointer}
 button:hover,button[aria-pressed=true]{border-color:#006c5b;background:#006c5b;color:white}button:focus-visible,select:focus-visible{outline:3px solid #f1b978}
-.controls select{flex:1;min-width:240px}.bar{background:#fbfcfb;padding:13px 16px;border-bottom:1px solid #e2e6e4;margin:0}
+.controls select{flex:1;min-width:240px;width:0}.bar select{min-width:0;max-width:100%}#scope{max-width:100%}#insight small{display:block;margin-top:4px}.bar{background:#fbfcfb;padding:13px 16px;border-bottom:1px solid #e2e6e4;margin:0}
 .bar select{font-size:14px;font-weight:650;padding:7px}.pill{display:inline-block;font-weight:650;border-radius:5px;padding:2px 7px;font-size:13px;background:#e2ebf0;color:#325a70}
 .good{color:#046550;background:#dbf4e9}.bad{color:#9b3f29;background:#feeadf}
 .steps{padding:0 16px}.event{border-bottom:1px solid #e3e8e7;padding:14px 0}.event:last-child{border:none}
@@ -25,37 +25,37 @@ code{display:block;white-space:pre-wrap;word-break:break-word;background:#f3f6f5
 summary{cursor:pointer;color:#246459;font-size:13px}details p{font:12px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
 footer{margin:18px 0 40px;padding-top:12px;border-top:1px solid #d0dad5}#links a{margin-left:12px}#limit{accent-color:#147965;width:140px;vertical-align:middle}
 .legend{padding:9px 0 12px}.brief{padding:9px 16px;background:#fff;border-left:4px solid #ef9867;margin-bottom:15px;border-radius:3px}
-@media(max-width:760px){.deck{grid-template-columns:1fr}header>div,main{padding:16px}.controls select{min-width:100%}h1{font-size:25px}h2{font-size:20px}#links a{margin:0 10px 0 0}}
+@media(max-width:760px){.deck{grid-template-columns:1fr}header>div,main{padding:16px}.controls select{min-width:100%;width:100%}h1{font-size:25px}h2{font-size:20px}#links a{margin:0 10px 0 0}}
 </style>
 <header><div><nav><strong>PLChange</strong><span>实验记录　/　离线回放</span></nav>
 <h1>一次失败，下一步改哪里？</h1><p>逐步比较原件验收、主动补测与写入。所有判断均限于局部行为。</p></div></header>
 <main>
-<div class="controls"><button id="later">新工单　9</button><button id="original">已见题　10</button>
+<div class="controls"><button id="later">Exp71 新工单　9</button><button id="original">已见题　10</button><button id="holdout">Exp80 新工单　14</button>
 <select id="ticket" aria-label="选择工单"></select><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button></div>
 <div class="row"><h2 id="title"></h2><div id="links"></div></div>
 <div class="row top"><div><small id="cohort"></small>　<b id="fraction"></b></div><div id="metrics"></div></div>
 <div id="insight" class="brief"></div>
 <div class="row legend"><span class="muted" id="scope"></span><label>查看到第 <strong id="step">9</strong> 步 <input aria-label="回放到第几步" id="limit" type="range" min="1" max="9" value="9"></label></div>
 <div class="deck"><section class="card" id="left"></section><section class="card" id="right"></section></div>
-<footer class="note">可验收位置仅在回放中揭示。文件编号按每份旧工程单独排序。通过表示一处候选在有限输入上符合历史目标。原件验收计一次，点查计一次。延长预算和扩展语法均为事后回归。没有连接 PLC 设备。上游链接只在点击后联网。</footer>
+<footer class="note">可验收位置仅在回放中揭示。文件编号按每份旧工程单独排序。通过表示一处候选在有限输入上符合历史目标。原件验收计一次，点查计一次。Exp71 的方法名重排、信息遮蔽、延长预算和扩展语法均为事后回归。Exp80 为旧仓库里的新工单首测。模型遮蔽组在原文检索的相同文件内写一次，再由本地策略返工一次。没有连接 PLC 设备。上游链接只在点击后联网。</footer>
 </main>
 <script id="data" type="application/json">__CASES__</script>
 <script>
 const cases=JSON.parse(document.querySelector('#data').textContent);
 const $=id=>document.getElementById(id), safe=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const methods={preflight:'先验收原件 · 三步',continue:'延长预算 · 回归',extend:'扩大语法 · 回归',probe:'预检后主动补测',agent_binary:'全程模型 · 只给成败',agent_witness:'全程模型 · 反馈反例',local_witness:'初版本地 · 反馈反例',model_after:'预检后交模型编辑',model_first:'模型先写再本地修',local_first:'本地先写再返工'};
+const methods={preflight:'先验收原件 · 三步',methods:'按工单方法名重排',old_operands:'仅给旧变量 · 本地',no_text:'移除工单文字 · 本地',deepseek_note:'仅给旧变量 · DeepSeek',qwen_note:'仅给旧变量 · Qwen',deepseek_empty:'仅给旧变量 · DeepSeek 无正文',qwen_empty:'仅给旧变量 · Qwen 无正文',continue:'延长预算 · 回归',extend:'扩大语法 · 回归',probe:'预检后主动补测',agent_binary:'全程模型 · 只给成败',agent_witness:'全程模型 · 反馈反例',local_witness:'初版本地 · 反馈反例',model_after:'预检后交模型编辑',model_first:'模型先写再本地修',local_first:'本地先写再返工'};
 const status={passed:'局部通过',failed:'行为不符',invalid_edit:'无效编辑',invalid:'无效动作',invalid_file:'文件无效',repeated:'重复提交',tested:'获得反馈',empty:'停止',unavailable:'无响应'};
 let phase='later',list=[],idx=0;
 function box(id,initial){
  const root=$(id);
  root.innerHTML='<div class="bar"><select aria-label="选择对照策略"></select><strong></strong></div><div class="steps"></div>';
  const sel=root.querySelector('select');
- Object.entries(methods).forEach(([key,name])=>sel.add(new Option(name,key)));
+ Object.entries(methods).filter(([key])=>key in list[0].runs).forEach(([key,name])=>sel.add(new Option(name,key)));
  sel.value=initial;sel.onchange=render;
 }
 function eventHtml(e,n,arm){
  const t=e.type||'write',b=e.shown||e.bad,s=e.result;
- const label=t==='baseline'?'验收旧程序':t==='probe'?'主动选择输入':t==='abstain'?'没有剩余候选':'提交修改';
+ const label=s==='empty'?'没有剩余候选':t==='baseline'?'验收旧程序':t==='probe'?'主动选择输入':t==='abstain'?'没有剩余候选':'提交修改';
  let h='<article class="event"><div class="entry"><span class="index">'+(n+1)+'</span><h3>'+label+'</h3>';
  if(e.file>=0)h+='<small>文件 '+e.file+(e.line?' · 行 '+e.line:'')+'</small>';
  h+='<span class="pill '+(s==='passed'?'good':s&&s!=='tested'?'bad':'')+'">'+(status[s]||'发现反例')+'</span></div>';
@@ -63,7 +63,7 @@ function eventHtml(e,n,arm){
  if(b && b.inputs){
    let inputs=Object.entries(b.inputs).map(([k,v])=>k+' = '+JSON.stringify(v)).join(' · ');
    const summary=(b.observed!==undefined?'实际 '+b.observed+'　':'')+'目标 '+b.expected;
-   h+='<details '+(t==='baseline'?'open':'')+'><summary>'+safe(summary)+(arm==='agent_binary'?'　仅验收器可见':'　查看输入')+'</summary><p>'+safe(inputs||'无输入变量 · 标量')+'</p></details>';
+   h+='<details '+(t==='baseline'?'open':'')+'><summary>'+safe(summary)+(arm==='agent_binary'?'　仅验收器可见':'　查看输入')+'</summary><p>'+safe(inputs||'未显示输入变量')+'</p></details>';
  }
  if(e.checked || e.digest)h+='<p class="note">'+(e.checked?'比较 '+e.checked+' 个输入':'')+(e.digest?'　文件摘要 '+safe(e.digest.slice(0,12)):'')+'</p>';
  return h+'</article>';
@@ -74,17 +74,28 @@ function render(){
  for(let [key,txt] of [['issue','事前工单 ↗'],['change','上游变更 ↗'],['pull','合并请求 ↗']]){
   if(c.source[key]){let a=document.createElement('a');a.href=c.source[key];a.textContent=txt;a.target='_blank';a.rel='noreferrer';$('links').appendChild(a)}
  }
- $('cohort').textContent=phase==='later'?'Exp71 · 同仓新工单 · 先验收原件':'Exp70 · 已见题回归 · 先验收原件';
+ $('cohort').textContent=({later:'Exp71 · 同仓新工单首测',original:'Exp70 · 已见题回归',holdout:'Exp80 · 旧仓新工单首测'})[phase]+' · 原策略';
  $('fraction').textContent=list.filter(r=>r.runs.preflight.at(-1).result==='passed').length+' / '+list.length;
- $('metrics').textContent=c.files+' 个旧源文件　·　'+c.sites.length+' 处可独立验收';
+ $('metrics').textContent=c.files+' 个旧源文件　·　'+c.sites.length+' 处历史验收位置';
  $('scope').textContent='历史验收位置　'+c.sites.map(([f,l])=>'文件 '+f+' · 行 '+l).join('　');
- const conflict=c.flags.matches.every(i=>i.operands===0);
- $('insight').textContent=c.code==='IAG50cm-69'?'相同的条件出现在多处。检查写入位置如何改变，比较第四次写入与前三次的反馈。':
- c.code==='MONETcommon-246'?'工单末尾给出了修改建议。删除这段建议后，两种模型的八次重复尝试都未能通过。':
- c.flags.scalar?'此目标是一个常数。反例可能直接给出数值，还需要确认参数和工单的关系。':
- conflict?'新旧表达式没有共同操作数。即使投影通过，也应复查是否对齐了同一条逻辑。':
- c.sites.length>1?'同一变更有多处改动，本实验命中任一处即可得分。其他位置的要求仍可能未完成。':
- '观察第一次失败暴露了哪些变量，再比较每次返工选择的文件、行号和表达式。';
+ const alerts={metadata:'构建号或版本号',disjoint_conditions:'条件变量完全更换',branch_depth:'分支层级变化',different_method:'跨方法对齐'};
+ const warning=c.flags.map(f=>alerts[f]);
+ if(c.kind==='to_constant')warning.push('变量改成常量');
+ if(c.sites.length>1)warning.push('多处修改只验一处');
+ const insight=c.code==='IAG50cm-69'?'相同条件出现在四个方法里。工单点名 _PowerOn，重排让第 4 位的正确修改排到第 1 位。':
+ c.code==='HalfBROT-152'?'切到「扩大语法」可以看到单行通过。单独把标志写成 TRUE，在双输出时序测试里只通过 30/340 条序列。':
+ c.code==='MONETcommon-246'?'工单末尾给出了修改建议。切换到仅给旧变量的模型对照，比较有无工单正文。':
+ c.code==='TcOpen-699'?'正确位置排第 184，超出前 65 处生成范围。事后直接给出正确行，原生成器即可作答。':
+ c.flags.includes('metadata')?'历史对齐涉及构建号。核对上游变更后再判断局部得分与实际需求的关系。':
+ c.kind==='constant'?'原式和目标均为常量。反例可能直接给出数值，还需要确认参数与工单的关系。':
+ c.kind==='new_variables'?'新旧表达式没有共同操作数。应复查是否对齐了同一条逻辑。':
+ c.kind==='to_constant'?'反例输出本身就能通过单行验收。还要核对新分支和其他状态的行为。':
+ '比较第一次失败暴露的变量，以及返工选择的文件、行号和表达式。';
+ const diag=c.rank?'原候选中首个可用解排第 '+c.rank:c.reason==='no_proposal_at_site'?'历史位置没有进入首轮候选':'首轮候选均未通过';
+ const visible=c.visibility?(c.visibility.visible?'Exp79 模型能看到目标行':'Exp79 模型未看到目标行'):'本组只运行本地策略';
+ $('insight').textContent=insight;
+ const sub=document.createElement('small');sub.textContent='事后诊断　'+diag+'　·　'+visible+(warning.length?'　·　复核提醒　'+warning.join('、'):'');
+ $('insight').appendChild(sub);
  let max=1;
  for(let id of ['left','right'])max=Math.max(max,c.runs[$(id).querySelector('select').value].length);
  const slider=$('limit'),end=slider.value===slider.max;slider.max=String(max);if(end)slider.value=String(max);
@@ -94,16 +105,23 @@ function render(){
    let passed=visible.at(-1).result==='passed',done=visible.length===run.length,badge=root.querySelector('strong');
    badge.className='pill '+(!done?'':passed?'good':'bad');
    badge.textContent=(!done?'回放中':passed?'通过':'未通过')+' · '+visible.length+' 步';
-   root.querySelector('.steps').innerHTML=visible.map((e,i)=>eventHtml(e,i,arm)).join('');
+   let events=visible.map((e,i)=>eventHtml(e,i,arm)).join('');
+   if(c.visibility && arm in c.visibility.outcomes && visible.length>=2){
+      const reason=c.visibility.outcomes[arm].reason;
+      const msg={unchanged:'返回了旧表达式',other_site:'修改了其他位置',no_action:'未解析出动作',rejected:'未通过表达式校验',missing_site:'不是可编辑行',failed:'所选位置正确，行为不符',passed:'命中目标并通过'};
+      events+='<p class="note legend">模型首写　'+msg[reason]+'</p>';
+   }
+   root.querySelector('.steps').innerHTML=events;
  }
 }
 function group(tag,pick){
  phase=tag;list=cases.filter(c=>c.phase===tag);idx=Math.max(0,list.findIndex(c=>c.code===pick));
- for(let id of ['later','original'])$(id).setAttribute('aria-pressed',String(tag===id));
+ box('left','preflight');box('right',tag==='holdout'?'old_operands':'methods');
+ for(let id of ['later','original','holdout'])$(id).setAttribute('aria-pressed',String(tag===id));
  $('ticket').replaceChildren(...list.map((c,i)=>new Option(c.code+'　'+c.topic,i)));
  render();
 }
-box('left','preflight');box('right','continue');
+$('holdout').onclick=()=>group('holdout','lcls-twincat-motion-197');
 $('prev').onclick=()=>{idx=(idx+list.length-1)%list.length;render()};
 $('next').onclick=()=>{idx=(idx+1)%list.length;render()};
 $('ticket').onchange=e=>{idx=Number(e.target.value);render()};
