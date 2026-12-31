@@ -1,0 +1,258 @@
+{
+  "adamsrnmsu/1.xml": {
+    "added_default": 0,
+    "eligible": 26,
+    "nested": false,
+    "skipped": [
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "18.PT"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "20"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "24.PT"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "26.CU"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "26.PV"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "26.R"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "29.CD"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "29.PV"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "31.EN"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "31.IN1"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "31.IN2"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "34.EN"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "34.IN1"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "34.IN2"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "37.EN"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "37.IN1"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "37.IN2"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "40.EN"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "40.IN"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "43.EN"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "43.IN1"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "43.IN2"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "47"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "51.CD"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "51.PV"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "51.LD"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "54.EN"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "54.IN1"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "54.IN2"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "58"
+      }
+    ],
+    "view_sha": "649b96a83d0a96c51ec1c3f963b7c1885f133d19c8723f8ec2c97ad5c8c5abf7"
+  },
+  "adamsrnmsu/2.xml": {
+    "added_default": 0,
+    "eligible": 9,
+    "nested": false,
+    "skipped": [
+      {
+        "error": "Empty path",
+        "ld": 0,
+        "terminal": "9.EN"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "9.PT"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "11"
+      }
+    ],
+    "view_sha": "ccb5e6b950e3a61bbd20377e6ea8a6595184a76665ce3fb4b94c55903ff036a6"
+  },
+  "arunvenkatadri/1.xml": {
+    "added_default": 3,
+    "eligible": 0,
+    "nested": false,
+    "skipped": [
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "6"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "7"
+      }
+    ],
+    "view_sha": "8dc0a28c82074544e44f465903920276883a415b3a532753490b5d037963b669"
+  },
+  "arunvenkatadri/2.xml": {
+    "added_default": 3,
+    "eligible": 0,
+    "nested": false,
+    "skipped": [
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "6"
+      },
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "7"
+      }
+    ],
+    "view_sha": "62adf93a969bf9ce843b42913d6699de9a932b2e83588ee5c9b2a8239693b910"
+  },
+  "arunvenkatadri/3.xml": {
+    "added_default": 2,
+    "eligible": 7,
+    "nested": false,
+    "skipped": [],
+    "view_sha": "bbaed615dcf85c71f6fe14f4742bf2e5948861014ed24f5b890622a09793490d"
+  },
+  "johannesPettersson80/1.xml": {
+    "added_default": 3,
+    "eligible": 8,
+    "nested": false,
+    "skipped": [],
+    "view_sha": "d1e2bff156dd9fe00ce3625a38b11a41a1553078b69dac272d58240b5441e4ad"
+  },
+  "siegzeon0079/1.xml": {
+    "added_default": 0,
+    "eligible": 6,
+    "nested": false,
+    "skipped": [
+      {
+        "error": "Non-Boolean or opaque input",
+        "ld": 0,
+        "terminal": "5"
+      }
+    ],
+    "view_sha": "65622f0981fb0d0d4df9bea7a00c251a6be42c0905817f07cd73c7eb1850d8b8"
+  },
+  "siegzeon0079/2.xml": {
+    "eligible": 0,
+    "rejected": "source drift or size",
+    "skipped": []
+  },
+  "tavysmikael/1.xml": {
+    "added_default": 0,
+    "eligible": 42,
+    "nested": false,
+    "skipped": [],
+    "view_sha": "776179dd9026d999831c0315f3f729eed039c4bd6e84c98188238f15e313cb0c"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "adamsrnmsu/1.xml": {
+    "blob": "7bc300e0e7e4b1720df999c170256c4cbadaf6ad",
+    "commit": "214558da7cc96e8b65a11d057d1e3a963ce1d1d2",
+    "license_digest": "040807b15f2b60b9e84b4f1ff614e2a0ae341e7e32d0f017d9c481e03843bcd8",
+    "path": "tests/fixtures/tc6/export_everything.xml",
+    "repository": "adamsrnmsu/ferrofire",
+    "sha256": "649b96a83d0a96c51ec1c3f963b7c1885f133d19c8723f8ec2c97ad5c8c5abf7"
+  },
+  "adamsrnmsu/2.xml": {
+    "blob": "118d27ca0bf91dc338647d52d3fac1c99d0d51a2",
+    "commit": "214558da7cc96e8b65a11d057d1e3a963ce1d1d2",
+    "license_digest": "040807b15f2b60b9e84b4f1ff614e2a0ae341e7e32d0f017d9c481e03843bcd8",
+    "path": "tests/fixtures/tc6/openplc_three_rungs.xml",
+    "repository": "adamsrnmsu/ferrofire",
+    "sha256": "ccb5e6b950e3a61bbd20377e6ea8a6595184a76665ce3fb4b94c55903ff036a6"
+  },
+  "arunvenkatadri/1.xml": {
+    "blob": "882a161dcce0a4afb56eb8fd7c29d557815d68ca",
+    "commit": "58b4eee07510f6a6a7aceef58d696214a594db84",
+    "license_digest": "002c04a486789bab91509a69128583ee162cc11ad75138923f3b05f61eea2c94",
+    "path": "fixtures/plc/ai_change/after/Press_Cell_PLCopen.xml",
+    "repository": "arunvenkatadri/rungstone",
+    "sha256": "aefdb3a9b034e15c8e9e770f69614f681f73c9051379dd07e49919c830a3fa56"
+  },
+  "arunvenkatadri/2.xml": {
+    "blob": "08e7da5cc1c7c56113cf0a0a593993b7aba69674",
+    "commit": "58b4eee07510f6a6a7aceef58d696214a594db84",
+    "license_digest": "002c04a486789bab91509a69128583ee162cc11ad75138923f3b05f61eea2c94",
+    "path": "fixtures/plc/ai_change/before/Press_Cell_PLCopen.xml",
+    "repository": "arunvenkatadri/rungstone",
+    "sha256": "d6fbaa2b7c4c2b0d6865fd9448c859964453f1d24ac99b1aec150aca5b25adf7"
+  },
+  "arunvenkatadri/3.xml": {
+    "blob": "bab775b66878a9d827bb9fe5122dc5f94f1b3b92",
+    "commit": "58b4eee07510f6a6a7aceef58d696214a594db84",
+    "license_digest": "002c04a486789bab91509a69128583ee162cc11ad75138923f3b05f61eea2c94",
+    "path": "fixtures/plc/graphical/plcopen/Batch_v1.xml",
+    "repository": "arunvenkatadri/rungstone",
+    "sha256": "f2a24b6b57f3dae6cd11b78f8c2c995c313567d444a81dfea6be05de47642025"
+  },
+  "johannesPettersson80/1.xml": {
+    "blob": "b2adf13438b3daef0f6fad42a8fb5c67788627dd",
+    "commit": "d56431837a3cb96fd6d18465cc734c9d8f6fd92e",
+    "license_digest": "e4b3438e0aef47e82995ea243218d414da545a278cf9c3d049413beb2d6e2c7e",
+    "path": "test/fixtures/graphical/LD_Motor.xml",
+    "repository": "johannesPettersson80/codesys-mcp-toolkit",
+    "sha256": "05a4f94913b727e9c076bf7b00bb1d5123d1f30f26849996ab3f5ac2c92e098b"
+  },
+  "siegzeon0079/1.xml": {
+    "blob": "e5525168ff8261533bddf60c5a6a35765d04e08c",
+    "commit": "fecdf5165307fc51b5ac10636d0b670257f7ecbe",
+    "license_digest": "3fb0801edfce834ee74f44445829183d76f9ed1d551d2c1397b59c3cab37614a",
+    "path": "web/demos/02_water_treatment_optix.plcopen.xml",
+    "repository": "siegzeon0079/open-ab",
+    "sha256": "65622f0981fb0d0d4df9bea7a00c251a6be42c0905817f07cd73c7eb1850d8b8"
+  },
+  "siegzeon0079/2.xml": {
+    "blob": "702e3d4e819bb90b01513a50e53259bfab10368c",
+    "commit": "fecdf5165307fc51b5ac10636d0b670257f7ecbe",
+    "excluded": "source drift or size",
+    "path": "web/demos/03_kiln_furnace_slc500.plcopen.xml",
+    "repository": "siegzeon0079/open-ab"
+  },
+  "tavysmikael/1.xml": {
+    "blob": "6ac9f2f38329f2a5dd74988908a5b6fa103fdefd",
+    "commit": "993a8d56375973478b0927d645a908d9391f87b8",
+    "license_digest": "254b5e482a6134cad09f4b86dd75b8dd0f198470781b58af7c7e567402775422",
+    "path": "plc/project.xml",
+    "repository": "tavysmikael/plc-conveyor-automation",
+    "sha256": "776179dd9026d999831c0315f3f729eed039c4bd6e84c98188238f15e313cb0c"
+  }
+}

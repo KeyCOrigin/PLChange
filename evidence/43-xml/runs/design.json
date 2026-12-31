@@ -1,0 +1,25 @@
+{
+  "cohort": "43-xml-first",
+  "feedback": [
+    true
+  ],
+  "policies": [
+    "first",
+    "rule",
+    "limit2",
+    "qwen-one",
+    "deepseek-one"
+  ],
+  "seed": 0,
+  "tasks": [
+    "2cb5674365ea82b2",
+    "04838af3410d6ff7",
+    "0989ca81c31c6b7d",
+    "31fafbf94a66d92d",
+    "83a5e86be903f12d",
+    "141d3aa17b707b81",
+    "20ad99cb98a987e4",
+    "00d16d71ab35b41c",
+    "085012c33efa5749"
+  ]
+}
