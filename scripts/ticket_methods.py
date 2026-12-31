@@ -26,12 +26,14 @@ def choose(p,old,text,observations,used,context):
     return order(p,old,original,text) if context else original
 
 
-def run(p,old,goals,text,dest,mode="methods",initial=None,limit=2):
+def run(p,old,goals,text,dest,mode="methods",initial=None,limit=2,release=None):
     if mode=="no_text":
         text=""
     if mode=="no_methods":
         text=strip_methods(old,text)
     bad,checked=initial or discrepancy(next(iter(goals.values())))
+    if release:
+        bad=release(bad)
     observations=[bad]
     events=[dict(type="baseline",shown=bad,checked=checked)]
     used=set()
@@ -48,8 +50,11 @@ def run(p,old,goals,text,dest,mode="methods",initial=None,limit=2):
         if e["result"]=="passed":
             break
         b=e.get("bad")
+        if release and b:
+            b=release(b)
+            e["shown"]=b
         if b and b["inputs"].keys()==bad["inputs"].keys():
-            observations.append(dict(inputs=b["inputs"],expected=b["expected"]))
+            observations.append({k:b[k] for k in ("inputs","expected") if k in b})
     dest.mkdir(exist_ok=True,parents=True)
     write(dest/"events.json",events)
     return events
