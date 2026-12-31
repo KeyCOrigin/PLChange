@@ -1,0 +1,24 @@
+{
+  "completed": 142,
+  "groups": {
+    "dev": {
+      "requests": 23,
+      "usd": "0.0019465522"
+    },
+    "first": {
+      "requests": 56,
+      "usd": "0.0042740988"
+    },
+    "new": {
+      "requests": 2,
+      "usd": "0.000113754"
+    },
+    "regression": {
+      "requests": 61,
+      "usd": "0.002947388"
+    }
+  },
+  "local_reservations_usd": "0.060",
+  "reported_usd": "0.0092817930",
+  "unavailable_receipts": 6
+}
