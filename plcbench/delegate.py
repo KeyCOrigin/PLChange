@@ -149,7 +149,7 @@ def witness(actual,goal,reverse=False):
 def run(old,p,goal,policy,ask=None,*,turns=5,limit=3,feedback=True,
         reverse=False,mode="balanced",export=None):
     """Origin is restored before every new candidate. A test or rejected action costs a turn."""
-    if policy not in METHODS or not 1<=limit<=3 or not 1<=turns<=5:
+    if policy not in (*METHODS,"after","once","hard") or not 1<=limit<=3 or not 1<=turns<=5:
         raise ValueError("Unknown policy or budget")
     remaining = list(range(len(p.actions)))
     events,history,versions = [],[],[]
@@ -166,6 +166,13 @@ def run(old,p,goal,policy,ask=None,*,turns=5,limit=3,feedback=True,
             bank = tests(p,remaining) if turn and left>1 and probes<2 else []
             external = (policy=="agent" or (turn==0 and (policy=="reader" or
                         (policy=="route" and p.route=="delegate"))))
+            if policy=="after":
+                external = turn>0
+            if policy=="once":
+                external = turn==1
+            if policy=="hard":
+                external = turn>0 and len(remaining)>room and not any(
+                    e["actor"]=="model" for e in events)
             if external:
                 act,fingerprint = ask(describe(p,remaining,bank,history,left,room))
             elif turn==0 and policy=="order":
