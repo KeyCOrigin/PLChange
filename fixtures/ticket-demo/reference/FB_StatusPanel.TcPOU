@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.0">
+  <POU Name="FB_StatusPanel" Id="{4708B7A6-6028-47F2-84D0-D2AA710EB284}">
+    <Declaration><![CDATA[FUNCTION_BLOCK FB_StatusPanel
+VAR_INPUT
+    bBatchPrinted : BOOL;
+    bBatchArchived : BOOL;
+END_VAR
+VAR_OUTPUT
+    bShowBadge : BOOL;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[IF bBatchPrinted OR bBatchArchived THEN
+    bShowBadge := TRUE;
+ELSE
+    bShowBadge := FALSE;
+END_IF
+]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
