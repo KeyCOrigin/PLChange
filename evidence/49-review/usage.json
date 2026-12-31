@@ -1,0 +1,42 @@
+{
+  "calls": 538,
+  "groups": {
+    "40-temporal": {
+      "calls": 108,
+      "input": 24099,
+      "output": 14359,
+      "usd": "0.008180640"
+    },
+    "43-first": {
+      "calls": 108,
+      "input": 24458,
+      "output": 16464,
+      "usd": "0.007710539"
+    },
+    "43-xml": {
+      "calls": 82,
+      "input": 28245,
+      "output": 1011,
+      "usd": "0.004282802"
+    },
+    "44-format": {
+      "calls": 72,
+      "input": 17368,
+      "output": 21666,
+      "usd": "0.00693840"
+    },
+    "47-deltas": {
+      "calls": 96,
+      "input": 26856,
+      "output": 17964,
+      "usd": "0.00762120"
+    },
+    "48-lexicon": {
+      "calls": 72,
+      "input": 22068,
+      "output": 34769,
+      "usd": "0.01026400"
+    }
+  },
+  "usd": "0.044997581"
+}
