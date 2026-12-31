@@ -102,7 +102,7 @@ def check(recent=False):
     steps = [
         ("history_run","dev"),("history_after","dev"),("history_run","first"),("history_after","first"),
         ("history_native",),("history_stress",),("history_reading",),("history_active",),
-        ("history_resolution",),("history_transfer",),("history_native","--extra")]
+        ("history_resolution",),("history_transfer",),("history_native","--extra"),("history_view",)]
     if recent:
         subprocess.run([sys.executable,"-B","-m","unittest","discover","-s","tests"],env=env,check=True,cwd=ROOT)
     else:

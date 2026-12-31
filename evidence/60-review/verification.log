@@ -1,0 +1,212 @@
+33f241ea5938f3602d8535a8ed0986b4dae67795
+Python 3.14.8
+Checking verify_research
+Pinned source lists, policies and result seals passed.
+Replaying verify_workbench
+test_budget (test_adaptive.AdaptiveTest.test_budget) ... ok
+test_command (test_adaptive.AdaptiveTest.test_command) ... ok
+test_observers (test_adaptive.AdaptiveTest.test_observers) ... ok
+test_switch (test_adaptive.AdaptiveTest.test_switch) ... ok
+test_agent_decision_replay (test_discovery.DiscoveryTests.test_agent_decision_replay) ... ok
+test_delay_backtrack_extend_and_stop (test_discovery.DiscoveryTests.test_delay_backtrack_extend_and_stop) ... ok
+test_experiment_replay_checks_feedback_even_with_new_hashes (test_discovery.DiscoveryTests.test_experiment_replay_checks_feedback_even_with_new_hashes) ... ok
+test_multiple_history_scans (test_discovery.DiscoveryTests.test_multiple_history_scans) ... ok
+test_new_state_and_coil_removal (test_discovery.DiscoveryTests.test_new_state_and_coil_removal) ... ok
+test_policy_can_choose_different_branches (test_discovery.DiscoveryTests.test_policy_can_choose_different_branches) ... ok
+test_failed_and_repaired_exports (test_history.HistoricalLoop.test_failed_and_repaired_exports) ... ok
+test_first_request_cannot_see_target (test_history.HistoricalLoop.test_first_request_cannot_see_target) ... ok
+test_oracle_cannot_accept_an_incomplete_plan (test_history.HistoricalLoop.test_oracle_cannot_accept_an_incomplete_plan) ... ok
+test_probe_selection_and_order (test_history.HistoricalLoop.test_probe_selection_and_order) ... ok
+test_reachability_and_no_implicit_extra_targets (test_history.HistoricalLoop.test_reachability_and_no_implicit_extra_targets) ... ok
+test_schema_and_archive (test_history.HistoricalLoop.test_schema_and_archive) ... ok
+test_scope_guard (test_history.HistoricalLoop.test_scope_guard) ... ok
+test_st_domains (test_history.HistoricalLoop.test_st_domains) ... ok
+test_whole_file_roundtrip (test_history.HistoricalLoop.test_whole_file_roundtrip) ... ok
+test_api_reserve_and_cache (test_intent.IntentChecks.test_api_reserve_and_cache) ... ok
+test_bound_and_final_oracle (test_intent.IntentChecks.test_bound_and_final_oracle) ... ok
+test_disjoint (test_intent.IntentChecks.test_disjoint) ... ok
+test_history (test_intent.IntentChecks.test_history) ... ok
+test_invalid_prediction_is_charged (test_intent.IntentChecks.test_invalid_prediction_is_charged) ... ok
+test_reachable_pairs (test_intent.IntentChecks.test_reachable_pairs) ... ok
+test_delivery_rejects_a_changed_file (test_ldagent.FileAgent.test_delivery_rejects_a_changed_file) ... ok
+test_failed_candidate_replay_and_success_only_export (test_ldagent.FileAgent.test_failed_candidate_replay_and_success_only_export) ... ok
+test_feedback_chooses_earlier_parent_and_records_regression (test_ldagent.FileAgent.test_feedback_chooses_earlier_parent_and_records_regression) ... ok
+test_probe_retains_fix_for_both_retained_seeds (test_ldagent.FileAgent.test_probe_retains_fix_for_both_retained_seeds) ... ok
+test_recompute_feedback_and_patch_after_rehash (test_ldagent.FileAgent.test_recompute_feedback_and_patch_after_rehash) ... ok
+test_replay_scores_instead_of_trusting_winner (test_ldagent.FileAgent.test_replay_scores_instead_of_trusting_winner) ... ok
+test_save_previous_failure_when_next_action_is_interrupted (test_ldagent.FileAgent.test_save_previous_failure_when_next_action_is_interrupted) ... ok
+test_unsupported_schedule (test_mixer.Mixer.test_unsupported_schedule) ... ok
+test_workspace_swap_and_observations (test_mixer.Mixer.test_workspace_swap_and_observations) ... ok
+test_scan_order_and_tamper (test_native_openplc.NativeVectors.test_scan_order_and_tamper) ... ok
+test_can_pass_first_witness_but_fail_later (test_openplc.OpenPLC.test_can_pass_first_witness_but_fail_later) ... ok
+test_conveyor_edge_retain_reset_priority (test_openplc.OpenPLC.test_conveyor_edge_retain_reset_priority) ... ok
+test_latch_requires_memory_and_stop_dominates (test_openplc.OpenPLC.test_latch_requires_memory_and_stop_dominates) ... ok
+test_openplc_write_scope_and_reopen (test_openplc.OpenPLC.test_openplc_write_scope_and_reopen) ... ok
+test_pinned_originals_match_independent_scans (test_openplc.OpenPLC.test_pinned_originals_match_independent_scans) ... ok
+test_reject_broken_wire_unbound_and_duplicate_json (test_openplc.OpenPLC.test_reject_broken_wire_unbound_and_duplicate_json) ... ok
+test_reject_out_of_scope_contact_or_hidden_extra_file (test_openplc.OpenPLC.test_reject_out_of_scope_contact_or_hidden_extra_file) ... ok
+test_independent_xml_and_all_labels (test_plcbench.Bench.test_independent_xml_and_all_labels) ... ok
+test_invalid_materials (test_plcbench.Bench.test_invalid_materials) ... ok
+test_partial_alternate_incorrect (test_plcbench.Bench.test_partial_alternate_incorrect) ... ok
+test_reference_replay_and_tampering (test_plcbench.Bench.test_reference_replay_and_tampering) ... ok
+test_reset_and_integrity (test_plcbench.Bench.test_reset_and_integrity) ... ok
+test_timeout (test_plcbench.Bench.test_timeout) ... ok
+test_contracts_and_negative_controls (test_portable.PortableTest.test_contracts_and_negative_controls) ... ok
+test_invalid_rules (test_portable.PortableTest.test_invalid_rules) ... ok
+test_read_order (test_portable.PortableTest.test_read_order) ... ok
+test_reset_and_drift (test_portable.PortableTest.test_reset_and_drift) ... ok
+test_archived_model_evidence (test_records.Episodes.test_archived_model_evidence) ... ok
+test_guard_only_defers_submission (test_records.Episodes.test_guard_only_defers_submission) ... ok
+test_boolean_composition (test_repair.Repairs.test_boolean_composition) ... ok
+test_corrupt_or_cross_task_artifacts (test_repair.Repairs.test_corrupt_or_cross_task_artifacts) ... ok
+test_failed_attempts_not_exported (test_repair.Repairs.test_failed_attempts_not_exported) ... ok
+test_passes_seed_but_fails_another_history (test_repair.Repairs.test_passes_seed_but_fails_another_history) ... ok
+test_patches_only_modify_local_state (test_repair.Repairs.test_patches_only_modify_local_state) ... ok
+test_revision_and_negative_cases (test_repair.Repairs.test_revision_and_negative_cases) ... ok
+test_counterexample_repair (test_research.ResearchTests.test_counterexample_repair) ... ok
+test_full_delta_vocabulary (test_research.ResearchTests.test_full_delta_vocabulary) ... ok
+test_handoff_charges_and_is_permanent (test_research.ResearchTests.test_handoff_charges_and_is_permanent) ... ok
+test_named_strictness (test_research.ResearchTests.test_named_strictness) ... ok
+test_no_label_in_queries (test_research.ResearchTests.test_no_label_in_queries) ... ok
+test_price_and_repeat_controls (test_research.ResearchTests.test_price_and_repeat_controls) ... ok
+test_real_rejected_version_replay (test_research.ResearchTests.test_real_rejected_version_replay) ... ok
+test_real_request_cache_key (test_research.ResearchTests.test_real_request_cache_key) ... ok
+test_reset_and_polarity (test_research.ResearchTests.test_reset_and_polarity) ... ok
+test_entity_rejected (test_slices.SlicesTest.test_entity_rejected) ... ok
+test_locality_and_negation (test_slices.SlicesTest.test_locality_and_negation) ... ok
+test_rebuild (test_slices.SlicesTest.test_rebuild) ... ok
+test_apply_simultaneous_bind_and_flip (test_transfer.Transfer.test_apply_simultaneous_bind_and_flip) ... ok
+test_probe_boundaries_and_escalation (test_transfer.Transfer.test_probe_boundaries_and_escalation) ... ok
+test_restricted_bytes_and_controls (test_transfer.Transfer.test_restricted_bytes_and_controls) ... ok
+test_seal_and_baselines (test_transfer.Transfer.test_seal_and_baselines) ... ok
+test_separate_training_and_clipping (test_transfer.Transfer.test_separate_training_and_clipping) ... ok
+test_tied_parents_choose_fewer_prior_attempts (test_transfer.Transfer.test_tied_parents_choose_fewer_prior_attempts) ... ok
+test_api_integrity (test_workbench.WorkbenchTest.test_api_integrity) ... ok
+test_group_separation (test_workbench.WorkbenchTest.test_group_separation) ... ok
+test_nested_and_standard (test_workbench.WorkbenchTest.test_nested_and_standard) ... ok
+test_task_directory_immutable (test_workbench.WorkbenchTest.test_task_directory_immutable) ... ok
+test_invalid_actions_bounded (test_xml_agent.AgentTest.test_invalid_actions_bounded) ... ok
+test_ledger (test_xml_agent.AgentTest.test_ledger) ... ok
+test_replay_and_visibility (test_xml_agent.AgentTest.test_replay_and_visibility) ... ok
+test_timeout_debits_reserve (test_xml_agent.AgentTest.test_timeout_debits_reserve) ... ok
+
+----------------------------------------------------------------------
+Ran 86 tests in 3.975s
+
+OK
+{"failures":{},"passed":104,"replayed":104,"status":{"passed":104},"steps":442,"total":104}
+Checking verify_local
+Upstream 104 passed, 104 replayed
+Checking check_portable
+9 projects, 15 tasks, 34192 legacy comparisons
+Checking build_feeds
+Checking agent_xml evidence/32-agent
+Checking agent_xml evidence/33-compare/pilot
+Checking agent_xml evidence/33-compare/matched
+Checking agent_xml evidence/33-compare/local
+Checking agent_xml evidence/33-compare/single
+Checking probe_stress
+Checking switch_delay
+Checking failure_rank
+Checking sealed_xml
+Checking recover_xml
+Checking audit_model_runs
+{'experiment_calls': 418, 'smoke_requests': 4, 'smoke_ok': 2, 'experiment_usd': '0.02510879896', 'smoke_usd': '0.00000702', 'known_usd': '0.02511581896'}
+limit2-feedback {'tasks': 4, 'passed': 4, 'writes': 4, 'probes': 2, 'backtracks': 0, 'attempts': {'verified': 4, 'tested': 2}, 'calls': 0, 'input': 0, 'output': 0, 'ms': 0, 'cost': '0', 'unknown_cost': 0}
+limit2-feedback {'tasks': 4, 'passed': 4, 'writes': 4, 'probes': 2, 'backtracks': 0, 'attempts': {'verified': 4, 'tested': 2}, 'calls': 0, 'input': 0, 'output': 0, 'ms': 0, 'cost': '0', 'unknown_cost': 0}
+Offline replay passed.
+Replaying adaptive_xml
+Replaying evaluate_intent development
+Replaying planner_study
+Replaying negative_sampling
+Replaying evaluate_intent holdout
+Replaying new_sources
+Replaying format_stress
+Replaying matched_sampling
+Replaying replay_handoff
+Replaying delta_study
+Replaying lexicon_study
+Replaying route_study
+Replaying casebook
+Replaying compare_view
+538 prior calls, 0.044997581 reported USD. No requests on replay.
+Offline reproduction complete.
+Checking history_run dev
+dev 7 edits 3 sources Counter({'bool': 4, 'time': 2, 'compare': 1}) 0 PRs 0 single-choice
+order 2 4 16 9 0
+rule 2 5 15 9 0
+reader 1 3 15 10 7
+route 2 3 15 9 5
+agent 1 6 15 0 17
+{'calls': 17, 'usd': '0.0014428462', 'unknown': 0, 'input': 10359, 'output': 104, 'ms': 16981, 'providers': {'CoreWeave': 2, 'Fireworks': 4, 'River': 1, 'DeepInfra': 2, 'Wafer': 5, 'Reka': 1, 'Crusoe': 1, 'Together': 1}, 'invalid': 0}
+Checking history_after dev
+after 4 9 16
+once 4 5 16
+hard 4 5 16
+combined {'calls': 23, 'usd': '0.0019465522', 'unknown': 0, 'input': 13726, 'output': 140, 'ms': 21441, 'providers': {'Fireworks': 4, 'CoreWeave': 3, 'DeepInfra': 4, 'Wafer': 7, 'River': 1, 'Reka': 1, 'Crusoe': 1, 'Together': 2}, 'invalid': 0}
+Checking history_run first
+first 13 edits 5 sources Counter({'bool': 7, 'time': 6}) 9 PRs 0 single-choice
+order 0 9 33 23 0
+rule 0 9 33 23 0
+reader 1 9 29 21 13
+route 1 9 29 21 13
+agent 1 5 34 3 40
+{'calls': 40, 'usd': '0.002740036', 'unknown': 0, 'input': 22956, 'output': 246, 'ms': 42439, 'providers': {'Wafer': 12, 'Reka': 5, 'River': 4, 'DeepInfra': 5, 'BaseTen': 1, 'DigitalOcean': 2, 'Fireworks': 2, 'InferenceNet': 1, 'CoreWeave': 6, 'Cohere': 2}, 'invalid': 0}
+Checking history_after first
+after 5 27 37
+once 8 13 37
+hard 8 12 37
+combined {'calls': 56, 'usd': '0.0042740988', 'unknown': 0, 'input': 33566, 'output': 344, 'ms': 55773, 'providers': {'Wafer': 13, 'Reka': 6, 'River': 6, 'DeepInfra': 8, 'BaseTen': 1, 'Fireworks': 5, 'DigitalOcean': 3, 'CoreWeave': 10, 'InferenceNet': 1, 'Crusoe': 1, 'Cohere': 2}, 'invalid': 0}
+Checking history_native
+17042 scans 116 blocks {'BOOL': 42, 'DINT': 720, 'TON': 7975, 'restarts': 55} no mismatches
+Checking history_stress
+order_-1 3 13 24 12 7 6
+reader_base 1 9 29 21 6 3
+reader_last_witness 1 13 26 15 7 6
+reader_no_probe 1 5 33 0 4 1
+reader_no_witness 1 8 29 21 6 2
+reader_one_write 1 1 13 6 1 0
+reader_two_writes 1 6 25 21 5 1
+rule_base 0 9 33 23 7 2
+rule_last_witness 0 13 27 13 7 6
+rule_no_probe 0 4 36 0 4 0
+rule_no_witness 0 9 32 23 7 2
+rule_one_write 0 0 13 0 0 0
+rule_two_writes 0 6 26 23 5 1
+first 0 2.03125 6 Counter({1: 10, 2: 9, 3: 6, 0: 3, 4: 2, 6: 1, 5: 1})
+passed 8 10.5 12 Counter({11: 14, 10: 6, 9: 6, 12: 5, 8: 1})
+Checking history_reading
+plain 1 9 0 0 0.000300452
+masked 1 10 3 0 0.000270726
+reverse 1 9 9 0 0.000295460
+low 2 9 7 0 0.001871252
+detail 1 7 2 0 0.000209498
+Checking history_active
+forward rule 9 33 23 842 0
+forward reader 9 29 21 1494 13
+forward selective 8 31 21 830 6
+forward {'n': 473, 'passed': 92, 'first': 13, 'writes': 1348, 'checked': 76431, 'probes': 910, 'calls': 0} 0.5736 0.0938
+reverse rule 13 27 13 2192 0
+reverse reader 13 26 15 2105 13
+reverse selective 13 26 15 2190 6
+reverse {'n': 473, 'passed': 473, 'first': 13, 'writes': 993, 'checked': 160051, 'probes': 797, 'calls': 0} 1.0 1.0
+split rule 12 31 23 1558 0
+split reader 11 28 21 1136 13
+split selective 11 29 21 1546 6
+split {'n': 473, 'passed': 335, 'first': 13, 'writes': 1224, 'checked': 88933, 'probes': 906, 'calls': 0} 0.8428 0.5729
+isolate rule 13 27 13 2230 0
+isolate reader 13 26 15 1819 13
+isolate selective 13 26 15 2223 6
+isolate {'n': 473, 'passed': 473, 'first': 13, 'writes': 1001, 'checked': 155097, 'probes': 778, 'calls': 0} 1.0 1.0
+Checking history_resolution
+historical {'isolate': {'n': 13, 'passed': 13, 'first': 0, 'writes': 27, 'checked': 2230, 'probes': 13, 'calls': 0}, 'compact': {'n': 13, 'passed': 13, 'first': 0, 'writes': 27, 'checked': 1665, 'probes': 13, 'calls': 0}}
+synthetic {'isolate': {'n': 473, 'passed': 473, 'first': 13, 'writes': 1001, 'checked': 155097, 'probes': 778, 'calls': 0}, 'compact': {'n': 473, 'passed': 473, 'first': 13, 'writes': 1001, 'checked': 122051, 'probes': 778, 'calls': 0}}
+Aliases {'1': {'false_pass': 0, 'affected': 0, 'unchanged': 0}, '10': {'false_pass': 0, 'affected': 0, 'unchanged': 0}, '20': {'false_pass': 4, 'affected': 1, 'unchanged': 0}, '50': {'false_pass': 8, 'affected': 1, 'unchanged': 0}, '100': {'false_pass': 13, 'affected': 2, 'unchanged': 0}, '500': {'false_pass': 40, 'affected': 2, 'unchanged': 1}, '1000': {'false_pass': 69, 'affected': 4, 'unchanged': 2}}
+Checking history_transfer
+{'sources': 2, 'n': 2, 'usage': {'calls': 2, 'usd': '0.000113754', 'unknown': 0, 'input': 681, 'output': 13, 'ms': 1728, 'providers': {'InferenceNet': 1, 'DeepInfra': 1}, 'invalid': 0}, 'forward': {'n': 2, 'passed': 2, 'first': 2, 'writes': 2, 'checked': 9, 'probes': 0, 'calls': 0, 'failed': []}, 'compact': {'n': 2, 'passed': 2, 'first': 2, 'writes': 2, 'checked': 9, 'probes': 0, 'calls': 0, 'failed': []}, 'reader': {'n': 2, 'passed': 2, 'first': 1, 'writes': 2, 'checked': 9, 'probes': 1, 'calls': 2, 'failed': []}, 'selective': {'n': 2, 'passed': 2, 'first': 2, 'writes': 2, 'checked': 9, 'probes': 0, 'calls': 0, 'failed': []}}
+Checking history_native --extra
+6 scans 4 blocks {'BOOL': 6} no mismatches
+7 exported paths, 81 files verified.
+22 historical edits {'groups': {'dev': {'requests': 23, 'usd': '0.0019465522'}, 'first': {'requests': 56, 'usd': '0.0042740988'}, 'regression': {'requests': 61, 'usd': '0.002947388'}, 'new': {'requests': 2, 'usd': '0.000113754'}}, 'completed': 142, 'reported_usd': '0.0092817930', 'unavailable_receipts': 6, 'local_reservations_usd': '0.060'}
+Offline historical verification passed.
+Git working tree clean after verification.
