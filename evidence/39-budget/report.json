@@ -1,0 +1,204 @@
+{
+  "adaptive": {
+    "attempts": {
+      "failed": 85,
+      "tested": 228,
+      "verified": 149
+    },
+    "backtracks": 66,
+    "calls": 0,
+    "cost": "0",
+    "gained": [],
+    "input": 0,
+    "lost": [
+      "077dc96553141252",
+      "158fe77f2bfb4e17",
+      "170bb5509afda9e5",
+      "1ca659b8cbbdcd2d",
+      "2eef1a94faeabb4e",
+      "2f96bf299b6eb3ba",
+      "2ff3a056eec7f4ee",
+      "50c0123edbd4bc64",
+      "61b8f7c25bbc107f",
+      "92a4d1f224515050",
+      "ade89429baafd6da"
+    ],
+    "ms": 0,
+    "output": 0,
+    "passed": 149,
+    "probes": 228,
+    "queries": {
+      "0": 96,
+      "1": 9,
+      "2": 13,
+      "3": 7,
+      "4": 43
+    },
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 234
+  },
+  "ambiguity": {
+    "backward": {
+      "explicit": 1789,
+      "inferred": 174,
+      "total": 168,
+      "truth_removed": 168
+    },
+    "forward": {
+      "explicit": 1331,
+      "inferred": 1107,
+      "total": 168,
+      "truth_removed": 0
+    },
+    "random": {
+      "explicit": 24764,
+      "inferred": 7774,
+      "total": 2688,
+      "truth_removed": 1479
+    }
+  },
+  "binary": {
+    "attempts": {
+      "failed": 99,
+      "tested": 228,
+      "verified": 141
+    },
+    "backtracks": 72,
+    "calls": 0,
+    "cost": "0",
+    "gained": [],
+    "input": 0,
+    "lost": [
+      "077dc96553141252",
+      "086159bfb3bed3fa",
+      "0a70ef084c0798b1",
+      "158fe77f2bfb4e17",
+      "170bb5509afda9e5",
+      "1ca659b8cbbdcd2d",
+      "1d2bc87eecc275d0",
+      "271617035030b30b",
+      "2eef1a94faeabb4e",
+      "2f96bf299b6eb3ba",
+      "2ff3a056eec7f4ee",
+      "45e3c0c87005eb5e",
+      "4a5f10b50bba14f9",
+      "4bda1c84b6e05b2b",
+      "50c0123edbd4bc64",
+      "61b8f7c25bbc107f",
+      "92a4d1f224515050",
+      "a5db22b6dd62e053",
+      "ade89429baafd6da"
+    ],
+    "ms": 0,
+    "output": 0,
+    "passed": 141,
+    "probes": 228,
+    "queries": {
+      "0": 96,
+      "1": 9,
+      "2": 13,
+      "3": 7,
+      "4": 43
+    },
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 240
+  },
+  "limit2": {
+    "attempts": {
+      "failed": 97,
+      "tested": 188,
+      "verified": 160
+    },
+    "backtracks": 89,
+    "calls": 0,
+    "cost": "0",
+    "gained": [],
+    "input": 0,
+    "lost": [],
+    "ms": 0,
+    "output": 0,
+    "passed": 160,
+    "probes": 188,
+    "queries": {
+      "0": 70,
+      "1": 8,
+      "2": 90
+    },
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 257
+  },
+  "order": {
+    "attempts": {
+      "failed": 73,
+      "tested": 179,
+      "verified": 155
+    },
+    "backtracks": 60,
+    "calls": 0,
+    "cost": "0",
+    "gained": [
+      "0badcdb14a89361a"
+    ],
+    "input": 0,
+    "lost": [
+      "158fe77f2bfb4e17",
+      "170bb5509afda9e5",
+      "2eef1a94faeabb4e",
+      "2f96bf299b6eb3ba",
+      "50c0123edbd4bc64",
+      "92a4d1f224515050"
+    ],
+    "ms": 0,
+    "output": 0,
+    "passed": 155,
+    "probes": 179,
+    "queries": {
+      "0": 111,
+      "1": 9,
+      "2": 8,
+      "3": 6,
+      "4": 34
+    },
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 228
+  },
+  "reverse": {
+    "attempts": {
+      "failed": 84,
+      "tested": 228,
+      "verified": 160
+    },
+    "backtracks": 76,
+    "calls": 0,
+    "cost": "0",
+    "gained": [
+      "1941261c135cef36",
+      "1b1321566b20aa2e",
+      "66517419f676cc6c"
+    ],
+    "input": 0,
+    "lost": [
+      "077dc96553141252",
+      "1ca659b8cbbdcd2d",
+      "2ff3a056eec7f4ee"
+    ],
+    "ms": 0,
+    "output": 0,
+    "passed": 160,
+    "probes": 228,
+    "queries": {
+      "0": 96,
+      "1": 9,
+      "2": 13,
+      "3": 7,
+      "4": 43
+    },
+    "tasks": 168,
+    "unknown_cost": 0,
+    "writes": 244
+  }
+}
