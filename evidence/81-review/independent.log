@@ -1,0 +1,12 @@
+bd0a4381517a432f579bd541769d6fa2c36f022a
+Python 3.14.8
+ticket_crosscheck --source --build
+127 projections 23882 scans 0 differences 636 edits 0 changed decisions
+ticket_scope --source --build
+Flagged for review ['BROTLib--IAG50cm-15', 'BROTLib--HalfBROT-136', 'BROTLib--HalfBROT-152', 'BROTLib--MONETcommon-96', 'BROTLib--MONETcommon-156']
+Memory projection 5008 scans {'old': {'passed': 128, 'n': 340, 'passes_retry': False, 'first_failure': [1, 0]}, 'true_only': {'passed': 30, 'n': 340, 'passes_retry': False, 'first_failure': [0]}, 'flag_only': {'passed': 128, 'n': 340, 'passes_retry': False, 'first_failure': [1, 0]}, 'hold_both': {'passed': 340, 'n': 340, 'passes_retry': True, 'first_failure': None}}
+ticket_recheck --source --build
+243 projections 51635 scans 0 differences 1058 edits 0 changed decisions
+Google Chrome 159.0.8154.113
+1280 px 33 cases 379 histories OK
+520 px 33 cases 379 histories OK

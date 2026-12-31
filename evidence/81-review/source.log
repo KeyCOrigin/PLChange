@@ -1,0 +1,172 @@
+bd0a4381517a432f579bd541769d6fa2c36f022a
+Python 3.14.8
+........................................................................................................
+----------------------------------------------------------------------
+Ran 104 tests in 4.283s
+
+OK
+BROTLib/BROTLib 50 {'linked': 26, 'no_prior_ticket_or_modified_source': 10, 'no_direct_revision': 13, 'same_commit': 1}
+pcdshub/lcls-twincat-pmps 26 {'no_direct_revision': 18, 'no_body_or_truncated': 2, 'linked': 3, 'same_commit': 3}
+dev 29 Counter({'locate_only': 20, 'admitted': 5, 'unrelated_or_sensitive': 2, 'multiple_issues': 2})
+BROTLib--BROTLib-7 45 437 2
+BROTLib--BROTLib-9 46 449 1
+BROTLib--BROTLib-15 48 410 1
+BROTLib--BROTLib-17 48 410 1
+BROTLib--BROTLib-18 48 411 2
+{'n': 25, 'lexical': 19, 'model': 21, 'model_only': ['BROTLib--BROTLib-10', 'BROTLib--BROTLib-4', 'pcdshub--lcls-twincat-pmps-81'], 'local_only': ['BROTLib--BROTLib-22'], 'lexical_top5': 24} {'requests': 55, 'errors': {}, 'usd': '0.0059638418', 'reserved_usd': '0', 'providers': {'Wafer': 11, 'Cohere': 5, 'InferenceNet': 6, 'Fireworks': 3, 'Reka': 4, 'PrimeIntellect': 1, 'CoreWeave': 7, 'Together': 3, 'DeepInfra': 6, 'River': 6, 'DigitalOcean': 2, 'Alibaba': 1}, 'prompt_tokens': 43213, 'output_tokens': 531}
+agent_binary 2 2 2 11 22
+agent_witness 2 2 2 11 22
+local_binary 2 2 2 11 0
+local_witness 2 4 4 9 0
+locate_binary 2 2 2 11 11
+locate_witness 2 3 4 10 10
+write_binary 2 2 2 11 11
+write_witness 2 2 2 11 11
+BROTLib/HalfBROT 60 {'linked': 24, 'no_direct_revision': 25, 'no_prior_ticket_or_modified_source': 7, 'same_commit': 4}
+BROTLib/IAG50cm 82 {'no_direct_revision': 55, 'no_prior_ticket_or_modified_source': 11, 'linked': 13, 'same_commit': 3}
+BROTLib/MONETN 7 {'no_direct_revision': 5, 'no_prior_ticket_or_modified_source': 1, 'linked': 1}
+BROTLib/MONETRoof 27 {'linked': 15, 'no_prior_ticket_or_modified_source': 5, 'no_direct_revision': 7}
+BROTLib/MONETS 14 {'no_direct_revision': 10, 'no_prior_ticket_or_modified_source': 2, 'linked': 2}
+BROTLib/MONETcommon 87 {'no_prior_ticket_or_modified_source': 16, 'no_direct_revision': 30, 'linked': 37, 'no_body_or_truncated': 1, 'same_commit': 3}
+SampleEnvironment/SECoP-PLC 1 {'no_direct_revision': 1}
+stefanbesler/struckig 15 {'no_direct_revision': 5, 'linked': 7, 'no_body_or_truncated': 3}
+weingrill/STELLA1 6 {'no_direct_revision': 6}
+first 99 Counter({'locate_only': 70, 'indirect_only': 14, 'admitted': 10, 'multiple_issues': 4, 'unrelated_or_sensitive': 1})
+BROTLib--HalfBROT-16 10 544 1
+BROTLib--HalfBROT-114 23 822 1
+BROTLib--IAG50cm-15 45 1666 3
+BROTLib--IAG50cm-109 51 1972 1
+BROTLib--MONETRoof-8 5 214 1
+BROTLib--MONETRoof-9 5 210 1
+BROTLib--MONETS-58 4 114 1
+BROTLib--MONETcommon-8 10 831 1
+BROTLib--MONETcommon-21 10 813 1
+BROTLib--MONETcommon-246 30 1245 1
+{'n': 80, 'lexical': 60, 'model': 62, 'model_only': ['BROTLib--HalfBROT-20', 'BROTLib--HalfBROT-7', 'BROTLib--IAG50cm-96', 'BROTLib--MONETRoof-19', 'BROTLib--MONETRoof-24', 'BROTLib--MONETRoof-6', 'BROTLib--MONETcommon-150', 'BROTLib--MONETcommon-236'], 'local_only': ['BROTLib--HalfBROT-8', 'BROTLib--MONETRoof-9', 'BROTLib--MONETcommon-11', 'BROTLib--MONETcommon-14', 'BROTLib--MONETcommon-213', 'BROTLib--MONETcommon-72'], 'lexical_top5': 79} {'requests': 198, 'errors': {}, 'usd': '0.03401032896', 'reserved_usd': '0', 'providers': {'DeepInfra': 22, 'Together': 18, 'Wafer': 29, 'InferenceNet': 15, 'River': 19, 'Reka': 21, 'Fireworks': 12, 'DigitalOcean': 8, 'PrimeIntellect': 5, 'CoreWeave': 25, 'Alibaba': 3, 'Cohere': 13, 'Crusoe': 8}, 'prompt_tokens': 214167, 'output_tokens': 1933}
+agent_binary 1 1 1 28 56
+agent_witness 1 2 2 27 54
+local_binary 0 0 0 30 0
+local_witness 0 2 2 28 0
+locate_binary 0 0 0 30 30
+locate_witness 0 2 2 28 28
+write_binary 1 1 1 28 28
+write_witness 1 2 2 27 27
+{'n': 25, 'lexical': 19, 'model': 21, 'model_only': ['BROTLib--BROTLib-10', 'BROTLib--BROTLib-4', 'pcdshub--lcls-twincat-pmps-81'], 'local_only': ['BROTLib--BROTLib-22'], 'lexical_top5': 24} {'requests': 55, 'errors': {}, 'usd': '0.0059638418', 'reserved_usd': '0', 'providers': {'Wafer': 11, 'Cohere': 5, 'InferenceNet': 6, 'Fireworks': 3, 'Reka': 4, 'PrimeIntellect': 1, 'CoreWeave': 7, 'Together': 3, 'DeepInfra': 6, 'River': 6, 'DigitalOcean': 2, 'Alibaba': 1}, 'prompt_tokens': 43213, 'output_tokens': 531}
+agent_binary 2 2 2 11 22
+agent_witness 2 2 2 11 22
+local_binary 2 2 2 11 0
+local_witness 2 4 4 9 0
+locate_binary 2 2 2 11 11
+locate_witness 2 3 4 10 10
+write_binary 2 2 2 11 11
+write_witness 2 2 2 11 11
+{'n': 80, 'lexical': 60, 'model': 62, 'model_only': ['BROTLib--HalfBROT-20', 'BROTLib--HalfBROT-7', 'BROTLib--IAG50cm-96', 'BROTLib--MONETRoof-19', 'BROTLib--MONETRoof-24', 'BROTLib--MONETRoof-6', 'BROTLib--MONETcommon-150', 'BROTLib--MONETcommon-236'], 'local_only': ['BROTLib--HalfBROT-8', 'BROTLib--MONETRoof-9', 'BROTLib--MONETcommon-11', 'BROTLib--MONETcommon-14', 'BROTLib--MONETcommon-213', 'BROTLib--MONETcommon-72'], 'lexical_top5': 79} {'requests': 198, 'errors': {}, 'usd': '0.03401032896', 'reserved_usd': '0', 'providers': {'DeepInfra': 22, 'Together': 18, 'Wafer': 29, 'InferenceNet': 15, 'River': 19, 'Reka': 21, 'Fireworks': 12, 'DigitalOcean': 8, 'PrimeIntellect': 5, 'CoreWeave': 25, 'Alibaba': 3, 'Cohere': 13, 'Crusoe': 8}, 'prompt_tokens': 214167, 'output_tokens': 1933}
+agent_binary 1 1 1 28 56
+agent_witness 1 2 2 27 54
+local_binary 0 0 0 30 0
+local_witness 0 2 2 28 0
+locate_binary 0 0 0 30 30
+locate_witness 0 2 2 28 28
+write_binary 1 1 1 28 28
+write_witness 1 2 2 27 27
+Stages {'63-development': 25, '65-blind': 80, '71-transfer': 54} 763 completed 2 transport failures 0.12936607976 USD
+Follow-up {'previous': 763, 'added': 76, 'added_usd': '0.0311965842', 'completed': 839, 'missing': 2, 'reported_usd': '0.16056266396'} 40 artifacts
+Links Counter({'multiple_issues': 114, 'chronology': 91, 'locate_only': 45, 'indirect': 29, 'no_modified_source': 24, 'used': 17, 'admitted': 9, 'unreachable': 1, 'unrelated': 1}) tasks 54 Counter({'BROTLib/IAG50cm': 23, 'BROTLib/MONETcommon': 15, 'BROTLib/HalfBROT': 10, 'BROTLib/MONETS': 4, 'BROTLib/MONETN': 1, 'stefanbesler/struckig': 1})
+Issues Counter({'no_direct_revision': 172, 'no_aligned_expression': 45, 'shared_commit': 30, 'no_prior_ticket_or_modified_source': 24, 'no_body_or_truncated': 20, 'admitted': 14, 'no_direct_link': 9}) eligible Counter({'TcOpenGroup/TcOpen': 3, 'Beckhoff-JP/PLC_JobManagementFramework': 2, 'fisothemes/TwinCat-Dynamic-Collections': 2, 'pcdshub/lcls-twincat-motion': 2, 'BASG-Support/TwinCAT_3_Lib': 1, 'RWTH-EBC/AixOCAT': 1, 'bengeisler/TcLog': 1, 'pcdshub/lcls-twincat-common-components': 1, 'pcdshub/lcls-twincat-vacuum': 1})
+19664 scans 910 differences {'dev_before': {'blocks': 7, 'scans': 3105, 'differences': 910}, 'dev_target': {'blocks': 7, 'scans': 3105, 'differences': 0}, 'dev_passed': {'blocks': 6, 'scans': 5521, 'differences': 0}, 'first_before': {'blocks': 12, 'scans': 2044, 'differences': 0}, 'first_target': {'blocks': 12, 'scans': 2044, 'differences': 0}, 'first_failed': {'blocks': 20, 'scans': 3773, 'differences': 0}, 'first_passed': {'blocks': 4, 'scans': 72, 'differences': 0}}
+net locator 2 sign tail 0.79052734375
+conditions {'5': {'n': 77, 'local': 57, 'model': 59}, '10': {'n': 55, 'local': 44, 'model': 44}, '20': {'n': 32, 'local': 23, 'model': 24}, '30': {'n': 28, 'local': 20, 'model': 21}, '40': {'n': 13, 'local': 9, 'model': 10}, '50': {'n': 6, 'local': 5, 'model': 6}}
+binary_1 {'local': (0, 0), 'locate': (0, 0), 'write': (1, 1), 'agent': (1, 1)}
+binary_2 {'local': (0, 0), 'locate': (0, 0), 'write': (1, 1), 'agent': (1, 1)}
+binary_3 {'local': (0, 0), 'locate': (0, 0), 'write': (1, 1), 'agent': (1, 1)}
+witness_1 {'local': (0, 0), 'locate': (0, 0), 'write': (1, 1), 'agent': (1, 1)}
+witness_2 {'local': (2, 0), 'locate': (2, 1), 'write': (2, 1), 'agent': (2, 1)}
+witness_3 {'local': (2, 0), 'locate': (2, 1), 'write': (2, 1), 'agent': (2, 1)}
+diagnostics {'other_file': 9, 'invalid_edit': 5, 'failed': 2, 'no_expression': 2, 'other_line': 7, 'passed': 2}
+all 80 62 4 62 45 54 57 60 58 65
+named 44 40 2 41 26 32 39 37 38 38
+short 51 39 2 40 30 33 38 36 37 39
+BROTLib--HalfBROT 19 16 1 16 15 15 15 15 15 16
+not_named 36 22 2 21 19 22 18 23 20 27
+long 29 23 2 22 15 21 19 24 21 26
+BROTLib--IAG50cm 9 8 0 8 5 8 5 7 6 7
+BROTLib--MONETN 1 1 0 1 0 1 1 1 1 1
+BROTLib--MONETRoof 13 8 1 9 5 3 9 6 10 8
+BROTLib--MONETS 2 2 0 2 1 1 2 2 2 2
+BROTLib--MONETcommon 31 25 2 24 17 24 22 27 24 28
+stefanbesler--struckig 5 2 0 2 2 2 3 2 0 3
+[('file', 2), ('line', 3)] {'requests': 311, 'errors': {'SSLEOFError': 1}, 'usd': '0.0304666867', 'reserved_usd': '0.005274', 'providers': {'DigitalOcean': 16, 'River': 24, 'Wafer': 41, 'DeepInfra': 36, 'Cohere': 17, 'Reka': 29, 'CoreWeave': 40, 'Crusoe': 9, 'InferenceNet': 37, 'Together': 22, 'Fireworks': 18, 'PrimeIntellect': 14, 'Parasail': 1, 'Alibaba': 5, 'Relace': 1}, 'prompt_tokens': 207460, 'output_tokens': 2186}
+{'requests': 48, 'errors': {}, 'usd': '0.0174954794', 'reserved_usd': '0', 'providers': {'Cohere': 2, 'Alibaba': 25, 'CoreWeave': 4, 'River': 2, 'DeepInfra': 5, 'Wafer': 3, 'Fireworks': 3, 'InferenceNet': 2, 'Crusoe': 1, 'Reka': 1}, 'prompt_tokens': 205933, 'output_tokens': 2049}
+deepseek {'full': (4, 1), 'remove_proposal': (0, 1), 'observations': (0, 1), 'title': (0, 1), 'reverse': (4, 205), 'title_retrieve': (0, 12)}
+qwen {'full': (4, 1), 'remove_proposal': (0, 1), 'observations': (0, 1), 'title': (0, 1), 'reverse': (3, 205), 'title_retrieve': (0, 12)}
+{'requests': 10, 'errors': {}, 'usd': '0.0035809926', 'reserved_usd': '0', 'providers': {'Wafer': 1, 'InferenceNet': 1, 'Cohere': 3, 'River': 2, 'DeepInfra': 1, 'DigitalOcean': 1, 'Fireworks': 1}, 'prompt_tokens': 25307, 'output_tokens': 205}
+preflight 9 10 8 {'baseline': 10, 'write': 11} 11 0
+probe 2 9 7 {'baseline': 10, 'probe': 8, 'write': 10} 10 0
+last 9 10 8 {'baseline': 10, 'write': 11} 11 0
+names 2 4 4 {'baseline': 10, 'write': 18} 18 0
+outputs 3 3 1 {'baseline': 10, 'write': 17} 17 0
+local_first 5 6 5 {'write': 23, 'abstain': 1} 23 0
+model_first 3 8 8 {'write': 18, 'baseline': 4, 'abstain': 2} 14 10
+model_after 3 9 7 {'baseline': 10, 'write': 17} 14 10
+54 9 {'model': 37, 'local': 41, 'selected': 42} 31
+{'local_binary': 0, 'local_witness': 0, 'agent_binary': 0, 'agent_witness': 0, 'write_binary': 0, 'write_witness': 0, 'preflight': 4, 'probe': 4, 'model_after': 2, 'model_first': 2, 'local_first': 2}
+{'requests': 143, 'errors': {'SSLEOFError': 1}, 'usd': '0.0378487503', 'reserved_usd': '0.005364', 'providers': {'Crusoe': 6, 'CoreWeave': 20, 'DeepInfra': 11, 'River': 14, 'InferenceNet': 21, 'Alibaba': 5, 'Fireworks': 10, 'BaseTen': 1, 'Cohere': 9, 'DigitalOcean': 13, 'Wafer': 11, 'Together': 8, 'Reka': 11, 'PrimeIntellect': 2}, 'prompt_tokens': 248977, 'output_tokens': 1887}
+BROTLib--HalfBROT-16 [1, 1, 1]
+BROTLib--HalfBROT-114 [2, 2, '-']
+BROTLib--IAG50cm-15 [1, 1, 1]
+BROTLib--IAG50cm-109 [1, 1, 1]
+BROTLib--MONETRoof-8 [1, 1, 1]
+BROTLib--MONETRoof-9 [1, 1, 1]
+BROTLib--MONETS-58 [1, 1, 1]
+BROTLib--MONETcommon-8 [1, 1, 1]
+BROTLib--MONETcommon-21 [1, 1, 1]
+BROTLib--MONETcommon-246 [1, 1, 1]
+BROTLib--HalfBROT-136 ['-', '-', 2]
+BROTLib--HalfBROT-152 ['-', '-', 2]
+BROTLib--IAG50cm-69 [4, 4, '-']
+BROTLib--IAG50cm-57 [1, 1, 1]
+BROTLib--IAG50cm-187 [2, 2, 4]
+BROTLib--MONETcommon-96 ['-', '-', '-']
+BROTLib--MONETcommon-156 ['-', '-', 2]
+BROTLib--MONETcommon-10 [1, 1, 1]
+stefanbesler--struckig-9 [2, 2, 2]
+original {'strict': ['BROTLib--HalfBROT-114', 'BROTLib--IAG50cm-109', 'BROTLib--MONETcommon-21', 'BROTLib--MONETcommon-246'], 'scalar': ['BROTLib--MONETRoof-9', 'BROTLib--MONETS-58'], 'disjoint': [], 'multiple': ['BROTLib--IAG50cm-15']}
+continue [(9, 10, 3), (10, 11, 4), (10, 11, 4), (10, 11, 4)]
+move [(9, 10, 3), (10, 11, 4), (10, 11, 4), (10, 11, 4)]
+extend [(9, 10, 3), (9, 11, 3), (9, 13, 3), (9, 17, 3)]
+later {'strict': ['BROTLib--IAG50cm-69'], 'scalar': ['BROTLib--MONETcommon-96', 'stefanbesler--struckig-9'], 'disjoint': ['BROTLib--HalfBROT-136', 'BROTLib--HalfBROT-152', 'BROTLib--MONETcommon-156'], 'multiple': ['BROTLib--IAG50cm-187', 'BROTLib--MONETcommon-10']}
+continue [(2, 9, 0), (4, 16, 0), (5, 26, 1), (5, 42, 1)]
+move [(2, 9, 0), (4, 16, 0), (5, 26, 1), (5, 42, 1)]
+extend [(2, 9, 0), (6, 16, 0), (7, 22, 0), (7, 30, 0)]
+127 projections 23882 scans 0 differences 636 edits 0 changed decisions
+original {'n': 10, 'possible': 10, 'reasons': {'within_budget': 10}, 'passed': {'baseline': 10, 'file': 10, 'site': 10}}
+later {'n': 9, 'possible': 6, 'reasons': {'incomplete_grammar': 2, 'no_proposal_at_site': 1, 'site_rank': 2, 'within_budget': 4}, 'passed': {'baseline': 4, 'file': 5, 'site': 6}}
+Flagged for review ['BROTLib--IAG50cm-15', 'BROTLib--HalfBROT-136', 'BROTLib--HalfBROT-152', 'BROTLib--MONETcommon-96', 'BROTLib--MONETcommon-156']
+Memory projection 5008 scans {'old': {'passed': 128, 'n': 340, 'passes_retry': False, 'first_failure': [1, 0]}, 'true_only': {'passed': 30, 'n': 340, 'passes_retry': False, 'first_failure': [0]}, 'flag_only': {'passed': 128, 'n': 340, 'passes_retry': False, 'first_failure': [1, 0]}, 'hold_both': {'passed': 340, 'n': 340, 'passes_retry': True, 'first_failure': None}}
+original {'baseline': (10, 9, 11), 'methods': (10, 9, 11), 'no_methods': (10, 9, 11), 'no_text': (10, 8, 12)}
+later {'baseline': (4, 2, 16), 'methods': (5, 3, 15), 'no_methods': (4, 2, 16), 'no_text': (4, 3, 15)}
+original {'full': 10, 'no_note': 10, 'old_operands': 6, 'no_inputs': 2, 'no_outputs': 4} [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+later {'full': 5, 'no_note': 4, 'old_operands': 3, 'no_inputs': 1, 'no_outputs': 2} [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+correct_baseline 5 10 62
+correct_methods 62 62 62
+absent_baseline 5 10 62
+absent_methods 5 10 62
+two_baseline 5 10 62
+two_methods 5 14 62
+false_baseline 5 10 62
+false_methods 0 6 62
+original {'local': (6, 6), 'deepseek_note': (3, 7), 'deepseek_empty': (2, 6), 'qwen_note': (4, 7), 'qwen_empty': (2, 6)}
+later {'local': (1, 3), 'qwen_note': (0, 1), 'qwen_empty': (0, 1), 'deepseek_note': (0, 1), 'deepseek_empty': (0, 1)}
+changed_operands {'local': (0, 0), 'deepseek_note': (1, 1), 'deepseek_empty': (0, 0), 'qwen_note': (1, 1), 'qwen_empty': (0, 0)}
+constant {'local': (2, 3), 'deepseek_empty': (1, 2), 'qwen_note': (1, 2), 'qwen_empty': (1, 2), 'deepseek_note': (1, 2)}
+{'requests': 76, 'errors': {}, 'usd': '0.0311965842', 'reserved_usd': '0', 'providers': {'Crusoe': 1, 'CoreWeave': 10, 'Alibaba': 38, 'Reka': 2, 'Relace': 3, 'DigitalOcean': 3, 'Wafer': 11, 'DeepInfra': 1, 'InferenceNet': 3, 'Together': 1, 'Cohere': 1, 'River': 1, 'Parasail': 1}, 'prompt_tokens': 210922, 'output_tokens': 2063}
+314 14 9 {'baseline': 6, 'methods': 6, 'no_text': 6, 'old_operands': 4}
+Exp80 postmortem {'n': 14, 'possible': 7, 'reasons': {'within_budget': 6, 'no_proposal_at_site': 4, 'incomplete_grammar': 3, 'site_rank': 1}, 'passed': {'baseline': 6, 'file': 7, 'site': 7}} {'n': 7, 'possible': 5, 'reasons': {'within_budget': 4, 'no_proposal_at_site': 2, 'site_rank': 1}, 'passed': {'baseline': 4, 'file': 5, 'site': 5}}
+original {'n': 10, 'prior': 10, 'direct': 10, 'recovered': [], 'literal_attempts': 1, 'literal_matches': [], 'literal_by_type': {}, 'flagged_hits': [], 'no_solution': []}
+later {'n': 9, 'prior': 6, 'direct': 6, 'recovered': [], 'literal_attempts': 3, 'literal_matches': ['BROTLib--HalfBROT-152'], 'literal_by_type': {'bool': 1}, 'flagged_hits': ['BROTLib--HalfBROT-152'], 'no_solution': ['BROTLib--HalfBROT-136', 'BROTLib--MONETcommon-156']}
+holdout {'n': 14, 'prior': 7, 'direct': 8, 'recovered': ['TcOpenGroup--TcOpen-699'], 'literal_attempts': 4, 'literal_matches': ['Beckhoff-JP--PLC_JobManagementFramework-19', 'Beckhoff-JP--PLC_JobManagementFramework-27', 'TcOpenGroup--TcOpen-712'], 'literal_by_type': {'bool': 2, 'num': 1}, 'flagged_hits': ['Beckhoff-JP--PLC_JobManagementFramework-27'], 'no_solution': ['TcOpenGroup--TcOpen-730', 'fisothemes--TwinCat-Dynamic-Collections-3', 'pcdshub--lcls-twincat-motion-78']}
+original {'n': 10, 'in_file': 10, 'visible': 10, 'first': {'deepseek_empty': {'selected': 6, 'reasons': {'failed': 3, 'no_action': 1, 'rejected': 1, 'other_site': 3, 'passed': 2}}, 'deepseek_note': {'selected': 7, 'reasons': {'failed': 3, 'unchanged': 2, 'no_action': 1, 'passed': 3, 'other_site': 1}}, 'local': {'selected': 10, 'reasons': {'failed': 4, 'passed': 6}}, 'qwen_empty': {'selected': 9, 'reasons': {'failed': 6, 'rejected': 1, 'unchanged': 1, 'passed': 2}}, 'qwen_note': {'selected': 8, 'reasons': {'failed': 2, 'unchanged': 2, 'other_site': 1, 'no_action': 1, 'passed': 4}}}}
+later {'n': 9, 'in_file': 6, 'visible': 6, 'first': {'deepseek_empty': {'selected': 3, 'reasons': {'unchanged': 5, 'rejected': 1, 'no_action': 1, 'failed': 1, 'other_site': 1}}, 'deepseek_note': {'selected': 2, 'reasons': {'rejected': 1, 'other_site': 4, 'no_action': 1, 'unchanged': 3}}, 'local': {'selected': 6, 'reasons': {'failed': 5, 'other_site': 3, 'passed': 1}}, 'qwen_empty': {'selected': 4, 'reasons': {'unchanged': 7, 'other_site': 2}}, 'qwen_note': {'selected': 2, 'reasons': {'rejected': 2, 'unchanged': 2, 'other_site': 5}}}}
+243 projections 51635 scans 0 differences 1058 edits 0 changed decisions
+Offline viewer: 33 cases 379 histories
+Ticket verification passed. Replayed local source files.

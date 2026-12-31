@@ -2,9 +2,13 @@
 
 English · [简体中文](README.zh-CN.md)
 
+[Experiments 61–82 · Chinese team report](evidence/81-review/README.md) · [Offline comparison of 33 issues](evidence/73-review/replay.html) · [Verification log](evidence/81-review/verification.log)
+
+Testing the original program before two edits yielded 10/10 on familiar issues and 4/9 on new issues from the same repositories. The frozen policy matched 6/14 local targets in a separate first run on new issues from previously screened repositories. Hiding inputs introduced by the historical fix reduced this to 4/14. These checks cover individual expressions. Run `python3 -B -m scripts.verify_tickets` to verify all stages offline.
+
 [Experiments 50–60](evidence/60-review/README.md) · [Offline replay](evidence/60-review/replay.html) · [Seven edit histories](evidence/60-review/examples.zip)
 
-On 13 historical TwinCAT changes from five held-out repositories, local repair after the same model opening solved 9 cases. Model-led repair solved 5. A deterministic baseline also solved 9. An improved test order reached 13/13 on the same cases in regression. A second holdout yielded only two Boolean tasks. Run `python3 -B -m scripts.verify_history` offline to verify all stages.
+On 13 historical TwinCAT changes from five held-out repositories, local repair after the same model opening solved 9 cases. Model-led repair solved 5. A deterministic baseline also solved 9. An improved test order reached 13/13 on the same cases in regression. A second holdout yielded only two Boolean tasks. Run `python3 -B -m scripts.verify_history` offline to verify through Exp60.
 
 [Experiments 38–49](evidence/49-review/README.md) · [Offline comparison and replay](evidence/49-review/replay.html) · [17 failure and recovery cases](evidence/49-review/cases.zip)
 

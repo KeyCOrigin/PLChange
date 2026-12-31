@@ -2,13 +2,17 @@
 
 [English](README.md) · 简体中文
 
+[Exp61–82 团队报告](evidence/81-review/README.md) · [33 张工单的离线回放](evidence/73-review/replay.html) · [工作台](docs/workbench.zh-CN.md) · [全量验证](evidence/81-review/verification.log)
+
+先测旧程序，再改两次，已见题回归通过 10/10，同仓新工单首测通过 4/9。在另外 9 个曾筛过的仓库上，冻结后首次测试 14 张新工单，通过 6/14。只向策略提供旧表达式变量后降到 4/14。各轮只验收局部行为。运行 `python3 -B -m scripts.verify_tickets` 可离线复核全部阶段。
+
 [Exp50–60 实验报告](evidence/60-review/README.md) · [13 题逐步回放](evidence/60-review/replay.html) · [7 条完整编辑轨迹](evidence/60-review/examples.zip)
 
-首次在 5 个留出仓库的 13 个 TwinCAT 历史变更上测试。固定模型首步，本地返工通过 9 题，模型返工通过 5 题，纯规则也通过 9 题。调整反例顺序后的 13/13 属于同题回归，第二次跨仓盲测只筛出 2 道布尔题。运行 `python3 -B -m scripts.verify_history` 可离线复核全部阶段。
+首次在 5 个留出仓库的 13 个 TwinCAT 历史变更上测试。固定模型首步，本地返工通过 9 题，模型返工通过 5 题，纯规则也通过 9 题。调整反例顺序后的 13/13 属于同题回归，第二次跨仓盲测只筛出 2 道布尔题。运行 `python3 -B -m scripts.verify_history` 可离线复核到 Exp60。
 
 [Exp38–49 实验报告](evidence/49-review/README.md) · [离线交互回放](evidence/49-review/replay.html) · [17 个失败与修复案例](evidence/49-review/cases.zip)
 
-新一轮五仓 XML 首测中，规则通过 9/9。另在 18 道自拟时序变更单上，DeepSeek low 情景首步通过 16/18，规则 13/18，接入相同搜索器后四步都能通过 18/18。格式、术语和接管实验单列为回归。运行 `python3 -B -m scripts.verify_research` 可复核全部阶段。
+新一轮五仓 XML 首测中，规则通过 9/9。另在 18 道自拟时序变更单上，DeepSeek low 情景首步通过 16/18，规则 13/18，接入相同搜索器后四步都能通过 18/18。格式、术语和接管实验单列为回归。运行 `python3 -B -m scripts.verify_research` 可复核到 Exp49。
 
 [Exp30–37 实验报告](evidence/37-review/README.md) · [五步复现](docs/workbench.zh-CN.md) · [返工成功与失败的 XML 案例](evidence/37-review/rework.zip) · [开发计划](docs/roadmap.zh-CN.md)
 

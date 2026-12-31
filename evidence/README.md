@@ -1,5 +1,7 @@
 # PLChange 本地验证报告
 
+[Exp61–82 团队报告](81-review/README.md)记录事前工单的跨仓盲测、同仓新题首测和回归。重点分析已见题的 10/10 为什么降到 4/9，另附 14 张新题首测、[双栏回放](73-review/replay.html)、[失败归因](75-gap/report.json)、[时序反例](76-scope/report.json)与[离线复核](81-review/verification.log)。
+
 [Exp50–60 实验总结](60-review/README.md)区分两次 TwinCAT 跨仓首测与同题回归，比较模型首步、补测和多轮返工，附[逐步回放](60-review/replay.html)、[完整编辑轨迹](60-review/examples.zip)、[上游变更](60-review/sources.json)和[全量验证日志](60-review/verification.log)。
 
 [Exp38–49 实验总结](49-review/README.md)比较规则、推理档位与搜索预算，附[交互页面](49-review/replay.html)、[案例包](49-review/cases.zip)和[完整验证日志](49-review/verification.log)。

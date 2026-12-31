@@ -2,6 +2,18 @@
 
 直接运行 Python 标准库版本，推荐 Python 3.12 或更新版本。命令从仓库根目录执行。默认使用本地规则，无需联网、模型权重或密钥。只在离线副本中工作，不连接设备。
 
+[Exp61–82 事前工单工作台](../evidence/81-review/README.md)可以从[双栏回放](../evidence/73-review/replay.html)查看 33 张工单的 379 条尝试轨迹。检出仓库后在浏览器里打开 HTML。默认显示 IAG50cm #69，用右侧菜单切换局部排序、遮蔽新增变量或模型首写。Exp80 只包含预先登记的四个本地对照。
+
+```sh
+python3 -B -m scripts.verify_tickets --recent
+demo=fixtures/ticket-demo
+work=$(mktemp -d)
+python3 -B -m scripts.ticket_demo --project "$demo/before" --issue "$demo/issue.txt" --out "$work/proposal"
+python3 -B -m scripts.ticket_demo --project "$demo/before" --issue "$demo/issue.txt" --reference "$demo/reference" --method redacted --out "$work/checked"
+```
+
+无参考只生成 `unverified` 副本。提供参考时默认 `methods`，可用 `preflight` 复现旧排序或用 `redacted` 隐去历史修复引入的变量。`review_required` 表示需要检查工单与目标的对应关系，即使 `local_match` 为真也应复查。输出目录必须全新且在源目录之外。去掉验证命令中的 `--recent` 可一并复核更早的实验。
+
 [Exp50–60 TwinCAT 工作台](../evidence/60-review/README.md)支持真实历史变更回放和自带旧版、参考文件的局部编辑。[离线页面](../evidence/60-review/replay.html)可切换返工策略和反例顺序。运行 `python3 -B -m scripts.verify_history --recent` 复核本轮，去掉 `--recent` 可一并复查此前实验。
 
 [Exp38–49 离线交互回放](../evidence/49-review/replay.html)可在本地浏览器切换不同预算与失败案例。下载[案例包](../evidence/49-review/cases.zip)后可按页面中的路径找到原 XML、每次写入、反例和接管轨迹。运行 `python3 -B -m scripts.verify_research --recent` 复核新增阶段。见[读单、搜索和训练对照报告](../evidence/49-review/README.md)。
