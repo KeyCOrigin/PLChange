@@ -1,0 +1,12 @@
+{
+  "evidence/64-routing/freeze.json": "bea9d5ef0af06635957f80a187247f8a3da7791f4791aff4ab21bb9bd5f85c31",
+  "evidence/80-transfer/design.md": "cfa306c1d3bf16c89d5024f84e07c8ebefcde48153cfb9e8a8a6dbd15b97b755",
+  "evidence/80-transfer/roster.json": "21c633e5e424fa6c04e55538fa7c44d03dd072bb663a69ebb8baeeb9e6b4aada",
+  "plcbench/ticket_context.py": "2337b5b99bead818e3945125086a82c130c90c47d666a9cba34a78ffdcdfb4f1",
+  "plcbench/ticket_repair.py": "b2403d4a0391cd77f5291e42ef709851290bba50f3a95a3ae6abdf82894fb405",
+  "scripts/ticket_holdout.py": "7deaf10447b87a1655e5e63f76156f815c1cb86734367a1cc2f83eab9360dee0",
+  "scripts/ticket_methods.py": "d61bf18666be952b0a2912b47e723ddca404dae5786ce42cb4d2da67210dae2a",
+  "scripts/ticket_perturb.py": "d15414172ec940dce3fbb131df716231a31af4950034059510b5e6d19b5ec7cb",
+  "scripts/ticket_repair.py": "fe76bf17c40c4e3ad1cb5946fbfa2ed950a8d18dd0a4f96d9ce98a82dc7e6db7",
+  "scripts/ticket_transfer.py": "5c2a416710a22ba66cfa4fc2c20e6d2b74d616376140cc8f2d8fe0a4fd43ceb5"
+}
