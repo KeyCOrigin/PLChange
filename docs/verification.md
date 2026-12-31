@@ -1,0 +1,24 @@
+# PLChange · 变更验证
+
+本分支沿用上游 v1 和原评测入口。新增功能均为离线验证，使用 Python 3.11 及以上版本的标准库。无需模型或原开发目录。
+
+```bash
+python3 -B -m unittest discover -s tests
+python3 -B -m plcbench.verification
+python3 -B -m plcbench.verification --id 2b1b9a723b0d35a5
+```
+
+第一条运行测试。第二条从上游归档重建 T2 的 104 个更新方向，预期为 85 个保持、12 个风险、7 个拒绝。第三条重放 p067 的反例，切换后第六拍输出 X 为 1，参考路径为 0。计数衡量验证流程的一致性，不代表模型成绩。
+
+## 可以单独复核的功能
+
+- [公共层](../plcbench/core)只解析布尔梯级、执行单拍、读入无标签任务和解释切换赋值。模型决策与评测不在这一层。
+- [程序验证](../plcbench/verification/logic.py)从非空共同输入历史到达的状态对出发，比较继承旧状态的新版和一直运行的新版。若移除内部线圈，按 v1 规则拒绝。有限深度没有发现反例时需要检查 `closed`，搜索超限或无法解析时不得推断为保持。
+- [迁移验证](../plcbench/verification/migration.py)先复测历史失败，再穷尽剩余状态对。[独立复核](../plcbench/verification/crosscheck.py)使用 v1 归档的编译转移表，以深度优先搜索核对 97 个已接受方向。p067 的错误赋值可通过一条反例，但会在另一条历史下失败。
+- [时序监测器](../plcbench/verification/timing.py)复用 Exp40–41 的离散监测器。三种模式分别检查连续、累计、边沿次数。216 个单字段扰动中有 36 个通过冷启动检查，切换验证可检出全部 216 个。这是合成对照，不能外推到现场设备。
+
+## 范围与来源
+
+本程序只覆盖仓库描述的布尔子集和离散监测器。命令行只读本地归档，不连接 PLC。现有代码提供完整搜索基线，跨周期依赖图和影响切片仍有待研究。
+
+从 [24f24e1](https://github.com/KeyCOrigin/PLChange/tree/24f24e105c6ae3057ddc39762fadc78c3cab2db5) 的 logic、workspace、migration、crosscheck 和 timing 分功能提取。原始实验轨迹、工具调用和模型研究保留在 `archive/aokiuuz-exp0-82`。合并 Agent 线时可用 `Analysis(job).replay(prefix, suffix)` 独立复查其反例，用 `Checker(job, "boolean").test(mapping, regressions)` 检查迁移赋值。
