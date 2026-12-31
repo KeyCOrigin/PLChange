@@ -1,0 +1,157 @@
+{
+  "billed_usd": "0.12936607976",
+  "completed": 763,
+  "errors": [
+    {
+      "error": "SSLEOFError",
+      "id": "BROTLib--IAG50cm-109",
+      "phase": "68-context",
+      "request": "027ecf952abc3fc77b0c5e74ed23c2967e306bc137ba503c3a118e872699f778"
+    },
+    {
+      "error": "SSLEOFError",
+      "id": "BROTLib--HalfBROT-152",
+      "phase": "71-transfer",
+      "request": "ae268c36eec828e3b02cdd1978e139ff2110fef1764752e6f679990c6ae44a05"
+    }
+  ],
+  "requests": 765,
+  "reservations_without_receipt": "0.010638",
+  "stages": {
+    "63-development": {
+      "errors": {},
+      "output_tokens": 531,
+      "prompt_tokens": 43213,
+      "providers": {
+        "Alibaba": 1,
+        "Cohere": 5,
+        "CoreWeave": 7,
+        "DeepInfra": 6,
+        "DigitalOcean": 2,
+        "Fireworks": 3,
+        "InferenceNet": 6,
+        "PrimeIntellect": 1,
+        "Reka": 4,
+        "River": 6,
+        "Together": 3,
+        "Wafer": 11
+      },
+      "requests": 55,
+      "reserved_usd": "0",
+      "usd": "0.0059638418"
+    },
+    "65-blind": {
+      "errors": {},
+      "output_tokens": 1933,
+      "prompt_tokens": 214167,
+      "providers": {
+        "Alibaba": 3,
+        "Cohere": 13,
+        "CoreWeave": 25,
+        "Crusoe": 8,
+        "DeepInfra": 22,
+        "DigitalOcean": 8,
+        "Fireworks": 12,
+        "InferenceNet": 15,
+        "PrimeIntellect": 5,
+        "Reka": 21,
+        "River": 19,
+        "Together": 18,
+        "Wafer": 29
+      },
+      "requests": 198,
+      "reserved_usd": "0",
+      "usd": "0.03401032896"
+    },
+    "68-context": {
+      "errors": {
+        "SSLEOFError": 1
+      },
+      "output_tokens": 2186,
+      "prompt_tokens": 207460,
+      "providers": {
+        "Alibaba": 5,
+        "Cohere": 17,
+        "CoreWeave": 40,
+        "Crusoe": 9,
+        "DeepInfra": 36,
+        "DigitalOcean": 16,
+        "Fireworks": 18,
+        "InferenceNet": 37,
+        "Parasail": 1,
+        "PrimeIntellect": 14,
+        "Reka": 29,
+        "Relace": 1,
+        "River": 24,
+        "Together": 22,
+        "Wafer": 41
+      },
+      "requests": 311,
+      "reserved_usd": "0.005274",
+      "usd": "0.0304666867"
+    },
+    "69-single": {
+      "errors": {},
+      "output_tokens": 2049,
+      "prompt_tokens": 205933,
+      "providers": {
+        "Alibaba": 25,
+        "Cohere": 2,
+        "CoreWeave": 4,
+        "Crusoe": 1,
+        "DeepInfra": 5,
+        "Fireworks": 3,
+        "InferenceNet": 2,
+        "Reka": 1,
+        "River": 2,
+        "Wafer": 3
+      },
+      "requests": 48,
+      "reserved_usd": "0",
+      "usd": "0.0174954794"
+    },
+    "70-repair": {
+      "errors": {},
+      "output_tokens": 205,
+      "prompt_tokens": 25307,
+      "providers": {
+        "Cohere": 3,
+        "DeepInfra": 1,
+        "DigitalOcean": 1,
+        "Fireworks": 1,
+        "InferenceNet": 1,
+        "River": 2,
+        "Wafer": 1
+      },
+      "requests": 10,
+      "reserved_usd": "0",
+      "usd": "0.0035809926"
+    },
+    "71-transfer": {
+      "errors": {
+        "SSLEOFError": 1
+      },
+      "output_tokens": 1887,
+      "prompt_tokens": 248977,
+      "providers": {
+        "Alibaba": 5,
+        "BaseTen": 1,
+        "Cohere": 9,
+        "CoreWeave": 20,
+        "Crusoe": 6,
+        "DeepInfra": 11,
+        "DigitalOcean": 13,
+        "Fireworks": 10,
+        "InferenceNet": 21,
+        "PrimeIntellect": 2,
+        "Reka": 11,
+        "River": 14,
+        "Together": 8,
+        "Wafer": 11
+      },
+      "requests": 143,
+      "reserved_usd": "0.005364",
+      "usd": "0.0378487503"
+    }
+  }
+}

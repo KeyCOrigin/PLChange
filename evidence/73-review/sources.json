@@ -1,0 +1,1487 @@
+[
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/7a73a5a653c751ad0427ea22f4a16485cd4385e1",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-2",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/2",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/e517f6a867824125c4572a40c6f3dd35e14a2eac",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/4dddb732913d10df10e497ba6aa58453b0826fb8",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-3",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/3",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/284c8b4b75863dbf9d8d39a8c63a740649835d5b",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/ce47d3b92a2d4d31f008a01489631b6f42f42413",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-4",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/4",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/a0199b106b8e074815a7cb8fe3daa32831bc91cd",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/b6218b90d414fb0ab9763b5de4073010e33cb14f",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-5",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/5",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/21da1ed236623d8ead2f1f69678b133dbb9166a2",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/ad918b465995a04c8b5ee1c73af8fdb8de2481c4",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-6",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/6",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/7406358cafec269cc5ab44fb1da7ecb952a1a40e",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/615e9cd36a43f2182bc4f9302198163efedaef48",
+    "eligible": true,
+    "id": "BROTLib--BROTLib-7",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/7",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/ad918b465995a04c8b5ee1c73af8fdb8de2481c4",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/dcb7ea8c431fe5e49aecba46c668d64ec916ba6c",
+    "eligible": true,
+    "id": "BROTLib--BROTLib-9",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/9",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/6ce6b54ba9f7e5b9516279294c705d6daee33250",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/e4240057b0ae0cb3c94b05a2502ae6f11b5bd8ac",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-10",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/10",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/8fc78e3352bbb0ba1c043d1f51589bc55cc221dc",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/6ce6b54ba9f7e5b9516279294c705d6daee33250",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-12",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/12",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/68c056447f3e83905de73e0bd6ffba5d8dfe6679",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/30ff91c541f4c91bca0086a4b715467ce2a10155",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-14",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/14",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/a07e388eac72f97054b238b397e40d39ce9af30b",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/1830068ab12753ffc55bf837c2de889bf90f5b53",
+    "eligible": true,
+    "id": "BROTLib--BROTLib-15",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/15",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/30ff91c541f4c91bca0086a4b715467ce2a10155",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/62455ffb8d1036d9aa07aae697351528c6eb3ae1",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-16",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/16",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/1830068ab12753ffc55bf837c2de889bf90f5b53",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/812fa2abd53f0912dd26fde6c244f1c4ba1ac674",
+    "eligible": true,
+    "id": "BROTLib--BROTLib-17",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/17",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/62455ffb8d1036d9aa07aae697351528c6eb3ae1",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/5b584fffaffc1330d4ce9f06338224a97d073b0f",
+    "eligible": true,
+    "id": "BROTLib--BROTLib-18",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/18",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/812fa2abd53f0912dd26fde6c244f1c4ba1ac674",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/e05f61be6573eb3d55fadf591ebb4f50865dd564",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-19",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/19",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/5b584fffaffc1330d4ce9f06338224a97d073b0f",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/02a19ecf21947f6518a13b69aed7c2acb000773f",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-20",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/20",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/709ec7930c1fd048ada56f6d68eaab6ace726fe8",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/95ea230e9d4e5cc9c838ccd1a6572b1356b0b073",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-22",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/22",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/093854df161e45bbeaf5ff37e0f00c18709ee974",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/3a89dce8507bf9b98f7401b3861affde4491fd4b",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-23",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/23",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/95ea230e9d4e5cc9c838ccd1a6572b1356b0b073",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/8fc07efb9a341b81eb8f256fd450437c84629b2a",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-24",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/24",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/3a89dce8507bf9b98f7401b3861affde4491fd4b",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/a07e388eac72f97054b238b397e40d39ce9af30b",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-33",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/33",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/8a1b49d7710910c264b975b0a15e7baaccc31e53",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/00483683007cb28861f2034738f0a0d37d746246",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-37",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/37",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/a4c194b87c33f058d3d9ae74d6a1df440abadba8",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/a4c194b87c33f058d3d9ae74d6a1df440abadba8",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-38",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/38",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/6674fc08a6099290ab5be4ffe0a77398305937cd",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/BROTLib/BROTLib/commit/a0334bef10255e47ac191da76ced889b2449e161",
+    "eligible": false,
+    "id": "BROTLib--BROTLib-39",
+    "issue": "https://github.com/BROTLib/BROTLib/issues/39",
+    "phase": "63-development",
+    "previous": "https://github.com/BROTLib/BROTLib/tree/4ecaee5d763966625e92816788c4badf1f2be8fa",
+    "repo": "BROTLib/BROTLib"
+  },
+  {
+    "change": "https://github.com/pcdshub/lcls-twincat-pmps/commit/2405f1178feda3a7c74b149876aafb3722f7d141",
+    "eligible": false,
+    "id": "pcdshub--lcls-twincat-pmps-81",
+    "issue": "https://github.com/pcdshub/lcls-twincat-pmps/issues/81",
+    "phase": "63-development",
+    "previous": "https://github.com/pcdshub/lcls-twincat-pmps/tree/0d5557d65312f1ae96b192078432443d867b8bbd",
+    "repo": "pcdshub/lcls-twincat-pmps"
+  },
+  {
+    "change": "https://github.com/pcdshub/lcls-twincat-pmps/commit/a113c71a38ba0f06e6e097ed0833d2b38c43d8bc",
+    "eligible": false,
+    "id": "pcdshub--lcls-twincat-pmps-87",
+    "issue": "https://github.com/pcdshub/lcls-twincat-pmps/issues/87",
+    "phase": "63-development",
+    "previous": "https://github.com/pcdshub/lcls-twincat-pmps/tree/13a013f0265307799c22e5ac4f8f77ae98051b2c",
+    "repo": "pcdshub/lcls-twincat-pmps"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/2e2a07586328db43c3e6f75644eeb9afb248cd3d",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-2",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/2",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/00a608995faf48d0f418536bf21f93e41ae180ca",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/68faea36ad6964d5da71f6f40410efa91fcbfd53",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-7",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/7",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/bb4e2d818160a2d85a120fe209a64307d5265804",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/20031d1b9d180fe4269b98d0a0c0f77189393d31",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-8",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/8",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/bace6a1f3295ee11ebecf31101cec99bc4b2e85f",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/6a065e01e73c8e9687f33541590c049f2efcd909",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-10",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/10",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/20031d1b9d180fe4269b98d0a0c0f77189393d31",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/f853ed1e13da6102bae33ef78711352dee6d844d",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-12",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/12",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/be74affb987b3cd2ca9e58ee3f2ee7bce7fc1db8",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/060b433dfab0733d71eb75d4881407121f2dd52a",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-14",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/14",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/2fc0c7c8a2a6211dcddfe6aad2bd28f379315e41",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/c33c1ce95b8ad86e2cca4aac9f34619a217f61a9",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-15",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/15",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/060b433dfab0733d71eb75d4881407121f2dd52a",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/edde0cbd935dffb2de831c6cf9f04d7e0fdd68ea",
+    "eligible": true,
+    "id": "BROTLib--HalfBROT-16",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/16",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/c33c1ce95b8ad86e2cca4aac9f34619a217f61a9",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/5a777d3c2b65c491c71ed3a64096a4f4cd743800",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-17",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/17",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/edde0cbd935dffb2de831c6cf9f04d7e0fdd68ea",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/01789ad620ef961fa9a77b76fcdb4c1ae5d8993d",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-18",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/18",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/5a777d3c2b65c491c71ed3a64096a4f4cd743800",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/80b640aff639ce21b86d470b022714d45e94fb8a",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-19",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/19",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/01789ad620ef961fa9a77b76fcdb4c1ae5d8993d",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/758ba7be6c41955de9ac306e8a4afde0302b1e3e",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-20",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/20",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/80b640aff639ce21b86d470b022714d45e94fb8a",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/018ddaef2b2dd335b6f07d5b38d92c2681b08cfc",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-22",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/22",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/ea7d92c0fb98779a8c9bf22820fe4b1ed75a0386",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/5d836233b49341e896515d0ecd33f17981a026f4",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-46",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/46",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/dec4008fc97588fdeac8ad9a8313aa4b2f275a34",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/fd61ac1d41fead2059574e3714d13cdb1f533d14",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-49",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/49",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/cc88769bfe21642b219cd5b3c109c502332ccd0f",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/5913e411b1542604bceab7eeec007ecbd6df75ad",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-85",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/85",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/e54925e245f9a5f1a6f96813ce026a587401f355",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/fa950dcf02fd245a3e94b420498b37349c17f2a1",
+    "eligible": true,
+    "id": "BROTLib--HalfBROT-114",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/114",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/7fae287b2ff104691dfa8ae82c85c7f12995f058",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/2bf4d2b5f829f2f4d2878aa38b3094a0d3a01ecd",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-123",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/123",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/f80097a058ba06ccf178421a446554c14ad3ec79",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/275e9ce90b284f83c32d19e694db6686760fa668",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-130",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/130",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/681f6c7dcbb1906921710ea8db94d353397e4088",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/bba58db37d8492456620dfdb4074a91a2868604b",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-11",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/11",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/5f2aec00556fad294bf22c493a0899d835daacf1",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/ff70328a9c753632e5ce5ca0dda54524a0ae77d5",
+    "eligible": true,
+    "id": "BROTLib--IAG50cm-15",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/15",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/0ce27b110bf9f3968c3bc9cbd8e6952fff52ab4b",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/21104d98b9d49e9e962bcb039d56d2d5f8ecc962",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-26",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/26",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/2e4767fb00cf7283e5bd04de393f6a486a7dbccb",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/e2821abd8f32a0d2a68a857e6924dae02b08eca3",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-34",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/34",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/16613389d138f806e448934e182af5be2d3573ed",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/db9c3233f780eea7d4758a0ebe63d2c418414e18",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-39",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/39",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/03027493646964cec9ca73f9941b1f617e1ad160",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/73d336baa82fbf650f16ac8229e50f98ebfd8b01",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-84",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/84",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/a1f976dd9dfb83e3519b892e4d11fbb49c9b5724",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/7fbf97c49e7a4ac6c33be85e7f54842c863bf9b6",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-92",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/92",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/1cfde8f7dc66b3456bc831b0fe9bf357b6cd0599",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/e1dbb07802e30cd3e92bc508e137185ae8a38d62",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-96",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/96",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/e74667101997f5571d55a105bb8674b6c3f30bf5",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/b6652aab40189a1912953bc3ccafa0c4a67f04e7",
+    "eligible": true,
+    "id": "BROTLib--IAG50cm-109",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/109",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/e51cc61f5b47ebbff0b030a0852625fdd0b325c1",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETN/commit/624b0fb487e91db8dcd389788ffc29263922a441",
+    "eligible": false,
+    "id": "BROTLib--MONETN-81",
+    "issue": "https://github.com/BROTLib/MONETN/issues/81",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETN/tree/564522f967723bc2906cebc6cb85f134c46142a7",
+    "repo": "BROTLib/MONETN"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/f29016c19584ef3bdc1518972fb08b13ddc18d17",
+    "eligible": false,
+    "id": "BROTLib--MONETRoof-6",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/6",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/04c1650200dbd95bdd8d5286311a414d010832aa",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/b572c3cf89860808996a02ed2ead783d0d2ca732",
+    "eligible": true,
+    "id": "BROTLib--MONETRoof-8",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/8",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/756e48e2feefba89d37e571a63334bba4e47e535",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/e776e8a0f1e7f8b33195d330436c76ec1de147f4",
+    "eligible": true,
+    "id": "BROTLib--MONETRoof-9",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/9",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/b572c3cf89860808996a02ed2ead783d0d2ca732",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/a046e0b4e3f2c70ba2f3461ae75796448d4ba6cb",
+    "eligible": false,
+    "id": "BROTLib--MONETRoof-12",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/12",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/e776e8a0f1e7f8b33195d330436c76ec1de147f4",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/e0db21fa01a0678f908fb550f552ccdb2f0334eb",
+    "eligible": false,
+    "id": "BROTLib--MONETRoof-15",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/15",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/bd26ecbb1a773aada8ed4d0e7927974c208ca184",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/d9728266f599a3a1cae39f17349896ca4e6a80bd",
+    "eligible": false,
+    "id": "BROTLib--MONETRoof-16",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/16",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/e0db21fa01a0678f908fb550f552ccdb2f0334eb",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/0e7237aaf9bb695220237d4aeb8bbc7e4239fcd1",
+    "eligible": false,
+    "id": "BROTLib--MONETRoof-17",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/17",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/d9728266f599a3a1cae39f17349896ca4e6a80bd",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/b572a5d69a5d35c3894d0bb121a7832450fd0746",
+    "eligible": false,
+    "id": "BROTLib--MONETRoof-18",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/18",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/0e7237aaf9bb695220237d4aeb8bbc7e4239fcd1",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/ed59e44c20cf72814caaf92c0bddfb53c9d5ef77",
+    "eligible": false,
+    "id": "BROTLib--MONETRoof-19",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/19",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/b572a5d69a5d35c3894d0bb121a7832450fd0746",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/142c707a6fa9ed9d6fd21b8bff32270abf69aef0",
+    "eligible": false,
+    "id": "BROTLib--MONETRoof-20",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/20",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/ed59e44c20cf72814caaf92c0bddfb53c9d5ef77",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/6a264854096a9767bf2ccff3bc9140a56b1b09f5",
+    "eligible": false,
+    "id": "BROTLib--MONETRoof-21",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/21",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/142c707a6fa9ed9d6fd21b8bff32270abf69aef0",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/fcbaa8c63cc45c9461f03e782a00a2d87ae6f98c",
+    "eligible": false,
+    "id": "BROTLib--MONETRoof-22",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/22",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/6a264854096a9767bf2ccff3bc9140a56b1b09f5",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETRoof/commit/109101970b270905731f8e725d71aeeda052ca46",
+    "eligible": false,
+    "id": "BROTLib--MONETRoof-24",
+    "issue": "https://github.com/BROTLib/MONETRoof/issues/24",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETRoof/tree/fcbaa8c63cc45c9461f03e782a00a2d87ae6f98c",
+    "repo": "BROTLib/MONETRoof"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETS/commit/cfd37ecd4f5c501ad690033ddf5034eb4811a16a",
+    "eligible": false,
+    "id": "BROTLib--MONETS-16",
+    "issue": "https://github.com/BROTLib/MONETS/issues/16",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETS/tree/c3380671280bc7999201b818ea7261a23df1ecae",
+    "repo": "BROTLib/MONETS"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETS/commit/fdf81b64ab551be82d0fa9cf576937c73af86aee",
+    "eligible": true,
+    "id": "BROTLib--MONETS-58",
+    "issue": "https://github.com/BROTLib/MONETS/issues/58",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETS/tree/3fbc91edc7b7583decc46015a31dedb82b6a217a",
+    "repo": "BROTLib/MONETS"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/d8294033673e955bf82beab7e66f3cbd2d3d3be5",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-7",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/7",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/cde38bb6449fc681883b5bc0e1d33c84caf9c25b",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/6f092168aa3c3ad18b222c07ea6cb4df7cefd411",
+    "eligible": true,
+    "id": "BROTLib--MONETcommon-8",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/8",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/d8294033673e955bf82beab7e66f3cbd2d3d3be5",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/5b782b09ee49cd49b26565e88aaa1ee0dd71766a",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-9",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/9",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/6f092168aa3c3ad18b222c07ea6cb4df7cefd411",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/86b1bc5d6445a8551da4ec2c1f31ac915459d053",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-11",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/11",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/5b782b09ee49cd49b26565e88aaa1ee0dd71766a",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/420111dc0b07d4fa753361016c675ee91f672225",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-12",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/12",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/86b1bc5d6445a8551da4ec2c1f31ac915459d053",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/b1a339b035985efb4269d02d18e4de522b252d41",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-13",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/13",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/67d474268b6dc88ef16380dead2701b3fda84dec",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/3cab087970143277eaad82ac279bcddd903ea41b",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-14",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/14",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/b1a339b035985efb4269d02d18e4de522b252d41",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/67d474268b6dc88ef16380dead2701b3fda84dec",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-16",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/16",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/420111dc0b07d4fa753361016c675ee91f672225",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/2fff3e143514d39d11c1b2a5643f5dfa210e20ff",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-17",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/17",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/abc3672de5925bca698e6017edf65da131ed0130",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/dcb59edd3b7ba32655152bf5e48885156cfd7b65",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-18",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/18",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/dfae745789dcad1e086f771009e6d8470ebcff36",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/50d4f1da3366ed7d8f22476ce57e2c38d9a56129",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-19",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/19",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/0868377c478097e66e4d8e7b24e7bfb062845526",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/cde38bb6449fc681883b5bc0e1d33c84caf9c25b",
+    "eligible": true,
+    "id": "BROTLib--MONETcommon-21",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/21",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/85918a0c7745b43881fcd10a836d4515d424a0b8",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/da38547aea7abb74991e0d3e160c673a731142c2",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-26",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/26",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/684297777e76d98f446c690c99bf7359852001af",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/9a2e1ac324554a80399585c5edf41e0721ae2c14",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-27",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/27",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/bd057ec5c777b6fb1475b01567bbb0e5908f86c4",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/bd057ec5c777b6fb1475b01567bbb0e5908f86c4",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-28",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/28",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/e92f4592f1f1069a382d50211a3f92fa37117684",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/11bd3741713515d319ad8be01c43b07539453c06",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-32",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/32",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/a11fddce8b62e4260f8210389cb923c964512710",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/a11fddce8b62e4260f8210389cb923c964512710",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-34",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/34",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/c28599a79c85689458f23232a8554233180aa516",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/6fa4635b60cce10f1e83fbae15850c38c4a5c72f",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-72",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/72",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/f3fededb4711d0246d97b1227fc235a930e2b58b",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/904d4fadcd90b6cc225dba800e24732d609f9958",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-150",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/150",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/ff662389b0c99abcfc4318c2c2aa492989219b5f",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/8574c4df30f3b6f7aab681d3db46b59d7e826abf",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-151",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/151",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/d6b65ed684da13a5f37a52194d5c5f5835ef086a",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/683b857415b197e12c189fa4a1f1b8c10ef38b25",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-177",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/177",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/082c96fc88e7da91fa151fd7b2c5a0d536345c58",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/18ce85310134056333f0c642c5f16535cc4f0537",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-213",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/213",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/b9606e68fb68af821ab7dc19f7b4771814bcc057",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/201c8f05c16edfbe126714919abde938501e6b94",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-230",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/230",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/a8d91c97000f2e0722b60ec29eb9f36980f98eb1",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/c68895370d4272d81e452859e0dfd8287886a8a9",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-232",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/232",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/3f3c71792f5331e4a8164f934fce577eab83bbd1",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/423124af12e406ec739216d96f09f9449e8d91d3",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-234",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/234",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/3cccad181a359f0bc7a044fefe16c1dca6bab34c",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/76418b30f1a632b17bdfdacc14f30dec0cfa185e",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-236",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/236",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/1d573f1113153c95268abcdea66a050c4760bbaa",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/0fbcfdbaeccdb7f8c07bc2998e3ab5154b34c112",
+    "eligible": true,
+    "id": "BROTLib--MONETcommon-246",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/246",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/6608f8842e82dd467ffd9a943ab748def758497e",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/b66bf20c9aeaa60c065d07271b5d6f82bc9d620e",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-251",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/251",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/131fc57d5116794d52e81d9f83c6e0bcdab19de0",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/bba17708551d327263518735b4705d0df2904e92",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-264",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/264",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/c957781cda9c187316720f21b1b96f15f108def1",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/4e756647337e90d2071024fec6b0df2926487eb5",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-267",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/267",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/bfb791525fcb3bb5e08f01661861e2b2b3a4a5dc",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/5f2aa6e7eb8b430039f87c5b362827b3136c28a1",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-272",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/272",
+    "phase": "65-blind",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/61f26f3edb4d344830a4adc7de1cdfb9970f3171",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/stefanbesler/struckig/commit/d7578e0666d65562a2aee568384158917f6616c3",
+    "eligible": false,
+    "id": "stefanbesler--struckig-10",
+    "issue": "https://github.com/stefanbesler/struckig/issues/10",
+    "phase": "65-blind",
+    "previous": "https://github.com/stefanbesler/struckig/tree/4a4ce7ca8498abc2a9bcaa313ad0eeea980837ab",
+    "repo": "stefanbesler/struckig"
+  },
+  {
+    "change": "https://github.com/stefanbesler/struckig/commit/de749605ee39ac1186f7814df1e00a88eba5befa",
+    "eligible": false,
+    "id": "stefanbesler--struckig-13",
+    "issue": "https://github.com/stefanbesler/struckig/issues/13",
+    "phase": "65-blind",
+    "previous": "https://github.com/stefanbesler/struckig/tree/f524471ab1f0a3c783ad4a2614df99d55d5b7943",
+    "repo": "stefanbesler/struckig"
+  },
+  {
+    "change": "https://github.com/stefanbesler/struckig/commit/b9ca5aa700e8a879824e18173b1e809e9e4dd1a9",
+    "eligible": false,
+    "id": "stefanbesler--struckig-22",
+    "issue": "https://github.com/stefanbesler/struckig/issues/22",
+    "phase": "65-blind",
+    "previous": "https://github.com/stefanbesler/struckig/tree/695b7fd58e1c3ef99c0c42de499a5586b548738f",
+    "repo": "stefanbesler/struckig"
+  },
+  {
+    "change": "https://github.com/stefanbesler/struckig/commit/61fbc19ea3790f0e51dd24f6bcef715fe0ae1d1e",
+    "eligible": false,
+    "id": "stefanbesler--struckig-25",
+    "issue": "https://github.com/stefanbesler/struckig/issues/25",
+    "phase": "65-blind",
+    "previous": "https://github.com/stefanbesler/struckig/tree/39160a21219ead90e98db759d9a387689c0dc95e",
+    "repo": "stefanbesler/struckig"
+  },
+  {
+    "change": "https://github.com/stefanbesler/struckig/commit/4d7e386e30f6ae9cadf433a9ecaaaadcc2ab7871",
+    "eligible": false,
+    "id": "stefanbesler--struckig-30",
+    "issue": "https://github.com/stefanbesler/struckig/issues/30",
+    "phase": "65-blind",
+    "previous": "https://github.com/stefanbesler/struckig/tree/3fba23fb685ca4e228bbe383d45477d0cab820b4",
+    "repo": "stefanbesler/struckig"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/17647815c27c724d89e94d1dca927c18a8c207ba",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-80",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/80",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/3dfeb99e1571d780e8bc12fe3a89a053e6c2823c",
+    "pull": "https://github.com/BROTLib/HalfBROT/pull/81",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/000b59cd72b4c7ed186a0c8f4a72c3338ac045d6",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-66",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/66",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/59437ca93e677887b5d7c156781ecffd76e107c4",
+    "pull": "https://github.com/BROTLib/HalfBROT/pull/96",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/09de6be563817f0225ddf117b4f37f740ce05707",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-115",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/115",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/a2be96ae5ff33dc549fd55ba179d322c62602ea6",
+    "pull": "https://github.com/BROTLib/HalfBROT/pull/116",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/86e0086d6b11a94b22b6561256d488406ea90c49",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-120",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/120",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/270a8347e4968971fe8b277847b1a8090b3f9d62",
+    "pull": "https://github.com/BROTLib/HalfBROT/pull/124",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/cf96e2171f0387a6372331814013a692c8b9a685",
+    "eligible": true,
+    "id": "BROTLib--HalfBROT-136",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/136",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/996b1c15cdcdb23054485dca6356f4285a5aa33d",
+    "pull": "https://github.com/BROTLib/HalfBROT/pull/137",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/f65977f677768b52a6ffe39fae8b2f3699c22852",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-148",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/148",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/0382fa62d817ef77ec975bb62fa0b828bc10f8e9",
+    "pull": "https://github.com/BROTLib/HalfBROT/pull/149",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/78a04920c19e5d3bfe72c9d3ccd1a1b017244757",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-147",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/147",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/a1287d705e5b8b78966364d78cfbd53919e61e2e",
+    "pull": "https://github.com/BROTLib/HalfBROT/pull/151",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/08e5fb913ff410e1d7370161ca66379b32795f1a",
+    "eligible": true,
+    "id": "BROTLib--HalfBROT-152",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/152",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/78a04920c19e5d3bfe72c9d3ccd1a1b017244757",
+    "pull": "https://github.com/BROTLib/HalfBROT/pull/153",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/93ed9f88c2a3831c3ecb689052e283a1981af527",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-167",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/167",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/5b81772ddd57abd71faf4f018e628aad8a21fb7c",
+    "pull": "https://github.com/BROTLib/HalfBROT/pull/168",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/HalfBROT/commit/f3350976ac06c7f33dd0c8b74f171275ea01ee38",
+    "eligible": false,
+    "id": "BROTLib--HalfBROT-181",
+    "issue": "https://github.com/BROTLib/HalfBROT/issues/181",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/HalfBROT/tree/855c625f5c14f4f1d2cf593ac884c7fa305cb651",
+    "pull": "https://github.com/BROTLib/HalfBROT/pull/182",
+    "repo": "BROTLib/HalfBROT"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/0772493222f74102cdb71eb3d37a16506f0ea3ba",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-35",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/35",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/1e3ebffd96a88243ca260c67726f4d796b54c46e",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/48",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/37c6ba7a6a84ea3bbb01489f8b635cc683a037e0",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-55",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/55",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/e615bd365ac9a78ea30817f4477acfa9ca890ec6",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/58",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/2fc4b956c179722ce11f3e60821f3e55139b471b",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-66",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/66",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/0d85e0a1b0af857a0adbd6257d73c478ddce4dd6",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/67",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/c816e5c6f31fc4aba9d24aa6ef0d2a710156e2fc",
+    "eligible": true,
+    "id": "BROTLib--IAG50cm-69",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/69",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/ac823390f40cb8e6af2617ff4dbbbbd0adb36b78",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/70",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/2aaec29c9e0ea7f09f4f8645bf940d1c1959e821",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-72",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/72",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/3d868167a52fda5e538b6af13e9afd78ca093bd6",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/73",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/e5f11d0a2f0f89ea5dbcc50afb51b516f0e408e8",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-71",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/71",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/2aaec29c9e0ea7f09f4f8645bf940d1c1959e821",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/74",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/4415451aac3a71fec592f257a4da53f0e28dca4c",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-76",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/76",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/8b7cff28f6a24f30d2b96456e3cdd0537b903f48",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/78",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/5e2a231c72f14805a1e918b61c6da21e5cce4851",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-75",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/75",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/4415451aac3a71fec592f257a4da53f0e28dca4c",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/79",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/1cc3bf2f6cc28013c350edfdaabea31729ad86cf",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-83",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/83",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/8ffc216ea03395e9d0f5df919de68372b87a57d0",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/87",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/ac23e02fe331290a1c62ced93fc1489b59704d3c",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-59",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/59",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/d41cb650c81974245035831008227e5e2f2cec58",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/89",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/27b983adf83e01f813ee9976173a2712a61e519d",
+    "eligible": true,
+    "id": "BROTLib--IAG50cm-57",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/57",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/ac23e02fe331290a1c62ced93fc1489b59704d3c",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/90",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/2196d38ef4eee3ffe55b60ec0d859f2895b531d6",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-93",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/93",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/6b521216615ed7db7f43871cd591a8d89e63e051",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/94",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/5b43ae1c61ba67d54170560cc1bc75d3a1ab09f8",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-104",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/104",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/2196d38ef4eee3ffe55b60ec0d859f2895b531d6",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/105",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/788c2aff34f7ecaa6f331a6589eb4c390e6d0006",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-100",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/100",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/44b0be4bbed454e0d72581fbdc5e583ce1c404af",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/122",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/c3986b0f97d2bc99abeebe25e951ea423c5c7d66",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-120",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/120",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/2fa87bbbee39a7fe04529ad5f6c773120a60fce8",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/124",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/20c81c530b53bf794be432dddcef99bba62836b8",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-98",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/98",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/c3986b0f97d2bc99abeebe25e951ea423c5c7d66",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/125",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/fc9027a6b7c2e3118a3497cee98180d332308f3f",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-4",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/4",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/124a260e99ffe7c54ddc3300a132e0ecbd98c15b",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/131",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/442916fb2042feebb3ac06d9b9d48cc08e4df00d",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-113",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/113",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/b9c2a09ed32086e42db5901f4085a77bdc3c784f",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/158",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/deaf84d77605d748f88f985ef792498192e5f54f",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-111",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/111",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/a493bff1e6d7d11b97f3e365ca95403fecfbb214",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/174",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/26436debe895c9ffcd754d1bcb046a30142ed4fc",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-110",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/110",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/deaf84d77605d748f88f985ef792498192e5f54f",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/173",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/17a99f51d6c3572e58f9ddadfa5da6b5a2ce2f96",
+    "eligible": true,
+    "id": "BROTLib--IAG50cm-187",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/187",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/32ab8e22cda04b407d8e7a6f86ba2bc4efcc78c7",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/189",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/9ddcded23f11043d43031ca5306ed80fc03d9aca",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-202",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/202",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/d6f9997fae792d4ca9eaf03bd416abaa00cb0784",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/206",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/IAG50cm/commit/956f3512af348cdac333c7a81174c85522749771",
+    "eligible": false,
+    "id": "BROTLib--IAG50cm-198",
+    "issue": "https://github.com/BROTLib/IAG50cm/issues/198",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/IAG50cm/tree/7ab94672fb6fac4e43339a3de0b7079ec3a9c8bd",
+    "pull": "https://github.com/BROTLib/IAG50cm/pull/215",
+    "repo": "BROTLib/IAG50cm"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETN/commit/c038c95b1733bd437608559e569ee7bb35350cb0",
+    "eligible": false,
+    "id": "BROTLib--MONETN-17",
+    "issue": "https://github.com/BROTLib/MONETN/issues/17",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETN/tree/cc646ca9d943bebabb531423358e4c7f25622155",
+    "pull": "https://github.com/BROTLib/MONETN/pull/20",
+    "repo": "BROTLib/MONETN"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETS/commit/a86ad06c94187ce5fe8b16e5cf99e52cd399c3af",
+    "eligible": false,
+    "id": "BROTLib--MONETS-17",
+    "issue": "https://github.com/BROTLib/MONETS/issues/17",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETS/tree/3c54ae73aae0d3c789210e93373dccc0582af474",
+    "pull": "https://github.com/BROTLib/MONETS/pull/26",
+    "repo": "BROTLib/MONETS"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETS/commit/9edd9c606ebfe3d9cd46383b5b5aaa39ac06787b",
+    "eligible": false,
+    "id": "BROTLib--MONETS-32",
+    "issue": "https://github.com/BROTLib/MONETS/issues/32",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETS/tree/d37ccf98ebae2711f4f1a541dc146237a5e0df10",
+    "pull": "https://github.com/BROTLib/MONETS/pull/34",
+    "repo": "BROTLib/MONETS"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETS/commit/f8c034ea42c4f3ecfad69dcb5bafd318fa3679de",
+    "eligible": false,
+    "id": "BROTLib--MONETS-40",
+    "issue": "https://github.com/BROTLib/MONETS/issues/40",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETS/tree/a0e5fddd23994cc9ffc388e1672f0b9540f5c8d3",
+    "pull": "https://github.com/BROTLib/MONETS/pull/46",
+    "repo": "BROTLib/MONETS"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETS/commit/a29bf51caa67cf8c21c3dfb367a00101bb0f36d7",
+    "eligible": false,
+    "id": "BROTLib--MONETS-72",
+    "issue": "https://github.com/BROTLib/MONETS/issues/72",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETS/tree/cfd37ecd4f5c501ad690033ddf5034eb4811a16a",
+    "pull": "https://github.com/BROTLib/MONETS/pull/77",
+    "repo": "BROTLib/MONETS"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/1356a40731a0454a699292479fd67ee5a9d81349",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-2",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/2",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/4803373a7c6fd564bbf4daf8d929f1d603e1a1a4",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/100",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/eb906da0a5286eb9d0ad928185f6d1a6f39dfff0",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-94",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/94",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/0bccc7ff42addb9d052884c73788c990ff7fd060",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/110",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/47166f959a46c65e588935ffc59a85b291bcae94",
+    "eligible": true,
+    "id": "BROTLib--MONETcommon-96",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/96",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/4cd653e535df7f943bb2d8b87d7c983cc432cfcf",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/117",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/d8f15efe46d2f800296622db549ccbc136caf5ee",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-158",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/158",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/93edf3edbf1a00568c5621a8d1d847381c7154fb",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/159",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/3a6ecc72044bf06b08a683e1ea938b8b199e7f69",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-155",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/155",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/d8f15efe46d2f800296622db549ccbc136caf5ee",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/161",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/c34470fb1e1dab278a3f0f6570efdf99b1faa9ad",
+    "eligible": true,
+    "id": "BROTLib--MONETcommon-156",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/156",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/94a25b332fc5d4ce193d6fd53ed3cb9bb95ac03a",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/178",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/e4c46b03d6a3b5de49856dd4f1a83879475d1989",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-69",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/69",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/c086ac65a5cfc952be1bac1ba9497dec0d0f67e5",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/200",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/f0404455541499c68b5b9e48305153a46c5e6d8b",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-212",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/212",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/2f3686290a39b6937f48ace68b00bf90907501db",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/217",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/1c68e1516fc84b2b370ed6b97dc6b029b72feb2d",
+    "eligible": true,
+    "id": "BROTLib--MONETcommon-10",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/10",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/e73ddf0e367e1052a21f826c22703bd251da8978",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/221",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/64b103cda9c762f5976deaf2d355cd803470cbf1",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-277",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/277",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/1c524e40df266c6453c65a98d3a207391eb849aa",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/280",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/97a6bf56680daa69e470dd02b44986d9b260e553",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-279",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/279",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/a4351140bbad424022dad53d6e0b3c2967b13b1e",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/284",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/4fc20cd70e974dd73441ef97e5654a0458b6527d",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-300",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/300",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/81c857bb171ebca8b2492041f539e736ac94e022",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/301",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/4ee961eafdad4d946caf769e35fa20bbd7c740ff",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-339",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/339",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/1383d7910a77e6fc5ab6cd4ca14d13b0d983aabb",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/340",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/2bf2820d98c5b40befcb8bff25729a948c65f10b",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-343",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/343",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/3d2c93ef0ad4eeed9c21cd321f4b21f864de57f0",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/344",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/BROTLib/MONETcommon/commit/d52eb50da78c6efcac909df2147f2a81b6464967",
+    "eligible": false,
+    "id": "BROTLib--MONETcommon-346",
+    "issue": "https://github.com/BROTLib/MONETcommon/issues/346",
+    "phase": "71-transfer",
+    "previous": "https://github.com/BROTLib/MONETcommon/tree/1b23c0922d3c52348ad285e78997a948dee326b3",
+    "pull": "https://github.com/BROTLib/MONETcommon/pull/348",
+    "repo": "BROTLib/MONETcommon"
+  },
+  {
+    "change": "https://github.com/stefanbesler/struckig/commit/c73e71ff0742dcf87c0f7fae410874af36ef652c",
+    "eligible": true,
+    "id": "stefanbesler--struckig-9",
+    "issue": "https://github.com/stefanbesler/struckig/issues/9",
+    "phase": "71-transfer",
+    "previous": "https://github.com/stefanbesler/struckig/tree/531b69ed8ccfa4bb754897f807e4ac9313be0554",
+    "pull": "https://github.com/stefanbesler/struckig/pull/15",
+    "repo": "stefanbesler/struckig"
+  }
+]

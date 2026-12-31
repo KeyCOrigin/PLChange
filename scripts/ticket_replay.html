@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>PLChange · 工单返工回放</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f3ef;color:#132d36;font:15px/1.56 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+header{background:#122e36;color:white}header>div,main{max-width:1200px;margin:auto;padding:20px 30px}
+nav,.row,.score,.bar,.controls{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+nav{font:650 13px ui-monospace,monospace;letter-spacing:.08em;color:#bfe9dc}nav strong{font-size:18px;color:#fff}
+h1{font-size:30px;margin:16px 0 4px;letter-spacing:.01em}h2{font-size:23px;margin:0}h3{font-size:16px;margin:0}p{margin:4px 0}
+.deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.card{background:#fff;border-radius:11px;border:1px solid #dce2e0;overflow:hidden}
+.top{background:#e4eeeb;border:none;border-radius:8px;padding:12px 16px;margin:10px 0 16px}.top b{font-size:24px;line-height:1.1}.top small{color:#42645e}
+header p{color:#c4ded9}.muted,small,.note{color:#526670;font-size:13px}
+a{color:#00665a;text-decoration-thickness:1px;text-underline-offset:3px}
+.controls{margin-bottom:20px;gap:10px;justify-content:start}
+button,select{padding:9px 12px;background:#fff;border:1px solid #c8d3d0;border-radius:7px;color:inherit;font:inherit;max-width:100%;cursor:pointer}
+button:hover,button[aria-pressed=true]{border-color:#006c5b;background:#006c5b;color:white}button:focus-visible,select:focus-visible{outline:3px solid #f1b978}
+.controls select{flex:1;min-width:240px}.bar{background:#fbfcfb;padding:13px 16px;border-bottom:1px solid #e2e6e4;margin:0}
+.bar select{font-size:14px;font-weight:650;padding:7px}.pill{display:inline-block;font-weight:650;border-radius:5px;padding:2px 7px;font-size:13px;background:#e2ebf0;color:#325a70}
+.good{color:#046550;background:#dbf4e9}.bad{color:#9b3f29;background:#feeadf}
+.steps{padding:0 16px}.event{border-bottom:1px solid #e3e8e7;padding:14px 0}.event:last-child{border:none}
+.entry{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.index{display:inline-grid;place-items:center;width:23px;height:23px;font:bold 13px ui-monospace,monospace;border-radius:50%;background:#1a4349;color:#fff}
+code{display:block;white-space:pre-wrap;word-break:break-word;background:#f3f6f5;color:#234c59;border-radius:6px;padding:8px 11px;margin:8px 0;font:13px/1.5 ui-monospace,monospace}
+summary{cursor:pointer;color:#246459;font-size:13px}details p{font:12px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+footer{margin:18px 0 40px;padding-top:12px;border-top:1px solid #d0dad5}#links a{margin-left:12px}#limit{accent-color:#147965;width:140px;vertical-align:middle}
+.legend{padding:9px 0 12px}.brief{padding:9px 16px;background:#fff;border-left:4px solid #ef9867;margin-bottom:15px;border-radius:3px}
+@media(max-width:760px){.deck{grid-template-columns:1fr}header>div,main{padding:16px}.controls select{min-width:100%}h1{font-size:25px}h2{font-size:20px}#links a{margin:0 10px 0 0}}
+</style>
+<header><div><nav><strong>PLChange</strong><span>实验记录　/　离线回放</span></nav>
+<h1>一次失败，下一步改哪里？</h1><p>逐步比较原件验收、主动补测与写入。所有判断均限于局部行为。</p></div></header>
+<main>
+<div class="controls"><button id="later">新工单　9</button><button id="original">已见题　10</button>
+<select id="ticket" aria-label="选择工单"></select><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button></div>
+<div class="row"><h2 id="title"></h2><div id="links"></div></div>
+<div class="row top"><div><small id="cohort"></small>　<b id="fraction"></b></div><div id="metrics"></div></div>
+<div id="insight" class="brief"></div>
+<div class="row legend"><span class="muted" id="scope"></span><label>查看到第 <strong id="step">9</strong> 步 <input aria-label="回放到第几步" id="limit" type="range" min="1" max="9" value="9"></label></div>
+<div class="deck"><section class="card" id="left"></section><section class="card" id="right"></section></div>
+<footer class="note">可验收位置仅在回放中揭示。文件编号按每份旧工程单独排序。通过表示一处候选在有限输入上符合历史目标。原件验收计一次，点查计一次。延长预算和扩展语法均为事后回归。没有连接 PLC 设备。上游链接只在点击后联网。</footer>
+</main>
+<script id="data" type="application/json">__CASES__</script>
+<script>
+const cases=JSON.parse(document.querySelector('#data').textContent);
+const $=id=>document.getElementById(id), safe=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const methods={preflight:'先验收原件 · 三步',continue:'延长预算 · 回归',extend:'扩大语法 · 回归',probe:'预检后主动补测',agent_binary:'全程模型 · 只给成败',agent_witness:'全程模型 · 反馈反例',local_witness:'初版本地 · 反馈反例',model_after:'预检后交模型编辑',model_first:'模型先写再本地修',local_first:'本地先写再返工'};
+const status={passed:'局部通过',failed:'行为不符',invalid_edit:'无效编辑',invalid:'无效动作',invalid_file:'文件无效',repeated:'重复提交',tested:'获得反馈',empty:'停止',unavailable:'无响应'};
+let phase='later',list=[],idx=0;
+function box(id,initial){
+ const root=$(id);
+ root.innerHTML='<div class="bar"><select aria-label="选择对照策略"></select><strong></strong></div><div class="steps"></div>';
+ const sel=root.querySelector('select');
+ Object.entries(methods).forEach(([key,name])=>sel.add(new Option(name,key)));
+ sel.value=initial;sel.onchange=render;
+}
+function eventHtml(e,n,arm){
+ const t=e.type||'write',b=e.shown||e.bad,s=e.result;
+ const label=t==='baseline'?'验收旧程序':t==='probe'?'主动选择输入':t==='abstain'?'没有剩余候选':'提交修改';
+ let h='<article class="event"><div class="entry"><span class="index">'+(n+1)+'</span><h3>'+label+'</h3>';
+ if(e.file>=0)h+='<small>文件 '+e.file+(e.line?' · 行 '+e.line:'')+'</small>';
+ h+='<span class="pill '+(s==='passed'?'good':s&&s!=='tested'?'bad':'')+'">'+(status[s]||'发现反例')+'</span></div>';
+ if(e.value)h+='<code>'+safe(e.value)+'</code>';
+ if(b && b.inputs){
+   let inputs=Object.entries(b.inputs).map(([k,v])=>k+' = '+JSON.stringify(v)).join(' · ');
+   const summary=(b.observed!==undefined?'实际 '+b.observed+'　':'')+'目标 '+b.expected;
+   h+='<details '+(t==='baseline'?'open':'')+'><summary>'+safe(summary)+(arm==='agent_binary'?'　仅验收器可见':'　查看输入')+'</summary><p>'+safe(inputs||'无输入变量 · 标量')+'</p></details>';
+ }
+ if(e.checked || e.digest)h+='<p class="note">'+(e.checked?'比较 '+e.checked+' 个输入':'')+(e.digest?'　文件摘要 '+safe(e.digest.slice(0,12)):'')+'</p>';
+ return h+'</article>';
+}
+function render(){
+ const c=list[idx];$('ticket').value=String(idx);$('title').textContent=c.topic;
+ $('links').replaceChildren();
+ for(let [key,txt] of [['issue','事前工单 ↗'],['change','上游变更 ↗'],['pull','合并请求 ↗']]){
+  if(c.source[key]){let a=document.createElement('a');a.href=c.source[key];a.textContent=txt;a.target='_blank';a.rel='noreferrer';$('links').appendChild(a)}
+ }
+ $('cohort').textContent=phase==='later'?'Exp71 · 同仓新工单 · 先验收原件':'Exp70 · 已见题回归 · 先验收原件';
+ $('fraction').textContent=list.filter(r=>r.runs.preflight.at(-1).result==='passed').length+' / '+list.length;
+ $('metrics').textContent=c.files+' 个旧源文件　·　'+c.sites.length+' 处可独立验收';
+ $('scope').textContent='历史验收位置　'+c.sites.map(([f,l])=>'文件 '+f+' · 行 '+l).join('　');
+ const conflict=c.flags.matches.every(i=>i.operands===0);
+ $('insight').textContent=c.code==='IAG50cm-69'?'相同的条件出现在多处。检查写入位置如何改变，比较第四次写入与前三次的反馈。':
+ c.code==='MONETcommon-246'?'工单末尾给出了修改建议。删除这段建议后，两种模型的八次重复尝试都未能通过。':
+ c.flags.scalar?'此目标是一个常数。反例可能直接给出数值，还需要确认参数和工单的关系。':
+ conflict?'新旧表达式没有共同操作数。即使投影通过，也应复查是否对齐了同一条逻辑。':
+ c.sites.length>1?'同一变更有多处改动，本实验命中任一处即可得分。其他位置的要求仍可能未完成。':
+ '观察第一次失败暴露了哪些变量，再比较每次返工选择的文件、行号和表达式。';
+ let max=1;
+ for(let id of ['left','right'])max=Math.max(max,c.runs[$(id).querySelector('select').value].length);
+ const slider=$('limit'),end=slider.value===slider.max;slider.max=String(max);if(end)slider.value=String(max);
+ $('step').textContent=slider.value;
+ for(let id of ['left','right']){
+   let root=$(id),arm=root.querySelector('select').value,run=c.runs[arm],visible=run.slice(0,Number(slider.value));
+   let passed=visible.at(-1).result==='passed',done=visible.length===run.length,badge=root.querySelector('strong');
+   badge.className='pill '+(!done?'':passed?'good':'bad');
+   badge.textContent=(!done?'回放中':passed?'通过':'未通过')+' · '+visible.length+' 步';
+   root.querySelector('.steps').innerHTML=visible.map((e,i)=>eventHtml(e,i,arm)).join('');
+ }
+}
+function group(tag,pick){
+ phase=tag;list=cases.filter(c=>c.phase===tag);idx=Math.max(0,list.findIndex(c=>c.code===pick));
+ for(let id of ['later','original'])$(id).setAttribute('aria-pressed',String(tag===id));
+ $('ticket').replaceChildren(...list.map((c,i)=>new Option(c.code+'　'+c.topic,i)));
+ render();
+}
+box('left','preflight');box('right','continue');
+$('prev').onclick=()=>{idx=(idx+list.length-1)%list.length;render()};
+$('next').onclick=()=>{idx=(idx+1)%list.length;render()};
+$('ticket').onchange=e=>{idx=Number(e.target.value);render()};
+$('later').onclick=()=>group('later','IAG50cm-69');$('original').onclick=()=>group('original','MONETcommon-246');
+$('limit').oninput=render;group('later','IAG50cm-69');
+</script></html>
