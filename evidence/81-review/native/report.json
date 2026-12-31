@@ -1,0 +1,108 @@
+{
+  "by_phase": {
+    "75": {
+      "failed": 87,
+      "other_site": 12,
+      "passed": 62
+    },
+    "77": {
+      "failed": 50,
+      "other_site": 26,
+      "passed": 57
+    },
+    "78": {
+      "failed": 214,
+      "other_site": 78,
+      "passed": 190
+    },
+    "79": {
+      "failed": 75,
+      "other_site": 32,
+      "passed": 30
+    },
+    "80": {
+      "failed": 72,
+      "other_site": 59,
+      "passed": 22
+    },
+    "81": {
+      "failed": 62,
+      "other_site": 18,
+      "passed": 27
+    },
+    "82": {
+      "failed": 81,
+      "passed": 29
+    }
+  },
+  "c": "1e2bfc543a6b2ec06916ed36268885995bf69910c7b83df4509db1e84ba847b5",
+  "decision_differences": [],
+  "differences": 0,
+  "groups": {
+    "first_before": {
+      "blocks": 12,
+      "differences": 0,
+      "scans": 2044
+    },
+    "first_failed": {
+      "blocks": 57,
+      "differences": 0,
+      "scans": 17673
+    },
+    "first_passed": {
+      "blocks": 12,
+      "differences": 0,
+      "scans": 2108
+    },
+    "first_target": {
+      "blocks": 12,
+      "differences": 0,
+      "scans": 2044
+    },
+    "holdout_before": {
+      "blocks": 21,
+      "differences": 0,
+      "scans": 2035
+    },
+    "holdout_failed": {
+      "blocks": 31,
+      "differences": 0,
+      "scans": 1840
+    },
+    "holdout_passed": {
+      "blocks": 11,
+      "differences": 0,
+      "scans": 1332
+    },
+    "holdout_target": {
+      "blocks": 21,
+      "differences": 0,
+      "scans": 2035
+    },
+    "transfer_before": {
+      "blocks": 11,
+      "differences": 0,
+      "scans": 1884
+    },
+    "transfer_failed": {
+      "blocks": 36,
+      "differences": 0,
+      "scans": 13500
+    },
+    "transfer_passed": {
+      "blocks": 8,
+      "differences": 0,
+      "scans": 3256
+    },
+    "transfer_target": {
+      "blocks": 11,
+      "differences": 0,
+      "scans": 1884
+    }
+  },
+  "n": 51635,
+  "native": "951df23c6427ae54082718b4d2c57c5de4a6bf5ba541b8565815fba9a3645459",
+  "source": "215a55ea527092cc71c98e6c8b51061ebbf46b89e6abd53cd2f656a2bf7c8212",
+  "st": "7d779221c1cc3c6b8d9bc6c87f64edc81733ff5be51cdd435a8d0ae2e0d33432",
+  "trials": 1058
+}

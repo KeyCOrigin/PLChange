@@ -35,12 +35,14 @@ def events():
                         yield uid, [phase[:2], arm, i], e
 
 
-def project():
+def project(stream=events, panels=None):
     trials = defaultdict(list)
-    for uid, key, event in events():
+    for uid, key, event in stream():
         trials[uid].append((key, event))
     data, audit = [], []
-    for split, folder in [("first", STAGES["first"]), ("transfer", EV/"71-transfer")]:
+    if panels is None:
+        panels = [("first", STAGES["first"]), ("transfer", EV/"71-transfer")]
+    for split, folder in panels:
         for task in read(folder/"intake.json"):
             if task["reason"] != "admitted":
                 continue
@@ -79,14 +81,14 @@ def project():
     return dict(blocks=data, trials=audit)
 
 
-def judge(dataset, raw):
+def judge(dataset, raw, stream=events):
     blocks = dataset["blocks"]
     report, failures = summarize(blocks, raw)
     outputs = []
     lines = iter(map(float, raw.splitlines()))
     for b in blocks:
         outputs.append([next(lines) for _ in b["rows"]])
-    events_by_key = {(uid, *key): e for uid, key, e in events()}
+    events_by_key = {(uid, *key): e for uid, key, e in stream()}
     counts = defaultdict(Counter)
     mismatches = []
     for row in dataset["trials"]:
@@ -116,28 +118,28 @@ def judge(dataset, raw):
     return report, failures
 
 
-def check(source=False, compiler=None, save=False):
-    path, result = OUT/"blocks.json.gz", OUT/"outputs.txt.gz"
-    sample = project() if source or save else unpack(path)
+def check(source=False, compiler=None, save=False, *, out=OUT, stream=events, panels=None):
+    path, result = out/"blocks.json.gz", out/"outputs.txt.gz"
+    sample = project(stream, panels) if source or save else unpack(path)
     if save:
         if not compiler or path.exists():
             raise ValueError("Need compiler and an empty destination")
-        OUT.mkdir(parents=True, exist_ok=True)
+        out.mkdir(parents=True, exist_ok=True)
         raw, receipt = compile_test(*harness(sample["blocks"])[:2], *compiler)
         pack(path, sample)
         result.write_bytes(gzip.compress(raw, mtime=0))
-        write(OUT/"compiler.json", receipt)
+        write(out/"compiler.json", receipt)
     raw = gzip.decompress(result.read_bytes())
     if compiler and not save:
         compiled, _ = compile_test(*harness(sample["blocks"])[:2], *compiler)
         if compiled != raw:
             raise ValueError("Independent rebuild disagrees")
-    report, failures = judge(sample, raw)
+    report, failures = judge(sample, raw, stream)
     if save:
-        write(OUT/"report.json", report)
-        pack(OUT/"differences.json.gz", failures)
-    if (unpack(path) != sample or read(OUT/"compiler.json")["rev"] != MATIEC
-            or read(OUT/"report.json") != report or failures != unpack(OUT/"differences.json.gz")):
+        write(out/"report.json", report)
+        pack(out/"differences.json.gz", failures)
+    if (unpack(path) != sample or read(out/"compiler.json")["rev"] != MATIEC
+            or read(out/"report.json") != report or failures != unpack(out/"differences.json.gz")):
         raise ValueError("Compiled projections drifted")
     print(len(sample["blocks"]), "projections", report["n"], "scans", len(failures), "differences",
           report["trials"], "edits", len(report["decision_differences"]), "changed decisions")
