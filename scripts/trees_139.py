@@ -18,7 +18,7 @@ jsonl(out/"index.jsonl.gz",pages)
 
 def collect(t):
     url=f"repos/{t['repo']}/git/trees/{t['commit']}?recursive=1"
-    path=folder/(t["commit"]+".json")
+    path=folder/(t["repo"].replace("/","_")+t["commit"]+".json")
     if path.exists():
         return json.loads(path.read_text())
     for _ in range(2):
