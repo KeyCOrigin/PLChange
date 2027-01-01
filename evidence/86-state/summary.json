@@ -1,0 +1,1 @@
+{"bfs_pairs":7118,"longest_witness":509,"positive_pv":{"after_2=empty":80,"after_3=h":80,"delay_one_empty":320,"drop_outer=CV,m,h":80,"future=CV,h":80,"horizon_class_loss":78,"normal_3=empty":80,"now=CV":80},"profiles":106,"queries":1760,"rejected_masks":6710,"small_profiles":36}
