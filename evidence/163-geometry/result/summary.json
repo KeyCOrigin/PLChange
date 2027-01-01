@@ -1,0 +1,1 @@
+{"binary":{"calls":138,"eligible":288,"misses":{},"n":381,"opportunities":138},"regression":{"calls":15,"eligible":157,"misses":{},"n":277,"opportunities":15},"synthetic_flat":{"calls":28,"eligible":87,"misses":{"no_preview":8},"n":120,"opportunities":36},"synthetic_skew":{"calls":21,"eligible":89,"misses":{"insufficient_margin":4,"no_preview":25},"n":120,"opportunities":50}}
