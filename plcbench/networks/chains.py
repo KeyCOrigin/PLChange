@@ -84,7 +84,7 @@ def sources(calls, i, src):
     return wires, copied
 
 
-def project(calls, src):
+def project(calls, src, *, bindings=None):
     if not any(r["kind"] in ("ton", "tof") for _, r in calls):
         raise ValueError("no_timer")
     if len({m[1] for m, _ in calls}) != len(calls):
@@ -112,10 +112,12 @@ def project(calls, src):
             ancestors.update(j for j in refs(blocks[i][2]) if j < i)
     if len(ancestors) != len(calls):
         raise ValueError("no_path")
+    if bindings is not None:
+        bindings.update(ports=list(ports), timers=names)
     return dict(blocks=blocks, ports=len(ports)), routes
 
 
-def slices(unit, log):
+def slices(unit, log, *, annotate=None):
     src = MASK.sub(lambda m: re.sub(r"[^\n]", " ", m[0]), unit.lower())
     if "(*" in src or "*)" in src:
         log["comment"] += 1
@@ -141,22 +143,24 @@ def slices(unit, log):
             for before in combinations(recent, count):
                 calls = [*before, (m, rec)]
                 try:
-                    net, routes = project(calls, src)
+                    bindings = {}
+                    net, routes = project(calls, src, bindings=bindings)
                 except ValueError as e:
                     log[str(e)] += 1
                     continue
-                yield dict(key=signature(net), topology=shape(net), net=net, width=count+1,
+                detail = {} if annotate is None else {"context": annotate(src, calls, bindings)}
+                yield dict(**detail, key=signature(net), topology=shape(net), net=net, width=count+1,
                            symbolic=any(isinstance(pt, str) for _, pt, _ in net["blocks"]),
                            copied=routes, lines=[src.count("\n", 0, c.start())+1 for c, _ in calls],
                            span=sha(unit[calls[0][0].start():m.end()].encode()))
         recent.append((m, rec))
 
 
-def extract_plus(raw, ext):
+def extract_plus(raw, ext, *, annotate=None):
     log, seen, cap, matches = Counter(), set(), Counter(), []
     try:
         for no, unit in enumerate(units(raw, ext)):
-            for sample in slices(unit, log):
+            for sample in slices(unit, log, annotate=annotate):
                 k, category = sample["key"], (sample["width"], sample["symbolic"])
                 if k in seen or cap[category] >= 3:
                     continue
