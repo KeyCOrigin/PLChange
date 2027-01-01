@@ -1,0 +1,11 @@
+FAIL: test_two_adaptive (test_depth.Depth.test_two_adaptive)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "./tests/test_depth.py", line 12, in test_two_adaptive
+    self.assertIsNone(result["fixed"])
+AssertionError: ['left', 'right'] is not None
+
+----------------------------------------------------------------------
+Ran 146 tests in 2.485s
+
+FAILED (failures=1)
