@@ -1,0 +1,20 @@
+ERROR: test_suffix (unittest.loader._FailedTest.test_suffix)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_suffix
+Traceback (most recent call last):
+  File "~/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "./tests/test_suffix.py", line 5, in <module>
+    from plcbench.audit.exp87 import index_for, measure
+  File "./plcbench/audit/exp87.py", line 6, in <module>
+    from ..verification.history import HistoryIndex
+ImportError: cannot import name 'HistoryIndex' from 'plcbench.verification.history' (./plcbench/verification/history.py)
+
+
+----------------------------------------------------------------------
+Ran 111 tests in 2.176s
+
+FAILED (errors=1)
