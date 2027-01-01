@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "plcbench/audit/exp124.py", line 95, in <module>
+    command(lambda out:scan(out,a.old,a.recent,a.unseen,a.fourth),__doc__)
+  File "plcbench/audit/common.py", line 96, in command
+    summary = run(out)
+              ^^^^^^^^
+  File "plcbench/audit/exp124.py", line 95, in <lambda>
+    command(lambda out:scan(out,a.old,a.recent,a.unseen,a.fourth),__doc__)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "plcbench/audit/exp124.py", line 38, in scan
+    shapes.update(sample["topology"] for sample in samples(True))
+                                                   ^^^^^^^^^^^^^
+TypeError: 'list' object is not callable

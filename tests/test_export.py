@@ -15,3 +15,11 @@ class Export(unittest.TestCase):
         self.assertEqual(m["context"]["times"],{"p0":1000})
         self.assertEqual(extract(raw.replace(b"ST>",b"LD>"),"xml")[0],[])
         self.assertEqual(extract(b"<!DOCTYPE project>"+raw,"xml")[0],[])
+
+    def test_fourth_launch(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from plcbench.audit.exp124 import scan
+        with TemporaryDirectory() as d, patch("plcbench.audit.exp124.inventory",return_value=[]):
+            self.assertEqual(scan(Path(d),unseen=Path(d),fourth=True)["files"],0)

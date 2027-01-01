@@ -32,7 +32,7 @@ def inventory(old, recent, unseen, fourth):
 
 
 def scan(out,old=None,recent=None,unseen=None,fourth=False):
-    data, samples = [], []
+    data, matches = [], []
     shapes = {r["topology"] for source in (SEEN,HOLDOUT) for r in expand(source)[1].values()}
     if fourth:
         shapes.update(sample["topology"] for sample in samples(True))
@@ -58,18 +58,18 @@ def scan(out,old=None,recent=None,unseen=None,fourth=False):
             if m["key"].startswith("209126") and r["blob"]==BLOB and g["times"]!={"p0":1000}:
                 raise ValueError("Missing source preset")
             resolved = resolve(m["net"],g)
-            samples.append(dict(m,repo=r["repo"],blob=r["blob"],batch=batch,prior_owner=r.get("prior_owner"),
+            matches.append(dict(m,repo=r["repo"],blob=r["blob"],batch=batch,prior_owner=r.get("prior_owner"),
                                 novel=m["topology"] not in shapes,source_key=signature(resolved)))
     jsonl(out/"files.jsonl.gz",data)
-    jsonl(out/"templates.jsonl.gz",samples)
+    jsonl(out/"templates.jsonl.gz",matches)
     jsonl(out/"not_parsed.jsonl.gz",(r for r in data if not r["keys"]))
-    return dict(files=len(data),status=dict(Counter(r["status"] for r in data)),matches=len(samples),
-                repos=len({r["repo"] for r in samples}),templates=len({r["key"] for r in samples}),
-                novel_shapes=len({r["topology"] for r in samples if r["novel"]}),
-                symbolic=len({r["key"] for r in samples if r["symbolic"]}),
-                bound=sum(bool(r["context"]["times"]) for r in samples),
-                triple=len({r["key"] for r in samples if r["width"]==3}),
-                inputs=dict(Counter(p["kind"] for r in samples for p in r["context"]["ports"])))
+    return dict(files=len(data),status=dict(Counter(r["status"] for r in data)),matches=len(matches),
+                repos=len({r["repo"] for r in matches}),templates=len({r["key"] for r in matches}),
+                novel_shapes=len({r["topology"] for r in matches if r["novel"]}),
+                symbolic=len({r["key"] for r in matches if r["symbolic"]}),
+                bound=sum(bool(r["context"]["times"]) for r in matches),
+                triple=len({r["key"] for r in matches if r["width"]==3}),
+                inputs=dict(Counter(p["kind"] for r in matches for p in r["context"]["ports"])))
 
 
 def samples(blind):
