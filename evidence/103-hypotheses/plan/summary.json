@@ -1,0 +1,1 @@
+{"beam":3,"fields":["01","01234567","01234567","01234","12345678"],"prompts":33,"rule":["16711","06711","15711"],"structures":17,"system":"Design one test for a PLC simulator. Reply with five consecutive digits, without punctuation or words."}
