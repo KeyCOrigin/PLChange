@@ -14,6 +14,7 @@ from .common import command,jsonl,read_rows,grouped
 from .exp97 import check_native
 from .exp124 import samples
 
+FOURTH = ROOT/"evidence/133-transfer"
 REG = ROOT/"evidence/125-regression"
 BLIND = ROOT/"evidence/127-transfer"
 
@@ -61,7 +62,7 @@ def native(blind,out):
 
 
 def library(blind):
-    base = BLIND if blind else REG
+    base = FOURTH if blind=="fourth" else (BLIND if blind else REG)
     check_native(base/"capture")
     cases,nets,menus = experiments(blind)
     records = read_rows(base/"capture/native.jsonl.gz")
@@ -149,7 +150,7 @@ def report(rows):
                        cost=summary(src,"mixed"),blocked=sum(r["rejected"] for r in src),
                        tried=sum(len(r["actions"]) for r in src),
                        oracle=dict(Counter(r["choice"]["oracle"] for r in src if r["choice"])))
-        if batch!="blind":
+        if batch in ("first","second"):
             prev = {"first":(14,12,15,15),"second":(14,11,18,17)}
             if tuple(results["named"][k] for k in ("n","solved","fixed","feedback"))!=prev[batch]:
                 raise ValueError("Exp120 totals drifted")
@@ -185,6 +186,8 @@ def run(blind,out):
 if __name__=="__main__":
     p=argparse.ArgumentParser(add_help=False)
     p.add_argument("--native",action="store_true")
-    p.add_argument("--holdout",action="store_true")
+    group=p.add_mutually_exclusive_group()
+    group.add_argument("--holdout",action="store_true")
+    group.add_argument("--fourth",action="store_true")
     args,sys.argv[1:]=p.parse_known_args()
-    command(lambda out:(native if args.native else run)(args.holdout,out),__doc__)
+    command(lambda out:(native if args.native else run)("fourth" if args.fourth else args.holdout,out),__doc__)

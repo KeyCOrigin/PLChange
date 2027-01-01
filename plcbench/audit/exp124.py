@@ -8,31 +8,35 @@ import sys
 from ..core.data import ROOT, sha
 from ..networks.intake import fetch, git_id
 from ..networks.study import expand, SEEN, HOLDOUT
-from ..networks.chains import extract_plus, signature
-from ..networks.reachable import binding, resolve
+from ..networks.chains import signature
+from ..networks.export import extract
+from ..networks.reachable import resolve
 from .common import command,jsonl,read_rows
 from .exp97 import check_native
 from .exp122 import selection
+from .exp131 import selection as fourth_selection
 from .exp123 import BLOB
 
 OLD = ROOT/"evidence/124-context"
 NEW = ROOT/"evidence/126-intake"
 
 
-def inventory(old, recent, unseen):
+def inventory(old, recent, unseen, fourth):
     if unseen:
-        for r in selection():
-            yield "blind",unseen,r,None
+        for r in (fourth_selection() if fourth else selection()):
+            yield ("fourth" if fourth else "blind"),unseen,r,None
     else:
         for name,source,cache in (("first",SEEN,old),("second",HOLDOUT,recent)):
             for r in expand(source)[0]:
                 yield name,cache,r,r["matches"]
 
 
-def scan(out,old=None,recent=None,unseen=None):
+def scan(out,old=None,recent=None,unseen=None,fourth=False):
     data, samples = [], []
     shapes = {r["topology"] for source in (SEEN,HOLDOUT) for r in expand(source)[1].values()}
-    for batch,cache,r,expected in inventory(old,recent,unseen):
+    if fourth:
+        shapes.update(sample["topology"] for sample in samples(True))
+    for batch,cache,r,expected in inventory(old,recent,unseen,fourth):
         row = dict(batch=batch,repo=r["repo"],blob=r["blob"],link=r["link"],
                    prior_owner=r.get("prior_owner"),status="missing",keys=[])
         data.append(row)
@@ -44,7 +48,7 @@ def scan(out,old=None,recent=None,unseen=None):
         raw = f.read_bytes()
         if git_id(raw)!=r["blob"]:
             raise ValueError("Source mismatch")
-        ms,log = extract_plus(raw,r.get("path",r["link"]).split(".")[-1].lower(),annotate=binding)
+        ms,log = extract(raw,r.get("path",r["link"]).split(".")[-1].lower())
         if expected is not None and [{k:v for k,v in m.items() if k!="context"} for m in ms]!=expected:
             raise ValueError("Old extraction changed")
         row.update(digest=sha(raw),status="parsed" if ms else "unsupported",stats=log,
@@ -69,7 +73,7 @@ def scan(out,old=None,recent=None,unseen=None):
 
 
 def samples(blind):
-    base = NEW if blind else OLD
+    base = ROOT/"evidence/132-fourth" if blind=="fourth" else (NEW if blind else OLD)
     check_native(base/"extraction")
     return read_rows(base/"extraction/templates.jsonl.gz")
 
@@ -78,6 +82,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(add_help=False,allow_abbrev=False)
     for name in ("old","recent","unseen"):
         p.add_argument("--"+name,type=Path)
+    p.add_argument("--fourth",action="store_true")
     p.add_argument("--download",action="store_true")
     a,sys.argv[1:] = p.parse_known_args()
     if a.download:
@@ -85,6 +90,6 @@ if __name__ == "__main__":
             raise ValueError("Download only to new intake")
         a.unseen.mkdir(parents=True,exist_ok=True)
         with ThreadPoolExecutor(5) as pool:
-            hits = list(pool.map(lambda r:fetch(r,a.unseen),selection()))
+            hits = list(pool.map(lambda r:fetch(r,a.unseen),fourth_selection() if a.fourth else selection()))
         print("Retrieved",sum(hits),"of",len(hits),flush=True)
-    command(lambda out:scan(out,a.old,a.recent,a.unseen),__doc__)
+    command(lambda out:scan(out,a.old,a.recent,a.unseen,a.fourth),__doc__)
