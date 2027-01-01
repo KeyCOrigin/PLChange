@@ -30,3 +30,11 @@ class ScreenTests(unittest.TestCase):
         self.assertEqual(inspect({},2)["reason"],"empty")
         with self.assertRaises(ValueError):
             route(dict(gap=0),uses=0)
+
+    def test_direct_dispatch_does_not_solve(self):
+        from unittest.mock import patch
+        from plcbench.verification.routing import execute
+        from plcbench.verification.preview import preview
+        bank={"a":({"times":list(range(16)),"cut":8},[[["0"*16,"0"*16,"2"*16]]])}
+        with patch("plcbench.verification.routing.solve",side_effect=AssertionError):
+            self.assertTrue(execute(bank,2,screen=preview)["direct"])

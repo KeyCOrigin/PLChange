@@ -13,7 +13,7 @@ def pack(s,width):
     return sum(((int(x,16)>>j)&1)<<(j*8+i) for i,x in enumerate(s) for j in range(width))
 
 
-def separations(bank,width,nominal=False,sink=False):
+def separations(bank,width,nominal=False,sink=False,compress=False):
     """Two radius-one Hamming balls are disjoint iff center distance exceeds two."""
     versions=len(next(iter(bank.values()))[1])
     n=width*versions
@@ -24,7 +24,11 @@ def separations(bank,width,nominal=False,sink=False):
     work=0
     fields=[0] if sink else masks(width)
     required=255<<(8*(width-1))
-    for name,(job,groups) in bank.items():
+    seen=set()
+    items=bank.items()
+    if compress:
+        items=sorted(items,key=lambda item:(item[1][0]["times"][-1],item[0]))
+    for name,(job,groups) in items:
         if len(groups)!=versions or job["cut"]!=8 or len(job["times"])!=16:
             raise ValueError("Incompatible probe")
         worlds=[]
@@ -36,6 +40,12 @@ def separations(bank,width,nominal=False,sink=False):
             for i in range(width):
                 worlds.append({pack(row[i][8:],width) for row in suffixes})
                 work+=len(suffixes)
+        if compress:
+            identity=tuple(map(frozenset,worlds))
+            work+=len(worlds)
+            if identity in seen:
+                continue
+            seen.add(identity)
         diffs=[{x^y for x in worlds[i] for y in worlds[j]} for i,j in pairs]
         work+=sum(len(worlds[i])*len(worlds[j]) for i,j in pairs)
         for mask in fields:
@@ -51,11 +61,13 @@ def separations(bank,width,nominal=False,sink=False):
     return pairs,best,work
 
 
-def inspect(bank,width,*,nominal=False,sink=False):
+def inspect(bank,width,*,nominal=False,sink=False,details=None,compress=False):
     """Estimate headroom. A large gap alone is not a proof of an adaptive win."""
     if not bank:
         return dict(reason="empty",work=0,actions=0,gap=0)
-    pairs,best,work=separations(bank,width,nominal,sink)
+    pairs,best,work=separations(bank,width,nominal,sink,compress)
+    if details is not None:
+        details.update(pairs=pairs,best=best)
     full=(1<<len(pairs))-1
     out=dict(actions=len(bank),pairs=len(pairs),patterns=len(best),gap=0,
              worlds=width*len(next(iter(bank.values()))[1]),complete=not (nominal or sink))
@@ -85,6 +97,8 @@ def inspect(bank,width,*,nominal=False,sink=False):
             if a|b==full:
                 candidate=x[0]+y[0]
                 upper=candidate if upper is None else min(upper,candidate)
+    if details is not None:
+        details.update(minimum=per_pair)
     if upper is None:
         return dict(out,reason="deep",work=work,lower=lower)
     return dict(out,reason="potential" if upper>lower else "closed",work=work,
