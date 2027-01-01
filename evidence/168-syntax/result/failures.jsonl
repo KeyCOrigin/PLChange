@@ -1,0 +1,9 @@
+{"batch":"146","file":"PlcDigitalTwinAutoTest/DtLap2018_2_Abfuellanlage/ConfigTests/Abfuellanlage__580__1/test.st","repo":"519984307/PlcDigitalTwinAutoTest","status":"unsupported_statement","unit":"testprogramm"}
+{"batch":"146","file":"tests/fixtures/smart-traffic-light/src/FunctionBlocks/PedestrianLight.st","repo":"666zhouyong/STruCpp-motion","status":"unsupported_control","unit":"pedestrianlight"}
+{"batch":"146","file":"tests/fixtures/smart-traffic-light/src/FunctionBlocks/TrafficLight.st","repo":"666zhouyong/STruCpp-motion","status":"unsupported_control","unit":"trafficlight"}
+{"batch":"146","file":"src/COM/softing/fc/AddOns/Softing/4CPCTarget/Libs/ATCM_Communication/SER_READ.ST","repo":"MECTsrl/ATCMcontrol_Engineering","status":"unsupported_statement","unit":"ser_read"}
+{"batch":"146","file":"src/COM/softing/fc/AddOns/Softing/4CPCTarget/Libs/ATCM_Communication/SER_WRITE.st","repo":"MECTsrl/ATCMcontrol_Engineering","status":"unsupported_statement","unit":"ser_write"}
+{"batch":"151","file":"HotConnectSample_DIPC/PLC1/POUs/MAIN.TcPOU","repo":"Beckhoff-USA-Community/Dynamic-IO-and-PLC-code-sample-using-HotConnect","status":"unsupported_control","unit":"main"}
+{"batch":"151","file":"TF6730_FullSample/TF6730_FullSample/FullSample/POUs/MAIN.TcPOU","repo":"Beckhoff/TF6730_Samples","status":"positional_arguments","unit":"main"}
+{"batch":"151","file":"src/plc/main_sequence.st","repo":"Rongxuan-Zhou/multi-robot-assembly-cell","status":"unsupported_statement","unit":"main_sequence"}
+{"batch":"151","file":"M241_Bridge/WEG_Banner_Trending.st","repo":"hecian-lc/weg-scada","status":"unsupported_control","unit":"prg_alarmbanner"}
