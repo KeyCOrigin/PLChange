@@ -113,7 +113,7 @@ def score(out):
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser(add_help=False)
+    p = argparse.ArgumentParser(add_help=False, allow_abbrev=False)
     mode = p.add_mutually_exclusive_group()
     mode.add_argument("--plan", action="store_true")
     mode.add_argument("--generate", choices=MODELS)
