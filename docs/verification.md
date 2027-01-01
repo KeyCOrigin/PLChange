@@ -23,6 +23,12 @@ python3 -B -S -m plcbench.verification.observe --id 0446447a77412295 --q 0
 python3 -B -S -m plcbench.verification.observe --id 0446447a77412295 --q 0 --read m=0
 ```
 
+[Exp97–107b 团队报告](exp97-107.zh-CN.md)整理了时间不确定性、真实双块接线的跨仓首测、两个本地模型的假设生成与额外观测选择。运行 `sh scripts/recheck_97_107.sh` 可离线复算。用下面的命令重放切后输出相同、需保留切前记录的例子。
+
+```bash
+python3 -B -S -m plcbench.verification.reset_history < evidence/107b-history/example.jsonl
+```
+
 ## 可以单独复核的功能
 
 - [公共层](../plcbench/core)只解析布尔梯级、执行单拍、读入无标签任务和解释切换赋值。模型决策与评测不在这一层。
