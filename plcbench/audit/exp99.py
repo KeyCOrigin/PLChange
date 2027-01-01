@@ -11,7 +11,7 @@ EXCLUDE = re.compile(r"(?i)(?:dataset|data[_-]?set|benchmark|agent4plc|plcembed|
                      r"/tests?/|/generated/|/node_modules/)")
 
 
-def select(hits, seen):
+def select(hits, seen, *, extensions=(".st", ".tcpou")):
     repos, old = set(seen["repos"]), set(seen["blobs"])
     ids, per = set(), Counter()
     for hit in sorted(hits, key=lambda h: (h["repo"].lower(), h["path"], h["blob"])):
@@ -19,7 +19,7 @@ def select(hits, seen):
         key = repo.lower()
         ref = re.search(r"/blob/([a-f0-9]{40})/", hit["link"])
         if (not ref or not re.fullmatch(r"[\w.-]+/[\w.-]+", repo) or not re.fullmatch(r"[a-f0-9]{40}", blob)
-                or not path.lower().endswith((".st", ".tcpou")) or ".." in path.split("/")):
+                or not path.lower().endswith(extensions) or ".." in path.split("/")):
             reason = "unsupported_metadata"
         elif hit["fork"]:
             reason = "fork"
