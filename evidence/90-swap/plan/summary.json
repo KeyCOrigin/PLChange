@@ -1,0 +1,1 @@
+{"assignments":576,"cases":288,"models":{"qwen":["Qwen/Qwen2.5-0.5B-Instruct","7ae557604adf67be50417f59c2c2f167def9a775"],"smol":["HuggingFaceTB/SmolLM3-3B","a07cc9a04f16550a088caea529712d1d335b0ac1"]},"prompts":576,"seed":900317,"system":"Output exactly one digit, 0 or 1."}
