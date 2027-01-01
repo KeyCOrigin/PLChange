@@ -1,0 +1,1 @@
+{"auxiliary":{"cases":2,"paired":{"YY":2},"repos":2,"routes":{"1":{"fixed":2},"3":{"fixed":2}}},"linked":{"cases":17,"paired":{"NN":15,"NY":1,"YY":1},"repos":12,"routes":{"1":{"fixed":1,"unresolved":16},"3":{"fixed":1,"observe":1,"unresolved":15}}}}
