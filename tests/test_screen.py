@@ -92,3 +92,12 @@ class ScreenTests(unittest.TestCase):
         self.assertEqual(dispatch(expensive,4)["plan"]["price"],3285)
         with self.assertRaises(ValueError):
             dispatch(deep,4,limit=9)
+
+    def test_triangle_does_not_imply_coverage(self):
+        from plcbench.audit.exp160 import scenario,SCHEDULES
+        from plcbench.verification.bounded import dispatch
+        bank=scenario((1,2,3,5),SCHEDULES["skew"])
+        self.assertEqual(dispatch(bank,4)["choice"],"fixed")
+        t=dispatch(bank,4,triples=True)
+        self.assertEqual(t["choice"],"feedback")
+        self.assertLess(t["plan"]["price"],t["features"]["fixed_floor"])

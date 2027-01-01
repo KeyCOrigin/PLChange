@@ -79,6 +79,6 @@ def recommend(bank,width,uses=1,fee=1,limit=8,*,certified=False):
     p["work"]+=f["work"]
     return dict(features=f,choice=chosen,plan=p)
 
-def dispatch(bank,width,uses=1,fee=1,limit=8):
+def dispatch(bank,width,uses=1,fee=1,limit=8,*,triples=False):
     """Default live entry. Strict savings concern execution cost, not measured compute time."""
-    return recommend(bank,width,uses,fee,limit,certified=True)
+    return recommend(bank,width,uses,fee,limit,certified="triples" if triples else True)
