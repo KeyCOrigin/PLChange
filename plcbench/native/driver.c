@@ -43,7 +43,7 @@ void probe_change(Probe *p, int policy) {
         return;
     }
     if (policy == 2) p->UPCOUNT.CV.value = p->DOWNCOUNT.CV.value = 0;
-    if (policy == 3 || policy == 5)
+    if (policy == 2 || policy == 3 || policy == 5)
         p->UPCOUNT.CU_T.M.value = p->DOWNCOUNT.CD_T.M.value = 0;
     if (policy == 4 || policy == 5) p->RISE.M.value = 0;
 }

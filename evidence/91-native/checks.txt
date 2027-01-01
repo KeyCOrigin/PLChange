@@ -28,6 +28,10 @@ test_minimality_and_gate_ablations (test_edges.EdgeMemory.test_minimality_and_ga
 test_crosscheck_all_accepted_updates (test_migration.MigrationTests.test_crosscheck_all_accepted_updates) ... ok
 test_rejected_cannot_be_repaired (test_migration.MigrationTests.test_rejected_cannot_be_repaired) ... ok
 test_retest_then_search_and_verify_by_compiled_transitions (test_migration.MigrationTests.test_retest_then_search_and_verify_by_compiled_transitions) ... ok
+test_counter_reset_clears_memory_even_without_outer (test_native_graph.NativeGraph.test_counter_reset_clears_memory_even_without_outer) ... ok
+test_first_attempt_is_a_negative_control (test_native_graph.NativeGraph.test_first_attempt_is_a_negative_control) ... ok
+test_observed_transitions_are_closed (test_native_graph.NativeGraph.test_observed_transitions_are_closed) ... ok
+test_switch_after_reset_is_not_switch_before_reset (test_native_graph.NativeGraph.test_switch_after_reset_is_not_switch_before_reset) ... ok
 test_controls_and_counterfactual (test_order_stress.MatchedOrder.test_controls_and_counterfactual) ... ok
 test_inputs_are_unique_matched_and_external (test_order_stress.MatchedOrder.test_inputs_are_unique_matched_and_external) ... ok
 test_no_silent_generalization_of_low_reset (test_order_stress.MatchedOrder.test_no_silent_generalization_of_low_reset) ... ok
@@ -61,11 +65,13 @@ test_partial_alternate_incorrect (test_verification.Bench.test_partial_alternate
 test_reset_and_integrity (test_verification.Bench.test_reset_and_integrity) ... ok
 
 ----------------------------------------------------------------------
-Ran 59 tests in 1.982s
+Ran 63 tests in 1.916s
 
 OK
 python3 -B -S -m plcbench.native.capture --check evidence/91-native/capture
-{"files":4,"mode":"checked","sha256":"86f3a900c24612808d1052125936b9046e5cc0e2a490f470182fd3c8bb87e8b2"}
-python3 -B -S -m plcbench.audit.exp91 --check evidence/91-native/result
+{"files":4,"mode":"checked","sha256":"c28f32b1478df80bb52cf7a40d99f139d07bbfe816bc8c2a50bad7bfc7e31c34"}
+python3 -B -S -m plcbench.audit.exp91 --initial --check evidence/91-initial/result
 {"files":3,"mode":"checked","sha256":"a17d2ce9dfea2ae21fe2d10ba1d7fb46dd42567e4f1c9a810974473d8feca456"}
+python3 -B -S -m plcbench.audit.exp91 --check evidence/91-native/result
+{"files":3,"mode":"checked","sha256":"76985271c9353bd967b19dbb582dab73c44b970ef4aaf53a7b76eacbec5dd403"}
 Pinned upstream assets unchanged

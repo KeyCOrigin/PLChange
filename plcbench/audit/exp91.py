@@ -54,17 +54,21 @@ def stats(rows):
                 longest=max(r["graph_first"] for r in rows))
 
 
-def run(out):
-    info = read(BASE / "toolchain.json")
-    if info["revision"] != REV or info["sources"] != sources():
+def run(out, initial=False):
+    base = BASE.parents[1] / "91-initial/capture" if initial else BASE
+    info = read(base / "toolchain.json")
+    expected = sources()
+    if initial:
+        expected["driver.c"] = "01e133582e9fdd70b8ffc1b1b535b6b4d15039d4fe0ded9afb16a49e3796d696"
+    if info["revision"] != REV or info["sources"] != expected:
         raise ValueError("Native sources changed")
-    for name, value in read(BASE / "digests.json").items():
-        if digest(BASE / name) != value:
+    for name, value in read(base / "digests.json").items():
+        if digest(base / name) != value:
             raise ValueError("Native observations changed")
-    graphs = load_graphs()
+    graphs = load_graphs(base)
     cases = archive("data/micro")
     gold = {r["id"]: r for r in archive("gold/labels")}
-    trace = read_rows(BASE / "traces.jsonl.gz")
+    trace = read_rows(base / "traces.jsonl.gz")
     if [r["id"] for r in trace] != [r["id"] for r in cases]:
         raise ValueError("Trace alignment failed")
     rows = [compare(r, t, graphs[config(r)], gold[r["id"]]) for r, t in zip(cases, trace)]
@@ -74,4 +78,8 @@ def run(out):
 
 
 if __name__ == "__main__":
-    command(run, __doc__)
+    import sys
+    original = "--initial" in sys.argv
+    if original:
+        sys.argv.remove("--initial")
+    command(lambda out: run(out, original), __doc__)
