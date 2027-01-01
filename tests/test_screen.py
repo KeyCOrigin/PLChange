@@ -79,3 +79,16 @@ class ScreenTests(unittest.TestCase):
         self.assertIn("tree",p)
         self.assertEqual(p["rounds"],2)
         verify(bank,4,{"policy":p})
+
+    def test_three_test_lower_bound(self):
+        from plcbench.audit.exp160 import scenario,SCHEDULES
+        from plcbench.verification.bounded import dispatch
+        deep=scenario((1,3,7),SCHEDULES["flat"])
+        result=dispatch(deep,4)
+        self.assertEqual(result["features"]["fixed_floor"],3090)
+        self.assertEqual(result["plan"]["price"],2060)
+        expensive=scenario((1,2,4,5,6),SCHEDULES["skew"])
+        self.assertEqual(dispatch(expensive,4)["choice"],"fixed")
+        self.assertEqual(dispatch(expensive,4)["plan"]["price"],3285)
+        with self.assertRaises(ValueError):
+            dispatch(deep,4,limit=9)

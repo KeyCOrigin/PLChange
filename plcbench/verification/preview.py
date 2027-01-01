@@ -3,21 +3,36 @@ from ..verification.strategy import encode_options
 from .screen import inspect
 
 
-def preview(bank,width,*,limit=8,compress=True,details=None):
+def preview(bank,width,*,limit=8,compress=True,details=None,certified=False):
     info={} if details is None else details
     f=inspect(bank,width,details=info,compress=compress)
-    if not limit or f["reason"]!="potential":
+    if not limit or (f["reason"]!="potential" and not (certified and f["reason"]=="deep")):
         return f
     best=info["best"]
     pairs=info["pairs"]
     first=[]
     work=f["work"]
+    ceiling=f.get("upper")
+    if certified:
+        # Equal separation masks never need to be paid twice in a fixed plan.
+        # Length 1 or 2 is covered exhaustively. Longer schedules pay for at least
+        # three distinct nonempty signatures, even if those three do not suffice.
+        from heapq import nsmallest
+        cheapest=nsmallest(3,(v[0] for mask,v in best.items() if mask))
+        work+=len(best)
+        if len(cheapest)==3:
+            ceiling=sum(cheapest) if ceiling is None else min(ceiling,sum(cheapest))
+        if ceiling is None:
+            raise ValueError("Incomplete covering family")
+        f=dict(f,fixed_floor=ceiling)
+        if f["lower"]>=ceiling:
+            return dict(f,work=work,reason="insufficient_margin",gap=0)
     for mask,(cost,_,key) in best.items():
         left=[v for i,v in enumerate(info["minimum"]) if not mask>>i&1]
         work+=len(pairs)
-        if left and cost+max(left)<f["upper"]:
+        if left and cost+max(left)<ceiling:
             first.append((cost+max(left),cost,key))
-    trial=f["upper"]
+    trial=ceiling
     examined=[]
     for optimism,cost,key in sorted(first)[:limit]:
         if optimism>=trial:
@@ -51,6 +66,6 @@ def preview(bank,width,*,limit=8,compress=True,details=None):
             if cost+worst<trial:
                 info["witness"]=(key,sorted(set(support.values())),next_test)
                 trial=cost+worst
-    return dict(f,reason="branch" if trial<f["upper"] else "no_preview",
-                optimistic_gap=f["gap"],gap=f["upper"]-trial,examined=examined,
+    return dict(f,reason="branch" if trial<ceiling else "no_preview",
+                optimistic_gap=f["gap"],gap=ceiling-trial,examined=examined,
                 candidates=len(first),work=work)

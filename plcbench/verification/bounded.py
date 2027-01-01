@@ -56,12 +56,12 @@ def build(bank,width,witness):
                 tree=tree,work=work)
 
 
-def recommend(bank,width,uses=1,fee=1,limit=8):
+def recommend(bank,width,uses=1,fee=1,limit=8,*,certified=False):
     """Feasible bounded policy, no guarantee of global optimality beyond single-test certificates."""
     if type(limit)!=int or not 0<=limit<=8:
         raise ValueError("Preview budget out of range")
     memo={}
-    f=preview(bank,width,details=memo,limit=limit)
+    f=preview(bank,width,details=memo,limit=limit,certified=certified)
     chosen=route(f,uses,fee)
     if f["reason"]=="empty":
         p=dict(status="empty",work=0)
@@ -71,10 +71,14 @@ def recommend(bank,width,uses=1,fee=1,limit=8):
         p=conflict(bank,width,f["pair"])
     elif chosen=="feedback" and "witness" in memo:
         p=build(bank,width,memo["witness"])
-        if p["price"]!=f["upper"]-f["gap"]:
+        if p["price"]!=(f["fixed_floor"] if certified else f["upper"])-f["gap"]:
             raise ValueError("Estimate does not match feasible path")
     else:
         chosen="fixed"
         p=cover(bank,width,memo["pairs"],memo["best"])
     p["work"]+=f["work"]
     return dict(features=f,choice=chosen,plan=p)
+
+def dispatch(bank,width,uses=1,fee=1,limit=8):
+    """Default live entry. Strict savings concern execution cost, not measured compute time."""
+    return recommend(bank,width,uses,fee,limit,certified=True)
