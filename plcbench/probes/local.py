@@ -17,6 +17,7 @@ MODELS = {
 }
 
 
+BIT_SYSTEM = "Output exactly one digit, 0 or 1."
 YES_SYSTEM = "Answer the question with Yes or No only."
 
 
@@ -27,7 +28,7 @@ def prompt_tokens(tokenizer, name, text, instruction=SYSTEM):
     return tokenizer.apply_chat_template(chat, tokenize=True, add_generation_prompt=True, enable_thinking=False)
 
 
-def inference(source, out, name, folder, device, yes_no=False):
+def inference(source, out, name, folder, device, yes_no=False, bits=False):
     os.environ.update(HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1", HF_HUB_DISABLE_TELEMETRY="1",
                       TOKENIZERS_PARALLELISM="false")
     import torch
@@ -48,7 +49,9 @@ def inference(source, out, name, folder, device, yes_no=False):
     dtype = torch.float16 if device == "mps" else torch.float32
     tokenizer = AutoTokenizer.from_pretrained(folder, local_files_only=True)
     choices = ("Yes", "No") if yes_no else ("A", "B")
-    instruction = YES_SYSTEM if yes_no else SYSTEM
+    if bits:
+        choices = ("0", "1")
+    instruction = BIT_SYSTEM if bits else YES_SYSTEM if yes_no else SYSTEM
     codes = [tokenizer.encode(letter, add_special_tokens=False) for letter in choices]
     if [len(x) for x in codes] != [1, 1] or codes[0] == codes[1]:
         raise ValueError("Expected two distinct single tokens")
@@ -115,6 +118,8 @@ if __name__ == "__main__":
     parser.add_argument("name", choices=MODELS)
     parser.add_argument("--folder", type=Path)
     parser.add_argument("--device", choices=("mps", "cpu"), default="mps")
-    parser.add_argument("--yes-no", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--yes-no", action="store_true")
+    mode.add_argument("--bits", action="store_true")
     args = parser.parse_args()
-    inference(args.source, args.out, args.name, args.folder, args.device, args.yes_no)
+    inference(args.source, args.out, args.name, args.folder, args.device, args.yes_no, args.bits)
