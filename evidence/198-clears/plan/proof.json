@@ -1,0 +1,109 @@
+{
+  "certificates": [
+    {
+      "calls": 6,
+      "minimum_pt": 20000,
+      "position": 0,
+      "stage": 0
+    },
+    {
+      "calls": 2,
+      "minimum_pt": 5000,
+      "position": 1,
+      "stage": 1
+    },
+    {
+      "calls": 2,
+      "minimum_pt": 5000,
+      "position": 2,
+      "stage": 2
+    }
+  ],
+  "locations": [
+    {
+      "file": "plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/POUs/FB_StateMachine.TcPOU",
+      "instance": "",
+      "line": 49,
+      "op": "call",
+      "target": "trobottimeoutfb.q",
+      "unit": "fb_statemachine"
+    },
+    {
+      "file": "plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/POUs/FB_StateMachine.TcPOU",
+      "instance": "",
+      "line": 50,
+      "op": "call",
+      "target": "tqrscantimerfb.q",
+      "unit": "fb_statemachine"
+    },
+    {
+      "file": "plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/POUs/FB_StateMachine.TcPOU",
+      "instance": "",
+      "line": 51,
+      "op": "call",
+      "target": "tsensorwaittimerfb.q",
+      "unit": "fb_statemachine"
+    },
+    {
+      "file": "plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/POUs/FB_StateMachine.TcPOU",
+      "instance": "",
+      "line": 79,
+      "op": "call",
+      "target": "trobottimeoutfb.q",
+      "unit": "fb_statemachine"
+    },
+    {
+      "file": "plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/POUs/FB_StateMachine.TcPOU",
+      "instance": "",
+      "line": 97,
+      "op": "call",
+      "target": "tqrscantimerfb.q",
+      "unit": "fb_statemachine"
+    },
+    {
+      "file": "plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/POUs/FB_StateMachine.TcPOU",
+      "instance": "",
+      "line": 108,
+      "op": "call",
+      "target": "trobottimeoutfb.q",
+      "unit": "fb_statemachine"
+    },
+    {
+      "file": "plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/POUs/FB_StateMachine.TcPOU",
+      "instance": "",
+      "line": 130,
+      "op": "call",
+      "target": "trobottimeoutfb.q",
+      "unit": "fb_statemachine"
+    },
+    {
+      "file": "plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/POUs/FB_StateMachine.TcPOU",
+      "instance": "",
+      "line": 152,
+      "op": "call",
+      "target": "trobottimeoutfb.q",
+      "unit": "fb_statemachine"
+    },
+    {
+      "file": "plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/POUs/FB_StateMachine.TcPOU",
+      "instance": "",
+      "line": 165,
+      "op": "call",
+      "target": "tsensorwaittimerfb.q",
+      "unit": "fb_statemachine"
+    },
+    {
+      "file": "plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/POUs/FB_StateMachine.TcPOU",
+      "instance": "",
+      "line": 181,
+      "op": "call",
+      "target": "trobottimeoutfb.q",
+      "unit": "fb_statemachine"
+    }
+  ],
+  "targets": [
+    "trobottimeoutfb.q",
+    "tqrscantimerfb.q",
+    "tsensorwaittimerfb.q"
+  ]
+}
