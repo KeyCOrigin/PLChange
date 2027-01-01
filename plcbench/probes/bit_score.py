@@ -25,16 +25,16 @@ def through_tool(block, bit):
     return "risk" if witness else "preserved"
 
 
-def readout(name):
-    plan = BASE / "plan"
-    meta = read(BASE / name / "run.json")
+def readout(name, base=BASE):
+    plan = base / "plan"
+    meta = read(base / name / "run.json")
     for key, expected in read(plan / "digests.json").items():
         if digest(plan / key) != expected:
             raise ValueError("Intervention plan drift")
     if ((meta["name"], meta["revision"]) != MODELS[name] or meta["system"] != BIT_SYSTEM
             or meta["source"] != digest(plan / "prompts.jsonl.gz")):
         raise ValueError("Wrong snapshot or plan")
-    raw = read_rows(BASE / name / "scores.jsonl.gz")
+    raw = read_rows(base / name / "scores.jsonl.gz")
     deltas = {r["key"]: r["1"] - r["0"] for r in raw}
     if (len(deltas) != len(raw) or not all(math.isfinite(x) for x in deltas.values())
             or set(deltas) != {r["key"] for r in read_rows(plan / "prompts.jsonl.gz")}):
