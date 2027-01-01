@@ -163,6 +163,7 @@ def reference(times,signals,pt,reset=None,cut=8):
             start[reset]=None
         enable,present,stop=[(word>>j)&1 for j in range(3)]
         processing=complete=False
+        visible=False
 
         def done(k):
             if start[k] is None:
@@ -188,6 +189,7 @@ def reference(times,signals,pt,reset=None,cut=8):
                 state=2
                 start[0]=None
             elif expired:
+                visible=True
                 state=4
                 fault=True
             if not enable:
@@ -217,5 +219,5 @@ def reference(times,signals,pt,reset=None,cut=8):
             if not enable:
                 state=0
                 detected=False
-        values.append(format(int(fault)+2*int(processing)+4*int(complete),"x"))
+        values.append(format(int(fault)+2*int(processing)+4*int(complete)+8*int(visible),"x"))
     return "".join(values),pulses
