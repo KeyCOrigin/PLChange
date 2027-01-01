@@ -1,0 +1,1 @@
+{"demo":{"known":{"feedback":81700,"fixed":81700},"stable":{"feedback":93700,"fixed":105020},"vary":{"feedback":109120,"fixed":119120}},"regression":{"blocks.end":{"misses":0,"n":5,"solved":1},"blocks.event":{"misses":0,"n":5,"solved":3},"register.end":{"misses":0,"n":1,"solved":1},"register.event":{"misses":0,"n":1,"solved":1}}}
