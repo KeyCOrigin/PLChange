@@ -37,6 +37,13 @@ python3 -B -S -m plcbench.verification.heartbeat 00000000
 python3 -B -S -m plcbench.verification.heartbeat 00000000 04440000
 ```
 
+[Exp122–138 团队报告](exp122-138.zh-CN.md)区分跨仓首测和回归，比较固定计划与反馈树在实际接线和输入约束下的补测次数、观测量、模拟时长和求解开销。用 `sh scripts/recheck_122_138.sh` 离线复算。以下两种首轮回报分别选择 334 ms 与 125 ms，后者还需要三位内部读数。
+
+```sh
+python3 -B -S -m plcbench.verification.dispatch 334-ready-high-fall:0=00000000
+python3 -B -S -m plcbench.verification.dispatch 334-ready-high-fall:0=00000111
+```
+
 ## 可以单独复核的功能
 
 - [公共层](../plcbench/core)只解析布尔梯级、执行单拍、读入无标签任务和解释切换赋值。模型决策与评测不在这一层。
