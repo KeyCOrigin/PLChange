@@ -73,7 +73,7 @@ TIME __CURRENT_TIME;
 
 
 @contextmanager
-def build_networks(nets, *, inspect_edges=False, heartbeat=None):
+def build_networks(nets, *, inspect_edges=False, heartbeat=None, statechart=None):
     tree = Path(os.getenv("MATIEC_SRC", CACHE / "matiec")).resolve()
     compiler = Path(os.getenv("IEC2C", CACHE / "build-mat/bin/iec2c")).resolve()
     with TemporaryDirectory() as tmp:
@@ -93,6 +93,12 @@ def build_networks(nets, *, inspect_edges=False, heartbeat=None):
                 raise ValueError("Different native protocols")
             generated = [controller(nets[key], heartbeat[key], *programs)
                          for key, programs in zip(keys, generated, strict=True)]
+        if statechart is not None:
+            from .station import render
+            if heartbeat is not None or inspect_edges:
+                raise ValueError("Conflicting native protocols")
+            generated = [render(statechart, nets[key], *pair)
+                         for key, pair in zip(keys, generated, strict=True)]
         st = "\n".join(s for s, _ in generated)
         header = HEADER
         if inspect_edges:
