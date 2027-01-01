@@ -1,0 +1,10 @@
+{"id":14,"n":4,"pred":{"extremes":[true,false],"first":[true,false],"full":[true,false],"last":[false,false]},"requirement":"watchdog only after first connection"}
+{"id":32,"n":2,"pred":{"extremes":[true,false],"first":[true,false],"full":[true,false],"last":[true,false]},"requirement":"normal iff not over limit"}
+{"id":46,"n":16,"pred":{"extremes":[false,false],"first":[false,false],"full":[true,false],"last":[false,false]},"requirement":"internal request with ready reader"}
+{"id":50,"n":6,"pred":{"extremes":[true,false],"first":[true,false],"full":[true,false],"last":[true,false]},"requirement":"saturating increment"}
+{"id":52,"n":4,"pred":{"extremes":[true,false],"first":[false,false],"full":[true,false],"last":[true,false]},"requirement":"mode selected and not homed"}
+{"id":57,"n":6,"pred":{"extremes":[true,false],"first":[true,false],"full":[true,false],"last":[true,false]},"requirement":"valid state or transition"}
+{"id":61,"n":2,"pred":{"extremes":[true,false],"first":[true,false],"full":[true,false],"last":[true,false]},"requirement":"busy during execute"}
+{"id":63,"n":2,"pred":{"extremes":[true,false],"first":[true,false],"full":[true,false],"last":[true,false]},"requirement":"normal iff not tripped"}
+{"id":72,"n":4,"pred":{"extremes":[false,false],"first":[false,false],"full":[true,false],"last":[false,false]},"requirement":"non-excluded request is present"}
+{"id":79,"n":4,"pred":{"extremes":[true,false],"first":[false,false],"full":[true,false],"last":[true,false]},"requirement":"count only unmasked first channel"}
