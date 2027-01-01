@@ -105,7 +105,7 @@ def linked(tree):
     return tree == ["q", 0] or any(linked(t) for t in tree[1:] if isinstance(t, list))
 
 
-def networks(unit, log):
+def networks(unit, log, parse_call=params):
     def spaces(m):
         return "".join("\n" if c == "\n" else " " for c in m[0])
 
@@ -128,7 +128,7 @@ def networks(unit, log):
             continue
         log["calls"] += 1
         try:
-            rec = params(m[2], types[m[1]])
+            rec = parse_call(m[2], types[m[1]])
             calls.append((m, rec))
         except ValueError as e:
             log[str(e)] += 1
@@ -167,11 +167,11 @@ def networks(unit, log):
                        alias=bool(first["alias"] in wires and first["alias"] in TOKEN.findall(last["expr"])))
 
 
-def extract(raw, ext):
+def extract(raw, ext, parse_call=params):
     log, seen, pairs = Counter(), set(), []
     try:
         for unit_no, unit in enumerate(units(raw, ext)):
-            for pair in networks(unit, log):
+            for pair in networks(unit, log, parse_call):
                 if pair["key"] not in seen and len(pairs) < 3:
                     pairs.append(dict(pair, unit=unit_no))
                     seen.add(pair["key"])
