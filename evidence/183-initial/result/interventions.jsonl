@@ -1,0 +1,11 @@
+{"activated":false,"bits":0,"end":null,"event":null,"key":"conveyorcontrol.bemergencystop"}
+{"activated":false,"bits":0,"end":null,"event":null,"key":"conveyorcontrol.bmotorcontactorfb"}
+{"activated":false,"bits":0,"end":null,"event":null,"key":"conveyorcontrol.bmotorfault"}
+{"activated":true,"bits":3,"end":6070,"event":6070,"key":"conveyorcontrol.bstartbutton"}
+{"activated":false,"bits":0,"end":null,"event":null,"key":"conveyorcontrol.bstopbutton"}
+{"activated":false,"bits":0,"end":null,"event":null,"key":"conveyorcontrol.declared"}
+{"activated":false,"bits":0,"end":null,"event":null,"key":"example.declared"}
+{"activated":false,"bits":0,"end":null,"event":null,"key":"example.xreset"}
+{"activated":true,"bits":3,"end":76075,"event":null,"key":"example.xstart"}
+{"activated":true,"bits":3,"end":1300,"event":1300,"key":"weldcell.bstart"}
+{"activated":false,"bits":0,"end":null,"event":null,"key":"weldcell.declared"}
