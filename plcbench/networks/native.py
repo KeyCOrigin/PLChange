@@ -11,25 +11,25 @@ from ..native.capture import CACHE
 from ..core.data import sha
 
 
-def st_expr(node, width):
+def st_expr(node, width, stages=2):
     op, a, *args = node
     if op in ("q", "literal", "port") and type(a) is int and not args:
         if op == "port" and a in range(width):
             return f"bitIn{a}"
-        if a in (0, 1) and op == "q":
+        if a in range(stages) and op == "q":
             return f"stage{a}.Q"
         if a in (0, 1) and op == "literal":
             return ("FALSE", "TRUE")[a]
     if op == "not" and not args:
-        return f"(NOT {st_expr(a, width)})"
+        return f"(NOT {st_expr(a, width, stages)})"
     if op in ("and", "or", "xor") and len(args) == 1:
-        return f"({st_expr(a, width)} {op.upper()} {st_expr(args[0], width)})"
+        return f"({st_expr(a, width, stages)} {op.upper()} {st_expr(args[0], width, stages)})"
     raise ValueError("Unsupported AST")
 
 
 def program(net, i):
     width = net["ports"]
-    if type(width) is not int or not 0 <= width <= 6 or len(net["blocks"]) != 2:
+    if type(width) is not int or not 0 <= width <= 6 or len(net["blocks"]) not in (2, 3):
         raise ValueError("Bad network")
     lines = [f"FUNCTION_BLOCK Slice{i}", "VAR_INPUT"]
     for j in range(max(1, width)):
@@ -40,12 +40,13 @@ def program(net, i):
         if kind not in ("ton", "tof", "r_trig", "f_trig") or type(pt) is not int or not 0 <= pt <= 86400000:
             raise ValueError("Bad block")
         lines.append(f" stage{k} : {kind.upper()};")
-        val = st_expr(tree, width)
+        val = st_expr(tree, width, len(net["blocks"]))
         args = f"IN := {val}, PT := T#{pt}ms" if kind in ("ton", "tof") else f"CLK := {val}"
         calls.append(f"stage{k}({args});")
         resets.append(f"if (mask & {1<<k}) {kind.upper()}_init__(&p.STAGE{k},0);")
     st = "\n".join([*lines, "END_VAR", *calls, "END_FUNCTION_BLOCK", ""])
     inputs = "\n".join(f"p.BITIN{j}.value = (sig[t] >> {j}) & 1;" for j in range(width))
+    extra = " + 4*p.STAGE2.Q.value" if len(net["blocks"]) == 3 else ""
     wrapper = f"""
 void slice_{i}(int *sig, int *times, int n, int cut, int mask, int *out) {{
     SLICE{i}_data__ p = {{0}};
@@ -56,7 +57,7 @@ void slice_{i}(int *sig, int *times, int n, int cut, int mask, int *out) {{
         if (t == cut) {{ {' '.join(resets)} }}
         {inputs}
         SLICE{i}_body__(&p);
-        out[t] = p.STAGE0.Q.value + 2*p.STAGE1.Q.value;
+        out[t] = p.STAGE0.Q.value + 2*p.STAGE1.Q.value{extra};
     }}
 }}
 """
