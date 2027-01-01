@@ -1,0 +1,4 @@
+{"path":[{"bits":"00000000","test":"334-ready-high-fall:0"},{"bits":"00000000","test":"334-ready-high-none:0"}],"price":12020,"stage":3}
+{"path":[{"bits":"00000000","test":"334-ready-high-fall:0"},{"bits":"00000111","test":"334-ready-high-none:0"}],"price":12020,"stage":2}
+{"path":[{"bits":"00000111","test":"334-ready-high-fall:0"},{"bits":"00000000000","test":"125-ready-high-fall:224"}],"price":8945,"stage":0}
+{"path":[{"bits":"00000111","test":"334-ready-high-fall:0"},{"bits":"00000000011","test":"125-ready-high-fall:224"}],"price":8945,"stage":1}
