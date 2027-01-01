@@ -24,7 +24,7 @@ def program(m,i):
     kinds=m["stages"]
     size=len(kinds)
     width=len(m["ports"])
-    if not 1<=size<=4 or width>10:
+    if not 1<=size<=10 or width>10:
         raise ValueError("width")
     lines=[f"FUNCTION_BLOCK Slice{i}","VAR_INPUT"]
     lines.extend(f" bitIn{j}:BOOL;" for j in range(max(1,width)))
@@ -39,8 +39,14 @@ def program(m,i):
             raise ValueError("kind")
         lines.append(f" stage{j}:{k.upper()}; seen{j}:BOOL; visits{j}:DINT;")
         resets.append(f"if (mask & {1<<j}) {k.upper()}_init__(&p.STAGE{j},0);")
-        bits.extend([f"(!!p.STAGE{j}.Q.value << {j})",f"(!!p.SEEN{j}.value << {4+j})",
-                     f"(p.VISITS{j}.value << 8)",f"((p.VISITS{j}.value>1) << {20+j})"])
+        shift=10 if size>4 else 4
+        bits.extend([f"(!!p.STAGE{j}.Q.value << {j})",f"(!!p.SEEN{j}.value << {shift+j})",
+                     f"(p.VISITS{j}.value << {shift*2})"])
+        if size<=4:
+            bits.append(f"((p.VISITS{j}.value>1) << {20+j})")
+    if size>4:
+        repeated=" || ".join(f"p.VISITS{j}.value>1" for j in range(size))
+        bits.append(f"(({repeated}) << 30)")
     r=m["register"]
     if r is not None:
         integer(r)
@@ -65,7 +71,7 @@ def program(m,i):
             return f"stage{integer(a)}.{op.upper()}"
         if op=="not":
             return f"(NOT {expr(a)})"
-        if op in OPS and (op!="/" or e[2][0]=="const" and e[2][1]>0):
+        if op in OPS and (op not in ("/","mod") or e[2][0]=="const" and e[2][1]>0):
             return f"({expr(a)} {op.upper()} {expr(e[2])})"
         raise ValueError("operator")
 

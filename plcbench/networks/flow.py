@@ -7,7 +7,7 @@ from .callgraph import IDENT,NAME,VARS,literal
 # Unsupported tokens stay in the stream. They can only disappear with a dead assignment.
 TIME=r"(?:time|t)#[0-9][a-z0-9_.]*"
 LEX=re.compile(r"\s+|:=|=>|<>|<=|>=|\.\.|"+TIME+"|"+NAME+r"|\d+|.")
-OPS={"or":1,"xor":2,"and":3,"&":3,"=":4,"<>":4,"<":4,">":4,"<=":4,">=":4,"+":5,"-":5,"/":6}
+OPS={"or":1,"xor":2,"and":3,"&":3,"=":4,"<>":4,"<":4,">":4,"<=":4,">=":4,"+":5,"-":5,"/":6,"mod":6}
 ENDS={"end_if","elsif","else","end_case"}
 LOOPS={"for","while","repeat","goto","jump","exit","continue","end_for","end_while","until"}
 STATES={"ton","tof","tp","r_trig","f_trig"}

@@ -4,7 +4,7 @@ import operator
 
 OPS={"and":operator.and_,"or":operator.or_,"xor":operator.xor,"=":operator.eq,
      "<>":operator.ne,"<":operator.lt,">":operator.gt,">=":operator.ge,"<=":operator.le,
-     "+":operator.add,"-":operator.sub,"/":lambda a,b:int(a/b)}
+     "+":operator.add,"-":operator.sub,"/":lambda a,b:int(a/b),"mod":lambda a,b:a-int(a/b)*b}
 
 
 @dataclass
@@ -139,7 +139,10 @@ def run(model,job,reset=None,*,variant="ordered",record=False):
             high|=1<<len(stages)
             q|=1<<len(stages)
         duplicate=sum((v>1)<<j for j,v in enumerate(visits))
-        results.append(q|(high<<4)|(sum(visits)<<8)|(duplicate<<20))
+        if len(stages)>4:
+            results.append(q|(high<<10)|(sum(visits)<<20)|(int(bool(duplicate))<<30))
+        else:
+            results.append(q|(high<<4)|(sum(visits)<<8)|(duplicate<<20))
         if record:
             log.append(dict(scan=index,time=now,signals=signals,events=events,values=values.copy(),
                             q=q,high=high,visits=visits))

@@ -6,10 +6,10 @@ from .flow import STATES,TIMED
 TYPES={"bool","int","time"}
 
 
-def project_cone(p,cone,carry,selectors,writers,register):
+def project_cone(p,cone,carry,selectors,writers,register,limit=4):
     stages=[k for k in p["sites"] if k in cone]
     reg=[register] if register else []
-    if len(stages)+len(reg)>4:
+    if len(stages)+len(reg)>limit:
         raise ValueError("too_many_stages")
     if p["dynamic"]&cone:
         raise ValueError("unknown_writer")
@@ -83,7 +83,7 @@ def project_cone(p,cone,carry,selectors,writers,register):
                 return [op,a,b],"bool"
             if op in ("and","&","or","xor") and ta=="bool":
                 return [op,a,b],"bool"
-            if op=="/" and ta=="int" and b[0]=="const" and b[1]>0:
+            if op in ("/","mod") and ta=="int" and b[0]=="const" and b[1]>0:
                 return [op,a,b],"int"
             if op in ("+","-") and ta=="int":
                 return [op,a,b],"int"
@@ -158,7 +158,7 @@ def project_cone(p,cone,carry,selectors,writers,register):
                 cross_file=len({t["file"] for t in sites})>1)
 
 
-def candidates(project,u):
+def candidates(project,u,limit=4):
     p=flatten(project,u)
     g,carry,selectors,writers=dependency(p)
     seen=set()
@@ -183,15 +183,19 @@ def candidates(project,u):
             continue
         seen.add(key)
         try:
-            r=project_cone(p,cone,carry,selectors,writers,register)
-            yield dict(r,status="eligible",cohort="register" if register else "blocks",sink=sink)
+            r=project_cone(p,cone,carry,selectors,writers,register,limit)
+            family="wide" if len(stages)>4 else ("register" if register else "blocks")
+            if limit>4:
+                r["outputs"]=sorted(k for k in cone if p["decl"].get(k,{}).get("scope")=="var_output")
+                r["arcs"]={k:sorted(g[k]) for k in sorted(cone) if k in g}
+            yield dict(r,status="eligible",cohort=family,sink=sink)
         except ValueError as e:
             yield dict(status=str(e),sink=sink)
 
 
 
 
-def extract(project):
+def extract(project,*,extended=False):
     rows=[]
     rejected=[]
     for u in project.all():
@@ -201,9 +205,11 @@ def extract(project):
             continue
         src=dict(file=u.file,unit=u.name)
         try:
-            if len(project.defs[u.name])!=1:
+            if not extended and len(project.defs[u.name])!=1:
                 raise ValueError("ambiguous_unit")
-            for row in candidates(project,u):
+            if extended:
+                src.update(offset=u.offset,alternate_roots=len(project.defs[u.name]))
+            for row in candidates(project,u,10 if extended else 4):
                 (rows if row["status"]=="eligible" else rejected).append(dict(src,**row))
         except (RecursionError,ValueError) as e:
             rejected.append(dict(src,status=str(e) if isinstance(e,ValueError) else "depth_limit"))

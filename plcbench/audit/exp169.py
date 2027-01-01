@@ -12,10 +12,10 @@ from .exp167 import old
 BASE=ROOT/"evidence/169-cones"
 
 
-def inventory(out,inputs):
+def inventory(out,inputs,*,extended=False):
     rows=[]
     for batch,repo,fs in inputs:
-        r=extract(Project(fs))
+        r=extract(Project(fs),extended=extended)
         rows.append(dict(batch=batch,repo=repo,**r))
     jsonl(out/"inventory.jsonl.gz",rows)
     return dict(repos=len(rows),files=sum(len(r["sources"]) for r in rows))
@@ -26,12 +26,12 @@ def key(s):
             -len(s["targets"]),s["file"],s["unit"],s["key"])
 
 
-def summarize(out,base):
+def summarize(out,base,*,extended=False):
     check_native(base/"source")
     rows=read_rows(base/"source/inventory.jsonl.gz")
     tasks=[]
     for r in rows:
-        for kind in ("blocks","register"):
+        for kind in (("blocks","register","wide") if extended else ("blocks","register")):
             seen=set()
             for s in sorted(r["cases"],key=key):
                 if s["cohort"]!=kind or s["key"] in seen or len(seen)>=4:
