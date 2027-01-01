@@ -1,0 +1,8 @@
+{"delay":6,"hold":1,"modes":["manual"],"reason":"overlap"}
+{"delay":6,"hold":2,"modes":["manual"],"reason":"overlap"}
+{"delay":8,"hold":1,"modes":["manual"],"reason":"overlap"}
+{"delay":8,"hold":2,"modes":["manual"],"reason":"overlap"}
+{"delay":6,"hold":1,"modes":["before","after"],"reason":"overlap"}
+{"delay":6,"hold":2,"modes":["before","after"],"reason":"overlap"}
+{"delay":8,"hold":1,"modes":["before","after"],"reason":"overlap"}
+{"delay":8,"hold":2,"modes":["before","after"],"reason":"overlap"}
