@@ -1,0 +1,1 @@
+{"abstained":207,"failed":["literal/12/2","constant/12/2","missing/12/2","shadow/12/2","duplicate/12/2","write/12/2","literal/12/5","constant/12/5","missing/12/5","shadow/12/5","duplicate/12/5","write/12/5"],"generated":108,"generated_status":{"bound":95,"depth_limit":48,"missing_actual":65,"runtime_write":40,"unsupported_type":40},"paths":312,"source":24}
