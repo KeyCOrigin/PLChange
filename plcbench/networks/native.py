@@ -73,7 +73,7 @@ TIME __CURRENT_TIME;
 
 
 @contextmanager
-def build_networks(nets, *, inspect_edges=False):
+def build_networks(nets, *, inspect_edges=False, heartbeat=None):
     tree = Path(os.getenv("MATIEC_SRC", CACHE / "matiec")).resolve()
     compiler = Path(os.getenv("IEC2C", CACHE / "build-mat/bin/iec2c")).resolve()
     with TemporaryDirectory() as tmp:
@@ -87,6 +87,12 @@ def build_networks(nets, *, inspect_edges=False):
             raise ValueError("Unrecognized MATIEC build")
         keys = sorted(nets)
         generated = [program(nets[key], n) for n, key in enumerate(keys)]
+        if heartbeat is not None:
+            from .heartbeat import controller
+            if inspect_edges:
+                raise ValueError("Different native protocols")
+            generated = [controller(nets[key], heartbeat[key], *programs)
+                         for key, programs in zip(keys, generated, strict=True)]
         st = "\n".join(s for s, _ in generated)
         header = HEADER
         if inspect_edges:
