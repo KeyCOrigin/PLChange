@@ -1,0 +1,5 @@
+{"activated":9,"bits_saved":27,"breakeven_fee":22.755,"execution_points_saved":540,"extra_work":23731,"group":"cap","ms_saved":0,"net_millipoints_saved":516269,"planned":48,"trials_saved":0}
+{"activated":2,"bits_saved":4,"breakeven_fee":8.9146,"execution_points_saved":80,"extra_work":8974,"group":"historical","ms_saved":0,"net_millipoints_saved":71026,"planned":71,"trials_saved":0}
+{"activated":3,"bits_saved":9,"breakeven_fee":31.8302,"execution_points_saved":180,"extra_work":5655,"group":"permission","ms_saved":0,"net_millipoints_saved":174345,"planned":6,"trials_saved":0}
+{"activated":0,"bits_saved":0,"breakeven_fee":null,"execution_points_saved":0,"extra_work":1822,"group":"station","ms_saved":0,"net_millipoints_saved":-1822,"planned":15,"trials_saved":0}
+{"activated":1,"bits_saved":2,"breakeven_fee":2.2184,"execution_points_saved":40,"extra_work":18031,"group":"subsets","ms_saved":0,"net_millipoints_saved":21969,"planned":17,"trials_saved":0}
