@@ -1,0 +1,8 @@
+{"best":null,"case":"2feec1c5f3f7e6ae62e5","mode":"bounded","options":[],"repo":"VSchneuwly/pont_roulant_twincat","setup":20,"total_milli":null,"work":978}
+{"best":null,"case":"2feec1c5f3f7e6ae62e5","mode":"bounded","options":[],"repo":"VSchneuwly/pont_roulant_twincat","setup":1000,"total_milli":null,"work":978}
+{"best":null,"case":"2feec1c5f3f7e6ae62e5","mode":"paired_clock","options":[],"repo":"VSchneuwly/pont_roulant_twincat","setup":20,"total_milli":null,"work":856}
+{"best":null,"case":"2feec1c5f3f7e6ae62e5","mode":"paired_clock","options":[],"repo":"VSchneuwly/pont_roulant_twincat","setup":1000,"total_milli":null,"work":856}
+{"best":null,"case":"480d23d23fae63d28476","mode":"bounded","options":[],"repo":"hamid-khabiri/3dof-rehab-robot-twincat-control-hmi","setup":20,"total_milli":null,"work":1469}
+{"best":null,"case":"480d23d23fae63d28476","mode":"bounded","options":[],"repo":"hamid-khabiri/3dof-rehab-robot-twincat-control-hmi","setup":1000,"total_milli":null,"work":1469}
+{"best":null,"case":"480d23d23fae63d28476","mode":"paired_clock","options":[],"repo":"hamid-khabiri/3dof-rehab-robot-twincat-control-hmi","setup":20,"total_milli":null,"work":1278}
+{"best":null,"case":"480d23d23fae63d28476","mode":"paired_clock","options":[],"repo":"hamid-khabiri/3dof-rehab-robot-twincat-control-hmi","setup":1000,"total_milli":null,"work":1278}
