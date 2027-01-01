@@ -1,0 +1,52 @@
+0768a03e69687c8362403fe083ed335dda90f518
+Python 3.14.8
+...................................................................................................................................................
+----------------------------------------------------------------------
+Ran 147 tests in 2.471s
+
+OK
+41 archived measurement and intake files verified
+plcbench.native.grid --check evidence/97-time/capture
+{"files":4,"mode":"checked","sha256":"9391f5a3329a7390eff4fbf1de06e7d593810695c84cece6dca8eca4273f4743"}
+plcbench.native.networks --check evidence/100-networks/capture
+{"files":3,"mode":"checked","sha256":"f909c57029c2b35dc19f02c2a187f65841df3c7674917403a25db8350869f9fd"}
+plcbench.networks.parameters --native --check evidence/101-parameters/capture
+{"files":3,"mode":"checked","sha256":"596a5e80a318a8e8296725e270b97b601d9898981a34316851772859bc0692d6"}
+plcbench.audit.exp102 --native --check evidence/102-scans/capture
+{"files":3,"mode":"checked","sha256":"e985e6a2841bb8229eb88caea9cd7ec2d47d6bc26172f94696a05cc8b74e3555"}
+plcbench.probes.hypothesis_score --native --check evidence/103-hypotheses/capture
+{"files":3,"mode":"checked","sha256":"72cfd60d04d31e85025c1ccbec50888f11ae834b8320c1cc345d9f1c1faaffcd"}
+plcbench.audit.exp104 --native --check evidence/104-coupling/capture
+{"files":3,"mode":"checked","sha256":"cf26223827e6dcb7865b6cf2f00208d54a0dbcd9c85fe386972ccd25fab8b584"}
+Re-extracting from local source cache
+{"files":2,"mode":"checked","sha256":"7f993449d144741df8ee679c0eeb00f5027038641a50aa92d8a17f8344cdd12b"}
+{"files":2,"mode":"checked","sha256":"bfd1dcd244e1c742000e2ce32d6b1be44e2efb164d76a5a3c4c13328fe7d21fc"}
+plcbench.audit.exp97 --check evidence/97-time/result
+{"files":4,"mode":"checked","sha256":"3f2c3bf5711d749766483d95d2ccc6897f93c9da2e5aa396388204ce59e93a82"}
+plcbench.audit.exp98 --check evidence/98-jitter
+{"files":5,"mode":"checked","sha256":"2a44bcf383d57115fa7ca6a5ef3cfdd3fd3019317dae97c1deb2b7bacbf7e1d0"}
+plcbench.audit.exp99 --check evidence/99-intake/plan
+{"files":3,"mode":"checked","sha256":"74fb63b2f64d4bb8efb3a27ffd00fa8eee0b75ad6f68cf1b6327107f499080fb"}
+plcbench.audit.exp100 --check evidence/100-networks/result
+{"files":5,"mode":"checked","sha256":"6b5e4827768788718ad651ba9e81849a2f857f14d6648a23416a4fe43378b115"}
+plcbench.networks.parameters --check evidence/101-parameters/result
+{"files":5,"mode":"checked","sha256":"a95aade9337cfe67cb2ecfff5c3326db9bfba51826e6538f4bf2e8d715616993"}
+plcbench.audit.exp102 --check evidence/102-scans/result
+{"files":5,"mode":"checked","sha256":"f056e4b039f79a22fdf0c89565ad1924b0558a2b45c79e479c4b8c0cb94942dd"}
+plcbench.probes.hypotheses --check evidence/103-hypotheses/plan
+{"files":3,"mode":"checked","sha256":"3ddf8125717b7b492c9866caf6c4528f13406b3504480644a6300cc44933fd76"}
+plcbench.probes.hypothesis_score --check evidence/103-hypotheses/result
+{"files":5,"mode":"checked","sha256":"97312729c05b68eeee9974a665d7ca0faf046691dbe2db8e244bd126af10cbd0"}
+plcbench.audit.exp104 --check evidence/104-coupling/result
+{"files":5,"mode":"checked","sha256":"54eeed923d55d49cd8a16ceeb488373ae2e4b487f4d1d069924700f9aedd43fc"}
+plcbench.probes.missing_time --check evidence/105-missing-time/plan
+{"files":4,"mode":"checked","sha256":"cbdf6e5113195aa4d55d7256b638634dba9910c8bbdaaa2a3f48230063e00d1b"}
+plcbench.probes.missing_score --check evidence/105-missing-time/result
+{"files":4,"mode":"checked","sha256":"b1994efff4354af9df6f1fd2346dbf599d35f7d77f1113056c724bac6b81e5f3"}
+plcbench.audit.exp106 --check evidence/106-queries
+{"files":4,"mode":"checked","sha256":"d376390e4424ac07fa5eed02258a9bf241f21116740b41e97c2db0cb89624d84"}
+plcbench.audit.exp107 --check evidence/107-readings
+{"files":5,"mode":"checked","sha256":"1310f52434664737fcf85528daf6fca1b24e969d77991ac0f78fb21a631fae60"}
+plcbench.audit.exp107b --check evidence/107b-history
+{"files":4,"mode":"checked","sha256":"259e789ee797926e912fb1f1ae3e396b6705406071166da0c62daff7e26509bc"}
+{"clean":{"required_scans":1,"single_extra_bits":["q1@7","q1@6","q0@5","q1@5"]},"curve":[{"depth":0,"distance":0,"witness":["0000000000333222","0000032200333222"]},{"depth":1,"distance":1,"witness":["0000000000333222","0000032200333222"]},{"depth":2,"distance":2,"witness":["0000000000333222","0000032200333222"]},{"depth":3,"distance":4,"witness":["0000000000333222","0000032200333222"]},{"depth":4,"distance":4,"witness":["0000000000333222","0000032200333222"]},{"depth":5,"distance":4,"witness":["0000000000333222","0000032200333222"]},{"depth":6,"distance":4,"witness":["0000000000333222","0000032200333222"]},{"depth":7,"distance":4,"witness":["0000000000333222","0000032200333222"]},{"depth":8,"distance":4,"witness":["0000000000333222","0000032200333222"]}],"one_error":{"required_scans":3,"single_extra_bits":[]}}

@@ -29,6 +29,14 @@ python3 -B -S -m plcbench.verification.observe --id 0446447a77412295 --q 0 --rea
 python3 -B -S -m plcbench.verification.reset_history < evidence/107b-history/example.jsonl
 ```
 
+[Exp108–121b 团队报告](exp108-121.zh-CN.md)汇总七组历史未决记录、第二批跨仓首测、最少额外观测与按反馈补测。用 `sh scripts/recheck_108_121.sh` 离线复算。下面的例子会依次要求第一轮试验、根据第一轮读数选择下一次试验，最后定位到上升沿检测器。
+
+```sh
+python3 -B -S -m plcbench.verification.heartbeat
+python3 -B -S -m plcbench.verification.heartbeat 00000000
+python3 -B -S -m plcbench.verification.heartbeat 00000000 04440000
+```
+
 ## 可以单独复核的功能
 
 - [公共层](../plcbench/core)只解析布尔梯级、执行单拍、读入无标签任务和解释切换赋值。模型决策与评测不在这一层。
