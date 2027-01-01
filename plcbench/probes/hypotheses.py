@@ -84,9 +84,9 @@ def advance(beams, scores, allowed):
     return sorted(candidates, key=lambda x: (-x[1], x[0]))[:3]
 
 
-def replay(steps):
+def replay(steps, fields=FIELDS):
     beams = [("", 0.)]
-    for step, digits in zip(steps, FIELDS, strict=True):
+    for step, digits in zip(steps, fields, strict=True):
         if step["prefixes"] != [p for p, _ in beams]:
             raise ValueError("Invalid beam trace")
         beams = advance(beams, step["logits"], digits)

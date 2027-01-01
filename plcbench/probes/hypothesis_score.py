@@ -20,7 +20,7 @@ def native(out):
     return dict(structures=len(nets), failed=failed, probes=len(rows))
 
 
-def load_scores(base, name, system=SYSTEM):
+def load_scores(base, name, system=SYSTEM, fields=FIELDS):
     model_id, rev = MODELS[name]
     info = read(base / name / "run.json")
     previous = read(ROOT / "evidence/95-collab" / name / "run.json")
@@ -30,7 +30,7 @@ def load_scores(base, name, system=SYSTEM):
         raise ValueError("Snapshot or prompt mismatch")
     results = {}
     for r in read_rows(base / name / "scores.jsonl.gz"):
-        if r["key"] in results or replay(r["steps"]) != r["proposals"]:
+        if r["key"] in results or replay(r["steps"], fields) != r["proposals"]:
             raise ValueError("Inconsistent proposal")
         results[r["key"]] = r["proposals"]
     if set(results) != {r["key"] for r in read_rows(prompts)}:

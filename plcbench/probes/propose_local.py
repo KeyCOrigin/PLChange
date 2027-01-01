@@ -11,10 +11,10 @@ from .hypotheses import BASE, FIELDS, SYSTEM, advance, replay
 from .local import MODELS, prompt_tokens
 
 
-def propose(model, torch, ids, codes, device):
+def propose(model, torch, ids, codes, device, fields):
     inputs = torch.tensor([ids], device=device)
     beams, steps, cache = [("", 0.)], [], None
-    for pos, allowed in enumerate(FIELDS):
+    for pos, allowed in enumerate(fields):
         result = model(input_ids=inputs, past_key_values=cache, use_cache=True, logits_to_keep=1)
         cache = result.past_key_values
         tokens = [codes[x] for x in allowed]
@@ -22,21 +22,21 @@ def propose(model, torch, ids, codes, device):
         prefixes = [p for p, _ in beams]
         steps.append(dict(prefixes=prefixes, logits=logits))
         beams = advance(beams, logits, allowed)
-        if pos+1 < len(FIELDS):
+        if pos+1 < len(fields):
             parents = [prefixes.index(p[:-1]) for p, _ in beams]
             cache.reorder_cache(torch.tensor(parents, device=device))
             inputs = torch.tensor([[codes[p[-1]]] for p, _ in beams], device=device)
-    return dict(steps=steps, proposals=replay(steps))
+    return dict(steps=steps, proposals=replay(steps, fields))
 
 
-def inference(out, name, device):
+def inference(out, name, device, base=BASE, fields=FIELDS, system=SYSTEM):
     os.environ.update(HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1",
                       HF_HUB_DISABLE_TELEMETRY="1", TOKENIZERS_PARALLELISM="false")
     import torch
     import transformers
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
-    source = BASE / "plan/prompts.jsonl.gz"
+    source = base / "plan/prompts.jsonl.gz"
     model_id, revision = MODELS[name]
     folder = Path.home()/".cache/huggingface/hub"/("models--"+model_id.replace("/", "--"))/"snapshots"/revision
     old = read(ROOT / "evidence/95-collab" / name / "run.json")
@@ -54,7 +54,7 @@ def inference(out, name, device):
         raise ValueError("Ambiguous digit alphabet")
     metadata = dict(name=model_id, revision=revision, device=device, dtype=str(dtype),
                     torch=str(torch.__version__), transformers=transformers.__version__,
-                    source=digest(source), artifacts=old["artifacts"], system=SYSTEM, codes=codes,
+                    source=digest(source), artifacts=old["artifacts"], system=system, codes=codes,
                     beam=3, attention="sdpa", cache=True, thinking=False, threads=4)
     out.mkdir(parents=True, exist_ok=True)
     info, log, final = out/"run.json", out/"pending.jsonl", out/"scores.jsonl.gz"
@@ -73,9 +73,9 @@ def inference(out, name, device):
         for s in samples:
             if s["key"] in done:
                 continue
-            ids = prompt_tokens(tok, name, s["text"], SYSTEM)
+            ids = prompt_tokens(tok, name, s["text"], system)
             start = monotonic()
-            result = propose(model, torch, ids, codes, device)
+            result = propose(model, torch, ids, codes, device, fields)
             elapsed_ms = round(1000*(monotonic()-start), 2)
             f.write(dump(dict(result, key=s["key"], tokens=len(ids), ids_sha=sha(dump(ids).encode()),
                               solve_ms=elapsed_ms))+"\n")
@@ -93,5 +93,10 @@ if __name__ == "__main__":
     parser.add_argument("name", choices=MODELS)
     parser.add_argument("out", type=Path)
     parser.add_argument("--device", default="mps", choices=["mps", "cpu"])
+    parser.add_argument("--missing-time", action="store_true")
     args = parser.parse_args()
-    inference(args.out, args.name, args.device)
+    if args.missing_time:
+        from .missing_time import CASES, GRAMMAR, INSTRUCTION
+        inference(args.out, args.name, args.device, CASES, GRAMMAR, INSTRUCTION)
+    else:
+        inference(args.out, args.name, args.device)
