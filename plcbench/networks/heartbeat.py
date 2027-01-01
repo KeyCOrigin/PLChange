@@ -25,7 +25,7 @@ END_IF;
     return st.replace("END_FUNCTION_BLOCK", update+"END_FUNCTION_BLOCK"), wrapper
 
 
-def simulate(signals, times, pt, reset, mode):
+def simulate(signals, times, pt, reset, mode, cut=8):
     if mode not in ("free", "latch", "closed"):
         raise ValueError("Invalid path")
     starts = next((i for i, v in enumerate(signals) if v & 2), len(times))
@@ -34,7 +34,7 @@ def simulate(signals, times, pt, reset, mode):
     age = None
     trace, applied = [], []
     for i, (word, now) in enumerate(zip(signals, times, strict=True)):
-        if i == 8:
+        if i == cut:
             if reset == 0:
                 up = 0
             elif reset == 1:
