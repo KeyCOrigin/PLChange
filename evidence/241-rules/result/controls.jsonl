@@ -1,0 +1,11 @@
+{"alerts":[[1,"self_copy"]],"expected":true,"test":"x := x;"}
+{"alerts":[],"expected":false,"test":"a := not a;"}
+{"alerts":[[1,"redundant_test"]],"expected":true,"test":"z := x or x;"}
+{"alerts":[],"expected":false,"test":"a := x;\na := a + 1;"}
+{"alerts":[[2,"overwrite"]],"expected":true,"test":"a := x;\na := 1;"}
+{"alerts":[],"expected":false,"test":"if a = ab then"}
+{"alerts":[[1,"redundant_test"]],"expected":true,"test":"if a = a then"}
+{"alerts":[[1,"constant_guard"]],"expected":true,"test":"if true then"}
+{"alerts":[[1,"opposed_names"]],"expected":true,"test":"bopen := bclose;"}
+{"alerts":[[2,"double_call"]],"expected":true,"test":"f();\nf();"}
+{"alerts":[],"expected":false,"test":"if not a then"}
