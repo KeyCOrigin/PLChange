@@ -62,6 +62,10 @@ def recommend(bank,width,uses=1,fee=1,limit=8,*,certified=False):
         raise ValueError("Preview budget out of range")
     memo={}
     f=preview(bank,width,details=memo,limit=limit,certified=certified)
+    return realize(bank,width,uses,fee,f,memo)
+
+
+def realize(bank,width,uses,fee,f,memo):
     chosen=route(f,uses,fee)
     if f["reason"]=="empty":
         p=dict(status="empty",work=0)
@@ -71,13 +75,14 @@ def recommend(bank,width,uses=1,fee=1,limit=8,*,certified=False):
         p=conflict(bank,width,f["pair"])
     elif chosen=="feedback" and "witness" in memo:
         p=build(bank,width,memo["witness"])
-        if p["price"]!=(f["fixed_floor"] if certified else f["upper"])-f["gap"]:
+        if p["price"]!=(f["fixed_floor"] if "fixed_floor" in f else f["upper"])-f["gap"]:
             raise ValueError("Estimate does not match feasible path")
     else:
         chosen="fixed"
         p=cover(bank,width,memo["pairs"],memo["best"])
     p["work"]+=f["work"]
     return dict(features=f,choice=chosen,plan=p)
+
 
 def dispatch(bank,width,uses=1,fee=1,limit=8,*,triples=False):
     """Default live entry. Strict savings concern execution cost, not measured compute time."""

@@ -101,3 +101,13 @@ class ScreenTests(unittest.TestCase):
         t=dispatch(bank,4,triples=True)
         self.assertEqual(t["choice"],"feedback")
         self.assertLess(t["plan"]["price"],t["features"]["fixed_floor"])
+
+    def test_third_stage_with_hidden_versions(self):
+        from plcbench.audit.exp162 import latent
+        from plcbench.verification.third import fallback
+        from plcbench.verification.routing import verify
+        bank=next(bank for k,bank in latent() if k=="21")
+        d=fallback(bank,3)
+        self.assertLessEqual(d["features"]["visited"],64)
+        self.assertEqual(d["plan"]["price"],3450)
+        verify(bank,3,{"guarded":d["plan"]})
