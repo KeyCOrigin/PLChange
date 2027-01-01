@@ -11,7 +11,7 @@ from .screen import route
 from .strategy import encode_options
 
 
-def fallback(bank,width,uses=1,fee=1):
+def fallback(bank,width,uses=1,fee=1,*,tight=False):
     memo={}
     f=preview(bank,width,details=memo,certified="triples")
     route(f,uses,fee)
@@ -26,7 +26,10 @@ def fallback(bank,width,uses=1,fee=1):
     work+=len(best)
     full=(1<<len(memo["pairs"]))-1
     floors=[f["upper"]] if "upper" in f else []
-    for count in (3,4):
+    # Optional exact fixed lower bound for tiny alphabets. One and two
+    # actions are already checked by inspect. Never expand a ninth family.
+    small=tight and len(shortlist)<=8
+    for count in (range(3,len(shortlist)+1) if small else (3,4)):
         for group in combinations(shortlist[:8],count):
             union=0
             work+=1
@@ -36,7 +39,7 @@ def fallback(bank,width,uses=1,fee=1):
                 floors.append(sum(v[0] for v,_ in group))
         if len(shortlist)==9:
             floors.append(shortlist[8][0][0]+sum(v[0] for v,_ in shortlist[:count-1]))
-    if len(shortlist)>=5:
+    if not small and len(shortlist)>=5:
         floors.append(sum(v[0] for v,_ in shortlist[:5]))
     floor=max(f["fixed_floor"],min(floors))
     if floor<=f["lower"]:
