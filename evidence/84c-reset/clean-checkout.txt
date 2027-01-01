@@ -1,0 +1,53 @@
+3bf1ecea5b13978cd9f8b68463c295e472f68791
+Python 3.14.8
+test_time_units_and_low_bits (test_ablation.FeatureAblations.test_time_units_and_low_bits) ... ok
+test_train_only_bounds_and_invariance (test_ablation.FeatureAblations.test_train_only_bounds_and_invariance) ... ok
+test_entity_rejected (test_contacts.Contacts.test_entity_rejected) ... ok
+test_locality_and_negation (test_contacts.Contacts.test_locality_and_negation) ... ok
+test_bad_pin_duplicate_or_unknown_write (test_core.ScanTests.test_bad_pin_duplicate_or_unknown_write) ... ok
+test_before_and_after_writes (test_core.ScanTests.test_before_and_after_writes) ... ok
+test_polarity_and_parallel_paths (test_core.ScanTests.test_polarity_and_parallel_paths) ... ok
+test_switch_assignments_share_one_old_snapshot (test_core.ScanTests.test_switch_assignments_share_one_old_snapshot) ... ok
+test_t2_payload_has_no_labels (test_core.ScanTests.test_t2_payload_has_no_labels) ... ok
+test_hidden_targets_are_executable (test_corpus.CorpusTests.test_hidden_targets_are_executable) ... ok
+test_counter_edges_and_minimum (test_difficulty.OfflineAudit.test_counter_edges_and_minimum) ... ok
+test_holdout_and_ties (test_difficulty.OfflineAudit.test_holdout_and_ties) ... ok
+test_labels_and_witnesses (test_difficulty.OfflineAudit.test_labels_and_witnesses) ... ok
+test_matching_is_disjoint (test_difficulty.OfflineAudit.test_matching_is_disjoint) ... ok
+test_risk_scoring (test_difficulty.OfflineAudit.test_risk_scoring) ... ok
+test_t2_against_archive (test_difficulty.OfflineAudit.test_t2_against_archive) ... ok
+test_timer_boundary_and_inactive_tof (test_difficulty.OfflineAudit.test_timer_boundary_and_inactive_tof) ... ok
+test_grid_covers_state_space_and_all_four_signals (test_edges.EdgeMemory.test_grid_covers_state_space_and_all_four_signals) ... ok
+test_longest_delay_and_scope (test_edges.EdgeMemory.test_longest_delay_and_scope) ... ok
+test_minimality_and_gate_ablations (test_edges.EdgeMemory.test_minimality_and_gate_ablations) ... ok
+test_crosscheck_all_accepted_updates (test_migration.MigrationTests.test_crosscheck_all_accepted_updates) ... ok
+test_rejected_cannot_be_repaired (test_migration.MigrationTests.test_rejected_cannot_be_repaired) ... ok
+test_retest_then_search_and_verify_by_compiled_transitions (test_migration.MigrationTests.test_retest_then_search_and_verify_by_compiled_transitions) ... ok
+test_controls_and_counterfactual (test_order_stress.MatchedOrder.test_controls_and_counterfactual) ... ok
+test_inputs_are_unique_matched_and_external (test_order_stress.MatchedOrder.test_inputs_are_unique_matched_and_external) ... ok
+test_no_silent_generalization_of_low_reset (test_order_stress.MatchedOrder.test_no_silent_generalization_of_low_reset) ... ok
+test_all_short_prefixes (test_reset_boundary.ResetBoundary.test_all_short_prefixes) ... ok
+test_immediate_vs_delayed (test_reset_boundary.ResetBoundary.test_immediate_vs_delayed) ... ok
+test_same_q_different_future_at_switch (test_reset_boundary.ResetBoundary.test_same_q_different_future_at_switch) ... ok
+test_one_field_perturbations (test_timing.SwitchObserverTests.test_one_field_perturbations) ... ok
+test_retained_history (test_timing.SwitchObserverTests.test_retained_history) ... ok
+test_unsupported_target (test_timing.SwitchObserverTests.test_unsupported_target) ... ok
+test_independent_xml_and_all_labels (test_verification.Bench.test_independent_xml_and_all_labels) ... ok
+test_invalid_materials (test_verification.Bench.test_invalid_materials) ... ok
+test_partial_alternate_incorrect (test_verification.Bench.test_partial_alternate_incorrect) ... ok
+test_reset_and_integrity (test_verification.Bench.test_reset_and_integrity) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.373s
+
+OK
+python3 -B -S -m plcbench.audit.exp83 --check evidence/83-audit
+{"files":6,"mode":"checked","sha256":"8b133e7279244425fa83fb5a0311538c57eb0a904c35ab370dd4b12161d61ac1"}
+python3 -B -S -m plcbench.audit.exp83b --check evidence/83b-ablation
+{"files":5,"mode":"checked","sha256":"302835c5e43a0afb5787d599ecc6d835865b5f6493e70a65220da889c97a30aa"}
+python3 -B -S -m plcbench.audit.exp84a --check evidence/84a-edges
+{"files":4,"mode":"checked","sha256":"b4afd0e169d22501a8a801ffa745db4042377b7a2675f4af3a8fc50245fd032d"}
+python3 -B -S -m plcbench.audit.exp84b --check evidence/84b-order
+{"files":6,"mode":"checked","sha256":"731174bc77df99913ee34c188a4e873247809756114e288239814888ce2c61e3"}
+python3 -B -S -m plcbench.audit.exp84c --check evidence/84c-reset
+{"files":5,"mode":"checked","sha256":"b170da602f0363f185457c065814384b2632a241bfa9c26d5f38efc180a7e042"}
