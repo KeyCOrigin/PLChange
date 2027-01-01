@@ -1,0 +1,16 @@
+{"dt":10,"early":true,"first":600009,"gap":599999,"immediate":false,"mode":"retained","pt":600000}
+{"dt":10,"early":true,"first":600000,"gap":600000,"immediate":true,"mode":"retained","pt":600000}
+{"dt":10,"early":true,"first":600001,"gap":600001,"immediate":true,"mode":"retained","pt":600000}
+{"dt":10,"early":true,"first":1200000,"gap":1200000,"immediate":true,"mode":"retained","pt":600000}
+{"dt":100,"early":true,"first":600099,"gap":599999,"immediate":false,"mode":"retained","pt":600000}
+{"dt":100,"early":true,"first":600000,"gap":600000,"immediate":true,"mode":"retained","pt":600000}
+{"dt":100,"early":true,"first":600001,"gap":600001,"immediate":true,"mode":"retained","pt":600000}
+{"dt":100,"early":true,"first":1200000,"gap":1200000,"immediate":true,"mode":"retained","pt":600000}
+{"dt":1000,"early":true,"first":600999,"gap":599999,"immediate":false,"mode":"retained","pt":600000}
+{"dt":1000,"early":true,"first":600000,"gap":600000,"immediate":true,"mode":"retained","pt":600000}
+{"dt":1000,"early":true,"first":600001,"gap":600001,"immediate":true,"mode":"retained","pt":600000}
+{"dt":1000,"early":true,"first":1200000,"gap":1200000,"immediate":true,"mode":"retained","pt":600000}
+{"dt":12000,"early":true,"first":611999,"gap":599999,"immediate":false,"mode":"retained","pt":600000}
+{"dt":12000,"early":true,"first":600000,"gap":600000,"immediate":true,"mode":"retained","pt":600000}
+{"dt":12000,"early":true,"first":600001,"gap":600001,"immediate":true,"mode":"retained","pt":600000}
+{"dt":12000,"early":true,"first":1200000,"gap":1200000,"immediate":true,"mode":"retained","pt":600000}
