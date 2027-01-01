@@ -1,0 +1,1 @@
+{"clocks":31,"counts":{"all_clean":87,"all_down":85,"all_up":87,"both":87,"first":86,"one_down":85,"one_error":72,"one_up":87,"second":44},"groups":979,"minimum_distance":{"0":1,"1":2,"11":1,"2":13,"3":29,"4":27,"5":12,"6":2,"8":1},"previous_exceptions":4,"status":{"identified":191,"inconsistent":700,"unresolved":88}}
