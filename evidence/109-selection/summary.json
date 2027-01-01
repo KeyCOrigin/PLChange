@@ -1,0 +1,1 @@
+{"cost":{"exact":{"1":32},"greedy":{"1":28,"2":4}},"false_independence":32,"fields":{"backup.q0@8":30,"backup.q0@9":2},"fixed_first":30,"groups":7,"logs":32,"no_log":[[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1]],"solved":{"all":32,"backup":32,"original":2,"time":2,"unavailable":0},"wrong_two_errors":333}
