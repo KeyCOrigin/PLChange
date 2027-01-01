@@ -222,9 +222,9 @@ test_delay (test_waitpath.WaitPath.test_delay) ... ok
 test_no_spurious_start (test_waitpath.WaitPath.test_no_spurious_start) ... ok
 
 ----------------------------------------------------------------------
-Ran 220 tests in 3.196s
+Ran 220 tests in 3.015s
 
 OK
-python3 -B -S -m plcbench.audit.exp218 --plan --check evidence/218-holdout/plan
-{"files":3,"mode":"checked","sha256":"4eec97a0f95cbeaabe7252cf077e1fc55debee6075cab06830ffa746cbf4d7c5"}
+python3 -B -S -m plcbench.audit.exp218 --check evidence/218-holdout/result
+{"files":2,"mode":"checked","sha256":"f4d49a98f40c0c12ed1708a087c5756ba58b8eee519781fd25952c2d87527863"}
 Pinned upstream assets unchanged
