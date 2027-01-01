@@ -1,0 +1,99 @@
+{"accepted":24,"descriptors":["TwinCAT AW_Joint v1.0/TwinCAT AW_Joint v1.0/AW_PLC/AW_PLC.plcproj","TwinCAT AW_Joint v1.0/TwinCAT AW_Joint v1.0/TwinCAT AW_Joint v1.0.tsproj"],"prior_owner":false,"repo":"InnoboticsSRL/aw_joint_twincat","skipped":{},"status":"ok"}
+{"accepted":8,"descriptors":["Pneumatiikkanostinjakuljetin/Pneumatiikkanostinjakuljetin/Ohjaus/Ohjaus.plcproj","Pneumatiikkanostinjakuljetin/Pneumatiikkanostinjakuljetin/Pneumatiikkanostinjakuljetin.tsproj"],"prior_owner":false,"repo":"Mylliis/Pneumatiikkaotin-ja-kuljetin","skipped":{},"status":"ok"}
+{"accepted":13,"descriptors":["TwinCAT/External_Force_Control/External_Force_Control/External_Force_Control.tsproj","TwinCAT/External_Force_Control/External_Force_Control/PLC_Control/PLC_Control.plcproj","TwinCAT/Local_Force_Control/Local_Force_Control/Local_Force_Control/Force_Ctrl_PLC/Force_Ctrl_PLC.plcproj","TwinCAT/Local_Force_Control/Local_Force_Control/Local_Force_Control/Local_Force_Control.tsproj","TwinCAT/RotaryEncoderTest/RotaryEncoderTest/PLC_Ctrl/PLC_Ctrl.plcproj","TwinCAT/RotaryEncoderTest/RotaryEncoderTest/RotaryEncoderTest.tsproj","TwinCAT/UDP_Client/UDP_Client_2/UDP_Client_2/UDP_Client_2.tsproj","TwinCAT/UDP_Client/UDP_Test_Client/UDP_Test_Client/UDP_Test_Client.tsproj"],"prior_owner":false,"repo":"LeanderVonSeelstrang/xts_cartpole","skipped":{"duplicate":2},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":false,"repo":"MartoNievas/cursada-2026","skipped":{"cap":46,"duplicate":1,"scope":12},"status":"ok"}
+{"accepted":8,"descriptors":["PickAndPlaceUnit/PickAndPlacePlc/PickAndPlacePlc.plcproj","PickAndPlaceUnit/PickAndPlaceUnit.tsproj"],"prior_owner":false,"repo":"grybtsov/sewtsplc","skipped":{},"status":"ok"}
+{"accepted":20,"descriptors":["TwinCAT_Master/Nonplanar_Master/Nonplanar_Master.plcproj","TwinCAT_Master/TwinCAT_Master.tsproj"],"prior_owner":false,"repo":"Mo7t0n/TwinCAT_Master","skipped":{},"status":"ok"}
+{"accepted":3,"descriptors":["TCP_IP_Client_Serveur/Sans titre1/Sans titre1.plcproj","TCP_IP_Client_Serveur/TCP_IP_Client_Serveur.tsproj"],"prior_owner":false,"repo":"YohannBeckhoff/TCP_IP_Client_Serveur","skipped":{},"status":"ok"}
+{"accepted":3,"descriptors":["ZeroTorque/ZeroTorque.tsproj","ZeroTorque/ZeroTorque/ZeroTorque.plcproj"],"prior_owner":false,"repo":"cantorxu/ZeroTorque","skipped":{},"status":"ok"}
+{"accepted":7,"descriptors":["TcSocketHelper_SingleClientString/TcSocketHelper_SingleClientString.tsproj","TcSocketHelper_SingleClientString/TcSocketHelper_SingleClientString/TcSocketHelper_SingleClientString.plcproj"],"prior_owner":false,"repo":"jjddvv/Comunicacion-TCPIP-Beckoff","skipped":{},"status":"ok"}
+{"accepted":2,"descriptors":[],"prior_owner":false,"repo":"taiweipeng/IndustrialDeviceSystem","skipped":{"scope":1},"status":"ok"}
+{"accepted":2,"descriptors":[],"prior_owner":false,"repo":"2-Dude-Studios/factory-twin-starter","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":false,"repo":"DocDamage/MUGENX","skipped":{"cap":163,"duplicate":62},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":false,"repo":"Otaku-Wars/Ikemen-Go","skipped":{"cap":78},"status":"ok"}
+{"accepted":19,"descriptors":[],"prior_owner":false,"repo":"Punkspawn/NVM-AquaFeed-Platform","skipped":{},"status":"ok"}
+{"accepted":4,"descriptors":[],"prior_owner":false,"repo":"7jep7/plc-copilot","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":["Assembly_and_ST.apj","Temp/Assembly_and_ST.apj"],"prior_owner":false,"repo":"AEduardo-dev/ST","skipped":{"cap":369,"duplicate":24,"scope":1},"status":"ok"}
+{"accepted":1,"descriptors":[],"prior_owner":false,"repo":"AhmetErenLapanta/financial-assistant","skipped":{},"status":"ok"}
+{"accepted":6,"descriptors":["Robot_control/robot_control.apj"],"prior_owner":false,"repo":"Andreasgdp/Drawing-robot-semester-1","skipped":{},"status":"ok"}
+{"accepted":6,"descriptors":[],"prior_owner":false,"repo":"AzusaShikibu/HvIrBz","skipped":{},"status":"ok"}
+{"accepted":2,"descriptors":["ReceivingMQTT/ReceivingMQTT.plcproj","SendingMQTT/SendingMQTT.plcproj","TwinCAT HomeAssistant MQTT.tsproj"],"prior_owner":false,"repo":"Barteling/TwinCAT-and-MQTT","skipped":{},"status":"ok"}
+{"accepted":15,"descriptors":["plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/Pannenkoek.tsproj","plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/PannenkoekSysteem.plcproj","src/Weegschaal/WeegschaalPLC/WeegschaalPLC/Weegschaal/Weegschaal.plcproj","src/Weegschaal/WeegschaalPLC/WeegschaalPLC/WeegschaalPLC.tsproj","tests/PLC/MQTT_PLC/MQTT_PLC/MQTT_PLC.tsproj","tests/PLC/MQTT_PLC/MQTT_PLC/MQTT_PLC_TEST/MQTT_PLC_TEST.plcproj","tests/PLC/TCVisionTest/TCVisionTest/PLC/PLC.plcproj","tests/PLC/TCVisionTest/TCVisionTest/TCVisionTest.tsproj"],"prior_owner":false,"repo":"BowenS123/2EAI-PEN-2526-Industry4","skipped":{"scope":4},"status":"ok"}
+{"accepted":6,"descriptors":["MobileMachine/MobileMachine.apj"],"prior_owner":false,"repo":"ChristophAltenbuchner/MobileMachineDemo","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":["stewart-crane-autonomy/Crane_PLC/SFICrane.tsproj","stewart-crane-autonomy/Crane_PLC/SFICranePLC/SFICranePLC.plcproj"],"prior_owner":false,"repo":"EliasLand/stewart-crane-autonomy","skipped":{"cap":29},"status":"ok"}
+{"accepted":4,"descriptors":["CoolingSystem/ImpiantoDiRaffreddamento.project","RailVehicle/VeicoloSuRotaia.project","Semaforo/SemaforoCompleto.project","Serbatoio/Serbatoio.project"],"prior_owner":false,"repo":"GHManu/Codesys-Projects","skipped":{},"status":"ok"}
+{"accepted":5,"descriptors":[],"prior_owner":false,"repo":"IgnacBrychta/ElevatorSIM_PLC","skipped":{"duplicate":5},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":false,"repo":"Ingenieria-de-software-I-alumnos/parciales-viejos","skipped":{"cap":312,"scope":1},"status":"ok"}
+{"accepted":15,"descriptors":[],"prior_owner":false,"repo":"KeYProject/key","skipped":{},"status":"ok"}
+{"accepted":6,"descriptors":["GroupProjectBR.apj"],"prior_owner":false,"repo":"Kubasto3/Group_Project_BR_repo","skipped":{},"status":"ok"}
+{"accepted":6,"descriptors":["PDxx/PDxx.tsproj","PDxx/PDxxPLC/PDxxPLC.plcproj"],"prior_owner":false,"repo":"LP-Reol/PDxx","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":false,"repo":"LeCoinEnBande/OOnoz","skipped":{"cap":180,"scope":33},"status":"ok"}
+{"accepted":11,"descriptors":[],"prior_owner":false,"repo":"Maksos14/study_plc","skipped":{"duplicate":2},"status":"ok"}
+{"accepted":1,"descriptors":["TesinaTwinCAT/TesinaTwinCAT/PLC/PLC.plcproj","TesinaTwinCAT/TesinaTwinCAT/TesinaTwinCAT.tsproj"],"prior_owner":false,"repo":"MirkoAbballe/MedOfficeSafetySystem","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":false,"repo":"NicolasAnquetil/NewOrion","skipped":{"cap":1,"scope":13},"status":"ok"}
+{"accepted":1,"descriptors":["spro-4-rd-pendulum-main/spro4_pendulum.apj"],"prior_owner":false,"repo":"Noah091213/Semester-project-4-Inverted-pendulum","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":false,"repo":"OBJECTSEMANTICS/GraphQL","skipped":{"cap":133,"scope":1},"status":"ok"}
+{"accepted":1,"descriptors":[],"prior_owner":false,"repo":"Pedroh404-UFMG/bancada-dosagem-rt","skipped":{},"status":"ok"}
+{"accepted":6,"descriptors":["TwinCAT ProjectMov/TwinCAT ProjectMov.tsproj","TwinCAT ProjectMov/Untitled1/Untitled1.plcproj"],"prior_owner":false,"repo":"Post-Processing-System/TwinCAT-ProjectMovHSL1","skipped":{},"status":"ok"}
+{"accepted":1,"descriptors":[],"prior_owner":false,"repo":"PowerBard007/minor_proj","skipped":{},"status":"ok"}
+{"accepted":10,"descriptors":[],"prior_owner":false,"repo":"SebasDev97/RoyalKerckhaert-dashboard","skipped":{},"status":"ok"}
+{"accepted":13,"descriptors":[],"prior_owner":false,"repo":"SymbianSource/oss.FCL.sf.os.ossrv","skipped":{"duplicate":1,"scope":3},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":false,"repo":"TelescopeSt/TelescopeBloc","skipped":{"cap":46,"scope":42},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":false,"repo":"UMTIkemen/UMT-Ikemen-","skipped":{"cap":254,"duplicate":9,"scope":1},"status":"ok"}
+{"accepted":3,"descriptors":["Program/XPlanar_GamePad/Untitled1/Untitled1.plcproj","Program/XPlanar_GamePad/XPlanar_GamePad.tsproj"],"prior_owner":false,"repo":"YukiS7717/XPlanar_GamePad","skipped":{},"status":"ok"}
+{"accepted":10,"descriptors":["TwinCAT Project3/TwinCAT Project3.tsproj","TwinCAT Project3/Untitled1/Untitled1.plcproj","TwinCAT Project3/Untitled2/Untitled2.plcproj","TwinCAT Project3/Untitled3/Untitled3.plcproj"],"prior_owner":false,"repo":"Z33force/TC-VEAUTOM","skipped":{},"status":"ok"}
+{"accepted":1,"descriptors":["TwinCAT Project156/TwinCAT Project156.tsproj","TwinCAT Project156/Untitled1/Untitled1.plcproj"],"prior_owner":false,"repo":"adhillon26/TestMQTT","skipped":{},"status":"ok"}
+{"accepted":12,"descriptors":["AdvancedFinalProject/AdvancedFinalProject.tsproj","AdvancedFinalProject/PLC1/PLC1.plcproj"],"prior_owner":false,"repo":"bcs9699/AdvancedFinalProject","skipped":{},"status":"ok"}
+{"accepted":6,"descriptors":["cassette_loader/CassetteLoaderPLC/CassetteLoaderPLC.plcproj","cassette_loader/cassette_loader.tsproj"],"prior_owner":false,"repo":"benriordon/Cassette_Loader","skipped":{},"status":"ok"}
+{"accepted":2,"descriptors":["RobotKolPLC.project"],"prior_owner":false,"repo":"berkaydal03/RobotKolSim","skipped":{},"status":"ok"}
+{"accepted":2,"descriptors":["DatabasePyAds/DatabasePyAds/DatabasePyAds/DatabasePyAds.plcproj"],"prior_owner":false,"repo":"danielmuellernavarro/DatabasePyAds","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":false,"repo":"epics-rs/epics-rs","skipped":{"cap":60,"scope":48},"status":"ok"}
+{"accepted":3,"descriptors":[],"prior_owner":false,"repo":"ez889/VFD-control-for-conveyor","skipped":{},"status":"ok"}
+{"accepted":2,"descriptors":[],"prior_owner":false,"repo":"gabrielryu/lift_toyprj","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":false,"repo":"gettimothy/Croquet64SDK","skipped":{"cap":170},"status":"ok"}
+{"accepted":4,"descriptors":[],"prior_owner":false,"repo":"gstn-caruso/cuis-ui","skipped":{"scope":1},"status":"ok"}
+{"accepted":1,"descriptors":["CODESYS/CODESYS_PF_AYCD.project"],"prior_owner":false,"repo":"ignaciomartinduci/AyCD","skipped":{},"status":"ok"}
+{"accepted":5,"descriptors":[],"prior_owner":false,"repo":"jnyam25/genesis","skipped":{},"status":"ok"}
+{"accepted":7,"descriptors":[],"prior_owner":false,"repo":"jolatime/CS-Projects","skipped":{},"status":"ok"}
+{"accepted":15,"descriptors":[],"prior_owner":false,"repo":"marmotta03/ing-software","skipped":{"scope":2},"status":"ok"}
+{"accepted":3,"descriptors":[],"prior_owner":false,"repo":"mdrahmed/ctf1-cps6963","skipped":{"duplicate":1,"scope":11},"status":"ok"}
+{"accepted":7,"descriptors":["CamAutomat1/CamAutomat1.apj"],"prior_owner":false,"repo":"mortezashah/Lab3","skipped":{},"status":"ok"}
+{"accepted":3,"descriptors":["Device_Management/Device_Management/PLC/PLC.plcproj","Device_Management/Devices_Management/Devices_Management.tsproj","Device_Management/Devices_Management/PLC_01/PLC_01.plcproj"],"prior_owner":false,"repo":"mozagame/BeckoffPLC_Device_Management","skipped":{},"status":"ok"}
+{"accepted":2,"descriptors":["Codesys/Codigo Automatico MATLAB/Codesys_Codigo_Auto.project","Codesys/control_CODESYS.project"],"prior_owner":false,"repo":"nahuelpucciarelli/AyCD-Proyecto","skipped":{},"status":"ok"}
+{"accepted":1,"descriptors":[],"prior_owner":false,"repo":"oktaycit/CNCRevizyon","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":false,"repo":"pdebruic/seaside-css-frameworks","skipped":{"cap":564,"duplicate":2,"scope":1},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":false,"repo":"pestefo/roamber12","skipped":{"cap":22,"scope":22},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":false,"repo":"pharo-contributions/CSSParser","skipped":{"cap":262,"scope":18},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":false,"repo":"pharo-pkg/pakbot","skipped":{"cap":500,"scope":82},"status":"ok"}
+{"accepted":16,"descriptors":[],"prior_owner":false,"repo":"phenax/aoc-2024-smalltalk","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":["PT_KB_V01.apj"],"prior_owner":false,"repo":"predragbajovic/PT_KB_V01","skipped":{"cap":29,"duplicate":2},"status":"ok"}
+{"accepted":5,"descriptors":[],"prior_owner":false,"repo":"rafal-celinski/text-game-in-various-programming-paradigms","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":false,"repo":"robvanlopik/Pots","skipped":{"cap":36,"scope":10},"status":"ok"}
+{"accepted":18,"descriptors":[".project"],"prior_owner":false,"repo":"scgbern/scgpico","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":["codesys/ArdisControL1.project","codesys/ArdisControl.project","codesys/ArdisControlOld.project","codesys/ArdisControlSynchronization.project"],"prior_owner":false,"repo":"senystudio/ArdisCVDCore","skipped":{"cap":15},"status":"ok"}
+{"accepted":6,"descriptors":["sys/src/external/flex/.indent.pro","sys/src/external/itcl/.project"],"prior_owner":false,"repo":"staalmannen/APExp","skipped":{},"status":"truncated"}
+{"accepted":2,"descriptors":[],"prior_owner":false,"repo":"tawfiqueeeM/PanchaRupa","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":false,"repo":"tom95/TOMSpaceshooter","skipped":{"cap":103,"scope":1},"status":"ok"}
+{"accepted":2,"descriptors":[],"prior_owner":false,"repo":"tonyplotnikov/plc-ics","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":true,"repo":"ErikOnBike/CodeParadise","skipped":{"cap":991,"scope":28},"status":"ok"}
+{"accepted":18,"descriptors":["RobotBasisProject/RobotBasisProject.apj"],"prior_owner":true,"repo":"br-automation-community/robot-basis","skipped":{"duplicate":1,"scope":2},"status":"ok"}
+{"accepted":18,"descriptors":[],"prior_owner":true,"repo":"drdavidf/Cuis-Smalltalk-Frog","skipped":{"duplicate":1},"status":"ok"}
+{"accepted":21,"descriptors":["DevOps/DevOpsDemo/DevOpsDemo.apj"],"prior_owner":true,"repo":"BRDK-Public/EventAiAndDevOps","skipped":{},"status":"ok"}
+{"accepted":10,"descriptors":["WP7_Implementation/T7.1/Codesys program example.project"],"prior_owner":true,"repo":"EuropeanSpallationSource/FlexRICAN","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":true,"repo":"ba-st/Stargate","skipped":{"cap":151,"scope":110},"status":"ok"}
+{"accepted":24,"descriptors":[".project/cds-text-sync-reference-project.project"],"prior_owner":true,"repo":"ArthurkaX/cds-text-sync-reference-project","skipped":{"cap":25,"duplicate":6,"scope":2},"status":"ok"}
+{"accepted":16,"descriptors":["DatabaseConnectSample/DatabaseConnection.tsproj","DatabaseConnectSample/database_connection/database_connection.plcproj"],"prior_owner":true,"repo":"Beckhoff-JP/tc_influxdb_client","skipped":{},"status":"ok"}
+{"accepted":1,"descriptors":["TwinCAT_Projects/TwinCAT-CiA402-CPP/TwinCAT-CANopen-CPP-Copley/PLC1/PLC1.plcproj","TwinCAT_Projects/TwinCAT-CiA402-CPP/TwinCAT-CANopen-CPP-Copley/TwinCAT-CANopen-CPP-Copley.tsproj","TwinCAT_Projects/TwinCAT-FMI-CiA402-Drive/TwinCAT-FMI-CiA402-Drive/PLC1/PLC1.plcproj","TwinCAT_Projects/TwinCAT-FMI-CiA402-Drive/TwinCAT-FMI-CiA402-Drive/TwinCAT-FMI-CiA402-Drive.tsproj"],"prior_owner":true,"repo":"Beckhoff-USA-Community/AAG_TwinCAT_CiA402_CANopen_CPP_FMU_MATLAB","skipped":{"duplicate":1},"status":"ok"}
+{"accepted":10,"descriptors":[],"prior_owner":true,"repo":"Cuis-Smalltalk/CodeExamples","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":true,"repo":"ObjectProfile/roamber2","skipped":{"cap":27,"scope":24},"status":"ok"}
+{"accepted":18,"descriptors":[],"prior_owner":true,"repo":"Ondeoma/skaka","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":["RoboConnect.Dobot/DobotCR3Example/DobotCR3Example.plcproj","RoboConnect.Dobot/RoboConnect.Dobot.tsproj","RoboConnect.Dobot/RoboConnect_Dobot/RoboConnect_Dobot.plcproj","RoboConnect.Dobot/RoboConnect_Dobot_Tests/RoboConnect_Dobot_Tests.plcproj"],"prior_owner":true,"repo":"Plc-RoboConnect/RoboConnect.Dobot","skipped":{"scope":211},"status":"ok"}
+{"accepted":12,"descriptors":["Project Industrial Automation/PLC/PLC.plcproj","Project Industrial Automation/Project Industrial Automation.tsproj"],"prior_owner":true,"repo":"Rintintink/BeckhoffProject","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":true,"repo":"ThorstenBrach/M2X_PLC","skipped":{"cap":108},"status":"ok"}
+{"accepted":12,"descriptors":["src/CNM_CycleManagerInterfaceTestLib/CycleManagerInterfaceTests.tsproj","src/CNM_CycleManagerInterfaceTestLib/CycleManagerInterfaceTests/CycleManagerInterfaceTests.plcproj","src/CNM_CycleManagerInterfaces/CNM_CycleManagerInterfaces.tsproj","src/CNM_CycleManagerInterfaces/CycleManagerInterfaceLib.plcproj/CycleManagerInterfaceLib.plcproj"],"prior_owner":true,"repo":"ekvipCinnamon/CNM_CycleManagerInterfaces","skipped":{},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":true,"repo":"feenkcom/gt4changes","skipped":{"cap":173,"scope":1},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":true,"repo":"hpi-swa-lab/sb-terminal","skipped":{"cap":18},"status":"ok"}
+{"accepted":24,"descriptors":[".project"],"prior_owner":true,"repo":"moosetechnology/gt-v1","skipped":{"cap":967,"scope":349},"status":"ok"}
+{"accepted":24,"descriptors":[],"prior_owner":true,"repo":"pavel-krivanek/terminal","skipped":{"cap":7,"scope":6},"status":"ok"}
+{"accepted":1,"descriptors":[],"prior_owner":true,"repo":"sm-pranav/IIoT-Predictive-Maintenance-S7-1200","skipped":{},"status":"ok"}
+{"accepted":3,"descriptors":["TwinCat/Industrial_Informatics_OPC_UA_server/Industrial_Informatics_OPC_UA_server.tsproj","TwinCat/Industrial_Informatics_OPC_UA_server/PLC/PLC.plcproj"],"prior_owner":true,"repo":"truondin/industrial_informatics2","skipped":{},"status":"ok"}

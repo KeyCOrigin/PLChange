@@ -1,0 +1,25 @@
+"""Cache immutable public objects from the committed intake. No upstream code execution."""
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import os
+from plcbench.audit import exp182,exp187
+from plcbench.audit.exp97 import check_native
+from plcbench.networks.intake import fetch,git_id
+
+exp182.verify()
+check_native(exp187.BASE/"plan")
+cache=Path(os.environ["PLC_EIGHTH"])
+cache.mkdir(parents=True,exist_ok=True)
+rows=exp187.selection()
+
+
+def get(row):
+    return fetch(row,cache) and git_id((cache/row["blob"]).read_bytes())==row["blob"]
+
+
+with ThreadPoolExecutor(8) as pool:
+    count=0
+    for i,ok in enumerate(pool.map(get,rows),1):
+        count+=int(ok)
+        if not i%100 or i==len(rows):
+            print(count,i,len(rows),flush=True)
