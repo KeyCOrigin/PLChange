@@ -49,3 +49,21 @@ class ExactCosts(unittest.TestCase):
         with self.assertRaises(ValueError):
             audit([0,1],table,costs,bad)
         self.assertEqual(compare([0,1],{}, {})["fixed"]["status"],"unresolved")
+
+    def test_compact(self):
+        from plcbench.verification.priced import reduce_actions
+        rng = Random(128)
+        for _ in range(40):
+            labels = [0,1,0,1]
+            table = {str(k):[{rng.randrange(4) for _ in range(2)} for i in labels] for k in range(5)}
+            for k,v in list(table.items()):
+                table[k+"x"] = [{b+10 for b in values} for values in v]
+            costs = {k:(1,rng.randrange(4),rng.randrange(400)) for k in table}
+            t,c,w = reduce_actions(labels,table,costs)
+            self.assertLessEqual(len(t),5)
+            self.assertGreater(w,len(t))
+            for a in (True,False):
+                r = plan(labels,t,c,a)
+                self.assertEqual(r.get("price"),plan(labels,table,costs,a).get("price"))
+                if "price" in r:
+                    audit(labels,table,costs,r)

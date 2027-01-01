@@ -177,3 +177,18 @@ def compare(labels, table, costs, weights=STANDARD):
     if result["fixed"]["status"]=="planned" and result["fixed"]["price"]<result["feedback"]["price"]:
         raise ValueError("Fixed schedule dominated all trees")
     return result
+
+
+def reduce_actions(labels,table,costs,weights=STANDARD):
+    """Equality of outcome subsets is sufficient. Do not merge worlds with the same label."""
+    groups = response_sets(table,len(labels))
+    work = sum(len(r) for rows in table.values() for r in rows)
+    best = {}
+    for k,rows in groups.items():
+        signature = tuple(rows)
+        work += 1+len(rows)
+        candidate = price(costs[k],weights),costs[k],k
+        if signature not in best or candidate<best[signature]:
+            best[signature] = candidate
+    names = sorted(t[2] for t in best.values())
+    return {k:table[k] for k in names},{k:costs[k] for k in names},work
