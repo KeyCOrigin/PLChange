@@ -1,0 +1,8 @@
+{"both":1,"correct":62,"eligible":71,"excluded":26,"extra":827340,"key":"historical.qwen.counts","positive_both":1,"positives":2,"stable":11}
+{"both":23,"correct":94,"eligible":71,"excluded":26,"extra":73127,"key":"historical.qwen.preview","positive_both":0,"positives":2,"stable":23}
+{"both":5,"correct":74,"eligible":71,"excluded":26,"extra":676229,"key":"historical.smol.counts","positive_both":0,"positives":2,"stable":7}
+{"both":39,"correct":108,"eligible":71,"excluded":26,"extra":145724,"key":"historical.smol.preview","positive_both":0,"positives":2,"stable":41}
+{"both":0,"correct":6,"eligible":6,"excluded":9,"extra":191257,"key":"permission.qwen.counts","positive_both":0,"positives":3,"stable":0}
+{"both":0,"correct":6,"eligible":6,"excluded":9,"extra":191257,"key":"permission.qwen.preview","positive_both":0,"positives":3,"stable":0}
+{"both":0,"correct":6,"eligible":6,"excluded":9,"extra":191257,"key":"permission.smol.counts","positive_both":0,"positives":3,"stable":0}
+{"both":3,"correct":9,"eligible":6,"excluded":9,"extra":168202,"key":"permission.smol.preview","positive_both":0,"positives":3,"stable":3}
