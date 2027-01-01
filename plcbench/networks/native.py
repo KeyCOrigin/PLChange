@@ -73,7 +73,7 @@ TIME __CURRENT_TIME;
 
 
 @contextmanager
-def build_networks(nets, *, inspect_edges=False, heartbeat=None, statechart=None):
+def build_networks(nets, *, inspect_edges=False, heartbeat=None, statechart=None, flow=False):
     tree = Path(os.getenv("MATIEC_SRC", CACHE / "matiec")).resolve()
     compiler = Path(os.getenv("IEC2C", CACHE / "build-mat/bin/iec2c")).resolve()
     with TemporaryDirectory() as tmp:
@@ -86,7 +86,12 @@ def build_networks(nets, *, inspect_edges=False, heartbeat=None, statechart=None
                 or run("git", "-C", tree, "status", "--porcelain", "--", "lib")):
             raise ValueError("Unrecognized MATIEC build")
         keys = sorted(nets)
-        generated = [program(nets[key], n) for n, key in enumerate(keys)]
+        emit = program
+        if flow:
+            if inspect_edges or heartbeat is not None or statechart is not None:
+                raise ValueError("Conflicting native protocols")
+            from .flow_native import program as emit
+        generated = [emit(nets[key], n) for n, key in enumerate(keys)]
         if heartbeat is not None:
             from .heartbeat import controller
             if inspect_edges:
@@ -136,6 +141,8 @@ def build_networks(nets, *, inspect_edges=False, heartbeat=None, statechart=None
             arr = c.c_int * n
             result = arr()
             functions[key](arr(*signals), arr(*times), n, cut, mask, result)
+            if flow:
+                return list(result)
             trace = "".join(format(v,"x") for v in result)
             if inspect_edges:
                 return trace, lib.edge_bits()
