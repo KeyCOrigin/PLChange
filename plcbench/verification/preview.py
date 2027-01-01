@@ -32,12 +32,15 @@ def preview(bank,width,*,limit=8,compress=True,details=None):
                     support[code]=support.get(code,0)|(1<<(version*width+stage))
         worst=0
         blocker=None
+        next_test={}
         for state in sorted(set(support.values())):
             missed=sum(1<<i for i,(a,b) in enumerate(pairs) if state>>a&1 and state>>b&1)
             work+=len(pairs)
             if missed:
                 work+=len(best)
-                second=min((v[0] for b,v in best.items() if b&missed==missed),default=trial)
+                second,_,action=min((v for b,v in best.items() if b&missed==missed),
+                                    default=(trial,None,None))
+                next_test[state]=action
                 worst=max(worst,second)
                 if cost+worst>=trial:
                     blocker=state
@@ -45,7 +48,9 @@ def preview(bank,width,*,limit=8,compress=True,details=None):
         examined.append(dict(test=key,reports=len(support),blocked=blocker,
                              estimate=cost+worst if blocker is None else None))
         if blocker is None:
-            trial=min(trial,cost+worst)
+            if cost+worst<trial:
+                info["witness"]=(key,sorted(set(support.values())),next_test)
+                trial=cost+worst
     return dict(f,reason="branch" if trial<f["upper"] else "no_preview",
                 optimistic_gap=f["gap"],gap=f["upper"]-trial,examined=examined,
                 candidates=len(first),work=work)

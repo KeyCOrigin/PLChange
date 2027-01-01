@@ -64,3 +64,18 @@ class ScreenTests(unittest.TestCase):
                 b=solve(bank,width,["fixed"])["fixed"]
                 self.assertEqual(a.get("price"),b.get("price"))
                 verify(bank,width,{"static":a})
+
+    def test_short_witness_skips_planner(self):
+        from unittest.mock import patch
+        from plcbench.verification.bounded import recommend
+        from plcbench.verification.routing import verify
+        def test(labels,dt):
+            paths=["0"*16]+["0"*8+("8" if j in labels else "0")*8 for j in range(4)]
+            return {"cut":8,"times":[i*dt for i in range(16)]},[[paths]]
+        bank={"split":test([0,1],2),"left":test([0],2),"right":test([3],2),
+              "costly":test([1,3],200)}
+        with patch("plcbench.verification.routing.solve",side_effect=AssertionError):
+            p=recommend(bank,4)["plan"]
+        self.assertIn("tree",p)
+        self.assertEqual(p["rounds"],2)
+        verify(bank,4,{"policy":p})
