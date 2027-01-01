@@ -1,0 +1,14 @@
+E.
+======================================================================
+ERROR: test_gating (test_capfeed.Feed.test_gating)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_capfeed.py", line 11, in test_gating
+    self.assertEqual(simulate(circuit(),[1]*16,times,8,None),"0"*16)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: simulate() takes from 2 to 3 positional arguments but 5 were given
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (errors=1)

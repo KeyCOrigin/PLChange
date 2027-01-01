@@ -78,7 +78,7 @@ def simulate(net, job, reset=None):
                 state[j], q[j] = level, int(level and not state[j])
             else:
                 raise ValueError("Unknown stage")
-        result.append(str(sum(x << j for j, x in enumerate(q))))
+        result.append(format(sum(x << j for j, x in enumerate(q)),"x"))
     return "".join(result)
 
 

@@ -19,7 +19,7 @@ def masks(width):
 
 def catalogue(bank, width, view="mixed"):
     """Paths in each entry are grouped by the same unknown preset for all runs."""
-    if view not in ("sink","full","mixed") or width not in (2,3):
+    if view not in ("sink","full","mixed") or width not in (2,3,4):
         raise ValueError("Invalid sensor family")
     fields = masks(width)
     if view!="mixed":

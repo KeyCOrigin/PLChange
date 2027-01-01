@@ -29,7 +29,7 @@ def st_expr(node, width, stages=2):
 
 def program(net, i):
     width = net["ports"]
-    if type(width) is not int or not 0 <= width <= 6 or len(net["blocks"]) not in (2, 3):
+    if type(width) is not int or not 0 <= width <= 6 or len(net["blocks"]) not in (2, 3, 4):
         raise ValueError("Bad network")
     lines = [f"FUNCTION_BLOCK Slice{i}", "VAR_INPUT"]
     for j in range(max(1, width)):
@@ -46,7 +46,7 @@ def program(net, i):
         resets.append(f"if (mask & {1<<k}) {kind.upper()}_init__(&p.STAGE{k},0);")
     st = "\n".join([*lines, "END_VAR", *calls, "END_FUNCTION_BLOCK", ""])
     inputs = "\n".join(f"p.BITIN{j}.value = (sig[t] >> {j}) & 1;" for j in range(width))
-    extra = " + 4*p.STAGE2.Q.value" if len(net["blocks"]) == 3 else ""
+    extra = "".join(f" + {1<<i}*p.STAGE{i}.Q.value" for i in range(2,len(net["blocks"])))
     wrapper = f"""
 void slice_{i}(int *sig, int *times, int n, int cut, int mask, int *out) {{
     SLICE{i}_data__ p = {{0}};
@@ -130,7 +130,7 @@ def build_networks(nets, *, inspect_edges=False, heartbeat=None):
             arr = c.c_int * n
             result = arr()
             functions[key](arr(*signals), arr(*times), n, cut, mask, result)
-            trace = "".join(map(str, result))
+            trace = "".join(format(v,"x") for v in result)
             if inspect_edges:
                 return trace, lib.edge_bits()
             return trace

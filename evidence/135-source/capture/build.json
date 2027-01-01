@@ -1,0 +1,17 @@
+[
+  {
+    "adapter": "af4e421c69327ed155ee71112819cff7824cfb88635314320b41cdbefd615a8b",
+    "clang": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "keys": [
+      "2f7320",
+      "5467cc",
+      "63507f",
+      "c4c82d",
+      "gated",
+      "loose",
+      "perturbed"
+    ],
+    "matiec": "dd35fae5004b5c678a8e31d0afe96fd504f7166b",
+    "st": "c6a21f9986a2417c130842008775fc45f8c39fd3f4d85fd1707e987dc6f0d4f7"
+  }
+]

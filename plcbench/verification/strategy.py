@@ -18,8 +18,8 @@ def encode_options(paths, width, mask):
     for j in range(width):
         codes = set()
         for path in {p[j+1][8:] for p in paths}:
-            bits = [(int(c) >> (width-1)) & 1 for c in path]
-            bits.extend((int(path[i%8]) >> (i//8)) & 1 for i in chosen)
+            bits = [(int(c,16) >> (width-1)) & 1 for c in path]
+            bits.extend((int(path[i%8],16) >> (i//8)) & 1 for i in chosen)
             code = int("".join(map(str, bits)), 2)
             codes.add(code)
             codes.update(code ^ (1 << k) for k in range(len(bits)))
