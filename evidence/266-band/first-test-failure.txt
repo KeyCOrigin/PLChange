@@ -1,0 +1,13 @@
+
+======================================================================
+FAIL: test_threshold (test_observation_band.Band.test_threshold)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_observation_band.py", line 15, in test_threshold
+    self.assertEqual(margin(data,1,6,1)["known"],2)
+AssertionError: 3 != 2
+
+----------------------------------------------------------------------
+Ran 246 tests in 3.173s
+
+FAILED (failures=1)

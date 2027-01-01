@@ -1,0 +1,12 @@
+{"batch":"transfer_replay","group":"register","id":"2a56078aaabc60ad009c","noise":1,"outcome":"rescued","steps":{"0":[0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[2.5],"2":[]}}
+{"batch":"transfer_replay","group":"register","id":"2a56078aaabc60ad009c","noise":5,"outcome":"rescued","steps":{"0":[0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[2.5],"2":[]}}
+{"batch":"transfer_replay","group":"register","id":"2a56078aaabc60ad009c","noise":10,"outcome":"rescued","steps":{"0":[1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[],"2":[]}}
+{"batch":"caller_replay","group":"register","id":"d8cb77eeb8a817b0c857","noise":1,"outcome":"rescued","steps":{"0":[0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[2.5],"2":[]}}
+{"batch":"caller_replay","group":"register","id":"d8cb77eeb8a817b0c857","noise":5,"outcome":"rescued","steps":{"0":[0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[2.5],"2":[]}}
+{"batch":"caller_replay","group":"register","id":"d8cb77eeb8a817b0c857","noise":10,"outcome":"rescued","steps":{"0":[1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[],"2":[]}}
+{"batch":"caller_replay","group":"register","id":"d98df125d35febd16b30","noise":1,"outcome":"rescued","steps":{"0":[0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[2.5],"2":[]}}
+{"batch":"caller_replay","group":"register","id":"d98df125d35febd16b30","noise":5,"outcome":"rescued","steps":{"0":[0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[2.5],"2":[]}}
+{"batch":"caller_replay","group":"register","id":"d98df125d35febd16b30","noise":10,"outcome":"rescued","steps":{"0":[1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[],"2":[]}}
+{"batch":"caller_replay","group":"register","id":"8c8dfd325860c179d46c","noise":1,"outcome":"rescued","steps":{"0":[0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[2.5],"2":[]}}
+{"batch":"caller_replay","group":"register","id":"8c8dfd325860c179d46c","noise":5,"outcome":"rescued","steps":{"0":[0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[2.5],"2":[]}}
+{"batch":"caller_replay","group":"register","id":"8c8dfd325860c179d46c","noise":10,"outcome":"rescued","steps":{"0":[1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5],"1":[],"2":[]}}
