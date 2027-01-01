@@ -73,7 +73,7 @@ TIME __CURRENT_TIME;
 
 
 @contextmanager
-def build_networks(nets):
+def build_networks(nets, *, inspect_edges=False):
     tree = Path(os.getenv("MATIEC_SRC", CACHE / "matiec")).resolve()
     compiler = Path(os.getenv("IEC2C", CACHE / "build-mat/bin/iec2c")).resolve()
     with TemporaryDirectory() as tmp:
@@ -88,7 +88,20 @@ def build_networks(nets):
         keys = sorted(nets)
         generated = [program(nets[key], n) for n, key in enumerate(keys)]
         st = "\n".join(s for s, _ in generated)
-        source = HEADER + "".join(s for _, s in generated)
+        header = HEADER
+        if inspect_edges:
+            header += "static int bits;\nint edge_bits(void) { return bits; }\n"
+            for i, key in enumerate(keys):
+                if [b[0] for b in nets[key]["blocks"][1:]] != ["r_trig", "r_trig"]:
+                    raise ValueError("Memory probe requires two trailing rising edges")
+                body = f"SLICE{i}_body__(&p);"
+                original, wrapper = generated[i]
+                if wrapper.count(body) != 1:
+                    raise ValueError("Unexpected generated call")
+                probe = ("if (t == cut) bits = p.STAGE1.M.value + 2*p.STAGE2.M.value;\n"
+                         + body + "\nif (t == cut) bits += 4*p.STAGE1.M.value;")
+                generated[i] = original, wrapper.replace(body, probe)
+        source = header + "".join(s for _, s in generated)
         (folder/"network.st").write_text(st)
         (folder/"runtime.c").write_text(source)
         run(compiler, "-I", tree/"lib", "-T", folder, folder/"network.st")
@@ -111,7 +124,10 @@ def build_networks(nets):
             arr = c.c_int * n
             result = arr()
             functions[key](arr(*signals), arr(*times), n, cut, mask, result)
-            return "".join(map(str, result))
+            trace = "".join(map(str, result))
+            if inspect_edges:
+                return trace, lib.edge_bits()
+            return trace
 
         yield execute, dict(matiec=REV, clang=run("clang", "--version").splitlines()[0],
                             st=sha(st.encode()), adapter=sha(source.encode()))
