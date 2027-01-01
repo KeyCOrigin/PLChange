@@ -6,7 +6,7 @@ from ..core.data import ROOT, dump
 from .cases import uid
 from .collab_score import predictions
 from .freeze import freeze
-from .local import BIT_SYSTEM
+from .local import BIT_SYSTEM, MODELS
 
 BASE = ROOT / "evidence/95b-relay"
 
