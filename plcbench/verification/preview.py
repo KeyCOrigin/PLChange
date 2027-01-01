@@ -3,8 +3,8 @@ from ..verification.strategy import encode_options
 from .screen import inspect
 
 
-def preview(bank,width,*,limit=8,compress=True):
-    info={}
+def preview(bank,width,*,limit=8,compress=True,details=None):
+    info={} if details is None else details
     f=inspect(bank,width,details=info,compress=compress)
     if not limit or f["reason"]!="potential":
         return f

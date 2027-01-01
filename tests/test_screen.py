@@ -38,3 +38,29 @@ class ScreenTests(unittest.TestCase):
         bank={"a":({"times":list(range(16)),"cut":8},[[["0"*16,"0"*16,"2"*16]]])}
         with patch("plcbench.verification.routing.solve",side_effect=AssertionError):
             self.assertTrue(execute(bank,2,screen=preview)["direct"])
+
+    def test_unresolvable_avoids_tree_and_catalogue(self):
+        from unittest.mock import patch
+        from plcbench.verification.compact import select
+        from plcbench.verification.routing import verify
+        bank={"a":({"times":list(range(16)),"cut":8},[[["0"*16,"0"*16,"0"*15+"3"]]])}
+        with patch("plcbench.verification.routing.catalogue",side_effect=AssertionError):
+            p=select(bank,2)["plan"]
+        self.assertEqual(p["status"],"unresolved")
+        verify(bank,2,{"conflict":p})
+
+    def test_fixed_masks_match_full_replay(self):
+        from plcbench.verification.compact import fixed
+        from plcbench.verification.routing import solve,verify
+        rng=Random(781)
+        for width in (2,3,4):
+            for i in range(6):
+                def path():
+                    return "0"*8+"".join(format(rng.randrange(1<<width),"x") for _ in range(8))
+                bank={str(k):({"times":list(range(16)),"cut":8},
+                               [[[path() for _ in range(width+1)] for _ in range(2)] for _ in range(2)])
+                      for k in range(2)}
+                a=fixed(bank,width)
+                b=solve(bank,width,["fixed"])["fixed"]
+                self.assertEqual(a.get("price"),b.get("price"))
+                verify(bank,width,{"static":a})
