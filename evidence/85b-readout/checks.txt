@@ -1,0 +1,58 @@
+Python 3.12.14
+python3 -B -S -m unittest discover -s tests -v
+test_time_units_and_low_bits (test_ablation.FeatureAblations.test_time_units_and_low_bits) ... ok
+test_train_only_bounds_and_invariance (test_ablation.FeatureAblations.test_train_only_bounds_and_invariance) ... ok
+test_entity_rejected (test_contacts.Contacts.test_entity_rejected) ... ok
+test_locality_and_negation (test_contacts.Contacts.test_locality_and_negation) ... ok
+test_bad_pin_duplicate_or_unknown_write (test_core.ScanTests.test_bad_pin_duplicate_or_unknown_write) ... ok
+test_before_and_after_writes (test_core.ScanTests.test_before_and_after_writes) ... ok
+test_polarity_and_parallel_paths (test_core.ScanTests.test_polarity_and_parallel_paths) ... ok
+test_switch_assignments_share_one_old_snapshot (test_core.ScanTests.test_switch_assignments_share_one_old_snapshot) ... ok
+test_t2_payload_has_no_labels (test_core.ScanTests.test_t2_payload_has_no_labels) ... ok
+test_hidden_targets_are_executable (test_corpus.CorpusTests.test_hidden_targets_are_executable) ... ok
+test_counter_edges_and_minimum (test_difficulty.OfflineAudit.test_counter_edges_and_minimum) ... ok
+test_holdout_and_ties (test_difficulty.OfflineAudit.test_holdout_and_ties) ... ok
+test_labels_and_witnesses (test_difficulty.OfflineAudit.test_labels_and_witnesses) ... ok
+test_matching_is_disjoint (test_difficulty.OfflineAudit.test_matching_is_disjoint) ... ok
+test_risk_scoring (test_difficulty.OfflineAudit.test_risk_scoring) ... ok
+test_t2_against_archive (test_difficulty.OfflineAudit.test_t2_against_archive) ... ok
+test_timer_boundary_and_inactive_tof (test_difficulty.OfflineAudit.test_timer_boundary_and_inactive_tof) ... ok
+test_grid_covers_state_space_and_all_four_signals (test_edges.EdgeMemory.test_grid_covers_state_space_and_all_four_signals) ... ok
+test_longest_delay_and_scope (test_edges.EdgeMemory.test_longest_delay_and_scope) ... ok
+test_minimality_and_gate_ablations (test_edges.EdgeMemory.test_minimality_and_gate_ablations) ... ok
+test_crosscheck_all_accepted_updates (test_migration.MigrationTests.test_crosscheck_all_accepted_updates) ... ok
+test_rejected_cannot_be_repaired (test_migration.MigrationTests.test_rejected_cannot_be_repaired) ... ok
+test_retest_then_search_and_verify_by_compiled_transitions (test_migration.MigrationTests.test_retest_then_search_and_verify_by_compiled_transitions) ... ok
+test_controls_and_counterfactual (test_order_stress.MatchedOrder.test_controls_and_counterfactual) ... ok
+test_inputs_are_unique_matched_and_external (test_order_stress.MatchedOrder.test_inputs_are_unique_matched_and_external) ... ok
+test_no_silent_generalization_of_low_reset (test_order_stress.MatchedOrder.test_no_silent_generalization_of_low_reset) ... ok
+test_design (test_probes.ControlledProbes.test_design) ... ok
+test_letter_swap_cancels_constant_preference (test_probes.ControlledProbes.test_letter_swap_cancels_constant_preference) ... ok
+test_state_interventions (test_probes.ControlledProbes.test_state_interventions) ... ok
+test_question_polarities_and_component_targets (test_readout.DirectReadout.test_question_polarities_and_component_targets) ... ok
+test_all_short_prefixes (test_reset_boundary.ResetBoundary.test_all_short_prefixes) ... ok
+test_immediate_vs_delayed (test_reset_boundary.ResetBoundary.test_immediate_vs_delayed) ... ok
+test_same_q_different_future_at_switch (test_reset_boundary.ResetBoundary.test_same_q_different_future_at_switch) ... ok
+test_cutting_at_different_times (test_state_analysis.StateAnalysisTests.test_cutting_at_different_times) ... ok
+test_minima_do_not_assume_independent_fields (test_state_analysis.StateAnalysisTests.test_minima_do_not_assume_independent_fields) ... ok
+test_non_counter_machines (test_state_analysis.StateAnalysisTests.test_non_counter_machines) ... ok
+test_switch_reveals_hidden_bit (test_state_analysis.StateAnalysisTests.test_switch_reveals_hidden_bit) ... ok
+test_one_field_perturbations (test_timing.SwitchObserverTests.test_one_field_perturbations) ... ok
+test_retained_history (test_timing.SwitchObserverTests.test_retained_history) ... ok
+test_unsupported_target (test_timing.SwitchObserverTests.test_unsupported_target) ... ok
+test_independent_xml_and_all_labels (test_verification.Bench.test_independent_xml_and_all_labels) ... ok
+test_invalid_materials (test_verification.Bench.test_invalid_materials) ... ok
+test_partial_alternate_incorrect (test_verification.Bench.test_partial_alternate_incorrect) ... ok
+test_reset_and_integrity (test_verification.Bench.test_reset_and_integrity) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 1.854s
+
+OK
+python3 -B -S -m plcbench.probes.diagnose --plan --check evidence/85b-readout/plan
+{"files":4,"mode":"checked","sha256":"fd1321238c984fc4684e435057fc0ddbf0862e2882e10f9445d814cef84f1cd2"}
+python3 -B -S -m plcbench.probes.diagnose --check evidence/85b-readout/result
+{"files":5,"mode":"checked","sha256":"79affed545accda006bf34d7c13190be16bca8ed0729d7ba6e3906af503c1fd0"}
+python3 -B -S -m plcbench.probes.score --check evidence/85-local/result
+{"files":14,"mode":"checked","sha256":"501b69d496eae9d018d5ff5a093bb76b32874f7381ed4016b67372d035f4b2a5"}
+Pinned upstream assets unchanged
