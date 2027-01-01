@@ -25,7 +25,7 @@ def through_tool(block, bit):
     return "risk" if witness else "preserved"
 
 
-def readout(name, base=BASE):
+def bit_margins(name, base=BASE):
     plan = base / "plan"
     meta = read(base / name / "run.json")
     for key, expected in read(plan / "digests.json").items():
@@ -39,9 +39,17 @@ def readout(name, base=BASE):
     if (len(deltas) != len(raw) or not all(math.isfinite(x) for x in deltas.values())
             or set(deltas) != {r["key"] for r in read_rows(plan / "prompts.jsonl.gz")}):
         raise ValueError("Incomplete or invalid scores")
+    return deltas
+
+
+def readout(name, base=BASE):
+    plan = base / "plan"
+    deltas = bit_margins(name, base)
     answers = defaultdict(dict)
     for r in read_rows(plan / "assignments.jsonl.gz"):
         margin = deltas[r["prompt"]]
+        if r["view"] in answers[r["id"]]:
+            raise ValueError("Use distinct keys for repeated views")
         answers[r["id"]][r["view"]] = int(margin > 0) if margin else None
     return answers
 
