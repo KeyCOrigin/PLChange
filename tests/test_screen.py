@@ -1,0 +1,32 @@
+import unittest
+from random import Random
+from plcbench.verification.screen import inspect,route,separations
+from plcbench.verification.priced import catalogue,compare,price,STANDARD
+
+
+class ScreenTests(unittest.TestCase):
+    def test_ball_reduction(self):
+        rng=Random(71239)
+        for width in (2,3,4):
+            for n in (1,2):
+                def path():
+                    return "0"*8+"".join(format(rng.randrange(1<<width),"x") for _ in range(8))
+                bank={str(t):({"times":list(range(16)),"cut":8},
+                              [[[path() for _ in range(width+1)] for _ in range(2)] for _ in range(n)])
+                      for t in range(3)}
+                table,costs=catalogue(bank,width)
+                pairs,best,_=separations(bank,width)
+                exact={}
+                for k,sets in table.items():
+                    mask=sum((1<<j) for j,(a,b) in enumerate(pairs) if sets[a].isdisjoint(sets[b]))
+                    cost=(price(costs[k],STANDARD),costs[k],k)
+                    exact[mask]=min(cost,exact.get(mask,cost))
+                self.assertEqual(exact,best)
+                features=inspect(bank,width)
+                if features["reason"]=="single":
+                    self.assertEqual(features["value"],compare(list(range(width))*n,table,costs)["fixed"]["price"])
+
+    def test_no_action(self):
+        self.assertEqual(inspect({},2)["reason"],"empty")
+        with self.assertRaises(ValueError):
+            route(dict(gap=0),uses=0)
