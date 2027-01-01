@@ -28,11 +28,11 @@ def variants(net):
     raise ValueError("Missing timer")
 
 
-def setup():
-    check_native(EXTRACT/"result")
+def setup(source=EXTRACT):
+    check_native(source/"result")
     nets,menus={},{}
     cases=[]
-    for row in read_rows(EXTRACT/"result/cases.jsonl.gz"):
+    for row in read_rows(source/"result/cases.jsonl.gz"):
         versions=variants(row["net"])
         for label,choices in (("holdout",versions[:1]),("sensitivity",versions)):
             # Keep the nominal action menu equal across the two versions.
@@ -53,8 +53,8 @@ def setup():
     return cases,nets,menus
 
 
-def native(out):
-    _,nets,menus=setup()
+def native(out,source=EXTRACT):
+    _,nets,menus=setup(source)
     def jobs(k,net):
         for name,job in sorted(menus[k].items()):
             for i,ts in enumerate(clocks(job["times"])):
@@ -65,10 +65,10 @@ def native(out):
     return dict(instances=len(nets),runs=len(rows),paths=sum(len(r["paths"]) for r in rows))
 
 
-def prepare(out):
-    cases,nets,menus=setup()
-    check_native(BASE/"capture")
-    raw=read_rows(BASE/"capture/native.jsonl.gz")
+def prepare(out,source=EXTRACT,base=BASE):
+    cases,nets,menus=setup(source)
+    check_native(base/"capture")
+    raw=read_rows(base/"capture/native.jsonl.gz")
     table={(r["key"],r["probe"]):r["paths"] for r in raw}
     if len(table)!=len(raw):
         raise ValueError("Duplicate native record")
@@ -114,9 +114,9 @@ def prepare(out):
                         for k,v in grouped(rows,lambda r:r["group"]).items()})
 
 
-def predict(out):
+def predict(out,base=BASE):
     rows=[]
-    for r in banks(BASE/"bank"):
+    for r in banks(base/"bank"):
         p=decide(r)
         f=preview(allowed(r),r["width"])
         p["controls"]["optimism"]=p["features"]

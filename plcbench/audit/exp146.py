@@ -24,9 +24,9 @@ def cache():
     return Path(os.environ["PLC_PROJECTS"])
 
 
-def download():
+def download(fileset=None):
     cache().mkdir(exist_ok=True,parents=True)
-    inputs=selection()
+    inputs=selection() if fileset is None else fileset
     with ThreadPoolExecutor(6) as pool:
         n=0
         for i,x in enumerate(pool.map(lambda r:fetch(r,cache()),inputs),1):
@@ -35,9 +35,9 @@ def download():
                 print(i,n,len(inputs),flush=True)
 
 
-def extract(out):
+def extract(out,fileset=None):
     rows=[]
-    for name,files in grouped(selection(),lambda t:t["repo"]).items():
+    for name,files in grouped(selection() if fileset is None else fileset,lambda t:t["repo"]).items():
         local={}
         missing=[]
         for t in files:
@@ -46,7 +46,7 @@ def extract(out):
                 missing.append(t["path"])
                 continue
             raw=path.read_bytes()
-            if git_id(raw)!=t["blob"] or len(raw)!=t["size"]:
+            if git_id(raw)!=t["blob"] or len(raw)!=t.get("size",len(raw)):
                 raise ValueError("Wrong public source")
             local[t["path"]]=raw
         rows.append(dict(repo=name,revision=files[0]["commit"],prior_owner=files[0]["prior_owner"],
@@ -67,13 +67,13 @@ def choose(slices):
             return
 
 
-def run(out):
-    check_native(BASE/"extraction")
+def run(out,base=BASE):
+    check_native(base/"extraction")
     check_native(HISTORY/"extraction")
     seen={s["topology"] for mode in (False,True,"fourth") for s in samples(mode)}
     seen.update(s["shape"] for r in read_rows(HISTORY/"extraction/inventory.jsonl.gz") for s in r["slices"])
     seen.update(shape(circuit(m)) for m in ("gated","loose"))
-    rows=read_rows(BASE/"extraction/projects.jsonl.gz")
+    rows=read_rows(base/"extraction/projects.jsonl.gz")
     cases=[]
     timers=[]
     losses=[]

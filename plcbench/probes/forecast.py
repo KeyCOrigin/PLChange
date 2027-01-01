@@ -16,8 +16,8 @@ SYSTEM="Predict the lower-cost diagnostic strategy. Output only its option digit
 FIELDS=("01",)
 
 
-def inputs():
-    for folder,predictions in ((REG,UPDATED/"prediction"),(HOLDOUT,HOLDOUT/"result")):
+def inputs(folders):
+    for folder,predictions in folders:
         check_native(predictions)
         data=read_rows(predictions/"predictions.jsonl.gz")
         for r,p in zip(banks(folder/"bank"),data,strict=True):
@@ -26,10 +26,10 @@ def inputs():
             yield r,p["features"]
 
 
-def plan(out):
+def plan(out,folders=((REG,UPDATED/"prediction"),(HOLDOUT,HOLDOUT/"result"))):
     prompts={}
     index=[]
-    for r,f in inputs():
+    for r,f in inputs(folders):
         if not r["allowed"]:
             continue
         for mode in ("counts","preview"):
@@ -55,11 +55,11 @@ def plan(out):
     return dict(pairs=len(index),prompts=len(prompts),system=SYSTEM)
 
 
-def freeze(out):
-    check_native(BASE/"plan")
-    predictions={m:load_scores(BASE,m,SYSTEM,FIELDS) for m in MODELS}
+def freeze(out,base=BASE):
+    check_native(base/"plan")
+    predictions={m:load_scores(base,m,SYSTEM,FIELDS) for m in MODELS}
     rows=[]
-    for item in read_rows(BASE/"plan/index.jsonl.gz"):
+    for item in read_rows(base/"plan/index.jsonl.gz"):
         for m,proposals in predictions.items():
             guesses=[int(proposals[item[str(side)]][0])^side for side in (0,1)]
             rows.append(dict(item,model=m,predictions=guesses,stable=guesses[0]==guesses[1]))
