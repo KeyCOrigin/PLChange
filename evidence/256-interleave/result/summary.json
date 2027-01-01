@@ -1,0 +1,1 @@
+{"historical":{"cases":37,"contingent":0,"routes":{"fixed":80,"unresolved":216},"solved":80,"strict":0,"tests":296},"single_controller":{"cases":4,"contingent":0,"routes":{"feedback":19,"observe":13},"solved":32,"strict":0,"tests":32},"transfer_replay":{"cases":19,"contingent":0,"routes":{"fixed":31,"observe":1,"unresolved":120},"solved":32,"strict":0,"tests":152}}
