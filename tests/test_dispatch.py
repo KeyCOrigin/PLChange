@@ -1,21 +1,16 @@
 import unittest
-from plcbench.verification.dispatch import dispatch
+from plcbench.audit.exp208 import pair
+from plcbench.networks.dispatch import compose,job
 
 
-class Dispatch(unittest.TestCase):
-    def test_routes(self):
-        self.assertEqual(dispatch()["planner"],"feedback")
-        self.assertEqual(dispatch(fee=100)["planner"],"fixed")
-        self.assertEqual(dispatch(fee=100,uses=10)["planner"],"feedback")
-        token = dispatch()["action"]["test"]
-        for word,period in (("00000000",334),("00000111",125)):
-            self.assertEqual(dispatch([dict(test=token,bits=word)])["action"]["times"][1],period)
+class Calendar(unittest.TestCase):
+    def test_release(self):
+        t=pair(10,20)
+        self.assertEqual(job(t,4)["signals"],[3,1,3,1])
+        self.assertEqual(job(t,4,word=1023)["signals"],[3,1,3,1])
+        with self.assertRaises(ValueError):
+            job(t,4,offsets={"@release2":1})
 
-    def test_reject(self):
-        self.assertEqual(dispatch(key="gated.invalid")["status"],"unresolved")
-        with self.assertRaises(ValueError):
-            dispatch([dict(test="wrong",bits="00000000")])
-        with self.assertRaises(ValueError):
-            dispatch([dict(test=dispatch()["action"]["test"],bits="x")])
-        with self.assertRaises(ValueError):
-            dispatch(uses=False)
+    def test_ties(self):
+        with self.assertRaisesRegex(ValueError,"tied_priority"):
+            list(compose(None,{},[dict(priority=2,us=1000)]*2))

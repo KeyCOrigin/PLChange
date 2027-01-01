@@ -1,0 +1,1 @@
+{"cases":{"bad_formal":3,"by_reference":3,"direct_pin_write":35,"eligible":2,"empty_argument":3,"expected_end_case":2,"indexed_statement":1,"no_declarations":1,"no_enable":4,"no_timed_cone":26,"positional_arguments":5,"unbalanced_argument":2,"unresolved_operand":2,"unresolved_or_reentered_root":3,"unsupported_clock":1,"unsupported_control":4},"projects":58,"simultaneous":0}
