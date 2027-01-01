@@ -17,14 +17,17 @@ MODELS = {
 }
 
 
-def prompt_tokens(tokenizer, name, text):
+YES_SYSTEM = "Answer the question with Yes or No only."
+
+
+def prompt_tokens(tokenizer, name, text, instruction=SYSTEM):
     # Disable SmolLM's default date stamp so cross-day inputs do not drift.
-    system = SYSTEM + (" /system_override" if name == "smol" else "")
+    system = instruction + (" /system_override" if name == "smol" else "")
     chat = [dict(role="system", content=system), dict(role="user", content=text)]
     return tokenizer.apply_chat_template(chat, tokenize=True, add_generation_prompt=True, enable_thinking=False)
 
 
-def inference(source, out, name, folder, device):
+def inference(source, out, name, folder, device, yes_no=False):
     os.environ.update(HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1", HF_HUB_DISABLE_TELEMETRY="1",
                       TOKENIZERS_PARALLELISM="false")
     import torch
@@ -44,12 +47,14 @@ def inference(source, out, name, folder, device):
     torch.set_num_threads(4)
     dtype = torch.float16 if device == "mps" else torch.float32
     tokenizer = AutoTokenizer.from_pretrained(folder, local_files_only=True)
-    codes = [tokenizer.encode(letter, add_special_tokens=False) for letter in "AB"]
+    choices = ("Yes", "No") if yes_no else ("A", "B")
+    instruction = YES_SYSTEM if yes_no else SYSTEM
+    codes = [tokenizer.encode(letter, add_special_tokens=False) for letter in choices]
     if [len(x) for x in codes] != [1, 1] or codes[0] == codes[1]:
         raise ValueError("Expected two distinct single tokens")
     metadata = dict(name=model_id, revision=rev, device=device, dtype=str(dtype), threads=4,
                     torch=str(torch.__version__), transformers=transformers.__version__,
-                    batch_limit=8, letters=codes, artifacts=artifacts, system=SYSTEM,
+                    batch_limit=8, letters=codes, artifacts=artifacts, system=instruction,
                     source=digest(source), attention="sdpa", thinking=False, padding=False)
     out.mkdir(exist_ok=True, parents=True)
     log, info = out / "pending.jsonl", out / "run.json"
@@ -68,7 +73,7 @@ def inference(source, out, name, folder, device):
         raise ValueError("Corrupt checkpoint")
     groups = defaultdict(list)
     for item in samples:
-        tokens = prompt_tokens(tokenizer, name, item["text"])
+        tokens = prompt_tokens(tokenizer, name, item["text"], instruction)
         groups[len(tokens)].append((item["key"], tokens))
     model = AutoModelForCausalLM.from_pretrained(folder, local_files_only=True, use_safetensors=True,
                                                  dtype=dtype, attn_implementation="sdpa").eval().to(device)
@@ -90,7 +95,7 @@ def inference(source, out, name, folder, device):
                     raise ValueError(f"Nonfinite logits at batch {batch_id}")
                 for (key, _), (a, b) in zip(batch, values):
                     if key not in done:
-                        f.write(dump(dict(key=key, A=a, B=b, tokens=length, batch=batch_id,
+                        f.write(dump(dict(key=key, **dict(zip(choices, (a, b))), tokens=length, batch=batch_id,
                                           batch_ms=elapsed)) + "\n")
                         done.add(key)
                 f.flush()
@@ -110,5 +115,6 @@ if __name__ == "__main__":
     parser.add_argument("name", choices=MODELS)
     parser.add_argument("--folder", type=Path)
     parser.add_argument("--device", choices=("mps", "cpu"), default="mps")
+    parser.add_argument("--yes-no", action="store_true")
     args = parser.parse_args()
-    inference(args.source, args.out, args.name, args.folder, args.device)
+    inference(args.source, args.out, args.name, args.folder, args.device, args.yes_no)

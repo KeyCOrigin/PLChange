@@ -4,11 +4,11 @@ from .cases import SEED, SYSTEM, cases, prompts
 from .local import MODELS
 
 
-def freeze(out, rows, texts, index, **metadata):
+def freeze(out, rows, texts, index, system=SYSTEM, **metadata):
     jsonl(out / "cases.jsonl.gz", rows)
     jsonl(out / "prompts.jsonl.gz", texts)
     jsonl(out / "assignments.jsonl.gz", index)
-    return dict(system=SYSTEM, models=MODELS, cases=len(rows), assignments=len(index),
+    return dict(system=system, models=MODELS, cases=len(rows), assignments=len(index),
                 prompts=len(texts), **metadata)
 
 

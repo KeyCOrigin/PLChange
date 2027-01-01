@@ -7,7 +7,7 @@ from ..audit.common import command, digest, grouped, jsonl, metrics, read_rows
 from ..audit.exp84a import edge_rule
 from ..core.data import ROOT, read
 from .cases import SYSTEM
-from .local import MODELS
+from .local import MODELS, YES_SYSTEM
 
 FIRST = ROOT / "evidence/85-local"
 
@@ -29,11 +29,14 @@ def load_scores(folder, name):
     for key, expected in read(plan / "digests.json").items():
         if digest(plan / key) != expected:
             raise ValueError("Plan changed")
+    instruction = read(plan / "summary.json")["system"]
     info = read(folder / name / "run.json")
     if (info["source"] != digest(plan / "prompts.jsonl.gz") or
-            (info["name"], info["revision"]) != MODELS[name] or info["system"] != SYSTEM):
+            (info["name"], info["revision"]) != MODELS[name] or instruction not in (SYSTEM, YES_SYSTEM) or info["system"] != instruction):
         raise ValueError("Model or prompt batch changed")
     results = read_rows(folder / name / "scores.jsonl.gz")
+    if instruction == YES_SYSTEM:
+        results = [dict(key=r["key"], A=r["Yes"], B=r["No"]) for r in results]
     indexed = {r["key"]: r for r in results}
     prompts = {r["key"] for r in read_rows(plan / "prompts.jsonl.gz")}
     if set(indexed) != prompts or len(results) != len(indexed):
