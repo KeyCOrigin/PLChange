@@ -1,0 +1,1 @@
+{"bases":264,"gap_changes":8,"long":[{"digits":24,"expanded":879,"limited":"unresolved","n":64,"peak":13},{"digits":98,"expanded":3567,"limited":"unresolved","n":256,"peak":13},{"digits":196,"expanded":7151,"limited":"unresolved","n":512,"peak":13}],"split":96,"thresholds":{"bounded":{"1":44,"2":8,"None":212},"box":{"1":48,"2":12,"None":204},"uniform":{"None":264}}}
