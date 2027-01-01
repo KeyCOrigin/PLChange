@@ -1,0 +1,1 @@
+{"bounded.1000":{"multi":0,"n":15,"routes":{"fixed.end":6,"fixed.event":1},"solved":7},"bounded.20":{"multi":0,"n":15,"routes":{"fixed.end":6,"fixed.event":1},"solved":7},"paired_clock.1000":{"multi":0,"n":15,"routes":{"fixed.end":6,"fixed.event":1},"solved":7},"paired_clock.20":{"multi":0,"n":15,"routes":{"fixed.end":6,"fixed.event":1},"solved":7}}
