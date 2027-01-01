@@ -65,8 +65,18 @@ sh scripts/recheck_139_166.sh
 
 复查旧版 168 道局部题时，可将冻结提交的 `fixtures/feeds` 提取到独立目录，再调用 `materialize(source, output)`。参数是包含 `sources.json` 的本地目录和新输出目录，均为 `pathlib.Path`。日常测试无需这些材料。
 
+## 跨拍状态与主动补测
+
+[Exp167–201 团队报告](exp167-201.zh-CN.md)分别列出两批跨仓盲测、补依赖回归和历史生产线的延迟压力测试。[方法与复现](exp167-201-methods.zh-CN.md)说明检测范围与计费假设。[逐轮索引](exp167-201-index.md)可以查到失败轨迹。
+
+```sh
+python3 -B -S -m plcbench.verification.scancheck --demo stable --audit
+python3 -B -S -m plcbench.verification.scancheck --demo vary --audit
+sh scripts/recheck_167_201.sh
+```
+
 ## 范围与来源
 
-本程序只覆盖仓库描述的布尔子集和离散监测器。命令行只读本地归档，不连接 PLC。现有代码提供完整搜索基线，跨周期依赖图和影响切片仍有待研究。
+本程序只覆盖仓库描述的布尔子集和离散监测器。命令行只读本地归档或指定目录，不连接 PLC。跨拍依赖和影响分析覆盖选定的局部程序，尚未验证整机。
 
 从 [24f24e1](https://github.com/KeyCOrigin/PLChange/tree/24f24e105c6ae3057ddc39762fadc78c3cab2db5) 的 logic、workspace、migration、crosscheck 和 timing 分功能提取。原始实验轨迹、工具调用和模型研究保留在 `archive/aokiuuz-exp0-82`。合并 Agent 线时可用 `Analysis(job).replay(prefix, suffix)` 独立复查其反例，用 `Checker(job, "boolean").test(mapping, regressions)` 检查迁移赋值。

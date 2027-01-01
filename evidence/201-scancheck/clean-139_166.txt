@@ -1,0 +1,99 @@
+c9fb4e9454bb17022e585d765ef7a6b2c99827de
+Python 3.14.8
+................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 208 tests in 2.853s
+
+OK
+49 archived model, intake, extraction and native files verified
+plcbench.audit.exp139 --check evidence/139-projects/plan
+{"files":3,"mode":"checked","sha256":"75bf1c62863fb61fd2cf5b24d8b4d992ebc1aeb1d2b2ecd16f6bd6383660f336"}
+plcbench.audit.exp140 --extract --check evidence/140-binding/extraction
+{"files":2,"mode":"checked","sha256":"fc671576feb824542e05cdf893ab03def448802b57805577c2e126157f9c8e83"}
+plcbench.audit.exp140 --check evidence/140-binding/result
+{"files":3,"mode":"checked","sha256":"0524d5e378d38b78ca12af5d15187cd7aab202bc7e8b644412f58532bf09b605"}
+plcbench.audit.exp141 --mutate --check evidence/141-conflicts/mutations
+{"files":2,"mode":"checked","sha256":"073f60920ec685b48039844ef555d540bdc7607184f6e277f5bb61357816fe21"}
+plcbench.audit.exp141 --check evidence/141-conflicts/result
+{"files":3,"mode":"checked","sha256":"676d84bebc2d71c296655b1ae784df1f377114b091f138c9997edb06f55b4fb5"}
+plcbench.audit.exp141b --check evidence/141b-accounting/result
+{"files":3,"mode":"checked","sha256":"33a0ea638b0787e77cd31474069d437f0b4258e1165658ff852ee620863c1c30"}
+plcbench.audit.exp142 --extract --check evidence/142-rebuild/extraction
+{"files":2,"mode":"checked","sha256":"46bbb70831ba29c15e1b1ee896c08a904cdd17131e587112f3e5d412a8cd1fd5"}
+plcbench.audit.exp142 --check evidence/142-rebuild/result
+{"files":4,"mode":"checked","sha256":"a2de0b23defe23f4bf84b1f051030f25dc71149dc1e0a48cbfe885c0ad35bc44"}
+plcbench.audit.exp143 --prepare --check evidence/143-screen/bank
+{"files":2,"mode":"checked","sha256":"2d9e36504d9832fa8b2c9342ff95be957973704eae8ce4e69e7a175bcd5eb755"}
+plcbench.audit.exp143 --check evidence/143-screen/result
+{"files":2,"mode":"checked","sha256":"b867c4619ab415d323dcc08e4d2cd99dbd9b22fc3ef4f514881f436bc6bb85f3"}
+plcbench.audit.exp144 --check evidence/144-oracle/result
+{"files":4,"mode":"checked","sha256":"dc0a487d24ff698f833864064914e7fe48ba20b1605603469b30e3f40715ee70"}
+plcbench.audit.exp145 --predict --check evidence/145-preview/prediction
+{"files":2,"mode":"checked","sha256":"df7af4ccda1a8ef20dc85bda0c85a579d0926835e55062ec6bef74554900959b"}
+plcbench.audit.exp145 --check evidence/145-preview/result
+{"files":4,"mode":"checked","sha256":"9aeb20ded844cfbe9d09c2cba9b34d4c60c6907a83cf67728b84bf95625befe3"}
+plcbench.audit.exp146 --extract --check evidence/146-projects/extraction
+{"files":2,"mode":"checked","sha256":"73c36ecc0b699fc833278a91ea6b00ec3588cdcb9ae32b8b258cc52e906ccddc"}
+plcbench.audit.exp146 --check evidence/146-projects/result
+{"files":6,"mode":"checked","sha256":"5489911b3ca8b14ba32c2455593cb0adfe692740c14db8e49caeb0a06cd6b0dc"}
+plcbench.audit.exp147 --native --check evidence/147-native/capture
+{"files":3,"mode":"checked","sha256":"0b0ac12bbe4182dc566bc6e1ad87de52af12d249af594604e0413f5ccfbb7a26"}
+plcbench.audit.exp147 --prepare --check evidence/147-native/bank
+{"files":4,"mode":"checked","sha256":"375cf704a13cfdfff089d37a44e2098731b384debb8d1d2a3936fbc6f0fc0edb"}
+plcbench.audit.exp147 --predict --check evidence/147-native/result
+{"files":2,"mode":"checked","sha256":"b6153eeda46a35b9857fc0f705a96c2289bae191f99ff2f7ebfb18a9a6128381"}
+plcbench.probes.forecast --plan --check evidence/148-forecast/plan
+{"files":3,"mode":"checked","sha256":"76774bb2f74054b68d73b2b1bf26b45db31dd970156d76854b24bf65b8666ccb"}
+plcbench.probes.forecast --check evidence/148-forecast/result
+{"files":2,"mode":"checked","sha256":"d7320b0d35f98afdd7dfc02083108dc923845976ea1e889d12fc7654a567accb"}
+plcbench.audit.exp149 --check evidence/149-evaluation/result
+{"files":7,"mode":"checked","sha256":"4a0fca9802dd4b6a531b7742f1d03081564b2c8df5bfa510a45b053850e89c3d"}
+plcbench.audit.exp150 --check evidence/150-supplement/plan
+{"files":2,"mode":"checked","sha256":"94261eefd5c062aa1ea7397d1fb9311c721828c0b8827ef8817686cb49cba9a3"}
+plcbench.audit.supplement extract --check evidence/151-coverage/extraction
+{"files":2,"mode":"checked","sha256":"d211eb3a9648024059d18f28ba41dc68a20f3e31e4d3ff2e634dab1e488afacd"}
+plcbench.audit.supplement coverage --check evidence/151-coverage/result
+{"files":6,"mode":"checked","sha256":"b8ad056e94a0d21a92621bcdcc381c714c7476a3fa88ef2f2efd014299a691bb"}
+plcbench.audit.supplement native --check evidence/152-native/capture
+{"files":3,"mode":"checked","sha256":"0b0ac12bbe4182dc566bc6e1ad87de52af12d249af594604e0413f5ccfbb7a26"}
+plcbench.audit.supplement prepare --check evidence/152-native/bank
+{"files":4,"mode":"checked","sha256":"375cf704a13cfdfff089d37a44e2098731b384debb8d1d2a3936fbc6f0fc0edb"}
+plcbench.audit.supplement predict --check evidence/152-native/result
+{"files":2,"mode":"checked","sha256":"b6153eeda46a35b9857fc0f705a96c2289bae191f99ff2f7ebfb18a9a6128381"}
+plcbench.audit.supplement plan --check evidence/153-forecast/plan
+{"files":3,"mode":"checked","sha256":"ec5a3c23442f2d24ea79f06e4cfb153ced241a3fd1dcc1e39784aab71261d0a0"}
+plcbench.audit.supplement freeze --check evidence/153-forecast/result
+{"files":2,"mode":"checked","sha256":"7afd8b97089939235e2f3df0ccc6970aa00480fe82fe7194232368e6a926f0c2"}
+plcbench.audit.supplement evaluate --check evidence/154-evaluation/result
+{"files":7,"mode":"checked","sha256":"068b1131033487214eebff9bc5a0406f468308423f1ccc7b53dbcfed0ee1e737"}
+plcbench.audit.exp155 --extract --check evidence/155-station/extraction
+{"files":3,"mode":"checked","sha256":"0afe9db4fc8444e782855fca508888806d681916684751e5775c1ab9223d89cd"}
+plcbench.audit.exp155 --native --check evidence/155-station/capture
+{"files":3,"mode":"checked","sha256":"48950c5557f32cdf83ffe8c198528c51abece355c8257ad3e32fd21fe7341fd5"}
+plcbench.audit.exp155 --check evidence/155-station/result
+{"files":3,"mode":"checked","sha256":"41c1b975611c173f0309c43032a579cd8b134785e9ad42e5eee9e3e208e88480"}
+plcbench.audit.exp156 --prepare --check evidence/156-permissions/bank
+{"files":3,"mode":"checked","sha256":"cf26d34793523dda10ec59dde73bd5d7471b56fc2a5ea8a0af30878e67a8c077"}
+plcbench.audit.exp156 --check evidence/156-permissions/result
+{"files":2,"mode":"checked","sha256":"bfff5b65564fc22080f164ca22ef91efd714c9e78887ee9093ca90c6f0cede79"}
+plcbench.audit.exp157 --check evidence/157-stress/result
+{"files":5,"mode":"checked","sha256":"23a60c73789d57ffbccd5db8f6826e593687763156c11a2a63ce4f31a20f77bc"}
+plcbench.audit.exp158 --check evidence/158-reuse/result
+{"files":4,"mode":"checked","sha256":"a1c0d8f31058800c750dc94d172340f8080780a5e6c1cd8ba7c272f4eecf7ff3"}
+plcbench.audit.exp159 --check evidence/159-witness/result
+{"files":4,"mode":"checked","sha256":"c18feb03023b3dc5a67653591b66db8174c50e0b6e9f8d97d72a9ec72008ed31"}
+plcbench.audit.exp160 --check evidence/160-lower-bound/result
+{"files":3,"mode":"checked","sha256":"ee9d43b1935d6a8766b0def28eef2041d1549eb5c72ebeb8ea4031b82a96825c"}
+plcbench.audit.exp161 --check evidence/161-guard/result
+{"files":5,"mode":"checked","sha256":"d567a42bd04abf344bc389acbe28e91602917a818d7bda61aa425b37f1f917e7"}
+plcbench.audit.exp162 --predict --check evidence/162-triples/predictions
+{"files":2,"mode":"checked","sha256":"84a41195f9b26483c34435f245498ab290b9a14ff80c7dcdd8abf7a69e9438aa"}
+plcbench.audit.exp162 --check evidence/163-geometry/result
+{"files":3,"mode":"checked","sha256":"c011b1d03b893f0dc4ac86c2ca46074ea28e4b98cde01b6d45ee9afa0aaf0e6c"}
+plcbench.audit.exp164 --check evidence/164-third/result
+{"files":5,"mode":"checked","sha256":"3f5e461c4659bc6f4fd9fedaeea7602bd60b307d642d3dc021b65069e06785aa"}
+plcbench.audit.exp165 --check evidence/165-latency/result
+{"files":4,"mode":"checked","sha256":"41c3071a4f3502b3797986adb931e33ed29020a62dd990a63b897c13941c67ac"}
+plcbench.audit.exp166 --check evidence/166-preflight/result
+{"files":6,"mode":"checked","sha256":"a64f6ad84d3348b6d8b98e2cf6b2b58aa9b3926df660a381fca219850a91fd7f"}
+Offline preflight cases passed
