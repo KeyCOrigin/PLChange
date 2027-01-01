@@ -1,0 +1,38 @@
+bb5e7e13140b9bae0dda36ccd4e6bc1a0d9d0c0f
+Python 3.14.8
+python3 -B -S -m plcbench.audit.exp83 --check evidence/83-audit
+{"files":6,"mode":"checked","sha256":"8b133e7279244425fa83fb5a0311538c57eb0a904c35ab370dd4b12161d61ac1"}
+python3 -B -S -m plcbench.audit.exp83b --check evidence/83b-ablation
+{"files":5,"mode":"checked","sha256":"302835c5e43a0afb5787d599ecc6d835865b5f6493e70a65220da889c97a30aa"}
+python3 -B -S -m plcbench.audit.exp84a --check evidence/84a-edges
+{"files":4,"mode":"checked","sha256":"b4afd0e169d22501a8a801ffa745db4042377b7a2675f4af3a8fc50245fd032d"}
+python3 -B -S -m plcbench.audit.exp84b --check evidence/84b-order
+{"files":6,"mode":"checked","sha256":"731174bc77df99913ee34c188a4e873247809756114e288239814888ce2c61e3"}
+python3 -B -S -m plcbench.audit.exp84c --check evidence/84c-reset
+{"files":5,"mode":"checked","sha256":"b170da602f0363f185457c065814384b2632a241bfa9c26d5f38efc180a7e042"}
+python3 -B -S -m plcbench.probes.freeze --check evidence/85-local/plan
+{"files":4,"mode":"checked","sha256":"d5dd263198cf2472a051a869d702ae3a14f4461c465fbbf8d76fc7b69776c393"}
+python3 -B -S -m plcbench.probes.score --check evidence/85-local/result
+{"files":14,"mode":"checked","sha256":"501b69d496eae9d018d5ff5a093bb76b32874f7381ed4016b67372d035f4b2a5"}
+python3 -B -S -m plcbench.probes.diagnose --plan --check evidence/85b-readout/plan
+{"files":4,"mode":"checked","sha256":"fd1321238c984fc4684e435057fc0ddbf0862e2882e10f9445d814cef84f1cd2"}
+python3 -B -S -m plcbench.probes.diagnose --check evidence/85b-readout/result
+{"files":5,"mode":"checked","sha256":"79affed545accda006bf34d7c13190be16bca8ed0729d7ba6e3906af503c1fd0"}
+python3 -B -S -m plcbench.audit.exp86 --check evidence/86-state
+{"files":4,"mode":"checked","sha256":"0aad05445421440621971aa8ddb4225309d545e9930d257e072592a4ffbdb2e6"}
+python3 -B -S -m plcbench.audit.exp87 --check evidence/87-history
+{"files":7,"mode":"checked","sha256":"08764e33c0d25829edcd8fcc7350128827d5931d8c35eac230049462053762ec"}
+python3 -B -S -m plcbench.probes.intervene --check evidence/88-bit/plan
+{"files":4,"mode":"checked","sha256":"e1ee3f22d85ad28c40a139d70fe8e095caa4b259c3df8d0e443bea50d0fc6bbc"}
+python3 -B -S -m plcbench.probes.bit_score --check evidence/88-bit/result
+{"files":5,"mode":"checked","sha256":"8d00e550cb1dd20a2b5d99bb8471ee8f517dd4f5ca858b92cb7e4129c83ea961"}
+python3 -B -S -m plcbench.probes.position_plan --check evidence/88b-position/plan
+{"files":4,"mode":"checked","sha256":"515c8e5d2bcd67c79535811d6e5484f09614f9e7dff0a508849081910a5ddbf4"}
+python3 -B -S -m plcbench.probes.position_score --check evidence/88b-position/result
+{"files":5,"mode":"checked","sha256":"dffebcf9d5d640cdbd915755362e126b3ff1da9c74750f8b50e3108e1c35f087"}
+python3 -B -S -m plcbench.probes.calibrate --check evidence/89-threshold
+{"files":7,"mode":"checked","sha256":"c49caf51bfa4d35626e1366fd20322ea4f070e2cb4ee48461cf1a1a423d63311"}
+python3 -B -S -m plcbench.probes.swap_plan --check evidence/90-swap/plan
+{"files":4,"mode":"checked","sha256":"caab1bb460dab5790137eec1b94f607e2dab31696bf77aec500e213db04952ff"}
+python3 -B -S -m plcbench.probes.swap_score --check evidence/90-swap/result
+{"files":9,"mode":"checked","sha256":"41c4634dd186a1544ed8e628f90013ed40f03395259a2a235050f98730c2d0ae"}

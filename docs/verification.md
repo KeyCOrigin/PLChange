@@ -16,6 +16,13 @@ python3 -B -m plcbench.verification --id 2b1b9a723b0d35a5
 
 [Exp85–90 团队报告](exp85-90.zh-CN.md)汇总两个本地模型的首测、换问法与换位置的对照，以及自动选择状态字段和最短重放历史的结果。附逐题错例及离线复算入口。
 
+[Exp91–96 团队报告](exp91-96.zh-CN.md)覆盖 MATIEC 原生复核、计时抖动、未知起点、补测选位、读数故障和本地模型协同。运行 `sh scripts/recheck_91_96.sh` 可复查已保存的全部新结果。下例对同一段记录先保留未知初态，再补读内层沿记忆，预期分别返回 `unknown` 和 `risk`。
+
+```bash
+python3 -B -S -m plcbench.verification.observe --id 0446447a77412295 --q 0
+python3 -B -S -m plcbench.verification.observe --id 0446447a77412295 --q 0 --read m=0
+```
+
 ## 可以单独复核的功能
 
 - [公共层](../plcbench/core)只解析布尔梯级、执行单拍、读入无标签任务和解释切换赋值。模型决策与评测不在这一层。
