@@ -73,7 +73,7 @@ def fit(samples, depth=6):
     return Tree(majority, j, value, tuple(fit(part, depth - 1) for part in parts))
 
 
-def holdout(rows, labels, specs=FEATURES, depth=6, split=fold):
+def holdout(rows, labels, specs=FEATURES, depth=6, split=fold, encode=features):
     """Fit within block. Prediction for a row never uses any label in its fold."""
     predictions = {}
     blocks = defaultdict(list)
@@ -83,7 +83,7 @@ def holdout(rows, labels, specs=FEATURES, depth=6, split=fold):
     for block, subset in sorted(blocks.items()):
         groups = [split(r) for r in subset]
         for name, columns in specs.items():
-            matrix = [features(row, columns) for row in subset]
+            matrix = [encode(row, columns) for row in subset]
             for group in sorted(set(groups)):
                 train = [(x, labels[r["id"]] == "risk")
                          for x, r, g in zip(matrix, subset, groups) if g != group]
