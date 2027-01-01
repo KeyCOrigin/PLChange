@@ -44,6 +44,14 @@ python3 -B -S -m plcbench.verification.dispatch 334-ready-high-fall:0=00000000
 python3 -B -S -m plcbench.verification.dispatch 334-ready-high-fall:0=00000111
 ```
 
+[Exp139–166 团队报告](exp139-166.zh-CN.md)整理跨文件计时恢复、可达输入与主动补测选择。[方法和复现](exp139-166-methods.zh-CN.md)列出两批零入选盲测、工位回归、合成反例与成本边界。以下入口只读取已封存轨迹，在求解前决定是否按反馈分支，并独立复核所选方案。
+
+```sh
+python3 -B -S -m plcbench.verification.preflight --case gated.ready --audit
+python3 -B -S -m plcbench.verification.preflight --case gated.all --audit
+sh scripts/recheck_139_166.sh
+```
+
 ## 可以单独复核的功能
 
 - [公共层](../plcbench/core)只解析布尔梯级、执行单拍、读入无标签任务和解释切换赋值。模型决策与评测不在这一层。

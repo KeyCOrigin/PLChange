@@ -1,0 +1,72 @@
+3c2b53735bd3a2c9648ee880731d95468ae42dcb
+Python 3.14.8
+....................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 180 tests in 2.637s
+
+OK
+65 archived model, intake, extraction and native files verified
+plcbench.audit.exp122 --check evidence/122-intake/plan
+{"files":3,"mode":"checked","sha256":"9557ee8c0c5e36e2d5174a43f9c6a788ec02449eac85d1b8068f0cc78f870f7a"}
+plcbench.audit.exp123 --native --check evidence/123-reach/capture
+{"files":3,"mode":"checked","sha256":"035b94b75fc21d57da83a37b9fedce5b422201496abf68e271bfa2aa01e1bdb9"}
+plcbench.audit.exp123 --check evidence/123-reach/result
+{"files":4,"mode":"checked","sha256":"7f955828564ca810568064183355105e3305ecbe04eee082e46266cd5dbc960e"}
+plcbench.audit.exp123b --native --check evidence/123b-boundary/capture
+{"files":3,"mode":"checked","sha256":"ee29313904fd1285633797ec69f8021fe020aafd1ce21522e5aa1aabc0b92848"}
+plcbench.audit.exp123b --check evidence/123b-boundary/result
+{"files":3,"mode":"checked","sha256":"9f9832e9a5b74115a92c220ee54b35654e2b1abae240cd8bc5070a5e31f33a49"}
+plcbench.audit.exp123c --native --check evidence/123c-window/capture
+{"files":3,"mode":"checked","sha256":"96bf86204603a73f834487bf24e05480333072c2c12294a906363ead3417efb0"}
+plcbench.audit.exp123c --check evidence/123c-window/result
+{"files":3,"mode":"checked","sha256":"9daf847d17cdf1c86b47105e8bf07967fdb0930868fad69a1a9f87495f501537"}
+plcbench.audit.exp124 --old $PLC_CACHE --recent $PLC_CACHE_NEW --check evidence/124-context/extraction
+{"files":4,"mode":"checked","sha256":"1f2efa5fe95c759b5c6e6081053921a59df076b98ddc290dd2b64bfd16761caa"}
+plcbench.audit.exp125 --native --check evidence/125-regression/capture
+{"files":3,"mode":"checked","sha256":"fa4e3f1acdc1497caa956c66d98b83b9bd9c1137a0297570e5c3bb07c830299d"}
+plcbench.audit.exp125 --check evidence/125-regression/result
+{"files":6,"mode":"checked","sha256":"ff41089af8c968ba28726edfe71fcfc6c939be9f03310aed069bf505a5ff4752"}
+plcbench.audit.exp124 --unseen $PLC_CACHE_THIRD --check evidence/126-intake/extraction
+{"files":4,"mode":"checked","sha256":"329ecc414a2a55e51cdfa7a2d190d4fc2fdea3fdb20102db690ef8fff34651b1"}
+plcbench.audit.exp125 --holdout --native --check evidence/127-transfer/capture
+{"files":3,"mode":"checked","sha256":"c9b453d139a37a8e26547d172a0636e8e6553e6360e27ab9a7554052c84c169e"}
+plcbench.audit.exp125 --holdout --check evidence/127-transfer/result
+{"files":6,"mode":"checked","sha256":"0e739cf293914025e9521976b16f41e5605f3e8ed345e4c09246b2e9abb5622d"}
+plcbench.audit.exp128 --check evidence/128-sensors
+{"files":4,"mode":"checked","sha256":"91781e13a8e20d0d99c12f36b3d2b4e0dd9b33914c620190d59b08517258b488"}
+plcbench.audit.exp128b --check evidence/128b-reduce
+{"files":3,"mode":"checked","sha256":"64ade949d3bdeaa5fcef0f870fc66fe967e2e05ed635e42f146cafaebe6c7d73"}
+plcbench.audit.exp129 --native --check evidence/129-threshold/capture
+{"files":3,"mode":"checked","sha256":"af10806cd28aa436002264e0249532cdc25d52f4eed74ea8e72bc1381e2f4d2d"}
+plcbench.audit.exp129 --check evidence/129-threshold/result
+{"files":3,"mode":"checked","sha256":"4f04a262e2b33cb00d6b917188778949d5179bec5ee18f98e5a889597f8f2a89"}
+plcbench.audit.exp130 --check evidence/130-cost/result
+{"files":5,"mode":"checked","sha256":"d9f6424525589a89989def23e7ee6b92b9dcda06476c0124501d27bc59e77811"}
+plcbench.audit.exp131 --check evidence/131-intake/plan
+{"files":3,"mode":"checked","sha256":"a5a1f336514915946a91994726a0b150c79d4eeacf781a39784d596803fe1bcd"}
+plcbench.audit.exp124 --fourth --unseen $PLC_CACHE_FOURTH --check evidence/132-fourth/extraction
+{"files":4,"mode":"checked","sha256":"e50536f06c29fd5b1cd8a74603c20080695a8856060a7ec7345353043ac6340b"}
+plcbench.audit.exp125 --fourth --native --check evidence/133-transfer/capture
+{"files":3,"mode":"checked","sha256":"cacc7d93702da4fa783793c4a7d10dbd5d339e4972caa0a689a55d1b7674241e"}
+plcbench.audit.exp125 --fourth --check evidence/133-transfer/result
+{"files":6,"mode":"checked","sha256":"fb3fb6c35f2ffa49d7b2690f56f2353edcfe077a6aec6faaf2f5f1344d4ffcbf"}
+plcbench.probes.route_price --plan --check evidence/134-local/plan
+{"files":3,"mode":"checked","sha256":"b23eb08eb9c981ec502338dafe7ea11f58617b5c7ea317d4e49ec0721a17e1ae"}
+plcbench.probes.route_price --check evidence/134-local/result
+{"files":3,"mode":"checked","sha256":"68b233fd914e4a2ca5614aa824b678aa7fc56f7b61409b409d9476a5fd60b334"}
+plcbench.audit.exp135 --cache $PLC_CACHE_FOURTH --check evidence/135-source/binding
+{"files":2,"mode":"checked","sha256":"16fdf86ccec35a3b506c88b108e9349921f6e6a11ef50fe1751d93b9ccc84881"}
+plcbench.audit.exp135 --native --check evidence/135-source/capture
+{"files":3,"mode":"checked","sha256":"b945527df73632705e136b306a31719f4a110ca13822843926515b864b67d53f"}
+plcbench.audit.exp135 --check evidence/135-source/result
+{"files":4,"mode":"checked","sha256":"fef6cebcefd9c4a8f144ec1a30fa02681dbe8d483d78b6b8143439d6b8f871a6"}
+plcbench.audit.exp136 --native --check evidence/136-topologies/capture
+{"files":3,"mode":"checked","sha256":"4e7a323070c288650ffa9d58070e8fcd551cf7d749690583467c59ef98b54d52"}
+plcbench.audit.exp136 --check evidence/136-topologies/result
+{"files":4,"mode":"checked","sha256":"54a77c07ea26641976f53275aa33ffb769c35408b19d3f6da8b0a04cbd912fd8"}
+plcbench.audit.exp137 --check evidence/137-certificate
+{"files":5,"mode":"checked","sha256":"8ddff7b7617361c82a3923e569a2a1c325102953a8c0545e60f099c778277a3d"}
+plcbench.audit.exp138 --check evidence/138-dispatch
+{"files":5,"mode":"checked","sha256":"9d52af3693582d4301e4141827d0e84709ebc5fa721c70233dd5bef59f14c782"}
+{"action":{"cut":8,"price":6010,"reads":["q3@8","q3@9","q3@10","q3@11","q3@12","q3@13","q3@14","q3@15"],"signals":[7,7,7,7,7,7,7,7,7,3,3,3,3,3,3,3],"test":"334-ready-high-fall:0","times":[0,334,668,1002,1336,1670,2004,2338,2672,3006,3340,3674,4008,4342,4676,5010]},"batch":"source","key":"gated.ready","planner":"feedback","portfolio_millipoints":12185220,"spent":0,"stages":[0,1,2,3],"standalone_millipoints":{"feedback":12103777,"fixed":12161443},"status":"request","worlds":[0,1,2,3],"worst_price":12020,"worst_trials":2}
+{"batch":"source","key":"gated.ready","planner":"feedback","portfolio_millipoints":12185220,"spent":8945,"stage":1,"stages":[1],"standalone_millipoints":{"feedback":12103777,"fixed":12161443},"status":"identified","worlds":[1],"worst_price":12020,"worst_trials":2}
