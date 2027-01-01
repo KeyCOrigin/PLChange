@@ -1,0 +1,11 @@
+{"after":"fixed","before":"feedback","meta":{"delta":1,"dt":500,"hold":2,"phase":"stable","tag":"development"}}
+{"after":"fixed","before":"feedback","meta":{"delta":2,"dt":500,"hold":2,"phase":"stable","tag":"development"}}
+{"after":"fixed","before":"feedback","meta":{"delta":1,"dt":1000,"hold":2,"phase":"stable","tag":"development"}}
+{"after":"fixed","before":"feedback","meta":{"delta":1,"dt":1000,"hold":3,"phase":"stable","tag":"development"}}
+{"after":"fixed","before":"feedback","meta":{"delta":2,"dt":1000,"hold":3,"phase":"stable","tag":"development"}}
+{"after":"fixed","before":"feedback","meta":{"delta":1,"dt":1000,"hold":4,"phase":"stable","tag":"development"}}
+{"after":"fixed","before":"feedback","meta":{"delta":2,"dt":1000,"hold":4,"phase":"stable","tag":"development"}}
+{"after":"fixed","before":"feedback","meta":{"delta":1,"dt":1000,"hold":8,"phase":"stable","tag":"development"}}
+{"after":"fixed","before":"feedback","meta":{"delta":2,"dt":1000,"hold":8,"phase":"stable","tag":"development"}}
+{"after":"fixed","before":"feedback","meta":{"delta":3,"dt":1000,"hold":3,"phase":"stable","tag":"earlier_holdout"}}
+{"after":"fixed","before":"feedback","meta":{"delta":3,"dt":1000,"hold":5,"phase":"stable","tag":"earlier_holdout"}}

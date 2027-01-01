@@ -44,7 +44,10 @@ def branch(bank,width,*,prune=True):
 def offers(proof):
     no=proof["hidden"]["plans"]
     if no["fixed"]["status"]=="planned":
-        for k,p in no.items():
+        for k in ("fixed","feedback"):
+            if k not in no:
+                continue
+            p=no[k]
             yield dict(method=k,execution=p["price"],rounds=p["rounds"],path=p["path"],branches=[k])
     if "seen" in proof and all(b["plans"]["fixed"]["status"]=="planned" for b in proof["seen"]):
         for active in (False,True):
