@@ -45,3 +45,14 @@ class BindingTests(unittest.TestCase):
         self.assertEqual(nested(12,5,"literal")["statuses"],["depth_limit"]*5)
         self.assertEqual(nested(11,5,"literal")["observed"],[21,22,23,24,25])
         self.assertEqual(nested(1,65,"literal")["statuses"],["path_limit"])
+
+    def test_implications(self):
+        from plcbench.networks.linkage import slices
+        base=b"""PROGRAM cell
+        VAR a:TON; b:TOF; END_VAR
+        cond:=NOT (master AND ok); req:=start AND NOT cond;
+        a(IN:=req,PT:=T#1s); b(IN:=a.Q AND ok, PT:=T#30ms);"""
+        for code,hits in [(base,1),(base.replace(b"master AND",b"master OR"),0),
+                          (base.replace(b"req:=",b"IF flag THEN cond:=flag; END_IF; req:="),0)]:
+            s,=slices(Project({"x.st":code}))
+            self.assertEqual(len(s["context"]["requires"]),hits)
