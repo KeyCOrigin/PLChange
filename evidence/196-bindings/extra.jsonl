@@ -1,0 +1,5 @@
+{"blob":"e80b24a6c417a9268f0dd122dc6a070b8fa7491f","commit":"c11eaf04abeb479a482f18eaf48d7990d5b251dc","path":"plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/DUTs/E_MainState.TcDUT","repo":"BowenS123/2EAI-PEN-2526-Industry4"}
+{"blob":"4f218d6df73f2e41f0d806e5f2aafe3ef54d784e","commit":"c11eaf04abeb479a482f18eaf48d7990d5b251dc","path":"plc/PannenkoekenSysteem/Pannenkoek/Pannenkoek/PannenkoekSysteem/PannenkoekSysteem.plcproj","repo":"BowenS123/2EAI-PEN-2526-Industry4"}
+{"blob":"ecd025adfa3994e5bed24c4a49e0bd684133a715","commit":"66efee95edf241c55099171be0670a503836a92c","path":"PumpStation (ST)/GlobalVars","repo":"tonyplotnikov/plc-ics"}
+{"blob":"0564181b500e35856db10c7c78a3ea4d310f113e","commit":"05b1676159b923216f6209345d3ed5e63855d56b","path":"plc/Biegbert/Biegbert/Biegbert_SPS/01_DUT/E_ClampState.TcDUT","repo":"EliasKruegerUni/Biegeanlage"}
+{"blob":"77998f7ddc17e81a64bb0faa5c884cc3621fec1b","commit":"05b1676159b923216f6209345d3ed5e63855d56b","path":"plc/Biegbert/Biegbert/Biegbert_SPS/Biegbert_SPS.plcproj","repo":"EliasKruegerUni/Biegeanlage"}

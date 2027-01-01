@@ -1,0 +1,15 @@
+{"eligible":["fb_statemachine","fb_transportband"],"mode":"full","multi":2,"reasons":{"bad_formal":1,"no_link":1},"repo":"BowenS123/2EAI-PEN-2526-Industry4"}
+{"eligible":[],"mode":"no_scope","multi":0,"reasons":{"bad_formal":2,"no_link":1,"unbound_parameter":2},"repo":"BowenS123/2EAI-PEN-2526-Industry4"}
+{"eligible":["fb_transportband"],"mode":"no_types","multi":1,"reasons":{"bad_formal":1,"no_link":1,"unresolved_operand":1},"repo":"BowenS123/2EAI-PEN-2526-Industry4"}
+{"eligible":[],"mode":"no_time","multi":0,"reasons":{"bad_formal":1,"no_link":1,"unbound_parameter":2},"repo":"BowenS123/2EAI-PEN-2526-Industry4"}
+{"eligible":[],"mode":"base","multi":0,"reasons":{"bad_formal":2,"no_link":1,"unbound_parameter":1,"unresolved_operand":1},"repo":"BowenS123/2EAI-PEN-2526-Industry4"}
+{"eligible":["fb_clamp"],"mode":"full","multi":1,"reasons":{"no_link":1,"positional_arguments":2,"unsupported_control":1},"repo":"EliasKruegerUni/Biegeanlage"}
+{"eligible":["fb_clamp"],"mode":"no_scope","multi":1,"reasons":{"no_link":1,"positional_arguments":2,"unsupported_control":1},"repo":"EliasKruegerUni/Biegeanlage"}
+{"eligible":[],"mode":"no_types","multi":0,"reasons":{"no_link":1,"positional_arguments":2,"unresolved_operand":1,"unsupported_control":1},"repo":"EliasKruegerUni/Biegeanlage"}
+{"eligible":["fb_clamp"],"mode":"no_time","multi":1,"reasons":{"no_link":1,"positional_arguments":2,"unsupported_control":1},"repo":"EliasKruegerUni/Biegeanlage"}
+{"eligible":[],"mode":"base","multi":0,"reasons":{"no_link":1,"positional_arguments":2,"unresolved_operand":1,"unsupported_control":1},"repo":"EliasKruegerUni/Biegeanlage"}
+{"eligible":["pumpcontroller","main","main"],"mode":"full","multi":2,"reasons":{"no_link":1},"repo":"tonyplotnikov/plc-ics"}
+{"eligible":["pumpcontroller","main","main"],"mode":"no_scope","multi":2,"reasons":{"no_link":1},"repo":"tonyplotnikov/plc-ics"}
+{"eligible":["pumpcontroller"],"mode":"no_types","multi":0,"reasons":{"no_link":1,"unresolved_operand":2},"repo":"tonyplotnikov/plc-ics"}
+{"eligible":["pumpcontroller","main","main"],"mode":"no_time","multi":2,"reasons":{"no_link":1},"repo":"tonyplotnikov/plc-ics"}
+{"eligible":["pumpcontroller"],"mode":"base","multi":0,"reasons":{"no_link":1,"unresolved_operand":2},"repo":"tonyplotnikov/plc-ics"}
