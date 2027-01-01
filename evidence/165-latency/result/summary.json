@@ -1,0 +1,1 @@
+{"cases":277,"totals":{"bounded":{"median_us":411.46,"total_cpu_ms":306.314,"total_wall_ms":306.904},"compact_fixed":{"median_us":406.35,"total_cpu_ms":302.993,"total_wall_ms":303.492},"original_feedback":{"median_us":3281.98,"total_cpu_ms":4377.078,"total_wall_ms":4383.718},"original_fixed":{"median_us":3303.08,"total_cpu_ms":4625.023,"total_wall_ms":4630.582}}}

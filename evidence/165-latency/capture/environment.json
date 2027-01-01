@@ -1,0 +1,16 @@
+{
+  "arch": "arm64",
+  "excludes": [
+    "source",
+    "simulation",
+    "admission",
+    "final audit",
+    "archive I/O"
+  ],
+  "load_and_index": {
+    "cpu_ns": 482262000,
+    "wall_ns": 482496958
+  },
+  "os": "Darwin",
+  "python": "3.12.14"
+}
