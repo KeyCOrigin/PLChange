@@ -1,0 +1,91 @@
+038bb22d9d8fb267349e3cae57085279ccce1077
+Python 3.14.8
+........................................................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 248 tests in 2.949s
+
+OK
+188 archived model, intake, extraction and native files verified
+plcbench.audit.exp239 --check evidence/239-baseline/result
+{"files":2,"mode":"checked","sha256":"4576ffc25b6960ad69b4323dcdfdbf0e0b17f3d2266646ee25ede8cd63def32e"}
+plcbench.audit.exp240 --check evidence/240-history/result
+{"files":3,"mode":"checked","sha256":"055d3978660bddccd932c4af0df9ba24cceaaed7fd7de3b4e2f97bb4632ee602"}
+plcbench.audit.exp241 --check evidence/241-rules/result
+{"files":3,"mode":"checked","sha256":"fb8c8bb5a8e1a764f45705275d0afff80ff3cc15bc5195638f62ac365bc2b2ed"}
+plcbench.audit.exp242 --check evidence/242-repairs/result
+{"files":3,"mode":"checked","sha256":"5262f7d21e451bf83543769a16f7d5efb28efc3b7b393c390d093ab0f7eb24b1"}
+plcbench.audit.exp243 --check evidence/243-screens/result
+{"files":5,"mode":"checked","sha256":"0d39f0feead31b4c7a2e602e38c42865e6dc9abcb60c3c325560462bb31cc097"}
+plcbench.audit.exp244 --source --check evidence/244-expanded/source
+{"files":4,"mode":"checked","sha256":"7d57930f064179992460eddc6aaeb9d54e314c6f3ac3b273adcbd416c64abc99"}
+plcbench.audit.exp244 --check evidence/244-expanded/result
+{"files":5,"mode":"checked","sha256":"40bea2da8899b724b5a05e9699211f3e08a1e31e8c63bebbb3832ad1a4b45264"}
+plcbench.audit.exp245 --native --check evidence/245-timing/capture
+{"files":3,"mode":"checked","sha256":"95f92a64b40cb624c485f1dc9ea402d01b61fb32d15d15014e7c1e16023ee74d"}
+plcbench.audit.exp245 --check evidence/245-timing/result
+{"files":3,"mode":"checked","sha256":"2df72e07d98f1afd28c3fa6575162db279755f42e1a1a63ae94a7cf9f652b6b0"}
+plcbench.audit.exp246 --check evidence/246-rehearsal/result
+{"files":3,"mode":"checked","sha256":"e9808111d14e6440a1b59882f6221e7d3ae0650472e907c3680946d6f33eb73c"}
+plcbench.audit.exp247 --check evidence/247-freeze/result
+{"files":2,"mode":"checked","sha256":"bac3478057d6df717acdbbb4d24c5e115b1aa3ccc4250f69f01aecf40d932fc7"}
+plcbench.audit.exp248 --check evidence/248-transfer/plan
+{"files":3,"mode":"checked","sha256":"43c10f68cf93823a51a4ebdd9eeac4c386b873c1b8fd5c7215748e2658a18cba"}
+plcbench.audit.exp249 --source --check evidence/249-unseen/source
+{"files":4,"mode":"checked","sha256":"4c31f48eeb624c8af4c93ddb054a9f98e215f899efaec80804a3cb991df12860"}
+plcbench.audit.exp249 --check evidence/249-unseen/result
+{"files":4,"mode":"checked","sha256":"b4fa1dae7bbae4dba387b493ce315e0246c32f216fc5895f4ceb18b9117619e4"}
+plcbench.audit.exp250 --native --check evidence/250-runtime/capture
+{"files":3,"mode":"checked","sha256":"fe3e33dc1978ef16be542910eec38dd64137c5d33b6c5c013abf999be04aab3a"}
+plcbench.audit.exp250 --check evidence/250-runtime/result
+{"files":3,"mode":"checked","sha256":"59d8cb8ac0c531aaa686d120e77fbbd9d109ff7a2b45c6c2088966574610f589"}
+plcbench.audit.exp251 --check evidence/251-blind/result
+{"files":3,"mode":"checked","sha256":"70cb5817e7ed7864bcd6dd4461a488148b38bea8cfc46345894a152671497c3d"}
+plcbench.audit.exp252 --check evidence/252-bias/result
+{"files":4,"mode":"checked","sha256":"36d67f53f387c1dfcee1d81b4fa44d7a37a642bca284e8d4f56e2772ae023704"}
+plcbench.audit.exp253 --plan --check evidence/253-choice/plan
+{"files":2,"mode":"checked","sha256":"fe07119fe0a8b1f7cfab4be1622960764390afc2ef51959df70b3230d5a92dc4"}
+plcbench.audit.exp253 --check evidence/253-choice/result
+{"files":3,"mode":"checked","sha256":"b2afd247580200cc7f44ac23c18aa41f2d0149df65a1d5ab5f9a4043b1d9c0b2"}
+plcbench.audit.exp254 --check evidence/254-contracts/result
+{"files":4,"mode":"checked","sha256":"f5bfb01a17e3d92cc76ef57a5b1fcaf9f6e94b7d728ffe246f5b85e0396f6948"}
+plcbench.audit.exp255 --check evidence/255-reliability/result
+{"files":4,"mode":"checked","sha256":"1e6253139e3d5ae4cfa8ac3d82fe5b95ba194a2ff6f6abd68ce1c6689de47b06"}
+plcbench.audit.exp256 --check evidence/256-interleave/result
+{"files":3,"mode":"checked","sha256":"ef3c270cad81cfdbc0f1839f48b942e7ac0869995d6c8b24babc167f23b4b7e0"}
+plcbench.audit.exp257 --native --check evidence/257-phase/capture
+{"files":3,"mode":"checked","sha256":"b0b74b97755831f4851428a2c28b7425e7b175ffef63a523cdb08430be3706bd"}
+plcbench.audit.exp257 --check evidence/257-phase/result
+{"files":2,"mode":"checked","sha256":"60dd1321c3adff256bd5b51b11d9728d28007fe0ab74123b897db59ae636ee2f"}
+plcbench.audit.exp258 --check evidence/258-frontier/result
+{"files":4,"mode":"checked","sha256":"fe0022a09dd4437387182c76c0c9c2d290b725ddc467b511bd6b35c3d9cec093"}
+plcbench.audit.exp259 --check evidence/259-drift/result
+{"files":4,"mode":"checked","sha256":"8b2303cf04146e0331245c6a571f5772636d16526e15ead48dbb6cfc165dd4ce"}
+plcbench.audit.exp260 --check evidence/260-callers/result
+{"files":3,"mode":"checked","sha256":"8cfbae06bb2fddd9de0dc5467dedda463cc051f089f261dd5a51a695179ecc45"}
+plcbench.audit.exp261 --check evidence/261-drives/result
+{"files":2,"mode":"checked","sha256":"8926992abc1b31c7b968fe00ddb360d1e2653d68cda1aea7dcadf3d685c54f19"}
+plcbench.audit.exp262 --native --check evidence/262-runtime/capture
+{"files":3,"mode":"checked","sha256":"ac871817db3dbfb373579e4102281378f4084d525ed11a42a9022bfffd6b5101"}
+plcbench.audit.exp262 --check evidence/262-runtime/result
+{"files":3,"mode":"checked","sha256":"0e1fb5c9b2b8ab514b0108e93e374e8d1bd7557ecb45022d96b00f36b5c2e77d"}
+plcbench.audit.exp263 --check evidence/263-reachability/result
+{"files":4,"mode":"checked","sha256":"582231d894a3dcf9913b69bb20367fe728388ae5557115ccd5f8400fb80c1353"}
+plcbench.audit.exp264 --native --check evidence/264-elapsed/capture
+{"files":3,"mode":"checked","sha256":"9facdd4fe3f35616270ec01894b9e053dbab52e18b7eeb35df17701cb0566456"}
+plcbench.audit.exp264 --check evidence/264-elapsed/result
+{"files":2,"mode":"checked","sha256":"8a108ab9fada9c74410e88e04cf01954feba144fb0a3329d0940773a0beb2afa"}
+plcbench.audit.exp265 --check evidence/265-thresholds/result
+{"files":5,"mode":"checked","sha256":"71677eb9aedb0a0575e59075569dd89408a644dd947132142d44079d43f03b5d"}
+plcbench.audit.exp266 --check evidence/266-band/result
+{"files":4,"mode":"checked","sha256":"4034996fad97cf3f196b9ee64c299a97388793c545d12bc00b6b43d3f61e1417"}
+plcbench.audit.exp267 --native --check evidence/267-jitter/capture
+{"files":3,"mode":"checked","sha256":"712a6c75822cfb10d0cd07aef4ecf65f111c7b769b8eeaf6e945358c63e46563"}
+plcbench.audit.exp267 --check evidence/267-jitter/result
+{"files":2,"mode":"checked","sha256":"a437a6a9dfa313024984befa953a9ecdf5af80047269c509e6118094cb78d175"}
+plcbench.audit.exp268 --check evidence/268-robust/result
+{"files":3,"mode":"checked","sha256":"dc0c535a63b07370935fc26268d5c1cb60ffc1a691572d4445bc0ac924089c88"}
+plcbench.audit.exp269 --check evidence/269-calibration/result
+{"files":4,"mode":"checked","sha256":"74710888e82f485bb3520b608320eaa44f88159f4d676dc645440c2cfc1cc901"}
+plcbench.audit.exp270 --check evidence/270-review/result
+{"files":3,"mode":"checked","sha256":"ff3ec9609c7bfda291813a8452a4f0b6593c088b870dca9d4ae44e60f162c3fe"}
+Offline checks finished for Exp239 through Exp270
