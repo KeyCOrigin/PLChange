@@ -1,0 +1,12 @@
+{"expected":[null,null],"mode":"literal/12/2","original":[null]}
+{"expected":[null,null],"mode":"constant/12/2","original":[null]}
+{"expected":[null,null],"mode":"missing/12/2","original":[null]}
+{"expected":[null,null],"mode":"shadow/12/2","original":[null]}
+{"expected":[null,null],"mode":"duplicate/12/2","original":[null]}
+{"expected":[null,null],"mode":"write/12/2","original":[null]}
+{"expected":[null,null,null,null,null],"mode":"literal/12/5","original":[null]}
+{"expected":[null,null,null,null,null],"mode":"constant/12/5","original":[null]}
+{"expected":[null,null,null,null,null],"mode":"missing/12/5","original":[null]}
+{"expected":[null,null,null,null,null],"mode":"shadow/12/5","original":[null]}
+{"expected":[null,null,null,null,null],"mode":"duplicate/12/5","original":[null]}
+{"expected":[null,null,null,null,null],"mode":"write/12/5","original":[null]}

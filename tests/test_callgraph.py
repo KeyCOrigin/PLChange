@@ -39,3 +39,9 @@ class BindingTests(unittest.TestCase):
         self.assertEqual(arguments("a:=g(1,2),b:=x")["b"],"x")
         with self.assertRaises(ValueError):
             arguments("p:=5,p:=6")
+
+    def test_depth_and_fanout(self):
+        from plcbench.audit.exp141 import nested
+        self.assertEqual(nested(12,5,"literal")["statuses"],["depth_limit"]*5)
+        self.assertEqual(nested(11,5,"literal")["observed"],[21,22,23,24,25])
+        self.assertEqual(nested(1,65,"literal")["statuses"],["path_limit"])
