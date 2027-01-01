@@ -1,0 +1,1 @@
+{"all_pass":0,"available":6,"fixed_high":6,"models":{"qwen":{"original_hit":6,"reversed_hit":0,"slot":31,"slot_counts":{"0":32},"stable":1},"smol":{"original_hit":0,"reversed_hit":6,"slot":32,"slot_counts":{"3":32},"stable":0}},"reverse_first":0,"total":32,"uniform":2.5}
