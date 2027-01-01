@@ -1,0 +1,1 @@
+{"after":{"call_lines":[3,7],"method":"_HomeTelescope","ms":600000,"pou":"FB_MonetTelescopeControl","read_lines":[8],"status":"stack_timeout","storage":"var","timer":"commandtimeout"},"before":[{"call_lines":[3,7],"method":"_HomeTelescope","ms":null,"pou":"FB_MonetTelescopeControl","read_lines":[8],"status":"other","storage":"var","timer":"commandtimeout"}],"version":"parent"}

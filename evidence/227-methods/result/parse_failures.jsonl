@@ -1,0 +1,7 @@
+{"error":"ValueError","file":"TwinCAT/External_Force_Control/External_Force_Control/PLC_Control/POUs/MAIN.TcPOU","repo":"LeanderVonSeelstrang/xts_cartpole"}
+{"error":"ValueError","file":"DH10_TwinCAT_v1/PLC_Master_Project/POUs/FB_SerialCom.TcPOU","repo":"Toadur/DH10_TwinCAT"}
+{"error":"UnicodeDecodeError","file":"testdata/lossy/FB_Foerderband.TcPOU","repo":"Vsritola/R2-AI-Automation"}
+{"error":"ParseError","file":"testdata/malformed/Truncated.TcPOU","repo":"Vsritola/R2-AI-Automation"}
+{"error":"ValueError","file":"TwinCAT Robot-V1/Untitled1/POUs/MAIN.TcPOU","repo":"hamid-khabiri/3dof-rehab-robot-twincat-control-hmi"}
+{"error":"ValueError","file":"TwinCAT Robot-V1/Untitled1/POUs/FB_ThreeAxisSafety.TcPOU","repo":"hamid-khabiri/3dof-rehab-robot-twincat-control-hmi"}
+{"error":"ValueError","file":"PLC_TsConveyor/TS_PLC/POUs/FBs/Scheduler/FB_Scheduler_Queue.TcPOU","repo":"mridulnskp/TS2_Conveyor_Problem"}
