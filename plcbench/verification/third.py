@@ -11,15 +11,23 @@ from .screen import route
 from .strategy import encode_options
 
 
-def fallback(bank,width,uses=1,fee=1,*,tight=False):
+def fallback(bank,width,uses=1,fee=1,*,tight=False,refine=False):
     memo={}
     f=preview(bank,width,details=memo,certified="triples")
     route(f,uses,fee)
-    if (len(bank)>8 or f["reason"] not in ("no_preview","insufficient_margin")
+    active=refine and f["reason"]=="branch"
+    if (len(bank)>8 or not active and f["reason"] not in ("no_preview","insufficient_margin")
             or f["worlds"]<4):
         return realize(bank,width,uses,fee,f,memo)
     work=f["work"]
     best=memo["best"]
+    if active:
+        # Do not stop at a feasible two-step tree when a cheaper deeper path
+        # is still possible. Even its cheapest depth-three leaf pays three tests.
+        incumbent=f["fixed_floor"]-f["gap"]
+        work+=len(best)
+        if max(f["lower"],3*min(v[0] for v in best.values()))>=incumbent:
+            return realize(bank,width,uses,fee,dict(f,work=work),memo)
     # The cheapest eight signatures form the shortlist. Account for every
     # unexamined family when bounding the fixed optimum, including the ninth.
     shortlist=nsmallest(9,((v,m) for m,v in best.items() if m))
@@ -87,6 +95,8 @@ def fallback(bank,width,uses=1,fee=1,*,tight=False):
         return result
 
     tree=choose((1<<f["worlds"])-1,3)
+    if active and (not tree or tree["price"]>=incumbent):
+        return realize(bank,width,uses,fee,dict(f,work=work,visited=visited),memo)
     f=dict(f,fixed_floor=floor,work=work,visited=visited,shortlist=len(table),
            gap=floor-tree["price"] if tree else 0)
     if tree and route(f,uses,fee)=="feedback":
