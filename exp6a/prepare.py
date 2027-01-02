@@ -1,4 +1,4 @@
-"""Render the frozen Exp6-A test split. No labels are loaded here."""
+"""Shared T1 renderer and Full218 preparation entry point."""
 import json, re
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
@@ -44,10 +44,8 @@ def render(t):
             label(x,y-46,out)
     return im
 
+import sys, subprocess
+from pathlib import Path
 if __name__=='__main__':
-    Path('images').mkdir(exist_ok=True)
-    tasks=list(map(json.loads,open('data/test.jsonl')))
-    assert len(tasks)==len({t['id'] for t in tasks})==80
-    for t in tasks:
-        render(t).save('images/'+t['id']+'.png')
-    print('Rendered',len(tasks),'pairs')
+    script=Path(__file__).resolve().parents[1]/'full'/'prepare_all.py'
+    subprocess.run([sys.executable,str(script)]+['--tracks','T2'],check=True)

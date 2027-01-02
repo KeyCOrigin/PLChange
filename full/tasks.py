@@ -5,14 +5,21 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parent
 ARCHIVE = ROOT.parent/'PLChange-Exp5D.zip'
 CACHE = ROOT/'cache'
-SIZES = {'T1':104,'T2':104,'T3':4,'history':25,'micro':6483}
+SIZES = {'T1':104,'T2':218,'T3':4,'history':25,'micro':6483}
 REFS = list(csv.DictReader((ROOT/'refs.csv').open()))
+T2 = ROOT.parent/'T2'
+def t2_gold():
+    rows=json.loads((T2/'gold.json').read_text())
+    return {i:dict(id=i,label=v['label'],origin=v['category']) for i,v in rows.items()}
+
 def read(name):
+    if name=='data/T2':
+        return [dict(t,track='T2',split='test') for t in map(json.loads,(T2/'blind.jsonl').read_text().splitlines())]
     with zipfile.ZipFile(ARCHIVE) as z:
         return list(map(json.loads,z.read('PLChange-Bench-v1/'+name+'.jsonl').splitlines()))
 
 def tasks(tracks):
-    if hashlib.sha256(ARCHIVE.read_bytes()).hexdigest()!='e3a3bb3ce03fca1bce31cb182fa06d23d8d5a994a3e2b04496901c33dc872fd1':
+    if any(k!='T2' for k in tracks) and hashlib.sha256(ARCHIVE.read_bytes()).hexdigest()!='e3a3bb3ce03fca1bce31cb182fa06d23d8d5a994a3e2b04496901c33dc872fd1':
         raise ValueError('Incorrect archive checksum')
     result=[]
     for k in tracks:
@@ -72,7 +79,7 @@ Return only a JSON array with one object per scan. Each object maps only changed
 
 def prompt(t):
     k=t['track']
-    if k=='T2':return (ROOT.parent/'exp6a/prompt.txt').read_text().strip()
+    if k=='T2':return (T2/'prompt.txt').read_text().strip()+'\n'+json.dumps({w:t[w] for w in ('old','new')},separators=(',',':'))
     if k=='T1':return '''Compare two PLC ladder diagrams from all-false initial states. A slash means normally closed, series is AND, parallel is OR. Each circle writes its Boolean coil. Rungs execute top to bottom with immediate writes. Inputs may change arbitrarily each scan but are identical for the two programs. Compare observed outputs after each scan. A = different for some input sequence. B = equal for every sequence. Return only A or B.'''
     if k in ('history','T3'):return program_prompt(t)
     settings={f:t[f] for f in ('block','PV','outer','pt_ms','scan_ms','policy','prefix') if f in t}

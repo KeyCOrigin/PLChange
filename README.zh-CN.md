@@ -2,19 +2,19 @@
 
 [English](README.md) · 简体中文
 
-PLChange 研究梯形图程序在线更新后，原有运行状态会不会引起输出变化。仓库提供**完整的 [PLChange-Bench v1.0 数据包](PLChange-Exp5D.zip)** 和 Qwen3-VL-8B-Instruct 本地零样本评测脚本。压缩包包含输入、答案、反例、来源索引、重建代码及前期实验归档。模型权重和本轮模型预测均不在仓库中。
+[T2 Full218](T2/) 已替换两个评测入口中的旧 T2。[v1 归档](PLChange-Exp5D.zip) 保留历史快照，供 T1、T3、history 和 micro 使用。仓库不含模型权重。
 
 ## 评测范围
 
 | 任务 | 条数 | 输入形式 | 评测内容 |
 |---|---:|---|---|
 | T1 | 104 | 新旧梯形图对照图 | 冷启动等价性，开发集 24，测试集 80 |
-| T2 | 104 | 新旧梯形图对照图 | 在线更新风险，开发集 24，测试集 80 |
+| T2 | 218 | 匿名梯级 JSON | Full218，109 安全、109 风险 |
 | T3 | 4 | 精简 LD 图结构及输入序列 | 两对程序各两种顺序，逐拍比较输出差异 |
 | history | 25 | 历史版本 LD 图结构 | 五类历史变更证据，探索性分类 |
 | micro | 6,483 | 功能块参数、迁移策略和输入历史 | 判断未来 Q 是否可能分歧，按功能块报告 |
 
-全量运行调用模型 6,720 次。不同任务复用了部分程序，其中 T1 和 T2 共享 52 对等价程序。分别报告各项成绩，以 T2/test 为主，不计算混合总分。T3 和 history 是探索性评测，使用从 XML 提取的精简程序图，不能覆盖厂商工程的所有信息。标签不能证明现场发生过故障。
+全量评测共 6,834 次请求。T2/test 为完整题池，含 76 个程序变体和 109 对题，不另划开发集。各任务分开报告。
 
 ## 环境配置
 
@@ -48,24 +48,21 @@ OUT=results_blocks bash full/run.sh micro
 OUT=results_cases bash full/run.sh T3 history
 ```
 
-仅自检输入时执行 `python full/prepare_all.py` 和 `python full/evaluate.py --check --model .`。脚本逐条保存预测，中断后使用原命令和相同配置续跑。重新评分可执行 `python full/score_all.py --out full/results`。若只想复现旧版 Exp6-A 的 80 道 T2 测试题，设置好 MODEL 后执行以下命令。
+设置 MODEL 后单独运行新版 T2。切换版本后请使用新输出目录。
 
 ```bash
-cd exp6a
-python prepare.py
-python run.py --model "$MODEL"
-python score.py
+OUT=results_full218 bash full/run.sh T2
 ```
 
 ## 评测协议与结果
 
-每题独立对话，batch size 为 1，贪心解码，优先 BF16，否则 FP16，使用 SDPA。字母回答最多生成 8 个 token，T3 的 JSON 最多 512 个。提示不含标准答案、文件名和分组。T1/T2 只输入图片和固定提示。T2 复用[原版提示词](exp6a/prompt.txt)，其余任务见 [tasks.py](full/tasks.py)。
+T1 使用图片。T2 使用[任务说明](T2/prompt.txt)和 blind.jsonl 中的新旧程序，默认只生成选项字母。可选动作反例评分见 [T2 说明](T2/README.md)。
 
 - `full/results/predictions.jsonl` 逐题保存原始回答、ID、token 数和生成耗时，不计预处理。
-- `metrics.json` 分任务、数据划分、T2 来源和功能块报告。T2 总准确率覆盖所有类别。风险精确率、召回率和 F1 排除真实拒绝项。T2 测试集含 9 个风险、66 个保持、5 个拒绝。无效回答按错题处理，无定义比率记为 null。T3 按整条 JSON 轨迹精确匹配，忽略对象键顺序。
+- metrics.json 报告 T2 准确率、整对准确率、风险精确率、召回率、F1 和各子类成绩。A 为 UNSAFE，B 为 SAFE，无效回答计错。
 - `errors.jsonl` 汇总错题。`config.json` 包含本地模型路径和哈希，分享前请检查。
 
-标准答案公开，推理时请勿提供给模型。T2 的 5 个延迟风险来自同一合成模板家族。归档里的单周期基线不代表 Qwen 成绩，需本地推理后才能获得模型结果。
+请勿将答案及配对信息输入模型。T2 共 22 个子方向，使用 PLC-Bench 改编程序和合成修改。[来源与许可](T2/README.md)。
 
 ## 数据来源
 

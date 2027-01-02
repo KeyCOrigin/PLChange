@@ -2,19 +2,19 @@
 
 English · [简体中文](README.zh-CN.md)
 
-Evaluate whether a PLC ladder logic change can alter observable behavior after an online update. This repository includes the **complete [PLChange-Bench v1.0 archive](PLChange-Exp5D.zip)** and a local zero-shot evaluation runner for Qwen3-VL-8B-Instruct. The archive contains inputs, gold labels, witnesses, source references, rebuild scripts and previous experiment artifacts. It does not include model weights or new model predictions.
+[T2 Full218](T2/) replaces the original T2 in both runners. The [v1 archive](PLChange-Exp5D.zip) remains a historical snapshot and supplies T1, T3, history and micro. Model weights are not included.
 
 ## Coverage
 
 | Track | Records | Model input | Report |
 |---|---:|---|---|
 | T1 | 104 | Paired ladder image | Cold-start equivalence, 24 dev and 80 test |
-| T2 | 104 | Paired ladder image | Online update risk, 24 dev and 80 test |
+| T2 | 218 | Anonymized rung JSON | Full218, 109 SAFE and 109 UNSAFE |
 | T3 | 4 | Compact LD graphs and input traces | Exact scan-by-scan differences, two pairs in two orders |
 | history | 25 | Historical LD graphs | Exploratory five-way evidence classification |
 | micro | 6,483 | Block parameters, migration policy and input history | Future Q divergence by block type |
 
-The full run makes 6,720 independent requests. These records overlap and are not independent programs. T1 and T2 share 52 equivalent pairs. Evaluate each track separately. Use T2/test as the primary result. T3 and history are exploratory adaptations. Their graphs are compact projections of XML, not full vendor projects. No field incident is established by these labels.
+The full run makes 6,834 requests. T2/test covers the whole pool with 109 pairs from 76 program variants. There is no separate dev split. Report tracks separately.
 
 ## Environment
 
@@ -48,24 +48,21 @@ OUT=results_blocks bash full/run.sh micro
 OUT=results_cases bash full/run.sh T3 history
 ```
 
-To check inputs without inference, run `python full/prepare_all.py` and `python full/evaluate.py --check --model .`. To resume, repeat the original command with the same settings. Each answer is flushed to disk. Re-score with `python full/score_all.py --out full/results`. To reproduce the original 80-image T2 test only, run the following in exp6a/ with MODEL set.
+Run only T2 with MODEL set. Use a fresh output directory when switching versions.
 
 ```bash
-cd exp6a
-python prepare.py
-python run.py --model "$MODEL"
-python score.py
+OUT=results_full218 bash full/run.sh T2
 ```
 
 ## Protocol and outputs
 
-The runner uses batch size 1, greedy decoding, BF16 if supported or FP16, SDPA and 8 generated tokens for letter answers or 512 for T3 JSON. Each record starts a fresh conversation. Inputs omit gold labels, filenames and groups from the prompt. T1/T2 use only the rendered image and fixed instructions. T2 follows [the original prompt](exp6a/prompt.txt). Other prompts are in [tasks.py](full/tasks.py).
+T1 uses images. T2 uses [instructions](T2/prompt.txt) and the old and new programs from blind.jsonl. The runner generates a letter only. For optional action trace scoring see [T2](T2/README.md).
 
 - `full/results/predictions.jsonl` contains raw answers, IDs, token counts and generation seconds, excluding preprocessing.
-- `metrics.json` separates tracks, splits, T2 origins and block types. T2 accuracy includes all labels. Risk precision, recall and F1 exclude gold rejections. T2/test has 9 risks, 66 preserved directions and 5 rejections. Invalid outputs count as errors. Undefined ratios are null. T3 exact match compares the complete JSON trajectory, ignoring object key order.
+- metrics.json reports T2 accuracy, pair accuracy, risk precision, recall, F1 and subtype scores. A = UNSAFE, B = SAFE. Invalid responses count as errors.
 - `errors.jsonl` lists mismatches. `config.json` includes the local model path and hashes. Review before sharing.
 
-The labels are public. Keep them out of the inference context. The five delayed T2 risks are from one synthetic family. The original single-scan baseline in the archive is not a Qwen result. Model inference must be run locally.
+Keep gold labels and pair metadata out of prompts. The 22 T2 subtypes use adapted PLC-Bench programs and synthetic modifications. See [source and license](T2/README.md).
 
 ## Attribution
 

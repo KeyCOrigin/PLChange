@@ -1,0 +1,26 @@
+ALL correct 218 / 218 pairs 109 / 109 risk evidence 109 / 109
+D1 correct 16 / 16 pairs 8 / 8 risk evidence 8 / 8
+D2 correct 6 / 6 pairs 3 / 3 risk evidence 3 / 3
+D3 correct 6 / 6 pairs 3 / 3 risk evidence 3 / 3
+F1 correct 12 / 12 pairs 6 / 6 risk evidence 6 / 6
+F2 correct 6 / 6 pairs 3 / 3 risk evidence 3 / 3
+F3 correct 6 / 6 pairs 3 / 3 risk evidence 3 / 3
+F4 correct 2 / 2 pairs 1 / 1 risk evidence 1 / 1
+L1 correct 16 / 16 pairs 8 / 8 risk evidence 8 / 8
+L2 correct 16 / 16 pairs 8 / 8 risk evidence 8 / 8
+L3 correct 16 / 16 pairs 8 / 8 risk evidence 8 / 8
+L4 correct 16 / 16 pairs 8 / 8 risk evidence 8 / 8
+L5 correct 14 / 14 pairs 7 / 7 risk evidence 7 / 7
+P1 correct 6 / 6 pairs 3 / 3 risk evidence 3 / 3
+P2 correct 6 / 6 pairs 3 / 3 risk evidence 3 / 3
+P3 correct 16 / 16 pairs 8 / 8 risk evidence 8 / 8
+S2 correct 6 / 6 pairs 3 / 3 risk evidence 3 / 3
+S4 correct 6 / 6 pairs 3 / 3 risk evidence 3 / 3
+S5 correct 16 / 16 pairs 8 / 8 risk evidence 8 / 8
+T1 correct 16 / 16 pairs 8 / 8 risk evidence 8 / 8
+T3 correct 6 / 6 pairs 3 / 3 risk evidence 3 / 3
+T4 correct 2 / 2 pairs 1 / 1 risk evidence 1 / 1
+T5 correct 6 / 6 pairs 3 / 3 risk evidence 3 / 3
+parents 76
+prefix Counter({1: 54, 2: 25, 3: 11, 5: 7, 7: 6, 6: 2, 11: 1, 15: 1, 4: 1, 8: 1})
+cold Counter({('T1', True): 16, ('L2', True): 16, ('S5', False): 16, ('L3', True): 16, ('P3', True): 16, ('D1', False): 16, ('L4', True): 16, ('L1', True): 16, ('L5', True): 14, ('F1', True): 12, ('P2', True): 6, ('T3', True): 6, ('F3', True): 6, ('P1', True): 6, ('S4', True): 6, ('T5', False): 6, ('D3', False): 6, ('S2', True): 6, ('F2', True): 6, ('D2', False): 6, ('F4', True): 2, ('T4', True): 2})

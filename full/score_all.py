@@ -1,9 +1,9 @@
-from tasks import read,tasks,SIZES
+from tasks import read,tasks,SIZES,t2_gold,T2
 from pathlib import Path
 from collections import Counter,defaultdict
 import json,argparse
 
-ANS={'T1':['different','equal'],'T2':['risk','preserved','rejected'],
+ANS={'T1':['different','equal'],'T2':['UNSAFE','SAFE'],
      'micro':['risk','preserved'],'history':['cold_diff','interface','order_sensitive','rename_pending','model_preserved']}
 def canonical(x):
     return json.dumps(x,sort_keys=True,separators=(',',':'))
@@ -32,9 +32,6 @@ def metrics(k,rows):
     m.update(positive=pos,binary_n=len(pairs),positives=n,TP=tp,FN=n-tp,FP=pred-tp,
              precision=tp/pred if pred else None,recall=tp/n if n else None,
              f1=2*tp/(pred+n) if pred+n else None)
-    if k=='T2':
-        m['accepted_accuracy']=sum(g==p for g,p in pairs)/len(pairs) if pairs else None
-        m['rejected_correct']=sum(g==p=='rejected' for g,p in rows)
     return m
 
 def evaluate(out,tracks):
@@ -45,7 +42,8 @@ def evaluate(out,tracks):
         if r['id'] in pred:raise ValueError('Duplicate prediction')
         pred[r['id']]=r
     if pred.keys()!={t['id'] for t in data}:raise ValueError('Missing or extra IDs')
-    gold={r['id']:r for f in ['labels','T3'] for r in read('gold/'+f)}
+    gold={} if tracks==['T2'] else {r['id']:r for f in ['labels','T3'] for r in read('gold/'+f)}
+    if 'T2' in tracks:gold.update(t2_gold())
     groups=defaultdict(list);errors=[]
     for t in data:
         i=t['id'];k=t['track'];y=gold[i];g=y['diffs' if k=='T3' else 'label'];p=parse(t,pred[i]['raw'])
@@ -56,6 +54,10 @@ def evaluate(out,tracks):
             groups[key+'/'+sub].append((g,p))
         if canonical(p)!=canonical(g):errors.append(dict(id=i,track=k,split=t['split'],raw=pred[i]['raw'],predicted=p,gold=g))
     result={key:metrics(key.split('/')[0],v) for key,v in groups.items()}
+    if 'T2' in tracks:
+        pairs=json.loads((T2/'pairs.json').read_text())
+        wrong={r['id'] for r in errors}
+        result['T2/test']['pair_accuracy']=sum(i not in wrong and j not in wrong for i,j in pairs)/len(pairs)
     (out/'metrics.json').write_text(json.dumps(result,indent=2))
     (out/'errors.jsonl').write_text(''.join(json.dumps(x)+'\n' for x in errors))
     return result

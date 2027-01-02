@@ -8,7 +8,7 @@ def prepare(tracks):
         with (CACHE/(k+'.tmp')).open('w') as f:
             for t in data:
                 img=None
-                if k in ('T1','T2'):
+                if k=='T1':
                     img=t['id']+'.png'
                     render(t).save(CACHE/img)
                 print(json.dumps(dict(id=t['id'],track=k,split=t['split'],image=img,prompt=prompt(t))),file=f)
